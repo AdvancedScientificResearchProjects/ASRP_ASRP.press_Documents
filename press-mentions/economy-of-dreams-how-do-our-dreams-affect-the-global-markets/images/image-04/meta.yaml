@@ -1,4 +1,17 @@
-alt: ""
-shows: "Selfie of a man with a man-bun and beard, wearing a patterned scarf, standing in front of red-rock desert mountains at dusk (Sedona-style landscape)."
-context: "Portrait of one of the experts/commentators quoted in the article."
-source_url: "https://static1-repo.aif.ru/1/de/2691171/c/839922ac5900821d04adc9b7a673ce1e.webp"
+id: img-economy-of-dreams-how-do-our-dreams-affect-the-global-markets-4
+type: figure
+article_id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+figure_number: 4
+title: "Portrait of Igor, article contributor"
+caption: "Fig. 4. Studio headshot of a young man with dark curly hair, wearing a black hoodie."
+asset: photo.webp
+format: webp
+dimensions:
+  width: 900
+  height: 900
+alt: "Studio headshot of a young man with dark curly hair, wearing a black hoodie."
+description: "Studio headshot of a young man with dark curly hair, wearing a black hoodie, against a plain light background. Portrait of one of the experts/commentators quoted in the article."
+placement:
+  article: article.en.md
+  before: "His research emphasizes the significance of breathing practices in modern science and their potential for improving quality of life and expanding consciousness, including the ability to have lucid dreams."
+  after: "*Photo: [From the personal archive](https://aif.ru) of Igor Siberia*"

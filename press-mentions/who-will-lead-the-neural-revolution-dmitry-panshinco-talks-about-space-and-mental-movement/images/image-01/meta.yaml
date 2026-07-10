@@ -1,4 +1,17 @@
-alt: ""
-shows: "Studio portrait of a man with a beard, arms crossed, wearing a light sweater and a checked scarf, smiling, against a black background."
-context: "Portrait of the article's interview subject."
-source_url: "https://static1-repo.aif.ru/1/f0/1835917/dbdb3830360cb58bc91938409a9645f2.jpg"
+id: img-who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement-1
+type: figure
+article_id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
+figure_number: 1
+title: "Portrait of Denis Banchenko"
+caption: "Fig. 1. A bearded man with arms crossed, wearing a light sweater and checked scarf, smiling, against a black background."
+asset: photo.jpg
+format: jpg
+dimensions:
+  width: 571
+  height: 762
+alt: "A bearded man with arms crossed, wearing a light sweater and checked scarf, smiling, against a black background."
+description: "Studio portrait of a man with a beard, arms crossed, wearing a light sweater and a checked scarf, smiling, against a black background. Portrait of the article's interview subject."
+placement:
+  article: article.en.md
+  before: "2021 has been announced in our country as the year of science and technology. It is no secret that economic breakthroughs and comfortable living are only possible with a high level of scientific development."
+  after: "So what potential do we have, and where do we urgently need to catch up with the rest of the world? Our correspondent discussed this and more with the head of the European office of the international robotics company..."

@@ -1,4 +1,17 @@
-alt: ""
-shows: "A Russian 1-ruble coin balanced on top of a stack of coins, with an orange ascending bar chart glowing on a dark screen behind it."
-context: "Symbolizes financial growth and currency/exchange-rate themes covered in the article."
-source_url: "https://cdnn.1prime.ru/images/83700/25/837002598.jpg"
+id: img-al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them-3
+type: figure
+article_id: al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them
+figure_number: 3
+title: "Ruble coin on a rising bar chart"
+caption: "Fig. 3. A Russian 1-ruble coin balanced on a stack of coins in front of an orange ascending bar chart."
+asset: photo.jpg
+format: jpg
+dimensions:
+  width: 3161
+  height: 2047
+alt: "A Russian 1-ruble coin balanced on a stack of coins in front of an orange ascending bar chart."
+description: "A Russian 1-ruble coin balanced on top of a stack of coins, with an orange ascending bar chart glowing on a dark screen behind it. Symbolizes financial growth and currency/exchange-rate themes covered in the article."
+placement:
+  article: article.en.md
+  before: "Government and supervisory bodies regulate the activities of exchanges to ensure fairness, transparency and protection of the interests of all market participants. They establish rules and standards, regulate the..."
+  after: "## Advantages and disadvantages of exchanges"

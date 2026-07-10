@@ -1,4 +1,17 @@
-alt: "Что побуждает богатых и влиятельных финансировать исследования осознанного сна?"
-shows: "A red fox curled up asleep on top of a tree stump, photographed with a desaturated background so the fox's orange fur stands out."
-context: "Metaphorical image of restful sleep, used to illustrate the article on funding lucid-dream research."
-source_url: "https://digital-report.ru/wp-content/uploads/2022/01/fox-3518807_1920-1024x640.jpg"
+id: img-what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams-2
+type: figure
+article_id: what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams
+figure_number: 2
+title: "Sleeping fox on a tree stump"
+caption: "Fig. 2. A red fox curled up asleep on top of a tree stump, desaturated background."
+asset: photo.jpg
+format: jpg
+dimensions:
+  width: 1024
+  height: 640
+alt: "A red fox curled up asleep on top of a tree stump, desaturated background."
+description: "A red fox curled up asleep on top of a tree stump, photographed with a desaturated background so the fox's orange fur stands out. Metaphorical image of restful sleep, used to illustrate the article on funding lucid-dream research."
+placement:
+  article: article.en.md
+  before: "If we return to the twenty-first century, we will see that the aura of ***\"forbidden topic\"*** still accompanies all information relating not simply to sleep, but to managed sleep, sleep controlled by the sleeping person"
+  after: "Could [***Frederik*** ***van*** ***Eeden***](https://fr.wikipedia.org/wiki/Frederik_van_Eeden), who proposed in ***1913*** in his article ***\"A Study of Dreams\"***, devoted to the analysis of ***52 lucid dreams***, the t"

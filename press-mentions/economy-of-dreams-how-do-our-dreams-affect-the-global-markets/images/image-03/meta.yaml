@@ -1,4 +1,17 @@
-alt: ""
-shows: "Infographic of a green hexagon with a large stylized human brain at its center, surrounded by six small brain icons connected by wavy blue lines, annotated with technical labels (N=10-12 mW, L=300m, etc.)."
-context: "Diagram illustrating a conceptual model of synchronized/shared brainwave activity, tied to the article's discussion of brain research."
-source_url: "https://static1-repo.aif.ru/1/39/2690310/c/be8119e62e6261eab3349c24d64ed3e3.webp"
+id: img-economy-of-dreams-how-do-our-dreams-affect-the-global-markets-3
+type: figure
+article_id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+figure_number: 3
+title: "Portrait of Denis, article contributor, in the desert"
+caption: "Fig. 3. A man with a man-bun and beard, wearing a patterned scarf, standing in front of red-rock desert mountains at dusk."
+asset: photo.webp
+format: webp
+dimensions:
+  width: 640
+  height: 425
+alt: "A man with a man-bun and beard, wearing a patterned scarf, standing in front of red-rock desert mountains at dusk."
+description: "Selfie of a man with a man-bun and beard, wearing a patterned scarf, standing in front of red-rock desert mountains at dusk (Sedona-style landscape). Portrait of one of the experts/commentators quoted in the article."
+placement:
+  article: article.en.md
+  before: "We have now gone further and developed a nutrition system based on human genetic code and microbiome genetic code, the so-called Body Food System. The essence of the system is that diet is selected individually, based..."
+  after: "*Photo: [From the personal archive](https://aif.ru) of Denis Banchenko*"

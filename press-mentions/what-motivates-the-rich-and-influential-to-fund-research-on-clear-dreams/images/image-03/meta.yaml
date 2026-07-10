@@ -1,4 +1,17 @@
-alt: ""
-shows: "Black-and-white close-up of an older man resting his head on his hand, eyes closed, looking tired or deep in thought."
-context: "Illustrates themes of introspection/fatigue connected to the article's subject matter."
-source_url: "https://digital-report.ru/wp-content/uploads/2022/01/asleep-5500058_1920-1024x682.jpg"
+id: img-what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams-3
+type: figure
+article_id: what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams
+figure_number: 3
+title: "Tired man resting his head on his hand"
+caption: "Fig. 3. Black-and-white close-up of an older man resting his head on his hand, eyes closed."
+asset: photo.jpg
+format: jpg
+dimensions:
+  width: 1024
+  height: 682
+alt: "Black-and-white close-up of an older man resting his head on his hand, eyes closed."
+description: "Black-and-white close-up of an older man resting his head on his hand, eyes closed, looking tired or deep in thought. Illustrates themes of introspection/fatigue connected to the article's subject matter."
+placement:
+  article: article.en.md
+  before: "Analysis of available information about lucid sleep research can be puzzling. For example, one can find information that in the ***United States*** since the eighties of the twentieth century, the physiologist scientist..."
+  after: "So many questions arise that it becomes evident that there is some part of information that is inaccessible and, perhaps, carefully guarded from public curiosity. Something that people talk about, that perhaps they know..."
