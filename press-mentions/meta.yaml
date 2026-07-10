@@ -1,14 +1,26 @@
 id: press-mentions
 type: index
-description: "Third-party / self-hosted press mentions of ASRP, cached on asrp.media — 23 entries"
+description: "Third-party / self-hosted press mentions of ASRP, cached on asrp.media — 29 entries"
 entities:
   - id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
     type: media_mention
     date: "2021-08-10"
     status: unverified
+  - id: is-the-moon-not-ours-yenisei-rocket-development-paused
+    type: media_mention
+    date: "2021-09-21"
+    status: unverified
+  - id: havana-syndrome-or-the-dark-side-of-technology
+    type: media_mention
+    date: "2021-10-02"
+    status: unverified
   - id: alimentation-based-on-genetic-code
     type: media_mention
     date: "2021-10-07"
+    status: unverified
+  - id: a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region
+    type: media_mention
+    date: "2021-10-14"
     status: unverified
   - id: postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help
     type: media_mention
@@ -30,6 +42,14 @@ entities:
     type: media_mention
     date: "2022-01-25"
     status: unverified
+  - id: the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming
+    type: media_mention
+    date: "2022-02-22"
+    status: unverified
+  - id: chipping-postponed-moscow-metro-switches-to-facepay
+    type: media_mention
+    date: "2022-03-22"
+    status: unverified
   - id: return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia
     type: media_mention
     date: "2022-09-23"
@@ -37,6 +57,10 @@ entities:
   - id: alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
     type: media_mention
     date: "2022-12-21"
+    status: unverified
+  - id: the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church
+    type: media_mention
+    date: "2023-02-08"
     status: unverified
   - id: al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
     type: media_mention
@@ -77,7 +101,7 @@ entities:
   - id: al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
     type: media_mention
     date: "2023-09-22"
-    status: dead-archived
+    status: live-mirrored
   - id: al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh
     type: media_mention
     date: "2023-10-01"

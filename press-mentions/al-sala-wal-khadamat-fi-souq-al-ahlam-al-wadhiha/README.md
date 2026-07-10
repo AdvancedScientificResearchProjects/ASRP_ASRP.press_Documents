@@ -3,9 +3,9 @@
 # Goods and Services on the Lucid Dream Market
 *2023-09-22 — Московский экономический журнал (qje.su)*
 
-**Original source:** [https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/](https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/) (confirmed-dead)
+**Original source:** [https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/](https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/) (live)
 
-**Status:** `dead-confirmed` — Original CONFIRMED by the article's own text ("published in August 2023 in the Moscow Economic Journal"), but the URL returns 404 and the Wayback API shows has_archived_snapshot=false. Dead with no archived copy — this mirror text is the only surviving version.
+**Status:** `live` — The original qje.su URL still 404s with no Wayback snapshot, but the identical text is live at phasetoday.com, confirmed 2026-07-10.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 
