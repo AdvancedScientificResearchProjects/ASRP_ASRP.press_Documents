@@ -1,9 +1,98 @@
 id: press-mentions
 type: index
-description: "Third-party / self-hosted press mentions of ASRP — 23 entries across 1 category"
-categories:
-  - path: asrp-media-self-hosted
-    label: ASRP.media — Self-Hosted Mentions
-    count: 23
+description: "Third-party / self-hosted press mentions of ASRP, cached on asrp.media — 23 entries"
+entities:
+  - id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
+    type: media_mention
+    date: "2021-08-10"
+    status: unverified
+  - id: alimentation-based-on-genetic-code
+    type: media_mention
+    date: "2021-10-07"
+    status: unverified
+  - id: postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help
+    type: media_mention
+    date: "2021-10-27"
+    status: unverified
+  - id: keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
+    type: media_mention
+    date: "2021-11-17"
+    status: unverified
+  - id: study-of-clear-dreams-in-russia
+    type: media_mention
+    date: "2022-01-18"
+    status: unverified
+  - id: how-to-learn-lucid-dreaming
+    type: media_mention
+    date: "2022-01-24"
+    status: unverified
+  - id: what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams
+    type: media_mention
+    date: "2022-01-25"
+    status: unverified
+  - id: return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia
+    type: media_mention
+    date: "2022-09-23"
+    status: unverified
+  - id: alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
+    type: media_mention
+    date: "2022-12-21"
+    status: unverified
+  - id: al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
+    type: media_mention
+    date: "2023-02-28"
+    status: unverified
+  - id: khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby
+    type: media_mention
+    date: "2023-04-27"
+    status: unverified
+  - id: why-does-the-intelligence-iq-level-decrease
+    type: media_mention
+    date: "2023-05-17"
+    status: unverified
+  - id: how-does-artificial-intelligence-help-in-studying-lucid-dreams
+    type: media_mention
+    date: "2023-06-16"
+    status: unverified
+  - id: al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them
+    type: media_mention
+    date: "2023-08-18"
+    status: dead-archived
+  - id: al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin
+    type: media_mention
+    date: "2023-09-02"
+    status: live-mirrored
+  - id: 4-future-technologies-that-will-change-the-world
+    type: media_mention
+    date: "2023-09-03"
+    status: live-mirrored
+  - id: from-side-project-to-scientific-research-the-road-to-real-innovation
+    type: media_mention
+    date: "2023-09-05"
+    status: live-mirrored
+  - id: halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat
+    type: media_mention
+    date: "2023-09-15"
+    status: unverified
+  - id: al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
+    type: media_mention
+    date: "2023-09-22"
+    status: dead-archived
+  - id: al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh
+    type: media_mention
+    date: "2023-10-01"
+    status: unverified
+  - id: how-does-sleep-quality-affect-health
+    type: media_mention
+    date: "2024-01-10"
+    status: unverified
+  - id: will-brainwave-synchronization-allow-for-shared-dreaming
+    type: media_mention
+    date: "2024-01-18"
+    status: dead-archived
+  - id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+    type: media_mention
+    date: "2024-06-10"
+    status: dead-archived
 navigation:
   parent: ../
