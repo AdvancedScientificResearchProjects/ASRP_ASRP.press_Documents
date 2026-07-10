@@ -2,7 +2,7 @@
 
 2021 has been announced in our country as the year of science and technology. It is no secret that economic breakthroughs and comfortable living are only possible with a high level of scientific development.
 
-![](https://static1-repo.aif.ru/1/f0/1835917/dbdb3830360cb58bc91938409a9645f2.jpg)
+![](images/image-01/photo.jpg)
 
 So what potential do we have, and where do we urgently need to catch up with the rest of the world? Our correspondent discussed this and more with the head of the European office of the international robotics company SMP Robotics Systems Corp **Denis Banchenko**.
 
@@ -10,7 +10,7 @@ So what potential do we have, and where do we urgently need to catch up with the
 
 - The Russian Federation is among the top three leaders alongside the USA and China. Actually, when it comes to deep space, it is difficult to single out any clear leaders; all deep space exploration projects are international and involve specialists from different countries. Deep space is multifaceted: you need to understand what exactly we are talking about: the study of comets, planets, asteroids, stars. In each of these areas, the dominance of certain countries changes depending on the research. The European Union and Japan, for example, also have a number of interesting completed projects.
 
-![](https://aif-s3.aif.ru/images/024/532/35c8aa451054b153621ed608aa337ee7.jpg)
+![](images/image-02/photo.jpg)
 
 Related article
 
@@ -20,7 +20,7 @@ Related article
 
 - I like to compare Samara to a living 3D printer on which you can print anything if you have the right blueprints. Let me give you an example. At the Intertraffic Amsterdam exhibition, cutting-edge technologies in machine vision and artificial intelligence, radar production technologies, and so on are demonstrated. At one of these exhibitions, I was pleasantly surprised by a radar complex developed in Samara. The thing is, people who have worked for a long time in production related to space and precision instrumentation understand the specifics and can easily start manufacturing parts for progressive aerospace transport (UAPTF) instead of rocket parts.
 
-[![The mirror shape of the apparatus concentrates radiation in such a way that air microexplosions are produced in its lower part.](https://static1-repo.aif.ru/1/f0/1835916/c/51cfcedd3b40c5871c9890c20d7e448f.jpg)](https://static1-repo.aif.ru/1/f0/1835916/c/51cfcedd3b40c5871c9890c20d7e448f.jpg)
+[![The mirror shape of the apparatus concentrates radiation in such a way that air microexplosions are produced in its lower part.](images/image-03/photo.jpg)](images/image-03/photo.jpg)
 
 *The mirror shape of the apparatus concentrates radiation in such a way that air microexplosions are produced in its lower part. Photo: [from Denis Banchenko's personal archive](https://www.linkedin.com/in/denisbanchenko/)*
 
@@ -44,7 +44,7 @@ Biological systems are more efficient than electronic ones. For example, firefli
 
 Imagine if we could get rid of monitors and instrument interfaces entirely; all visual information would be transmitted directly to the brain - this is just a virtual image that weighs nothing and consumes no energy. The neurorevolution story is mainly a consequence of Elon Musk's Neuralink project. But Neuralink is a pale shadow of the true neurorevolution that will undoubtedly occur. But which country will lead it is a big question.
 
-[![That very rabbit on which Soviet scientists conducted experiments.](https://static1-repo.aif.ru/1/f0/1835918/c/29864006ac5908e05dd381c8af95fda1.jpg)](https://static1-repo.aif.ru/1/f0/1835918/c/29864006ac5908e05dd381c8af95fda1.jpg)
+[![That very rabbit on which Soviet scientists conducted experiments.](images/image-04/photo.jpg)](images/image-04/photo.jpg)
 
 *That very rabbit on which Soviet scientists conducted experiments. Photo: [from Denis Banchenko's personal archive](https://www.linkedin.com/in/denisbanchenko/)*
 
@@ -52,13 +52,13 @@ Second, alternative channels for distant space communication for transmitting pr
 
 And already in the edition of the Russian Ministry of Defense "Army Bulletin" from February 26, 2019, an article appeared describing the so-called meta-contact - a technology that allows connecting to the subconscious of other people, biological or information systems through electromagnetic biological communication systems. As fantastical as this may sound, the technology is a continuation of the neurointerface story, and personally I have experience with the practical use of this technology!
 
-[![The reading machine of the Atlanteans, better known as the "Crown of Upper Egypt".](https://static1-repo.aif.ru/1/f0/1835915/c/ffc07161eba11d2d780cc68562a3def7.jpg)](https://static1-repo.aif.ru/1/f0/1835915/c/ffc07161eba11d2d780cc68562a3def7.jpg)
+[![The reading machine of the Atlanteans, better known as the "Crown of Upper Egypt".](images/image-05/photo.jpg)](images/image-05/photo.jpg)
 
 *The reading machine of the Atlanteans, better known as the "Crown of Upper Egypt". Photo: [from Denis Banchenko's personal archive](https://www.linkedin.com/in/denisbanchenko/)*
 
 There are many technologies in the world that seem like magic due to ignorance. For example, Soli micro radars by Ivan Popyrev from Google allow you to control devices with gestures and feel virtual objects. But you need to understand that, in essence, our civilization is rediscovering technologies that existed before us. Thus, there are records of an artifact from the time of Atlantis in Ancient Egypt, a technological product of a highly developed civilization - the so-called reading machine of the Atlanteans, better known as the "Crown of Upper Egypt". It is a wireless neurointerface. The device allowed recording and reading information directly from consciousness and writing it there through the brain, which is essentially also a biological neurointerface between consciousness (field form of life) and the physical body (biological form of life). We are now approaching this very closely, we are talking about Neuralink. How will this change the balance of power on the planet? Just as nuclear weapons did once. Imagine if journalists write articles and programmers write code - not with their fingers, but with the help of their brain, through a neurointerface. Thoughts are instantly transformed by artificial intelligence into meaningful texts and computer code. In this situation, people without such devices will become uncompetitive in the new world, and these will be entire countries. So that Russia does not become one of them, we need to manage to create a wireless two-way neurointerface.
 
-[![The first telepathy experiments were conducted in Russia.](https://static1-repo.aif.ru/1/8a/1835923/c/cb4e4a80acd16093132048cddab7b7cf.jpg)](https://static1-repo.aif.ru/1/8a/1835923/c/cb4e4a80acd16093132048cddab7b7cf.jpg)
+[![The first telepathy experiments were conducted in Russia.](images/image-06/photo.jpg)](images/image-06/photo.jpg)
 
 *The first telepathy experiments were conducted in pre-revolutionary Russia. Photo: [from Denis Banchenko's personal archive](https://www.linkedin.com/in/denisbanchenko/)*
 
@@ -72,7 +72,7 @@ It is easier to talk about where we have problems. At one time, the Soviet Union
 
 But the main danger for Russia, in my view, is that Russia's scientific community is trying to declare psychokinetic research (the ability that allows a person to influence physical systems through the psyche without physical interaction) to be pseudoscience. If we manage to stand out by analogy with the previous ones, then catastrophe is inevitable. By the way, in the USA, the Institute of Noetic Sciences and the Monroe Institute not only successfully conduct research in this field, but also conclude contracts for joint work with DARPA and the US Department of Defense. I will not describe the consequences of such short-sightedness; I will only recommend re-reading the tale of the Pied Piper of Hamelin. Except in the role of rats, we could end up.
 
-![](https://aif-s3.aif.ru/images/023/698/62249e027fef631a8796f830350446f8.jpg)
+![](images/image-07/photo.jpg)
 
 Related news
 

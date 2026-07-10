@@ -1,6 +1,6 @@
 # Postnatale Depression ist keine Erfindung: Wie Mütter ihre Neugeborenen töten und warum sie Hilfe brauchen
 
-![Postnatale Depression ist keine Erfindung: Wie Mütter ihre Neugeborenen töten und warum sie Hilfe brauchen](https://img.argumenti.ru/news/news_id/20211027041830-744387.jpeg)
+![Postnatale Depression ist keine Erfindung: Wie Mütter ihre Neugeborenen töten und warum sie Hilfe brauchen](images/image-01/photo.jpeg)
 
 **In der postsowjetischen Gesellschaft wird postnatale Depression nicht so sehr als ernstes Problem, sondern vielmehr als erfundenes Problem betrachtet. Frauen gebären seit Jahrhunderten, so die Erzählung, und es gab nie Probleme, nur den Mutterinstinkt aktivieren und aufhören zu jammern. Dennoch erscheinen immer wieder Nachrichtenberichte, die beschreiben, wie Mütter Säuglinge misshandeln oder sich selbst und ihre Neugeborenen sogar töten. Und nein, das ist nicht einfach, weil eine Frau unmenschlich ist oder den Verstand verloren hat. In den meisten Fällen hat sie sich eine schwere Krankheit zugezogen, die ohne rechtzeitige Hilfe wahrscheinlich tragisch endet.**
 

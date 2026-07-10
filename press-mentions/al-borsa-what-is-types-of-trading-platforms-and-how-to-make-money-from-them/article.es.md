@@ -6,7 +6,7 @@ Una bolsa de valores — qué es en palabras simples, cómo funciona, qué tipos
 
 "Una bolsa de valores es una plataforma para realizar transacciones de compra y venta de diversos activos e instrumentos financieros, así como sus derivados en modos en línea y fuera de línea. En una bolsa, puede comprar o vender moneda, valores, materias primas y productos básicos, metales preciosos, recursos energéticos, etc.," comenta Vladimir Chernov, analista de Freedom Finance Global. Maxim Fedorov, asesor de inversiones de IC Fontvielle, señala que con el desarrollo de tecnologías de comercio remoto, la capacidad de utilizar instrumentos de bolsa se puso disponible para un amplio rango de personas.
 
-![](https://cdnn.1prime.ru/images/84039/28/840392811.jpg)
+![](images/image-01/photo.jpg)
 
 ## Para qué se necesita
 
@@ -24,7 +24,7 @@ El primer intercambio fue fundado en 1585 en Frankfurt, el centro económico de 
 
 "Los intercambios tomaron un nuevo giro de desarrollo con la aparición del telégrafo, que creó la posibilidad de comercio rápido y eficiente. Durante este período, los intercambios se volvieron organizados y regulados," dice Natalia Timoshkina, asesora financiera independiente, experta en gestión de finanzas personales y familiares. "En 1792, apareció el mayor intercambio del mundo — la Bolsa de Valores de Nueva York, que mantiene una posición líder hoy. En el mercado financiero de Japón, la Bolsa de Valores de Tokio comenzó operaciones en 1878, donde las empresas más grandes de las regiones asiática y europea colocan sus valores. En los siglos XVIII-XIX, solo las empresas y ciudadanos con capital sustancial podían ser participantes en el comercio. El siglo XX llevó el mercado de valores a un nuevo nivel gracias a las plataformas de comercio electrónico, que simplificaron el proceso de comercio e incrementaron la liquidez del mercado.
 
-![](https://cdnn.1prime.ru/images/83335/28/833352848.jpg)
+![](images/image-02/photo.jpg)
 
 Hoy, varios tipos de intercambios funcionan en el mundo y la participación en el comercio está disponible para todos a través de intermediarios — empresas de corretaje, donde cualquier ciudadano puede abrir una cuenta.
 
@@ -105,7 +105,7 @@ Los factores económicos, las condiciones del mercado, los eventos políticos pu
 
 Los organismos gubernamentales y supervisores regulan las actividades de los intercambios para asegurar la equidad, la transparencia y la protección de los intereses de todos los participantes del mercado. Establecen reglas y estándares, regulan la cotización de empresas, supervisan el cumplimiento de reglas comerciales y requisitos de transparencia de información, y toman medidas en caso de violaciones. Sergey Bylinkin señala que los inspectores de bolsa de valores y los organismos reguladores supervisan el cumplimiento de legislación y estándares para proteger los intereses de los participantes del mercado y asegurar su funcionamiento eficiente.
 
-![](https://cdnn.1prime.ru/images/83700/25/837002598.jpg)
+![](images/image-03/photo.jpg)
 
 ## Ventajas y desventajas de los intercambios
 

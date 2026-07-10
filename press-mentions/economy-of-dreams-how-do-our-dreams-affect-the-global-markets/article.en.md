@@ -50,13 +50,13 @@ The economy of dreams is a new reality that, one way or another, has entered our
 
 - One of the co-authors of the economic concept and member of the research group **Tatiana Burilova** has studied, perhaps, all the main recommendations that exist in the world. Perhaps this question would be more appropriate to address to her. After working on [my LD induction methodology](https://www.researchgate.net/publication/370913525_Research_on_methods_of_inducing_lucid_dreaming_in_the_framework_of_Ban-chenko_Algorithm), she decided to conduct research and a comparative analysis of all methods and practices.
 
-![](https://static1-repo.aif.ru/1/39/2690309/c/c8111910821235411dc281efb4beac8f.webp)
+![](images/image-01/photo.webp)
 
 *Photo: [From the personal archive](https://aif.ru) of Tatiana Burilova.*
 
 **Anna Budanova**, also a co-author and member of our group, went even further. She not only studied scientific articles and all LD induction methodologies described in them with effectiveness assessments, but also personally interviewed one of the leading LD trainers who works with the Swiss Olympic team.
 
-![](https://static1-repo.aif.ru/1/20/2690986/c/07b80165000bc7890fba986ad8a3e414.webp)
+![](images/image-02/photo.webp)
 
 *Photo: [From the personal archive](https://aif.ru/) of Anna Budanova*
 
@@ -72,7 +72,7 @@ So, what should you eat more often to see lucid dreams? Egg yolks (products with
 
 We have now gone further and developed a nutrition system based on human genetic code and microbiome genetic code, the so-called Body Food System. The essence of the system is that diet is selected individually, based on DNA testing of the microbiome and human genetics, for the most effective LD induction and sleep quality.
 
-![](https://static1-repo.aif.ru/1/39/2690310/c/be8119e62e6261eab3349c24d64ed3e3.webp)
+![](images/image-03/photo.webp)
 
 *Photo: [From the personal archive](https://aif.ru) of Denis Banchenko*
 
@@ -92,7 +92,7 @@ By the way, researcher in respiratory science and breathing practices specialist
 
 His research emphasizes the significance of breathing practices in modern science and their potential for improving quality of life and expanding consciousness, including the ability to have lucid dreams.
 
-![](https://static1-repo.aif.ru/1/de/2691171/c/839922ac5900821d04adc9b7a673ce1e.webp)
+![](images/image-04/photo.webp)
 
 *Photo: [From the personal archive](https://aif.ru) of Igor Siberia*
 
@@ -102,7 +102,7 @@ His research emphasizes the significance of breathing practices in modern scienc
 
 In essence, LD, along with, say, meditative practices studied by Professor Kaplan, is direct access to the neural network that forms our personality, consciousness, and subconscious. New discoveries await us! I think that very soon there will appear, for example, a specialist in protecting and securing the subconscious, a neuroengineering specialist in personality reformatting and expanding consciousness functions, and so on.
 
-![](https://static1-repo.aif.ru/1/39/2690311/c/a972b654ece7e40c44caadeb3af285ea.webp)
+![](images/image-05/photo.webp)
 
 *Photo: [From the personal archive](https://aif.ru) Mykhailo Kapustin*
 

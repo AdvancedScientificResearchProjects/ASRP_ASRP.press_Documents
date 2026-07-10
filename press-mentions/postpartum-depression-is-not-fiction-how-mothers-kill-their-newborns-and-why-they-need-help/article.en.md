@@ -1,6 +1,6 @@
 # Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help
 
-![Postpartum Depression is not Fiction: How Mothers Kill Their Newborns and Why They Need Help](https://img.argumenti.ru/news/news_id/20211027041830-744387.jpeg)
+![Postpartum Depression is not Fiction: How Mothers Kill Their Newborns and Why They Need Help](images/image-01/photo.jpeg)
 
 **In post-Soviet society, postpartum depression is considered not so much a serious problem as rather an invented one. Women have been giving birth for centuries, the narrative goes, and there were never any problems, just activate maternal instinct and stop complaining. However, time and again news reports appear describing how mothers abuse infants or even take the lives of themselves and their newborn children. And no, this is not simply because a woman is inhumane or has gone insane. In most cases, she has developed a serious illness that, without timely help, will likely end tragically.**
 

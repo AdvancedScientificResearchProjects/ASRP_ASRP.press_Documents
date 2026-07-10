@@ -2,7 +2,7 @@
 
 ## Investor: Worin besteht die Tätigkeit, wie investiert man Kapital, um Geld zu verdienen?
 
-![Bildschirm, der Börsendiagramme und Diagramme anzeigt](https://cdnn.1prime.ru/images/82892/90/828929012.jpg)
+![Bildschirm, der Börsendiagramme und Diagramme anzeigt](images/image-01/photo.jpg)
 
 *Bildschirm, der Börsendiagramme und Diagramme anzeigt © [RIA Novosti](http://www.rian.ru/docs/about/copyright.html). Alexey Filippov / [Zur Bilderdatenbank gehen](http://visualrian.ru/images/item/1252075)*
 

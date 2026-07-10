@@ -20,7 +20,7 @@ Puedo dar un ejemplo: cuando estudias una composición musical, al principio nad
 
 Si hablo de los sueños lúcidos desde mi experiencia personal, hay un rango diferente de dominar el SL. El período máximo es de dos años, cuando una persona a través de intentos continuos y disciplina entrena la capacidad de la conciencia de despertarse en el momento del sueño. Esto se debe a que se necesita tiempo para formar nuevas conexiones neuronales.
 
-![](https://aif-s3.aif.ru/images/023/649/de4d9763872689d34dc00cd6d25e7d01.jpg)
+![](images/image-01/photo.jpg)
 
 [Sueño sobre no dormir. Los sueños lúcidos pueden ser más reales que la realidad](https://aif.ru/health/life/son_pro_ne_son_osoznannye_snovideniya_byvayut_realnee_deystvitelnosti?from_inject=1)
 
@@ -39,7 +39,7 @@ Los sueños en sí siguen siendo un misterio, y los sueños lúcidos aún más. 
 ## Opinión Especial
 
 **
-![](https://static1-repo.aif.ru/1/94/1907983/34069e34da33faffa48757cb0bd462fd.jpg)
+![](images/image-02/photo.jpg)
 Vladimir Dorokhov, Doctor en Ciencias Biológicas, Jefe del Laboratorio de Neurobiología del Sueño y Vigilia del Instituto de Actividad Nerviosa Superior y Neurofisiología de la Academia de Ciencias de Rusia:**
 
 - Yo mismo experimenté tales estados en mi juventud. Rara vez alguien entra en sueños lúcidos espontáneamente. El 70% de los jóvenes tienen sueños lúcidos, pero desaparecen con la edad. Probablemente porque la psique se vuelve más estable. A menudo me preguntan: ¿por qué investigar el SL? Primero, es interesante. Hay varios mitos de que en tal estado de sueño puedes viajar a varios lugares interesantes, pero esto no está científicamente comprobado. Segundo, es el estudio del cerebro humano en un estado alterado de conciencia. La práctica de los sueños lúcidos no causa daño. Pero no hay que obsesionarse. Por ejemplo, hay deporte, y hay deporte de alto nivel; todos saben cómo este último afecta la salud. No se puede practicar sueños lúcidos a expensas del sueño regular. En realidad, los sueños no están destinados a ser recordados. En el sueño resolvemos nuestros problemas y preguntas, y por eso existe la expresión "la mañana es más sabia que la tarde". Nuestro cerebro es una computadora muy poderosa; calcula diferentes escenarios de eventos y produce imágenes en sueños. Esto no es solo recuperación física, sino un proceso de pensamiento profundo.
@@ -51,7 +51,7 @@ Salvador Dalí, por ejemplo, sostenía una pequeña cuchara sobre un recipiente 
 ## Comentario
 
 **
-![](https://static1-repo.aif.ru/1/94/1907982/af974db10f4a232878a4fa5503261cae.jpg)
+![](images/image-03/photo.jpg)
 Alexander Polyakov, psicoterapeuta de la categoría más alta, especialista en sueño, jefe del laboratorio de sueño (San Petersburgo):**
 
 - Los sueños lúcidos en realidad no son raros. Existen técnicas relacionadas con mecanismos de retroalimentación que se utilizan en los EE. UU. en el Instituto Monroe. Hay interferencia con el sueño, alteración de la estructura del sueño REM, durante la cual se enseña a los pacientes a afrontar traumas psicológicos. Hay evidencia de que en el trastorno de estrés postraumático tal enfoque ayuda. Este es uno de los métodos de psicoterapia que se utiliza ampliamente en los EE. UU. para combatir las pesadillas en sobrevivientes de accidentes automovilísticos, veteranos de guerra y víctimas de ataques terroristas. Sin embargo, en mi opinión, la esencia de esta interferencia con la naturaleza del sueño aún no está estudiada, y aún se desconoce cómo puede terminar en última instancia. No excluyo la posibilidad de que aparezca el insomnio. Algunos de mis colegas también son cautelosos respecto a este método. Es un enfoque muy delicado que se encuentra en la frontera entre lo normal y lo patológico.

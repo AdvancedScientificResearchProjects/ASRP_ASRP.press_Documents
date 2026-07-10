@@ -2,7 +2,7 @@
 
 ***Wissenschaftler schlagen Alarm: Der durchschnittliche IQ-Wert der Menschheit sinkt schnell. Aber ist das wirklich wahr, warum sinkt der durchschnittliche Intelligenzquotient Jahr für Jahr und kann man die Situation beheben? Moscow Pravda erfuhr dies von Experten.***
 
-![Intelligenz, Verwirrung, Verstand, Foto wayhomestudio / Freepik](https://mospravda.ru/wp-content/uploads/2023/05/интеллект-непонятки-ум-wayhomestudio-Freepik.png)
+![Intelligenz, Verwirrung, Verstand, Foto wayhomestudio / Freepik](images/image-01/photo.png)
 
 IQ-Tests erschienen am Anfang des 20. Jahrhunderts und sind bis heute beliebt. Sie helfen, das Niveau der geistigen Fähigkeiten einer Person zu bestimmen. Eine Punktzahl von 90-110 Punkten gilt als normal, aber heute wäre es angebracht, diese Schwelle zu senken. Was ist los? Wissenschaftler nennen verschiedene Gründe – von der allgemeinen Alterung der Menschheit und der Unwilligkeit von Frauen mit hohem IQ, Kinder zu bekommen, bis hin zur Verringerung des Gehirnvolumens und der Nutzung von Gadgets.
 

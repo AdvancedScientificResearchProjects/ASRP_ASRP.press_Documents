@@ -2,7 +2,7 @@
 
 ## Investor: What is the Nature of the Activity, How to Invest Capital to Make a Profit
 
-![Screen displaying stock exchange charts and diagrams](https://cdnn.1prime.ru/images/82892/90/828929012.jpg)
+![Screen displaying stock exchange charts and diagrams](images/image-01/photo.jpg)
 
 *Screen displaying stock exchange charts and diagrams © [RIA Novosti](http://www.rian.ru/docs/about/copyright.html). Alexey Filippov / [Go to photo bank](http://visualrian.ru/images/item/1252075)*
 

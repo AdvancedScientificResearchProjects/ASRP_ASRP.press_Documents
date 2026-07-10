@@ -2,7 +2,7 @@
 
 Das Jahr 2021 wurde in unserem Land zum Jahr der Wissenschaft und Technologie erklärt. Es ist kein Geheimnis, dass wirtschaftliche Durchbrüche und komfortables Leben nur mit einem hohen Grad wissenschaftlicher Entwicklung möglich sind.
 
-![](https://static1-repo.aif.ru/1/f0/1835917/dbdb3830360cb58bc91938409a9645f2.jpg)
+![](images/image-01/photo.jpg)
 
 Also, welches Potenzial haben wir, und wo müssen wir uns dringend mit dem Rest der Welt auseinandersetzen? Unser Korrespondent sprach hierüber und mehr mit dem Leiter des Europabüros des internationalen RobotikUnternehmens SMP Robotics Systems Corp **Denis Banchenko**.
 
@@ -10,7 +10,7 @@ Also, welches Potenzial haben wir, und wo müssen wir uns dringend mit dem Rest 
 
 - Die Russische Föderation gehört neben den USA und China zu den drei führenden Ländern. Eigentlich ist es schwierig, bei der Weltraumforschung klare Anführer zu nennen; alle Projekte zur Erforschung der Tiefenraums sind international und binden Spezialisten aus verschiedenen Ländern ein. Die Weltraumforschung ist vielgestaltig: man muss verstehen, wovon genau wir sprechen: die Erforschung von Kometen, Planeten, Asteroiden, Sternen. In jedem dieser Bereiche ändert sich die Dominanz bestimmter Länder je nach Forschungsprojekt. Die Europäische Union und Japan zum Beispiel haben auch mehrere interessante abgeschlossene Projekte.
 
-![](https://aif-s3.aif.ru/images/024/532/35c8aa451054b153621ed608aa337ee7.jpg)
+![](images/image-02/photo.jpg)
 
 Verwandter Artikel
 
@@ -20,7 +20,7 @@ Verwandter Artikel
 
 - Ich vergleiche Samara gerne mit einem lebendigen 3D-Drucker, auf dem man alles drucken kann, wenn man die richtigen Baupläne hat. Lassen Sie mich ein Beispiel geben. Auf der Intertraffic Amsterdam-Ausstellung werden Spitzentechnologien im Bereich des maschinellen Sehens und der künstlichen Intelligenz, Radarproduktionstechnologien und ähnliches demonstriert. Auf einer solchen Ausstellung war ich angenehm überrascht von einem in Samara entwickelten Radarkomplex. Die Sache ist, dass Menschen, die lange in der Raumfahrt und der Präzisionsinstrumentierung arbeiteten, die Besonderheiten verstehen und problemlos Komponenten für fortschrittliche Luft- und Raumfahrttransporte (UAPTF) statt Raketenteil herstellen können.
 
-[![Die Spiegelform des Geräts konzentriert die Strahlung so, dass Luftmikroexplosionen in seinem unteren Teil entstehen.](https://static1-repo.aif.ru/1/f0/1835916/c/51cfcedd3b40c5871c9890c20d7e448f.jpg)](https://static1-repo.aif.ru/1/f0/1835916/c/51cfcedd3b40c5871c9890c20d7e448f.jpg)
+[![Die Spiegelform des Geräts konzentriert die Strahlung so, dass Luftmikroexplosionen in seinem unteren Teil entstehen.](images/image-03/photo.jpg)](images/image-03/photo.jpg)
 
 *Die Spiegelform des Geräts konzentriert die Strahlung so, dass Luftmikroexplosionen in seinem unteren Teil entstehen. Foto: [aus Denis Banchenkos persönlichem Archiv](https://www.linkedin.com/in/denisbanchenko/)*
 
@@ -44,7 +44,7 @@ Biologische Systeme sind effizienter als elektronische. Zum Beispiel haben Glüh
 
 Stellen Sie sich vor, wenn wir Monitore und Instrumentenschnittstellen vollständig eliminieren könnten; alle visuellen Informationen würden direkt ins Gehirn übertragen - dies ist nur ein virtuelles Bild, das nichts wiegt und keine Energie verbraucht. Die Neurorevolution-Geschichte ist hauptsächlich eine Folge von Elon Musks Neuralink-Projekt. Aber Neuralink ist nur ein blasses Schattenbild der wahren Neurorevolution, die zweifellos stattfinden wird. Aber welches Land wird sie anführen, ist eine große Frage.
 
-[![Jenes Kaninchen, an dem sowjetische Wissenschaftler Experimente durchführten.](https://static1-repo.aif.ru/1/f0/1835918/c/29864006ac5908e05dd381c8af95fda1.jpg)](https://static1-repo.aif.ru/1/f0/1835918/c/29864006ac5908e05dd381c8af95fda1.jpg)
+[![Jenes Kaninchen, an dem sowjetische Wissenschaftler Experimente durchführten.](images/image-04/photo.jpg)](images/image-04/photo.jpg)
 
 *Jenes Kaninchen, an dem sowjetische Wissenschaftler Experimente durchführten. Foto: [aus Denis Banchenkos persönlichem Archiv](https://www.linkedin.com/in/denisbanchenko/)*
 
@@ -52,13 +52,13 @@ Zweitens alternative Kanäle für entfernte Weltraumkommunikation zur Übertragu
 
 Und bereits in der Ausgabe des Russischen Verteidigungsministeriums "Armeebulletin" vom 26. Februar 2019 erschien ein Artikel über den sogenannten Meta-Kontakt - eine Technologie, die es ermöglicht, sich über elektromagnetische biologische Kommunikationssysteme mit dem Unterbewusstsein anderer Menschen, biologischer oder Informationssysteme zu verbinden. So fantastisch das auch klingen mag, die Technologie ist eine Fortsetzung der Neuroschnittstellen-Geschichte, und persönlich habe ich Erfahrung mit der praktischen Anwendung dieser Technologie!
 
-[![Die Lesemaschine der Atlanter, besser bekannt als die "Krone Oberägyptens".](https://static1-repo.aif.ru/1/f0/1835915/c/ffc07161eba11d2d780cc68562a3def7.jpg)](https://static1-repo.aif.ru/1/f0/1835915/c/ffc07161eba11d2d780cc68562a3def7.jpg)
+[![Die Lesemaschine der Atlanter, besser bekannt als die "Krone Oberägyptens".](images/image-05/photo.jpg)](images/image-05/photo.jpg)
 
 *Die Lesemaschine der Atlanter, besser bekannt als die "Krone Oberägyptens". Foto: [aus Denis Banchenkos persönlichem Archiv](https://www.linkedin.com/in/denisbanchenko/)*
 
 Es gibt viele Technologien auf der Welt, die aufgrund von Unwissenheit wie Magie wirken. Zum Beispiel ermöglichen Soli-Mikroradare von Ivan Popyrev von Google die Steuerung von Geräten durch Gesten und das Fühlen virtueller Objekte. Aber Sie müssen verstehen, dass unsere Zivilisation im Grunde Technologien wiedererkennt, die es vor uns gab. So gibt es Aufzeichnungen über ein Artefakt aus der Zeit von Atlantis im Alten Ägypten, ein technologisches Produkt einer hochentwickelten Zivilisation - die sogenannte Lesemaschine der Atlanter, besser bekannt als die "Krone Oberägyptens". Es ist eine drahtlose Neuroschnittstelle. Das Gerät ermöglichte das Aufzeichnen und Lesen von Informationen direkt aus dem Bewusstsein und das Schreiben dort durch das Gehirn, das im Grunde auch eine biologische Neuroschnittstelle zwischen dem Bewusstsein (Feldform des Lebens) und dem physischen Körper (biologische Lebensform) ist. Wir nähern uns dem jetzt sehr nahe, wir sprechen über Neuralink. Wie wird dies die Machtverteilung auf dem Planeten verändern? Genau wie Atomwaffen es einmal taten. Stellen Sie sich vor, wenn Journalisten Artikel schreiben und Programmierer Code schreiben - nicht mit ihren Fingern, sondern mit Hilfe ihres Gehirns, über eine Neuroschnittstelle. Gedanken werden sofort durch künstliche Intelligenz in sinnvolle Texte und Computercode umgewandelt. In dieser Situation werden Menschen ohne solche Geräte im neuen Welt unwettbewerbsfähig, und das werden ganze Länder sein. Damit Russland nicht zu einem von ihnen wird, müssen wir es schaffen, eine drahtlose bidirektionale Neuroschnittstelle zu schaffen.
 
-[![Die ersten Telepathie-Experimente wurden in Russland durchgeführt.](https://static1-repo.aif.ru/1/8a/1835923/c/cb4e4a80acd16093132048cddab7b7cf.jpg)](https://static1-repo.aif.ru/1/8a/1835923/c/cb4e4a80acd16093132048cddab7b7cf.jpg)
+[![Die ersten Telepathie-Experimente wurden in Russland durchgeführt.](images/image-06/photo.jpg)](images/image-06/photo.jpg)
 
 *Die ersten Telepathie-Experimente wurden im vorrevolutionären Russland durchgeführt. Foto: [aus Denis Banchenkos persönlichem Archiv](https://www.linkedin.com/in/denisbanchenko/)*
 
@@ -72,7 +72,7 @@ Es ist leichter, über unsere Probleme zu sprechen. Die Sowjetunion erklärte ei
 
 Aber die Hauptgefahr für Russland, meiner Meinung nach, ist, dass Russlands Wissenschaftsgemeinde versucht, psychokinetische Forschung (die Fähigkeit, die es einer Person erlaubt, physische Systeme durch die Psyche ohne physische Wechselwirkung zu beeinflussen) als Pseudowissenschaft zu erklären. Wenn es uns gelänge, uns analog zu den vorherigen auszuzeichnen, dann ist eine Katastrophe unvermeidlich. Übrigens führt die Institute for Noetic Sciences und das Monroe Institute in den USA nicht nur erfolgreich Forschungen auf diesem Gebiet durch, sondern schließen auch Verträge für gemeinsame Arbeiten mit DARPA und dem US-Verteidigungsministerium ab. Ich werde die Folgen solcher Kurzsichtigkeit nicht beschreiben; ich werde nur empfehlen, das Märchen vom Rattenfänger von Hameln erneut zu lesen. Nur dass wir in der Rolle der Ratten enden könnten.
 
-![](https://aif-s3.aif.ru/images/023/698/62249e027fef631a8796f830350446f8.jpg)
+![](images/image-07/photo.jpg)
 
 Verwandte Nachrichten
 
