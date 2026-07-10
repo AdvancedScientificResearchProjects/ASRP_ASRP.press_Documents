@@ -8,7 +8,7 @@ outlet: "get-investor.ru"
 language: ru
 uuid: "f51c12c3-9425-49cb-8ee3-e6d2a034a5fa"
 status: live
-status_note: "Live 2026-07-10, get-investor.ru, 15.09.2023, авторы Денис Банченко и Константин Зусманович."
+status_note: "Live 2026-07-10, get-investor.ru, 2023-09-15, authors Denis Banchenko and Konstantin Zusmanovich."
 tags: [markets, crypto, investment]
 cluster_ids: [commerce]
 company: asrp

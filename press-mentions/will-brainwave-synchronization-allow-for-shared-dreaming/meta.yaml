@@ -8,7 +8,7 @@ outlet: "not found (self-hosted only)"
 language: ru
 uuid: "75137d67-dd08-47ea-a916-039fd322ed2d"
 status: not-found
-status_note: "Веб-поиск и попытка Wayback CDX не нашли совпадений на известных изданиях."
+status_note: "Web search and a Wayback CDX attempt found no matches on known outlets."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp

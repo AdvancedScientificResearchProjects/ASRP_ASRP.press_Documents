@@ -8,7 +8,7 @@ outlet: "not found (self-hosted only)"
 language: ru
 uuid: "aa3bd1f8-449d-4838-942e-0828eb170e1f"
 status: not-found
-status_note: "Не найдено; побочные детали от суммаризатора («Invest-Forecast», «ИВНД») не подтверждены первоисточником — отброшены как возможная галлюцинация."
+status_note: "Not found; incidental details from the summarizer (\"Invest-Forecast\", \"IHNA\") are not confirmed by any primary source — dismissed as a likely hallucination."
 tags: [health, science]
 cluster_ids: [science]
 company: asrp

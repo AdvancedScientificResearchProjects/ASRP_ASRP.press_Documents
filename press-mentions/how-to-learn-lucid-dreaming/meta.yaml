@@ -8,7 +8,7 @@ outlet: "not found (self-hosted only)"
 language: ru
 uuid: "6bee8035-eba8-4962-8a58-a835c0d6277e"
 status: not-found
-status_note: "Веб-поиск не нашёл внешней публикации с этим заголовком ни на известных изданиях, ни в общем поиске."
+status_note: "Web search found no external publication with this title, on known outlets or in general search."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp

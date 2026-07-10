@@ -1,11 +1,11 @@
 [← Media Mentions](../README.md)
 
-# Синхронизация биоритмов мозга позволит попасть в общий сон?
+# Will synchronizing brain biorhythms allow for entering a shared dream?
 *2024-01-18 — not found (self-hosted only)*
 
 **Original source:** []() (not-found)
 
-**Status:** `not-found` — Веб-поиск и попытка Wayback CDX не нашли совпадений на известных изданиях.
+**Status:** `not-found` — Web search and a Wayback CDX attempt found no matches on known outlets.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

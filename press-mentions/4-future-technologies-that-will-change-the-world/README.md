@@ -1,6 +1,6 @@
 [← Media Mentions](../README.md)
 
-# 4 технологии будущего, которые изменят мир
+# 4 Future Technologies That Will Change the World
 *2023-09-03 — Типичный программист (tproger.ru)*
 
 **Original source:** [https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij](https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij) (confirmed)

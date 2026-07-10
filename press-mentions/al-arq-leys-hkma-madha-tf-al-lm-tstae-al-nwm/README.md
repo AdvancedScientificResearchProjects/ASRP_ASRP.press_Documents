@@ -1,11 +1,11 @@
 [← Media Mentions](../README.md)
 
-# Бессонница не приговор. Что делать, если не получается заснуть?
+# Insomnia is not a sentence. What to do if you can't fall asleep?
 *2023-02-28 — not found (self-hosted only)*
 
 **Original source:** []() (not-found)
 
-**Status:** `not-found` — Не найдено. Единственная зацепка (ResearchGate PDF со списком литературы) — вторичная и непроверяемая, не приводится как источник.
+**Status:** `not-found` — Not found. The only lead (a ResearchGate PDF bibliography) is secondary and unverifiable — not usable as a source.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

@@ -8,7 +8,7 @@ outlet: "Московский экономический журнал (qje.su)"
 language: ru
 uuid: "20820d89-6fe7-43a5-b1c5-952f8128658b"
 status: dead-confirmed
-status_note: "Оригинал ПОДТВЕРЖДЁН текстом статьи («опубликовано в августе 2023 в Московском экономическом журнале»), но URL отдаёт 404, Wayback API: has_archived_snapshot=false. Мёртв без архивной копии — эта asrp.media-копия единственная выжившая."
+status_note: "Original CONFIRMED by the article's own text (\"published in August 2023 in the Moscow Economic Journal\"), but the URL returns 404 and the Wayback API shows has_archived_snapshot=false. Dead with no archived copy — this mirror text is the only surviving version."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp

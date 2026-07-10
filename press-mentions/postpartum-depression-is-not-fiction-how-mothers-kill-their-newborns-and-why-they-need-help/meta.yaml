@@ -8,7 +8,7 @@ outlet: "Аргументы недели (argumenti.ru)"
 language: ru
 uuid: "cbebf57f-91f7-4e87-9ba5-be2aafbab4b9"
 status: live
-status_note: "Подтверждено ранее через data-url атрибут в HTML (маркер скрейпера) — 27.10.2021, argumenti.ru."
+status_note: "Confirmed earlier via a data-url attribute in the HTML (scraper marker) — 2021-10-27, argumenti.ru."
 tags: [health, science]
 cluster_ids: [science]
 company: asrp

@@ -1,11 +1,11 @@
 [← Media Mentions](../README.md)
 
-# Как ИИ помогает изучать осознанные сновидения
+# How AI Helps to Study Lucid Dreaming
 *2023-06-16 — Типичный программист (tproger.ru)*
 
 **Original source:** [https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej](https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej) (confirmed)
 
-**Status:** `live` — Live 2026-07-10, tproger.ru — заголовок точно совпадает с EN-версией.
+**Status:** `live` — Live 2026-07-10, tproger.ru — title matches the EN version exactly.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

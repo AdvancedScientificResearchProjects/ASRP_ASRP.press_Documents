@@ -8,7 +8,7 @@ outlet: "Digital Report (digital-report.ru)"
 language: ru
 uuid: "21123c76-92ff-4c66-bcc2-18151eea4ab8"
 status: live
-status_note: "Live 2026-07-10, digital-report.ru, 25.01.2022 — дата точно совпадает с БД, автор Денис Банченко. Найдено пользователем вручную."
+status_note: "Live 2026-07-10, digital-report.ru, 2022-01-25 — date matches the DB exactly, author Denis Banchenko. Found manually by the user."
 tags: [lucid-dreaming, dreams, investment]
 cluster_ids: [consciousness]
 company: asrp

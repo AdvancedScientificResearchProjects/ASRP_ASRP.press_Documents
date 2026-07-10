@@ -1,6 +1,6 @@
 [← Media Mentions](../README.md)
 
-# Сон в зимнюю ночь, или Как победить инсомнию
+# Sleep in a Winter Night, or How to Beat Insomnia
 *2022-12-21 — Московская правда (mospravda.ru)*
 
 **Original source:** [https://mospravda.ru/2022/12/21/667657/](https://mospravda.ru/2022/12/21/667657/) (confirmed)

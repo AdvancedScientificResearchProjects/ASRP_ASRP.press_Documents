@@ -1,11 +1,11 @@
 [← Media Mentions](../README.md)
 
-# Как качество сна влияет на здоровье
+# How Sleep Quality Affects Health
 *2024-01-10 — postnews.ru*
 
 **Original source:** [https://postnews.ru/a/28162](https://postnews.ru/a/28162) (probable)
 
-**Status:** `live` — ВЕРОЯТНОЕ совпадение — статья содержит цитаты Банченко (ASRP) по теме сна/здоровья, дата явно не указана на странице, но контекст соответствует. Требует ручной сверки текста.
+**Status:** `live` — PROBABLE match — the article quotes Banchenko (ASRP) on sleep/health, no explicit date on the page, but the context fits. Needs manual text verification.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

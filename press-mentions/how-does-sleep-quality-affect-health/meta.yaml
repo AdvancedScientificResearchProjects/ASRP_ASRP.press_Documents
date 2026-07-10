@@ -8,7 +8,7 @@ outlet: "postnews.ru"
 language: ru
 uuid: "2cc80a0a-831d-46dd-a97e-28c43b7aefa8"
 status: live
-status_note: "ВЕРОЯТНОЕ совпадение — статья содержит цитаты Банченко (ASRP) по теме сна/здоровья, дата явно не указана на странице, но контекст соответствует. Требует ручной сверки текста."
+status_note: "PROBABLE match — the article quotes Banchenko (ASRP) on sleep/health, no explicit date on the page, but the context fits. Needs manual text verification."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
