@@ -3,17 +3,17 @@ type: media_mention
 title: "Expert Reveals What Helps to Fall Asleep on a Polar Day"
 title_ru: "Эксперт рассказал, что поможет уснуть в полярный день"
 date: "2023-04-27"
-original_source_url: ""
-outlet: "not found (self-hosted only)"
+original_source_url: "https://m.severpost.ru/read/152876/"
+outlet: "СеверПост (severpost.ru)"
 mirror_url: "https://asrp.media/ru/mentions/d0992bfa-f049-489b-ac13-fef16a7179c6"
 mirror_url_en: "https://asrp.media/en/mentions/d0992bfa-f049-489b-ac13-fef16a7179c6"
 language: ru
 uuid: "d0992bfa-f049-489b-ac13-fef16a7179c6"
-status: not-found
-status_note: "Веб-поиск (RU/EN + Банченко/mospravda/aif/argumenti/samaraonline24) не нашёл совпадений. Wayback не проверен напрямую."
+status: live
+status_note: "Live 2026-07-10, severpost.ru, 27.04.2023 — дата точно совпадает с БД. Денис Банченко упомянут как руководитель ASRP. Найдено пользователем вручную (агенты веб-поиска не нашли)."
 archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
 archived_copy: "all-languages.json"
-tags: []
+tags: [health, sleep]
 cluster_ids: [media]
 company: asrp
 source_confidence: not-found
