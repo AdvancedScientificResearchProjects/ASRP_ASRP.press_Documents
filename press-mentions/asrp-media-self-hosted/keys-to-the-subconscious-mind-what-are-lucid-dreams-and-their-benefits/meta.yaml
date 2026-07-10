@@ -3,15 +3,17 @@ type: media_mention
 title: "Keys to the Subconscious. What are Lucid Dreams and What Are They For?"
 title_ru: "Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?"
 date: "2021-11-17"
-outlet: "asrp.media (self-hosted mention)"
-source_url: "https://asrp.media/ru/mentions/ad0f1804-f6cd-47b7-b082-e059cf94b65a"
-source_url_en: "https://asrp.media/en/mentions/ad0f1804-f6cd-47b7-b082-e059cf94b65a"
+original_source_url: "https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny"
+outlet: "Аргументы и факты — Самара"
+mirror_url: "https://asrp.media/ru/mentions/ad0f1804-f6cd-47b7-b082-e059cf94b65a"
+mirror_url_en: "https://asrp.media/en/mentions/ad0f1804-f6cd-47b7-b082-e059cf94b65a"
 language: ru
 uuid: "ad0f1804-f6cd-47b7-b082-e059cf94b65a"
-status: unverified
-status_note: "Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07."
+status: live
+status_note: "Live 2026-07-10. Марина Куцина, 17.11.2021, интервью с Банченко."
 archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
 archived_copy: "all-languages.json"
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
+source_confidence: confirmed

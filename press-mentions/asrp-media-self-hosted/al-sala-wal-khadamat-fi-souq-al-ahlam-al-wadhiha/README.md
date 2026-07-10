@@ -3,9 +3,11 @@
 # Товары и услуги на рынке осознанных снов
 *2023-09 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/20820d89-6fe7-43a5-b1c5-952f8128658b) · [EN](https://asrp.media/en/mentions/20820d89-6fe7-43a5-b1c5-952f8128658b)
+**Original source:** [https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/](https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/) (confirmed-dead)
 
-**Status:** `dead-archived` — Мёртв во внешнем интернете.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `dead-confirmed` — Оригинал ПОДТВЕРЖДЁН текстом статьи («опубликовано в августе 2023 в Московском экономическом журнале»), но URL отдаёт 404, Wayback API: has_archived_snapshot=false. Мёртв без архивной копии — эта asrp.media-копия единственная выжившая.
 
 **Excerpt:** Осознанные сны (ОС) набирают такую популярность, что можно уже говорить про рынок ОС: он включает огромное количество различных товаров и услуг, позволяющих энтузиастам данной практики осознаться. Чаще всего вспоминают различные маски, курсы, тренинги, обучающие ролики и книги. Но это лишь малая часть. Большой обзор рынка провела группа исследователей под руководством Дениса Банченко. Так, наприме…
 

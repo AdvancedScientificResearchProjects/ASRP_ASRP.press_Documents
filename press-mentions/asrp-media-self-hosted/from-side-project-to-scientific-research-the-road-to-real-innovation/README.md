@@ -3,9 +3,11 @@
 # От пет-проекта до научного исследования: путь к настоящей инновации
 *2023-09 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/45085cc0-a6ce-4d04-80ea-c61186f6cc22) · [EN](https://asrp.media/en/mentions/45085cc0-a6ce-4d04-80ea-c61186f6cc22)
+**Original source:** [https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii](https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii) (confirmed)
 
-**Status:** `live-mirrored` — Live — зеркало на tproger.ru (ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii).
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10, tproger.ru, Mykhailo Kapustin (CTO ASRP).
 
 **Excerpt:** Инновации всегда начинаются с маленьких шагов. Однако, даже самые скромные идеи могут привести к потрясающим открытиям и научным исследованиям, которые меняют наше представление о мире. Одной из таких историй является идея, которая началась как пет-проект, но в конечном итоге переросло в научное исследование с удивительными результатами. Название этого исследования – “ Application of the ‘Banchenk…
 

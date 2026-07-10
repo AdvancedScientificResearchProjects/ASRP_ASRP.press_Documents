@@ -3,9 +3,11 @@
 # Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?
 *2021-11 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/ad0f1804-f6cd-47b7-b082-e059cf94b65a) · [EN](https://asrp.media/en/mentions/ad0f1804-f6cd-47b7-b082-e059cf94b65a)
+**Original source:** [https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny](https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny) (confirmed)
 
-**Status:** `unverified` — Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10. Марина Куцина, 17.11.2021, интервью с Банченко.
 
 **Excerpt:** Одну треть своей жизни мы проводим во сне. Зигмунд Фрейд называл сон королевской дорогой в подсознание. Вместе с мистиком, психокинетиком и исследователем осознанных сновидений Денисом Банченко поговорили об осознанных снах. Чем они отличаются от обычных сновидений? Что нужно, чтобы попасть в сон 5D, и как самому его менять? Слышать себя Марина Куцина, «АиФ-Самара»:- Что такое осознанный сон (ОС)?…
 

@@ -3,9 +3,11 @@
 # Инвестор: в чем суть деятельности, как вложить капитал, чтобы заработать?
 *2023-10 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/0e306fae-742d-4292-a1ad-67ff654cb5f8) · [EN](https://asrp.media/en/mentions/0e306fae-742d-4292-a1ad-67ff654cb5f8)
+**Original source:** [https://1prime.ru/articles/20230731/841226220.html](https://1prime.ru/articles/20230731/841226220.html) (confirmed)
 
-**Status:** `unverified` — Проверить живость при следующем веб-проходе (1732 просм. на публикацию).
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10, 1prime.ru (ПРАЙМ), 31.07.2023.
 
 **Excerpt:** Инвестор: в чем суть деятельности, как вложить капитал, чтобы заработать Экран, транслирующий биржевые графики и диаграммы © РИА Новости . Алексей Филиппов / Перейти в фотобанк Читать 1prime.ru в Инвестор — физическое или юридическое лицо, которое размещает капитал с целью получения дохода в каких-либо активах или проектах. Кто это такой простыми словами, его значение и роль в экономике страны, ка…
 

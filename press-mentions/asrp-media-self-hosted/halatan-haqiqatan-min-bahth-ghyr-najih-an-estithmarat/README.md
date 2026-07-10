@@ -3,9 +3,11 @@
 # Два реальных кейса неудачных поисков инвестиций
 *2023-09 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/f51c12c3-9425-49cb-8ee3-e6d2a034a5fa) · [EN](https://asrp.media/en/mentions/f51c12c3-9425-49cb-8ee3-e6d2a034a5fa)
+**Original source:** [https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij](https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij) (confirmed)
 
-**Status:** `unverified` — Проверить живость при следующем веб-проходе.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10, get-investor.ru, 15.09.2023, авторы Денис Банченко и Константин Зусманович.
 
 **Excerpt:** Авторы: Денис Банченко, предприниматель, основатель Advanced Scientific Research Projects & Association of Sleep Research Projects , Константин Зусманович, финансовый аналитик, предприниматель Мы решили завести новую рубрику — «библиотеку ошибок», в которой реальные фаундеры делятся собственным неудачным опытом поиска инвестиций. Наверняка, эти истории окажутся для кого-то крайне полезными и помог…
 

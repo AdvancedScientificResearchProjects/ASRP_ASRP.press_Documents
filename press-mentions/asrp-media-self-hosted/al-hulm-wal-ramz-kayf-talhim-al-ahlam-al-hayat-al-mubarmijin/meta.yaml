@@ -3,15 +3,17 @@ type: media_mention
 title: "Dream and Code: How Vivid Dreams Inspire Programmers"
 title_ru: "Сон и код: как яркие сны вдохновляют программистов"
 date: "2023-09-02"
-outlet: "asrp.media (self-hosted mention)"
-source_url: "https://asrp.media/ru/mentions/6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2"
-source_url_en: "https://asrp.media/en/mentions/6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2"
+original_source_url: "https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov"
+outlet: "Типичный программист (tproger.ru)"
+mirror_url: "https://asrp.media/ru/mentions/6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2"
+mirror_url_en: "https://asrp.media/en/mentions/6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2"
 language: ru
 uuid: "6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2"
-status: live-mirrored
-status_note: "Live — зеркало на tproger.ru (son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov)."
+status: live
+status_note: "Live 2026-07-10, tproger.ru, Mykhailo Kapustin."
 archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
 archived_copy: "all-languages.json"
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
+source_confidence: confirmed

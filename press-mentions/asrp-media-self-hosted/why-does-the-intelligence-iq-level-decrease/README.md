@@ -3,9 +3,11 @@
 # Почему снижается уровень IQ?
 *2023-05 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/8c865b41-f50d-4863-a27f-78bf8e3b8eb1) · [EN](https://asrp.media/en/mentions/8c865b41-f50d-4863-a27f-78bf8e3b8eb1)
+**Original source:** [https://mospravda.ru/2023/05/17/686367/](https://mospravda.ru/2023/05/17/686367/) (confirmed)
 
-**Status:** `unverified` — Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10, mospravda.ru, 17.05.2023.
 
 **Excerpt:** Ученые бьют тревогу: средний уровень IQ человечества стремительно снижается. Так ли это на самом деле, почему средний коэффициент интеллекта снижается год от года и можно ли исправить ситуацию? Об этом «Московская правда» узнала у экспертов. Тесты на определения уровня IQ появились на заре XX века и популярны до сих пор. Они помогают определить уровень умственных способностей человека. Нормой счит…
 

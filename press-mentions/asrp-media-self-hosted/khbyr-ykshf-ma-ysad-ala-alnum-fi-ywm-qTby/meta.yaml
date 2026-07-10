@@ -3,15 +3,17 @@ type: media_mention
 title: "Expert Reveals What Helps to Fall Asleep on a Polar Day"
 title_ru: "Эксперт рассказал, что поможет уснуть в полярный день"
 date: "2023-04-27"
-outlet: "asrp.media (self-hosted mention)"
-source_url: "https://asrp.media/ru/mentions/d0992bfa-f049-489b-ac13-fef16a7179c6"
-source_url_en: "https://asrp.media/en/mentions/d0992bfa-f049-489b-ac13-fef16a7179c6"
+original_source_url: ""
+outlet: "not found (self-hosted only)"
+mirror_url: "https://asrp.media/ru/mentions/d0992bfa-f049-489b-ac13-fef16a7179c6"
+mirror_url_en: "https://asrp.media/en/mentions/d0992bfa-f049-489b-ac13-fef16a7179c6"
 language: ru
 uuid: "d0992bfa-f049-489b-ac13-fef16a7179c6"
-status: unverified
-status_note: "Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07."
+status: not-found
+status_note: "Веб-поиск (RU/EN + Банченко/mospravda/aif/argumenti/samaraonline24) не нашёл совпадений. Wayback не проверен напрямую."
 archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
 archived_copy: "all-languages.json"
 tags: []
 cluster_ids: [media]
 company: asrp
+source_confidence: not-found
