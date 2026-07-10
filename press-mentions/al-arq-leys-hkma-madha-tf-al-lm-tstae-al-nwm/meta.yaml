@@ -9,12 +9,8 @@ language: ru
 uuid: "0001b882-d7cb-41ee-8278-c70634c99154"
 status: not-found
 status_note: "Не найдено. Единственная зацепка (ResearchGate PDF со списком литературы) — вторичная и непроверяемая, не приводится как источник."
-archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
-archived_copy: "all-languages.json"
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
 source_confidence: not-found
 translations: [ru, en, es, de]
-raw_mirror: "all-languages.json"
-raw_mirror_caveat: "Only the ru body in all-languages.json is genuine per-language text; other language keys in that file duplicate the ru text verbatim and are not real translations. article.en.md/article.es.md/article.de.md are genuine LLM translations of the ru body."

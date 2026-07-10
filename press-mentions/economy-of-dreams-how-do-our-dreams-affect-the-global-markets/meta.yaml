@@ -9,12 +9,8 @@ language: ru
 uuid: "bca4a48c-51db-4136-a1d7-9ed9f4593be8"
 status: live
 status_note: "Live 2026-07-10. Память ранее ошибочно считала мёртвым — исправлено."
-archived_languages: [ar, en, es, he, it, ru, ua, zh]
-archived_copy: "all-languages.json"
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
-raw_mirror: "all-languages.json"
-raw_mirror_caveat: "Only the ru body in all-languages.json is genuine per-language text; other language keys in that file duplicate the ru text verbatim and are not real translations. article.en.md/article.es.md/article.de.md are genuine LLM translations of the ru body."

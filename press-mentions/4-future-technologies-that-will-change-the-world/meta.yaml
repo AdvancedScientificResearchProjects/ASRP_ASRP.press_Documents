@@ -9,12 +9,8 @@ language: ru
 uuid: "22c8800c-cbd0-4fac-9f9d-aae4ad6f4a79"
 status: live
 status_note: "Live 2026-07-10, tproger.ru, Mykhailo Kapustin."
-archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
-archived_copy: "all-languages.json"
 tags: [technology, ai]
 cluster_ids: [rnd]
 company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
-raw_mirror: "all-languages.json"
-raw_mirror_caveat: "Only the ru body in all-languages.json is genuine per-language text; other language keys in that file duplicate the ru text verbatim and are not real translations. article.en.md/article.es.md/article.de.md are genuine LLM translations of the ru body."
