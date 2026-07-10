@@ -17,13 +17,14 @@ consumed as a source by the `asrp.memory` knowledge base).
 
 ## Contents
 
-**[`press-mentions/`](press-mentions/)** — 23 entries, 2021–2024. Original outlets include
+**[`press-mentions/`](press-mentions/)** — 29 entries, 2021–2024. Original outlets include
 Аргументы и факты (samara.aif.ru), Типичный программист (tproger.ru), Московская правда,
-РИА Новости / ПРАЙМ (1prime.ru), Аргументы недели, СеверПост, and others.
+РИА Новости / ПРАЙМ (1prime.ru), Аргументы недели, СеверПост, Digital Report, Комсомольская правда,
+РЖД-Партнер, and others.
 
-**Status:** 17 confirmed live · 1 confirmed dead (no archived snapshot) · 5 not found by web search.
+**Status:** 24 confirmed live (18 with full text, 6 metadata-only) · 5 not found by web search.
 
-Each entry is `press-mentions/<slug>/`:
+23 entries are `press-mentions/<slug>/` with full text:
 
 ```
 press-mentions/<slug>/
@@ -41,6 +42,11 @@ press-mentions/<slug>/
 
 The Russian body is the original text; EN/ES/DE were machine-translated from it (2026-07-10).
 Images were downloaded from the source articles and archived with AI-described metadata per image.
+
+The other 6 entries (added 2026-07-10, found via URLs supplied directly by the user) carry only
+`README.md` + `meta.yaml` — title, date, outlet, status, and a link to the original. Their source
+text is freshly-fetched third-party journalism rather than content ASRP's own `asrp.media` DB dump
+already held, so it isn't reproduced or translated in full here; see the original link in each entry.
 
 See [`press-mentions/README.md`](press-mentions/README.md) for the full registry, status breakdown,
 and confirmed original outlets, and [`press-mentions/meta.yaml`](press-mentions/meta.yaml) for the

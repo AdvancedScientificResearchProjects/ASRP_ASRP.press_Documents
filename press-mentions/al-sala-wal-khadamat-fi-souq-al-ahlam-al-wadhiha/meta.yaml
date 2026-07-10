@@ -3,14 +3,14 @@ type: media_mention
 title: "Goods and Services on the Lucid Dream Market"
 title_ru: "Товары и услуги на рынке осознанных снов"
 date: "2023-09-22"
-original_source_url: "https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/"
-outlet: "Московский экономический журнал (qje.su)"
+original_source_url: "https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/"
+outlet: "Московский экономический журнал (qje.su) — mirrored live at phasetoday.com"
 language: ru
 uuid: "20820d89-6fe7-43a5-b1c5-952f8128658b"
-status: dead-confirmed
-status_note: "Original CONFIRMED by the article's own text (\"published in August 2023 in the Moscow Economic Journal\"), but the URL returns 404 and the Wayback API shows has_archived_snapshot=false. Dead with no archived copy — this mirror text is the only surviving version."
+status: live
+status_note: "qje.su original still 404s with no Wayback snapshot, but the identical text (verbatim match, same 'published August 2023 in Московский экономический журнал' line) is live at phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/, confirmed 2026-07-10. Found via a URL the user shared."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
-source_confidence: confirmed-dead
+source_confidence: confirmed
 translations: [ru, en, es, de]
