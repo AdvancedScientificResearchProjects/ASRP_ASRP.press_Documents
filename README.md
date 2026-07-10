@@ -1,97 +1,32 @@
-# asrp.press — техническое задание
+# asrp.press
 
-> Статус: **раскладка начата (2026-07-10)**. §4.1 выполнен: 23 self-hosted mention-документа
-> извлечены из БД-дампа asrp.media (`asrp.media-backup`, снятого 2026-07-09) и разложены в
-> [`press-mentions/`](./press-mentions/README.md)
-> (реестр + полный текст на всех доступных языках на запись — защита от link rot). Это на 13 записей
-> больше исходного сида из 10 (см. таблицу §4.1) — часть статусов помечена `unverified`, требуют
-> остаются как сид ниже.
->
+**Key split, don't mix these:**
+- [`press-mentions/`](press-mentions/) — what **third parties** write about us (outside outlets,
+  independent coverage).
 
 ---
 
-## 1. Назначение
+## `press-mentions/`
 
-**Ключевое разделение, не смешивать:**
-- `press-mentions/` — что о нас пишут **третьи лица** (внешние издания, сторонние публикации).
+23 entries of third-party coverage of ASRP, sourced from an `asrp.media` production DB dump
+(2026-07-09) plus a 2026-07-10 web-search pass to resolve original-source URLs. Status: 15 confirmed
+live, 1 confirmed dead (no archived snapshot), 7 not yet found.
 
----
-
-## 2. Целевая структура
+Each entry is `press-mentions/<slug>/`:
 
 ```
-asrp.press/
-├── README.md                # единый реестр упоминаний + канон-статус каждого (раздел 3)
-├── press-mentions/          # СТОРОННИЕ публикации о ASRP
-│   └── <издание>/<slug>.md  # заголовок, дата, URL, язык, копия текста, продукт-привязка
-                             #   мозге asrp.memory (раздел 6 ниже — только сид для переноса туда;
+press-mentions/<slug>/
+├── README.md          # short summary: title, date/outlet, original source link, status, excerpt
+├── meta.yaml           # structured metadata (title, date, outlet, url, status, tags, ...)
+├── article.ru.md       # original article text (Russian)
+├── article.en.md       # LLM translation
+├── article.es.md       # LLM translation
+└── article.de.md       # LLM translation
 ```
 
----
+The Russian body is the original text; EN/ES/DE were machine-translated from it (2026-07-10). See
+[`press-mentions/README.md`](press-mentions/README.md) for the full registry, status breakdown, and
+confirmed original outlets.
 
-## 3. Формат реестра `press-mentions/`
+## Source of truth
 
-Одна запись = одна публикация. Обязательные поля на запись (frontmatter или таблица в README):
-
-| Поле | Описание |
-|---|---|
-| `title` / `title_ru` | заголовок |
-| `outlet` | издание/платформа-первоисточник |
-| `date` | дата публикации |
-| `url` | оригинальный URL (может быть мёртвым — см. раздел 4) |
-| `lang` | язык публикации |
-| `archived_copy` | путь к полной копии текста в репо (не только URL — см. link rot ниже) |
-| `product` | к какому продукту/кластеру ASRP относится |
-| `status` | `live` / `dead-url-archived-copy` / `lost-unverifiable` |
-
-**⚠️ КРИТИЧНО — link rot уже произошёл, хранить полные копии, не только ссылки:**
-4 из 10 известных mention-заголовков (см. раздел 4) уже не находятся живыми ни на одном внешнем
-ресурсе. Самохостящиеся копии на `asrp.media/{en,ru}/mentions/<uuid>` — возможно, единственные
-выжившие версии. Без полной копии текста в этом репо запись невосстановима при следующей волне rot.
-
----
-
-## 4. Сид для `press-mentions/` — верифицировано веб-ресёрчем 2026-07-07
-
-### 4.1 Внутренние self-hosted mentions (asrp.media)
-
-| # | Заголовок | UUID (asrp.media/mentions/) | Дата | Живо во внешнем интернете? |
-|---|---|---|---|---|
-| 1 | Экономика сновидений | `bca4a48c-51db-4136-a1d7-9ed9f4593be8` | 10.06.2024 | ❌ мёртв — только self-host копия |
-| 2 | Синхронизация биоритмов мозга | `75137d67-dd08-47ea-a916-039fd322ed2d` | — | ❌ мёртв |
-| 3 | Как качество сна влияет на здоровье | `2cc80a0a-831d-46dd-a97e-28c43b7aefa8` | — | проверить при сборке |
-| 4 | Инвестор: суть деятельности | `0e306fae-742d-4292-a1ad-67ff654cb5f8` | 01.10.2023 (1732 просм.) | проверить при сборке |
-| 5 | Товары и услуги на рынке ОС | `20820d89-6fe7-43a5-b1c5-952f8128658b` | — | ❌ мёртв |
-| 6 | Два кейса неудачных поисков инвестиций | `f51c12c3-9425-49cb-8ee3-e6d2a034a5fa` | — | проверить при сборке |
-| 7 | От пет-проекта до научного исследования | `45085cc0-a6ce-4d04-80ea-c61186f6cc22` | — | live — зеркало на tproger.ru (`ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii`) |
-| 8 | 4 технологии будущего | `22c8800c-cbd0-4fac-9f9d-aae4ad6f4a79` | 03.09.2023 (1604 просм.) | live — зеркало на tproger.ru (`tehnologii-budushhego-vzglyad-v-mir-innovacij`) |
-| 9 | Сон и код | `6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2` | — | live — зеркало на tproger.ru (`son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov`) |
-| 10 | Биржа | `0718ed9c-212b-47bb-8be9-b8867bb10643` | — | ❌ мёртв |
-
-⚠️ **Исправлено ревью-проходом 2026-07-09** — в предыдущей версии этой таблицы статусы live/dead и
-даты №5/№7/№8/№9 были перепутаны местами (сверено с `context/10-appendices.md` П1 брифа `asrp.memory`,
-источник истины по UUID/датам/URL).
-
-### 4.2 Верифицированные внешние публикации (третьи лица) — реестр-seed
-
-| Издание | Материалы | Примечание |
-|---|---|---|
-| **tproger.ru** | 5+ статей: «Сон и код», «От пет-проекта до научного исследования», «4 технологии будущего», «Как нейросети помогают изучать ОС» (06.2023), «ОС и VR: тренировки швейцарской олимпийской сборной» (12.2024), экспертная вставка Банченко в «Пет-проекты, которые выстрелят в 2025» | в осн. авторские Капустина (byline «CTO, ASRP») |
-| **astanahub.com** | кросс-посты tproger-статей | |
-| **samara.aif.ru** | «Будущее за снами. Зачем спецслужбы изучают ОС» (22.02.2022, авторская Банченко, есть авторская страница АиФ) · «Ключи к подсознанию» (17.11.2021, интервью со скептическими контр-голосами Дорохова/РАН) | наиболее «настоящая» независимая пресса |
-| **samaraonline24.ru** | «Гиперболические поля и пирамиды Гизы…» (06.08.2025, Марина Куцина) | вероятный «newsSamara» из tech-backup |
-| **habr.com** | «Мой первый AI & Blockchain хакатон: создание GFS на Theta EuroCon» (17.09.2025, Капустин; EN-близнец на Medium) | |
-| **if24.ru/person/denis-banchenko** | экспертный профиль, авторские колонки | внешний профиль на RU-инновационном портале |
-| **nexusmagazine.com** | «UFO Sightings Over Kazakhstan», Vol 20 №6, 2013, автор Paul Stonehill | ⚠️ НЕ связано с ASRP (предшествует по дате) — пометить «контекст региона», не упоминание ASRP |
-
----
-
-## 7. Порядок сборки
-
-1. Разложить структуру раздела 2.
-3. Заполнить `press-mentions/` внешними публикациями из раздела 4.2, для каждой — попытаться взять
-   архивную копию (Wayback Machine или прямой скрейп, если жива).
-6. Наполнить `README.md` этого репо итоговым реестром (замена этого ТЗ), со статусами по каждой позиции.
-7. Подключить `asrp.press` к `asrp.memory` субмодулем под `press/`.
-
----
