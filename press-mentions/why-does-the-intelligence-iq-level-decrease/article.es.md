@@ -2,7 +2,7 @@
 
 ***Los científicos suenan la alarma: el nivel promedio de IQ de la humanidad está disminuyendo rápidamente. Pero ¿es esto realmente cierto, por qué disminuye el coeficiente intelectual promedio año tras año y se puede arreglar la situación? Moscow Pravda se enteró de esto de los expertos.***
 
-![inteligencia, confusión, mente, Foto wayhomestudio / Freepik](https://mospravda.ru/wp-content/uploads/2023/05/интеллект-непонятки-ум-wayhomestudio-Freepik.png)
+![inteligencia, confusión, mente, Foto wayhomestudio / Freepik](images/image-01/photo.png)
 
 Las pruebas de IQ aparecieron a principios del siglo XX y siguen siendo populares hoy en día. Ayudan a determinar el nivel de capacidades mentales de una persona. Se considera normal una puntuación de 90-110 puntos, pero hoy sería apropiado bajar este umbral. ¿Qué está pasando? Los científicos citan diferentes razones: desde el envejecimiento general de la humanidad y la falta de voluntad de las mujeres con alto IQ para tener hijos, hasta la reducción del volumen cerebral y el uso de gadgets.
 

@@ -6,7 +6,7 @@ An exchange — what it is in simple terms, how it works, what types of platform
 
 "An exchange is a platform for conducting transactions involving the purchase and sale of various assets and financial instruments, as well as their derivatives in online and offline modes. On an exchange, you can buy or sell currency, securities, commodities and raw materials, precious metals, energy resources, etc.," comments Vladimir Chernov, analyst at Freedom Finance Global. Maxim Fedorov, investment advisor at Fontvielle IC, notes that with the development of remote trading technologies, the ability to use stock exchange instruments became available to a wide range of people.
 
-![](https://cdnn.1prime.ru/images/84039/28/840392811.jpg)
+![](images/image-01/photo.jpg)
 
 ## What it is needed for
 
@@ -24,7 +24,7 @@ The first exchange was founded in 1585 in Frankfurt, the economic center of Germ
 
 "Exchanges took on a new turn of development with the appearance of the telegraph, which created the possibility for fast and efficient trading. During this period, exchanges became organized and regulated," says Natalia Timoshkina, independent financial advisor, expert in personal and family finance management. "In 1792, the world's largest exchange appeared — the New York Stock Exchange, which holds a leading position today. In Japan's financial market, the Tokyo Stock Exchange began operations in 1878, where the largest companies in the Asian and European regions place their securities. In the XVIII-XIX centuries, only companies and citizens with substantial capital could be participants in trading. The XX century brought the stock market to a new level thanks to electronic trading platforms, which simplified the trading process and increased market liquidity.
 
-![](https://cdnn.1prime.ru/images/83335/28/833352848.jpg)
+![](images/image-02/photo.jpg)
 
 Today, various types of exchanges operate in the world and participation in trading is available to everyone through intermediaries — brokerage companies, where any citizen can open an account.
 
@@ -105,7 +105,7 @@ Economic factors, market conditions, political events can influence prices and m
 
 Government and supervisory bodies regulate the activities of exchanges to ensure fairness, transparency and protection of the interests of all market participants. They establish rules and standards, regulate the listing of companies, monitor compliance with trading rules and requirements for information transparency, and take measures in case of violations. Sergey Bylinkin notes that exchange inspectors and regulatory bodies monitor compliance with legislation and standards to protect the interests of market participants and ensure its efficient functioning.
 
-![](https://cdnn.1prime.ru/images/83700/25/837002598.jpg)
+![](images/image-03/photo.jpg)
 
 ## Advantages and disadvantages of exchanges
 

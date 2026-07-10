@@ -2,7 +2,7 @@
 
 ## Inversor: ¿En qué consiste la actividad, cómo invertir capital para ganar dinero?
 
-![Pantalla que muestra gráficos y diagramas de la bolsa de valores](https://cdnn.1prime.ru/images/82892/90/828929012.jpg)
+![Pantalla que muestra gráficos y diagramas de la bolsa de valores](images/image-01/photo.jpg)
 
 *Pantalla que muestra gráficos y diagramas de la bolsa de valores © [RIA Novosti](http://www.rian.ru/docs/about/copyright.html). Alexey Filippov / [Ir al banco de fotos](http://visualrian.ru/images/item/1252075)*
 

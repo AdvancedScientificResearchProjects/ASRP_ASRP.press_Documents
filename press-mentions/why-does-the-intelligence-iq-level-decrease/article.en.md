@@ -2,7 +2,7 @@
 
 ***Scientists are sounding the alarm: the average IQ level of humanity is rapidly declining. But is this really true, why does the average intelligence coefficient decline year after year, and can the situation be fixed? Moscow Pravda found out about this from experts.***
 
-![intelligence, confusion, mind, Photo wayhomestudio / Freepik](https://mospravda.ru/wp-content/uploads/2023/05/интеллект-непонятки-ум-wayhomestudio-Freepik.png)
+![intelligence, confusion, mind, Photo wayhomestudio / Freepik](images/image-01/photo.png)
 
 IQ tests appeared at the dawn of the 20th century and remain popular today. They help determine the level of a person's mental abilities. A score of 90-110 points is considered normal, but today it would be appropriate to lower this threshold. What's going on? Scientists cite different reasons – from the general aging of humanity and the unwillingness of women with high IQ to have children to the reduction of brain volume and the use of gadgets.
 

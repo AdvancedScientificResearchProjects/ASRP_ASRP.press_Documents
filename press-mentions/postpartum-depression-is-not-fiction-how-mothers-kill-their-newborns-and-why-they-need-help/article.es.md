@@ -1,6 +1,6 @@
 # La depresión posparto no es un invento: Cómo las madres matan a sus recién nacidos y por qué necesitan ayuda
 
-![La depresión posparto no es un invento: Cómo las madres matan a sus recién nacidos y por qué necesitan ayuda](https://img.argumenti.ru/news/news_id/20211027041830-744387.jpeg)
+![La depresión posparto no es un invento: Cómo las madres matan a sus recién nacidos y por qué necesitan ayuda](images/image-01/photo.jpeg)
 
 **En la sociedad postsovética, la depresión posparto se considera no tanto un problema serio sino más bien inventado. Las mujeres han estado pariendo durante siglos, según la narrativa, y nunca hubo problemas, solo activa el instinto materno y deja de quejarte. Sin embargo, una y otra vez aparecen reportes de noticias describiendo cómo las madres maltratan a los bebés o incluso se quitan la vida a sí mismas y a sus recién nacidos. Y no, esto no es simplemente porque una mujer sea inhumana o haya perdido la razón. En la mayoría de los casos, ha desarrollado una enfermedad grave que, sin ayuda oportuna, probablemente terminará trágicamente.**
 

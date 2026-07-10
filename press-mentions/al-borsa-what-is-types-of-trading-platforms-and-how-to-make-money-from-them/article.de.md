@@ -6,7 +6,7 @@ Eine Börse — was ist das in einfachen Worten, wie sie funktioniert, welche Ar
 
 "Eine Börse ist eine Plattform für Transaktionen zum Kauf und Verkauf verschiedener Vermögenswerte und Finanzinstrumente sowie ihrer Derivate im Online- und Offline-Modus. An einer Börse können Sie Währungen, Wertpapiere, Rohstoffe und Rohmaterialien, Edelmetalle, Energieträger usw. kaufen oder verkaufen," kommentiert Vladimir Chernov, Analyst bei Freedom Finance Global. Maxim Fedorov, Anlageberater bei Fontvielle IC, merkt an, dass mit der Entwicklung von Fernhandelstechnologien die Möglichkeit, Instrumente der Börse zu nutzen, für einen breiten Kreis von Menschen verfügbar wurde.
 
-![](https://cdnn.1prime.ru/images/84039/28/840392811.jpg)
+![](images/image-01/photo.jpg)
 
 ## Wofür ist sie notwendig
 
@@ -24,7 +24,7 @@ Die erste Börse wurde 1585 in Frankfurt, dem Wirtschaftszentrum Deutschlands, g
 
 "Börsen erfuhren eine neue Entwicklung mit dem Aufkommen des Telegraphen, der schnelle und effiziente Handelsgewinne ermöglichte. In diesem Zeitraum wurden Börsen organisiert und reguliert," sagt Natalia Timoshkina, unabhängige Finanzberaterin, Expertin für persönliches und familienfinanzielles Management. "1792 erschien die größte Börse der Welt — die New York Stock Exchange, die heute eine führende Position einnimmt. Auf Japans Finanzmarkt nahm die Tokioter Börse 1878 ihren Betrieb auf, wo die größten Unternehmen der asiatischen und europäischen Regionen ihre Wertpapiere platzieren. In den Jahrhunderten XVIII-XIX konnten nur Unternehmen und Bürger mit beträchtlichem Kapital Handelsteilnehmer sein. Das 20. Jahrhundert brachte den Aktienmarkt auf ein neues Niveau durch elektronische Handelsplattformen, die den Handelsprozess vereinfachten und die Marktliquidität erhöhten.
 
-![](https://cdnn.1prime.ru/images/83335/28/833352848.jpg)
+![](images/image-02/photo.jpg)
 
 Heute funktionieren verschiedene Arten von Börsen weltweit und die Teilnahme am Handel ist für alle über Vermittler — Maklerunternehmen — verfügbar, bei denen jeder Bürger ein Konto eröffnen kann.
 
@@ -105,7 +105,7 @@ Wirtschaftliche Faktoren, Marktbedingungen, politische Ereignisse können Preise
 
 Regierungs- und Aufsichtsbehörden regulieren die Aktivitäten von Börsen, um Fairness, Transparenz und Schutz der Interessen aller Marktteilnehmer zu gewährleisten. Sie legen Regeln und Standards fest, regulieren die Notierung von Unternehmen, überwachen die Einhaltung von Handelsregeln und Anforderungen für Informationstransparenz und ergreifen Maßnahmen im Falle von Verstößen. Sergey Bylinkin weist darauf hin, dass Börsenspektoren und Regulierungsbehörden die Einhaltung von Gesetzen und Standards überwachen, um die Interessen von Marktteilnehmern zu schützen und seine effiziente Funktionsfähigkeit zu gewährleisten.
 
-![](https://cdnn.1prime.ru/images/83700/25/837002598.jpg)
+![](images/image-03/photo.jpg)
 
 ## Vor- und Nachteile von Börsen
 

@@ -50,13 +50,13 @@ La economía de los sueños es una nueva realidad que, de una forma u otra, ha e
 
 - Uno de los coautores del concepto económico y miembro del grupo de investigación **Tatiana Burilova** ha estudiado, quizás, todas las recomendaciones principales que existen en el mundo. Quizás esta pregunta sería más apropiada dirigirla a ella. Después de trabajar en [mi metodología de inducción de SL](https://www.researchgate.net/publication/370913525_Research_on_methods_of_inducing_lucid_dreaming_in_the_framework_of_Ban-chenko_Algorithm), ella decidió realizar una investigación y un análisis comparativo de todos los métodos y prácticas.
 
-![](https://static1-repo.aif.ru/1/39/2690309/c/c8111910821235411dc281efb4beac8f.webp)
+![](images/image-01/photo.webp)
 
 *Foto: [Del archivo personal](https://aif.ru) de Tatiana Burilova.*
 
 **Anna Budanova**, también coautora y miembro de nuestro grupo, fue aún más lejos. No solo estudió artículos científicos y todas las metodologías de inducción de SL descritas en ellos con evaluaciones de efectividad, sino que también entrevistó personalmente a uno de los principales entrenadores de SL que trabaja con el equipo olímpico suizo.
 
-![](https://static1-repo.aif.ru/1/20/2690986/c/07b80165000bc7890fba986ad8a3e414.webp)
+![](images/image-02/photo.webp)
 
 *Foto: [Del archivo personal](https://aif.ru/) de Anna Budanova*
 
@@ -72,7 +72,7 @@ Entonces, ¿qué deberías comer más a menudo para ver sueños lúcidos? Yemas 
 
 Ahora hemos ido más lejos y desarrollamos un sistema de nutrición basado en el código genético humano y el código genético del microbioma, el llamado Body Food System. La esencia del sistema es que la dieta se selecciona individualmente, basada en pruebas de ADN del microbioma y genética humana, para la inducción de SL más efectiva y calidad del sueño.
 
-![](https://static1-repo.aif.ru/1/39/2690310/c/be8119e62e6261eab3349c24d64ed3e3.webp)
+![](images/image-03/photo.webp)
 
 *Foto: [Del archivo personal](https://aif.ru) de Denis Banchenko*
 
@@ -92,7 +92,7 @@ A propósito, el investigador en ciencia respiratoria y especialista en práctic
 
 Su investigación enfatiza la importancia de las prácticas de respiración en la ciencia moderna y su potencial para mejorar la calidad de vida y expandir la conciencia, incluyendo la capacidad de tener sueños lúcidos.
 
-![](https://static1-repo.aif.ru/1/de/2691171/c/839922ac5900821d04adc9b7a673ce1e.webp)
+![](images/image-04/photo.webp)
 
 *Foto: [Del archivo personal](https://aif.ru) de Igor Siberia*
 
@@ -102,7 +102,7 @@ Su investigación enfatiza la importancia de las prácticas de respiración en l
 
 En esencia, el SL, junto con, digamos, prácticas meditativas estudiadas por el Profesor Kaplan, es acceso directo a la red neuronal que forma nuestra personalidad, conciencia e inconsciente. ¡Nuevos descubrimientos nos esperan! Creo que muy pronto aparecerá, por ejemplo, un especialista en protección y seguridad del inconsciente, un especialista en ingeniería neural en reformateo de personalidad y expansión de funciones de conciencia, y así sucesivamente.
 
-![](https://static1-repo.aif.ru/1/39/2690311/c/a972b654ece7e40c44caadeb3af285ea.webp)
+![](images/image-05/photo.webp)
 
 *Foto: [Del archivo personal](https://aif.ru) Mykhailo Kapustin*
 

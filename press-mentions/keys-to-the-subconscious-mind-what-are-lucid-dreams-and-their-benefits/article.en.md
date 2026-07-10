@@ -20,7 +20,7 @@ I can give such an example: when you study a musical composition, at first nothi
 
 If I speak about lucid dreams from my personal experience, there is a different range of mastering LD. The maximum timeframe is two years, when a person through continuous attempts and discipline trains the ability of consciousness to awaken at the moment of sleep. This is because it takes time to form new neural connections.
 
-![](https://aif-s3.aif.ru/images/023/649/de4d9763872689d34dc00cd6d25e7d01.jpg)
+![](images/image-01/photo.jpg)
 
 [Sleep about not sleeping. Lucid dreams can be more real than reality](https://aif.ru/health/life/son_pro_ne_son_osoznannye_snovideniya_byvayut_realnee_deystvitelnosti?from_inject=1)
 
@@ -39,7 +39,7 @@ Dreams themselves remain a mystery, and lucid dreams all the more so. Because of
 ## Special Opinion
 
 **
-![](https://static1-repo.aif.ru/1/94/1907983/34069e34da33faffa48757cb0bd462fd.jpg)
+![](images/image-02/photo.jpg)
 Vladimir Dorokhov, Doctor of Biological Sciences, Head of the Laboratory of Sleep and Wakefulness Neurobiology at the Institute of Higher Nervous Activity and Neurophysiology of the Russian Academy of Sciences:**
 
 - I myself experienced such states in my youth. Rarely does anyone enter lucid dreams spontaneously. 70% of young people have lucid dreams, but they disappear with age. Probably because the psyche becomes more stable. I'm often asked: why research LD? First, it's interesting. There are a number of myths that in such a dream state you can travel to various interesting places, but this is not scientifically proven. Second, it's the study of the human brain in an altered state of consciousness. The practice of lucid dreaming does no harm. But one shouldn't get carried away. For example, there is sport, and there is high-level sport; everyone knows how the latter affects health. One cannot practice lucid dreams at the expense of regular sleep. Actually, dreams are not meant to be remembered. In sleep we solve our problems and questions, and that's why there's an expression "the morning is wiser than the evening." Our brain is a very powerful computer; it calculates different scenarios of events and produces images in dreams. This is not just physical recovery, but a deep thought process.
@@ -51,7 +51,7 @@ How, then, do lucid dreams differ from ordinary dreams? In that we perceive info
 ## Comment
 
 **
-![](https://static1-repo.aif.ru/1/94/1907982/af974db10f4a232878a4fa5503261cae.jpg)
+![](images/image-03/photo.jpg)
 Alexander Polyakov, psychotherapist of the highest category, sleep specialist, head of the sleep laboratory (St. Petersburg):**
 
 - Lucid dreams are actually not rare. There are techniques related to biofeedback mechanisms that are used in the USA at the Monroe Institute. There is interference with sleep, disruption of the structure of REM sleep, during which patients are taught to cope with psychological trauma. There is evidence that in post-traumatic stress disorder such an approach helps. This is one of the psychotherapy methods that is widely used in the USA to combat nightmares in survivors of car accidents, war veterans, and victims of terrorist attacks. However, in my view, the essence of this interference with the nature of sleep is not yet studied, and it is still unknown how it can ultimately end. I do not exclude the possibility that insomnia may appear. Some of my colleagues are also cautious about this method. It is a very delicate approach that stands on the border between normal and pathological.

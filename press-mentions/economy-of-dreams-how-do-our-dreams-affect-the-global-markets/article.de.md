@@ -50,13 +50,13 @@ Die Traumwirtschaft ist eine neue Realität, die auf die eine oder andere Weise 
 
 - Eine der Mitautorinnen des wirtschaftlichen Konzepts und ein Mitglied der Forschungsgruppe **Tatiana Burilova** hat vielleicht alle wichtigsten Empfehlungen studiert, die es in der Welt gibt. Vielleicht wäre diese Frage besser an sie zu richten. Nach ihrer Arbeit an [meiner Methodik zur LT-Induktion](https://www.researchgate.net/publication/370913525_Research_on_methods_of_inducing_lucid_dreaming_in_the_framework_of_Ban-chenko_Algorithm) beschloss sie, eine Untersuchung und einen Vergleich aller Methoden und Praktiken durchzuführen.
 
-![](https://static1-repo.aif.ru/1/39/2690309/c/c8111910821235411dc281efb4beac8f.webp)
+![](images/image-01/photo.webp)
 
 *Foto: [Aus dem Privatarchiv](https://aif.ru) von Tatiana Burilova.*
 
 **Anna Budanova**, ebenfalls Mitautorin und Mitglied unserer Gruppe, ging noch weiter. Sie studierte nicht nur wissenschaftliche Artikel und alle darin beschriebenen LT-Induktionsmethoden mit Wirksamkeitsbewertungen, sondern führte auch persönlich ein Interview mit einem der führenden LT-Trainer, der mit dem Schweizer Olympiateam arbeitet.
 
-![](https://static1-repo.aif.ru/1/20/2690986/c/07b80165000bc7890fba986ad8a3e414.webp)
+![](images/image-02/photo.webp)
 
 *Foto: [Aus dem Privatarchiv](https://aif.ru/) von Anna Budanova*
 
@@ -72,7 +72,7 @@ Was solltest du also häufiger essen, um luzide Träume zu sehen? Eigelb (Lebens
 
 Wir sind jetzt noch weiter gegangen und haben ein Ernährungssystem auf Grundlage des menschlichen Genetik-Codes und des Mikrobiom-Genetik-Codes entwickelt, das sogenannte Body Food System. Die Essenz des Systems besteht darin, dass die Ernährung individuell ausgewählt wird, basierend auf DNA-Tests des Mikrobioms und der menschlichen Genetik, für die effektivste LT-Induktion und Schlafqualität.
 
-![](https://static1-repo.aif.ru/1/39/2690310/c/be8119e62e6261eab3349c24d64ed3e3.webp)
+![](images/image-03/photo.webp)
 
 *Foto: [Aus dem Privatarchiv](https://aif.ru) von Denis Banchenko*
 
@@ -92,7 +92,7 @@ Nebenbei bemerkt, der Forscher auf dem Gebiet der Atemwissenschaft und Atempraxi
 
 Seine Forschung unterstreicht die Bedeutung von Atemtechniken in der modernen Wissenschaft und ihr Potenzial zur Verbesserung der Lebensqualität und zur Erweiterung des Bewusstseins, einschließlich der Fähigkeit zu luziden Träumen.
 
-![](https://static1-repo.aif.ru/1/de/2691171/c/839922ac5900821d04adc9b7a673ce1e.webp)
+![](images/image-04/photo.webp)
 
 *Foto: [Aus dem Privatarchiv](https://aif.ru) von Igor Siberia*
 
@@ -102,7 +102,7 @@ Seine Forschung unterstreicht die Bedeutung von Atemtechniken in der modernen Wi
 
 Im Wesentlichen ist LT zusammen mit, sagen wir, Meditationspraktiken, die von Professor Kaplan erforscht werden, direkter Zugang zum neuronalen Netzwerk, das unsere Persönlichkeit, unser Bewusstsein und Unterbewusstsein bildet. Neue Entdeckungen erwarten uns! Ich denke, dass sehr bald beispielsweise ein Spezialist für Schutz und Sicherheit des Unterbewusstseins, ein Neuro-Ingenieur für Persönlichkeits-Umformatierung und Bewusstseinsfunktions-Erweiterung usw. erscheinen wird.
 
-![](https://static1-repo.aif.ru/1/39/2690311/c/a972b654ece7e40c44caadeb3af285ea.webp)
+![](images/image-05/photo.webp)
 
 *Foto: [Aus dem Privatarchiv](https://aif.ru) Mykhailo Kapustin*
 
