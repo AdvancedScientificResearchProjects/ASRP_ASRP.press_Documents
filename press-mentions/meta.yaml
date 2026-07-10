@@ -1,0 +1,9 @@
+id: press-mentions
+type: index
+description: "Third-party / self-hosted press mentions of ASRP — 23 entries across 1 category"
+categories:
+  - path: asrp-media-self-hosted
+    label: ASRP.media — Self-Hosted Mentions
+    count: 23
+navigation:
+  parent: ../
