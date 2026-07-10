@@ -1,0 +1,17 @@
+id: al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
+type: media_mention
+title: "Insomnia is not a sentence. What to do if you can't fall asleep?"
+title_ru: "Бессонница не приговор. Что делать, если не получается заснуть?"
+date: "2023-02-28"
+outlet: "asrp.media (self-hosted mention)"
+source_url: "https://asrp.media/ru/mentions/0001b882-d7cb-41ee-8278-c70634c99154"
+source_url_en: "https://asrp.media/en/mentions/0001b882-d7cb-41ee-8278-c70634c99154"
+language: ru
+uuid: "0001b882-d7cb-41ee-8278-c70634c99154"
+status: unverified
+status_note: "Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07."
+archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
+archived_copy: "all-languages.json"
+tags: [lucid-dreaming, dreams]
+cluster_ids: [consciousness]
+company: asrp
