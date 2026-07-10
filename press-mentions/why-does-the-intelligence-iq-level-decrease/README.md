@@ -5,8 +5,6 @@
 
 **Original source:** [https://mospravda.ru/2023/05/17/686367/](https://mospravda.ru/2023/05/17/686367/) (confirmed)
 
-**Mirror:** https://asrp.media/ru/mentions/8c865b41-f50d-4863-a27f-78bf8e3b8eb1 (asrp.media self-hosted)
-
 **Status:** `live` — Live 2026-07-10, mospravda.ru, 17.05.2023.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)

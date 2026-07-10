@@ -5,8 +5,6 @@
 
 **Original source:** [https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki](https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki) (confirmed)
 
-**Mirror:** https://asrp.media/ru/mentions/bca4a48c-51db-4136-a1d7-9ed9f4593be8 (asrp.media self-hosted)
-
 **Status:** `live` — Live 2026-07-10. Память ранее ошибочно считала мёртвым — исправлено.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)

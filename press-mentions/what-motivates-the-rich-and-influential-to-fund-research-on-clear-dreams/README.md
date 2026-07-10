@@ -5,8 +5,6 @@
 
 **Original source:** [https://digital-report.ru/chto-pobuzhdaet-bogatyh-i-vlijatelnyh-finansirovat-issledovanija-osoznannogo-sna/](https://digital-report.ru/chto-pobuzhdaet-bogatyh-i-vlijatelnyh-finansirovat-issledovanija-osoznannogo-sna/) (not-found)
 
-**Mirror:** https://asrp.media/ru/mentions/21123c76-92ff-4c66-bcc2-18151eea4ab8 (asrp.media self-hosted)
-
 **Status:** `live` — Live 2026-07-10, digital-report.ru, 25.01.2022 — дата точно совпадает с БД, автор Денис Банченко. Найдено пользователем вручную.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)

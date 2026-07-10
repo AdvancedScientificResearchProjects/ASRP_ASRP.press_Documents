@@ -5,8 +5,6 @@
 
 **Original source:** []() (not-found)
 
-**Mirror:** https://asrp.media/ru/mentions/2e1e48db-7241-4cfe-9e4d-98bb8dc835d6 (asrp.media self-hosted)
-
 **Status:** `not-found` — Не найдено ни прямым поиском, ни Wayback. В теле статьи нет ссылки на первоисточник.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
