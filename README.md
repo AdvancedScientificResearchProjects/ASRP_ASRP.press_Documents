@@ -1,8 +1,8 @@
 # asrp.press
 
-**Key split, don't mix these:**
-- [`press-mentions/`](press-mentions/) — what **third parties** write about us (outside outlets,
-  independent coverage).
+External-memory layer: how ASRP is reflected in the outside world, as opposed to what ASRP publishes
+about itself — third-party coverage only, not ASRP's own outreach. This repo attaches to
+`asrp.memory` as a submodule under `press/`. Visibility: **private by default**.
 
 ---
 
@@ -28,5 +28,9 @@ The Russian body is the original text; EN/ES/DE were machine-translated from it 
 [`press-mentions/README.md`](press-mentions/README.md) for the full registry, status breakdown, and
 confirmed original outlets.
 
+---
+
 ## Source of truth
 
+Context brief: `asrp.memory` (`context/05-submodule-layer.md` §3, `context/08-external-surface.md`
+§6a/6b/6c), collected 2026-07-07 → 2026-07-09.
