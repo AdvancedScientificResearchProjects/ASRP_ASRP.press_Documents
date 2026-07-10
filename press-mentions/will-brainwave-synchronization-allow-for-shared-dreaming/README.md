@@ -5,8 +5,6 @@
 
 **Original source:** []() (not-found)
 
-**Mirror:** https://asrp.media/ru/mentions/75137d67-dd08-47ea-a916-039fd322ed2d (asrp.media self-hosted)
-
 **Status:** `not-found` — Веб-поиск и попытка Wayback CDX не нашли совпадений на известных изданиях.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)

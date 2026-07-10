@@ -5,8 +5,6 @@
 
 **Original source:** [https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii](https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii) (confirmed)
 
-**Mirror:** https://asrp.media/ru/mentions/45085cc0-a6ce-4d04-80ea-c61186f6cc22 (asrp.media self-hosted)
-
 **Status:** `live` — Live 2026-07-10, tproger.ru, Mykhailo Kapustin (CTO ASRP).
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)

@@ -5,8 +5,6 @@
 
 **Original source:** [https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej](https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej) (confirmed)
 
-**Mirror:** https://asrp.media/ru/mentions/46b101a4-5dff-499c-972d-124da3b019c0 (asrp.media self-hosted)
-
 **Status:** `live` — Live 2026-07-10, tproger.ru — заголовок точно совпадает с EN-версией.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)

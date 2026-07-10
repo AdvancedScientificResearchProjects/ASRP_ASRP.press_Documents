@@ -5,8 +5,6 @@
 
 **Original source:** [https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov](https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov) (confirmed)
 
-**Mirror:** https://asrp.media/ru/mentions/6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2 (asrp.media self-hosted)
-
 **Status:** `live` — Live 2026-07-10, tproger.ru, Mykhailo Kapustin.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)

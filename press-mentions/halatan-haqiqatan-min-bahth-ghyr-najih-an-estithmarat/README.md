@@ -5,8 +5,6 @@
 
 **Original source:** [https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij](https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij) (confirmed)
 
-**Mirror:** https://asrp.media/ru/mentions/f51c12c3-9425-49cb-8ee3-e6d2a034a5fa (asrp.media self-hosted)
-
 **Status:** `live` — Live 2026-07-10, get-investor.ru, 15.09.2023, авторы Денис Банченко и Константин Зусманович.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)

@@ -5,8 +5,6 @@
 
 **Original source:** [https://1prime.ru/articles/20230718/841076462.html](https://1prime.ru/articles/20230718/841076462.html) (confirmed)
 
-**Mirror:** https://asrp.media/ru/mentions/0718ed9c-212b-47bb-8be9-b8867bb10643 (asrp.media self-hosted)
-
 **Status:** `live` — Live 2026-07-10, 1prime.ru (ПРАЙМ), 18.07.2023.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
