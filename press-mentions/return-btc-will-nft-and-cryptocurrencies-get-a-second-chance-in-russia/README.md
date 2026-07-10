@@ -1,11 +1,11 @@
 [← Media Mentions](../README.md)
 
-# Возвращение ВТС. У NFT и криптовалют в России откроется «второе» дыхание?
+# Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?
 *2022-09-23 — not found (self-hosted only)*
 
 **Original source:** []() (not-found)
 
-**Status:** `not-found` — Не найдено ни прямым поиском, ни Wayback. В теле статьи нет ссылки на первоисточник.
+**Status:** `not-found` — Not found by direct search or Wayback. The article body has no link to a primary source.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

@@ -1,11 +1,11 @@
 [← Media Mentions](../README.md)
 
-# Питание по генетическому коду
+# Nutrition Based on Genetic Code
 *2021-10-07 — not found (self-hosted only)*
 
 **Original source:** []() (not-found)
 
-**Status:** `not-found` — Не найдено; побочные детали от суммаризатора («Invest-Forecast», «ИВНД») не подтверждены первоисточником — отброшены как возможная галлюцинация.
+**Status:** `not-found` — Not found; incidental details from the summarizer ("Invest-Forecast", "IHNA") are not confirmed by any primary source — dismissed as a likely hallucination.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

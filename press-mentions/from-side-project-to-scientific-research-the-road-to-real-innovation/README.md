@@ -1,6 +1,6 @@
 [← Media Mentions](../README.md)
 
-# От пет-проекта до научного исследования: путь к настоящей инновации
+# From Pet Project to Scientific Research: The Path to Real Innovation
 *2023-09-05 — Типичный программист (tproger.ru)*
 
 **Original source:** [https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii](https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii) (confirmed)

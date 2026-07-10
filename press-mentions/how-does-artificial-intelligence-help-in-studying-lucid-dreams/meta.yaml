@@ -8,7 +8,7 @@ outlet: "Типичный программист (tproger.ru)"
 language: ru
 uuid: "46b101a4-5dff-499c-972d-124da3b019c0"
 status: live
-status_note: "Live 2026-07-10, tproger.ru — заголовок точно совпадает с EN-версией."
+status_note: "Live 2026-07-10, tproger.ru — title matches the EN version exactly."
 tags: [lucid-dreaming, dreams, technology, ai]
 cluster_ids: [consciousness, rnd]
 company: asrp

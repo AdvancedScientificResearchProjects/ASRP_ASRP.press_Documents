@@ -8,7 +8,7 @@ outlet: "not found (self-hosted only)"
 language: ru
 uuid: "0001b882-d7cb-41ee-8278-c70634c99154"
 status: not-found
-status_note: "Не найдено. Единственная зацепка (ResearchGate PDF со списком литературы) — вторичная и непроверяемая, не приводится как источник."
+status_note: "Not found. The only lead (a ResearchGate PDF bibliography) is secondary and unverifiable — not usable as a source."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp

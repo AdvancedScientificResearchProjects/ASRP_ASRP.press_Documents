@@ -1,11 +1,11 @@
 [← Media Mentions](../README.md)
 
-# Эксперт рассказал, что поможет уснуть в полярный день
+# Expert Reveals What Helps to Fall Asleep on a Polar Day
 *2023-04-27 — СеверПост (severpost.ru)*
 
 **Original source:** [https://m.severpost.ru/read/152876/](https://m.severpost.ru/read/152876/) (not-found)
 
-**Status:** `live` — Live 2026-07-10, severpost.ru, 27.04.2023 — дата точно совпадает с БД. Денис Банченко упомянут как руководитель ASRP. Найдено пользователем вручную (агенты веб-поиска не нашли).
+**Status:** `live` — Live 2026-07-10, severpost.ru, 2023-04-27 — date matches the DB exactly. Denis Banchenko is mentioned as ASRP's lead. Found manually by the user (web-search agents missed it).
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

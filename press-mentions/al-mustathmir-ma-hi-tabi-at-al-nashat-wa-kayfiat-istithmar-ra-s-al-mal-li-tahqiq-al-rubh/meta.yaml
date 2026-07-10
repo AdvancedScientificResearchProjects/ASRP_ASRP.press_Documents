@@ -8,7 +8,7 @@ outlet: "РИА Новости / ПРАЙМ (1prime.ru)"
 language: ru
 uuid: "0e306fae-742d-4292-a1ad-67ff654cb5f8"
 status: live
-status_note: "Live 2026-07-10, 1prime.ru (ПРАЙМ), 31.07.2023."
+status_note: "Live 2026-07-10, 1prime.ru (PRIME), 2023-07-31."
 tags: [markets, crypto, investment]
 cluster_ids: [commerce]
 company: asrp

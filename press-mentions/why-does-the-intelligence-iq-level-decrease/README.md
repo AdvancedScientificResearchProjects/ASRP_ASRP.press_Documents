@@ -1,6 +1,6 @@
 [← Media Mentions](../README.md)
 
-# Почему снижается уровень IQ?
+# Why is the IQ Level Decreasing?
 *2023-05-17 — Московская правда (mospravda.ru)*
 
 **Original source:** [https://mospravda.ru/2023/05/17/686367/](https://mospravda.ru/2023/05/17/686367/) (confirmed)

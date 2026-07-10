@@ -1,11 +1,11 @@
 [← Media Mentions](../README.md)
 
-# Биржа: что это такое, виды торговых площадок, как на них можно заработать
+# Exchange: What Is It, Types of Trading Platforms, How to Make Money on Them
 *2023-08-18 — РИА Новости / ПРАЙМ (1prime.ru)*
 
 **Original source:** [https://1prime.ru/articles/20230718/841076462.html](https://1prime.ru/articles/20230718/841076462.html) (confirmed)
 
-**Status:** `live` — Live 2026-07-10, 1prime.ru (ПРАЙМ), 18.07.2023.
+**Status:** `live` — Live 2026-07-10, 1prime.ru (PRIME), 2023-07-18.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

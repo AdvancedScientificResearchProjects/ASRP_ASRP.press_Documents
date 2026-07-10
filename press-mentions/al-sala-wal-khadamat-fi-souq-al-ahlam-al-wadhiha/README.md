@@ -1,11 +1,11 @@
 [← Media Mentions](../README.md)
 
-# Товары и услуги на рынке осознанных снов
+# Goods and Services on the Lucid Dream Market
 *2023-09-22 — Московский экономический журнал (qje.su)*
 
 **Original source:** [https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/](https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/) (confirmed-dead)
 
-**Status:** `dead-confirmed` — Оригинал ПОДТВЕРЖДЁН текстом статьи («опубликовано в августе 2023 в Московском экономическом журнале»), но URL отдаёт 404, Wayback API: has_archived_snapshot=false. Мёртв без архивной копии — эта asrp.media-копия единственная выжившая.
+**Status:** `dead-confirmed` — Original CONFIRMED by the article's own text ("published in August 2023 in the Moscow Economic Journal"), but the URL returns 404 and the Wayback API shows has_archived_snapshot=false. Dead with no archived copy — this mirror text is the only surviving version.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

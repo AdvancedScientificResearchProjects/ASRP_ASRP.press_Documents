@@ -1,11 +1,11 @@
 [← Media Mentions](../README.md)
 
-# Как научиться видеть осознанные сны
+# How to Learn Lucid Dreaming
 *2022-01-24 — not found (self-hosted only)*
 
 **Original source:** []() (not-found)
 
-**Status:** `not-found` — Веб-поиск не нашёл внешней публикации с этим заголовком ни на известных изданиях, ни в общем поиске.
+**Status:** `not-found` — Web search found no external publication with this title, on known outlets or in general search.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

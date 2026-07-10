@@ -1,6 +1,6 @@
 [← Media Mentions](../README.md)
 
-# Сон и код: как яркие сны вдохновляют программистов
+# Dream and Code: How Vivid Dreams Inspire Programmers
 *2023-09-02 — Типичный программист (tproger.ru)*
 
 **Original source:** [https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov](https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov) (confirmed)
