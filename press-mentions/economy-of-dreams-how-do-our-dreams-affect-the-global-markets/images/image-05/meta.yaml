@@ -1,4 +1,17 @@
-alt: ""
-shows: "Studio headshot of a young man with dark curly hair, wearing a black hoodie, against a plain light background."
-context: "Portrait of one of the experts/commentators quoted in the article."
-source_url: "https://static1-repo.aif.ru/1/39/2690311/c/a972b654ece7e40c44caadeb3af285ea.webp"
+id: img-economy-of-dreams-how-do-our-dreams-affect-the-global-markets-5
+type: figure
+article_id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+figure_number: 5
+title: "Synchronized-brainwave diagram"
+caption: "Fig. 5. Infographic of a hexagon with a human brain at its center, surrounded by six small brain icons connected by wavy lines."
+asset: photo.webp
+format: webp
+dimensions:
+  width: 900
+  height: 1200
+alt: "Infographic of a hexagon with a human brain at its center, surrounded by six small brain icons connected by wavy lines."
+description: "Infographic of a green hexagon with a large stylized human brain at its center, surrounded by six small brain icons connected by wavy blue lines, annotated with technical labels (N=10-12 mW, L=300m, etc.). Diagram illustrating a conceptual model of synchronized/shared brainwave activity, tied to the article's discussion of brain research."
+placement:
+  article: article.en.md
+  before: "In essence, LD, along with, say, meditative practices studied by Professor Kaplan, is direct access to the neural network that forms our personality, consciousness, and subconscious. New discoveries await us! I think..."
+  after: "*Photo: [From the personal archive](https://aif.ru) Mykhailo Kapustin*"

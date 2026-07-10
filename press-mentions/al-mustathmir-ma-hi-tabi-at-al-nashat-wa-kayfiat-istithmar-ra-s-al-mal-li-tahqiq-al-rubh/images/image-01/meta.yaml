@@ -1,4 +1,17 @@
-alt: "Экран, транслирующий биржевые графики и диаграммы"
-shows: "A man in a suit on the phone, looking at two monitors displaying stock price charts and market data in a Bloomberg-style terminal."
-context: "Depicts a trader/investor monitoring markets, illustrating the article's topic of investing and capital markets."
-source_url: "https://cdnn.1prime.ru/images/82892/90/828929012.jpg"
+id: img-al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh-1
+type: figure
+article_id: al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh
+figure_number: 1
+title: "Trader monitoring stock charts"
+caption: "Fig. 1. Screen displaying stock exchange charts and diagrams."
+asset: photo.jpg
+format: jpg
+dimensions:
+  width: 630
+  height: 420
+alt: "Screen displaying stock exchange charts and diagrams"
+description: "A man in a suit on the phone, looking at two monitors displaying stock price charts and market data in a Bloomberg-style terminal. Depicts a trader/investor monitoring markets, illustrating the article's topic of investing and capital markets."
+placement:
+  article: article.en.md
+  before: "## Investor: What is the Nature of the Activity, How to Invest Capital to Make a Profit"
+  after: "*Screen displaying stock exchange charts and diagrams © [RIA Novosti](http://www.rian.ru/docs/about/copyright.html). Alexey Filippov / [Go to photo bank](http://visualrian.ru/images/item/1252075)*"

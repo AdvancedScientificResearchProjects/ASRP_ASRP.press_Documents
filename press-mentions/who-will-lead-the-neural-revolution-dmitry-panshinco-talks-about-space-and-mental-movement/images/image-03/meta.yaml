@@ -1,4 +1,17 @@
-alt: "Зеркальная форма аппарата концентрирует излучение таким образом, что в нижней его части производятся воздушные микровзрывы."
-shows: "Blurry archival photo/video still of a shiny conical, saucer-like object hovering above the ground with bright flames or light bursts underneath it, in an open field."
-context: "Illustrates a historical experimental aircraft/device referenced in the article's discussion of unconventional propulsion or 'anti-gravity' experiments."
-source_url: "https://static1-repo.aif.ru/1/f0/1835916/c/51cfcedd3b40c5871c9890c20d7e448f.jpg"
+id: img-who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement-3
+type: figure
+article_id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
+figure_number: 3
+title: "Experimental hovering device"
+caption: "Fig. 3. The mirror shape of the apparatus concentrates radiation so that air micro-explosions occur beneath it."
+asset: photo.jpg
+format: jpg
+dimensions:
+  width: 640
+  height: 425
+alt: "The mirror shape of the apparatus concentrates radiation so that air micro-explosions occur beneath it."
+description: "Blurry archival photo/video still of a shiny conical, saucer-like object hovering above the ground with bright flames or light bursts underneath it, in an open field. Illustrates a historical experimental aircraft/device referenced in the article's discussion of unconventional propulsion or 'anti-gravity' experiments."
+placement:
+  article: article.en.md
+  before: "- I like to compare Samara to a living 3D printer on which you can print anything if you have the right blueprints. Let me give you an example. At the Intertraffic Amsterdam exhibition, cutting-edge technologies in..."
+  after: "*The mirror shape of the apparatus concentrates radiation in such a way that air microexplosions are produced in its lower part. Photo: [from Denis Banchenko's personal..."

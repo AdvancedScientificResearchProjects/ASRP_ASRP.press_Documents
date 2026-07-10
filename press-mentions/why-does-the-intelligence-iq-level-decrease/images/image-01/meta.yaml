@@ -1,4 +1,17 @@
-alt: "интеллект, непонятки, ум, Фото wayhomestudio / Freepik"
-shows: "Stock photo of a young woman in a straw hat and a young man in glasses, both shrugging with confused, quizzical expressions, against a plain grey background."
-context: "Cover image conveying confusion/uncertainty, matching the article's theme of puzzling over why average IQ is declining (per the original alt text: 'intellect, confusion, mind')."
-source_url: "https://mospravda.ru/wp-content/uploads/2023/05/интеллект-непонятки-ум-wayhomestudio-Freepik.png"
+id: img-why-does-the-intelligence-iq-level-decrease-1
+type: figure
+article_id: why-does-the-intelligence-iq-level-decrease
+figure_number: 1
+title: "Confused couple, cover image"
+caption: "Fig. 1. Intellect, confusion, mind — a young woman in a straw hat and a young man in glasses, both shrugging."
+asset: photo.png
+format: png
+dimensions:
+  width: 800
+  height: 562
+alt: "Intellect, confusion, mind — a young woman in a straw hat and a young man in glasses, both shrugging."
+description: "Stock photo of a young woman in a straw hat and a young man in glasses, both shrugging with confused, quizzical expressions, against a plain grey background. Cover image conveying confusion/uncertainty, matching the article's theme of puzzling over why average IQ is declining."
+placement:
+  article: article.en.md
+  before: "***Scientists are sounding the alarm: the average IQ level of humanity is rapidly declining. But is this really true, why does the average intelligence coefficient decline year after year, and can the situation be..."
+  after: "IQ tests appeared at the dawn of the 20th century and remain popular today. They help determine the level of a person's mental abilities. A score of 90-110 points is considered normal, but today it would be appropriate..."

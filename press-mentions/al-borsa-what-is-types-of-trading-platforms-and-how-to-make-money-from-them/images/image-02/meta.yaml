@@ -1,4 +1,17 @@
-alt: ""
-shows: "Close-up of two dice (showing one and six pips) resting on a glowing blue stock-chart screen with rising and falling price lines."
-context: "Visual metaphor for the risk and chance involved in trading, used in the section on how trading platforms work."
-source_url: "https://cdnn.1prime.ru/images/83335/28/833352848.jpg"
+id: img-al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them-2
+type: figure
+article_id: al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them
+figure_number: 2
+title: "Dice on a stock-chart screen"
+caption: "Fig. 2. Two dice, showing one and six pips, resting on a glowing blue stock-chart screen with price lines."
+asset: photo.jpg
+format: jpg
+dimensions:
+  width: 3072
+  height: 2048
+alt: "Two dice, showing one and six pips, resting on a glowing blue stock-chart screen with price lines."
+description: "Close-up of two dice (showing one and six pips) resting on a glowing blue stock-chart screen with rising and falling price lines. Visual metaphor for the risk and chance involved in trading, used in the section on how trading platforms work."
+placement:
+  article: article.en.md
+  before: "\"Exchanges took on a new turn of development with the appearance of the telegraph, which created the possibility for fast and efficient trading. During this period, exchanges became organized and regulated,\" says Natalia"
+  after: "Today, various types of exchanges operate in the world and participation in trading is available to everyone through intermediaries — brokerage companies, where any citizen can open an account."

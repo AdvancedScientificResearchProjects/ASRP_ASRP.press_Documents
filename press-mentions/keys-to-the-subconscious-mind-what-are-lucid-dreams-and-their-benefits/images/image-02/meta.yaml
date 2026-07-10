@@ -1,4 +1,17 @@
-alt: ""
-shows: "Portrait of an older bald man wearing glasses and a grey V-neck sweater over a light-blue shirt, smiling slightly, against a dark grey background."
-context: "Portrait of one of the experts interviewed in the article."
-source_url: "https://static1-repo.aif.ru/1/94/1907983/34069e34da33faffa48757cb0bd462fd.jpg"
+id: img-keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits-2
+type: figure
+article_id: keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
+figure_number: 2
+title: "Portrait of an interviewed expert (older man)"
+caption: "Fig. 2. An older bald man wearing glasses and a grey V-neck sweater, smiling slightly, against a dark grey background."
+asset: photo.jpg
+format: jpg
+dimensions:
+  width: 1500
+  height: 2250
+alt: "An older bald man wearing glasses and a grey V-neck sweater, smiling slightly, against a dark grey background."
+description: "Portrait of an older bald man wearing glasses and a grey V-neck sweater over a light-blue shirt, smiling slightly, against a dark grey background. Portrait of one of the experts interviewed in the article."
+placement:
+  article: article.en.md
+  before: "## Special Opinion"
+  after: "- I myself experienced such states in my youth. Rarely does anyone enter lucid dreams spontaneously. 70% of young people have lucid dreams, but they disappear with age. Probably because the psyche becomes more stable...."

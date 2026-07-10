@@ -1,4 +1,17 @@
-alt: ""
-shows: "Small, grainy portrait photo of a man with short dark hair wearing a dark blazer and striped shirt, smiling, against a plain background with visible equipment behind him."
-context: "Portrait of one of the experts/commentators quoted in the article."
-source_url: "https://static1-repo.aif.ru/1/94/1907982/af974db10f4a232878a4fa5503261cae.jpg"
+id: img-keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits-3
+type: figure
+article_id: keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
+figure_number: 3
+title: "Portrait of an interviewed expert"
+caption: "Fig. 3. A man with short dark hair wearing a dark blazer and striped shirt, smiling, in a small grainy photo."
+asset: photo.jpg
+format: jpg
+dimensions:
+  width: 250
+  height: 327
+alt: "A man with short dark hair wearing a dark blazer and striped shirt, smiling, in a small grainy photo."
+description: "Small, grainy portrait photo of a man with short dark hair wearing a dark blazer and striped shirt, smiling, against a plain background with visible equipment behind him. Portrait of one of the experts/commentators quoted in the article."
+placement:
+  article: article.en.md
+  before: "## Comment"
+  after: "- Lucid dreams are actually not rare. There are techniques related to biofeedback mechanisms that are used in the USA at the Monroe Institute. There is interference with sleep, disruption of the structure of REM sleep,..."

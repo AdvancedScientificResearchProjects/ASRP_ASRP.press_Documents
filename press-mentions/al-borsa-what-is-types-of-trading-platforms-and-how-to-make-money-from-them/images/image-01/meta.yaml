@@ -1,4 +1,17 @@
-alt: ""
-shows: "A red 'Moscow Exchange' logo sign mounted on the light-green facade of a building, shot at a low angle along a city street with a Kremlin tower visible in the distance."
-context: "Illustrates the Moscow Exchange (MOEX), the main Russian trading platform discussed in the article on stock exchanges and trading."
-source_url: "https://cdnn.1prime.ru/images/84039/28/840392811.jpg"
+id: img-al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them-1
+type: figure
+article_id: al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them
+figure_number: 1
+title: "Moscow Exchange building facade"
+caption: "Fig. 1. Red 'Moscow Exchange' logo sign on a building facade, with a Kremlin tower visible down the street."
+asset: photo.jpg
+format: jpg
+dimensions:
+  width: 3661
+  height: 2048
+alt: "Red 'Moscow Exchange' logo sign on a building facade, with a Kremlin tower visible down the street."
+description: "A red 'Moscow Exchange' logo sign mounted on the light-green facade of a building, shot at a low angle along a city street with a Kremlin tower visible in the distance. Illustrates the Moscow Exchange (MOEX), the main Russian trading platform discussed in the article on stock exchanges and trading."
+placement:
+  article: article.en.md
+  before: "\"An exchange is a platform for conducting transactions involving the purchase and sale of various assets and financial instruments, as well as their derivatives in online and offline modes. On an exchange, you can buy or"
+  after: "## What it is needed for"

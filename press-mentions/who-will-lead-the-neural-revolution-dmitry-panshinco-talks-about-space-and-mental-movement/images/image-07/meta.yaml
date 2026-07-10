@@ -1,4 +1,17 @@
-alt: ""
-shows: "Abstract glowing purple wireframe illustration of a human brain in profile, on a black background."
-context: "Generic illustration of the brain, tying together the article's themes of neuroscience and the 'neural revolution'."
-source_url: "https://aif-s3.aif.ru/images/023/698/62249e027fef631a8796f830350446f8.jpg"
+id: img-who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement-7
+type: figure
+article_id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
+figure_number: 7
+title: "Abstract brain illustration"
+caption: "Fig. 7. Glowing purple wireframe illustration of a human brain in profile on a black background."
+asset: photo.jpg
+format: jpg
+dimensions:
+  width: 200
+  height: 133
+alt: "Glowing purple wireframe illustration of a human brain in profile on a black background."
+description: "Abstract glowing purple wireframe illustration of a human brain in profile, on a black background. Generic illustration of the brain, tying together the article's themes of neuroscience and the 'neural revolution'."
+placement:
+  article: article.en.md
+  before: "But the main danger for Russia, in my view, is that Russia's scientific community is trying to declare psychokinetic research (the ability that allows a person to influence physical systems through the psyche without..."
+  after: "Related news"

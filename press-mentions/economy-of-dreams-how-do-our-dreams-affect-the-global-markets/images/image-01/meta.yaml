@@ -1,4 +1,17 @@
-alt: ""
-shows: "A woman at a home desk, resting her chin on her hand, with headphones, a notebook and pen, and greenery visible through the window behind her."
-context: "Author/expert photo accompanying one of the commentators quoted in the article on dreams and global markets."
-source_url: "https://static1-repo.aif.ru/1/39/2690309/c/c8111910821235411dc281efb4beac8f.webp"
+id: img-economy-of-dreams-how-do-our-dreams-affect-the-global-markets-1
+type: figure
+article_id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+figure_number: 1
+title: "Portrait of Tatiana, article contributor"
+caption: "Fig. 1. A woman at a home desk, resting her chin on her hand, with headphones and a notebook, greenery visible through the window."
+asset: photo.webp
+format: webp
+dimensions:
+  width: 900
+  height: 1200
+alt: "A woman at a home desk, resting her chin on her hand, with headphones and a notebook, greenery visible through the window."
+description: "A woman at a home desk, resting her chin on her hand, with headphones, a notebook and pen, and greenery visible through the window behind her. Author/expert photo accompanying one of the commentators quoted in the article on dreams and global markets."
+placement:
+  article: article.en.md
+  before: "- One of the co-authors of the economic concept and member of the research group **Tatiana Burilova** has studied, perhaps, all the main recommendations that exist in the world. Perhaps this question would be more..."
+  after: "*Photo: [From the personal archive](https://aif.ru) of Tatiana Burilova.*"
