@@ -2,7 +2,9 @@
 
 # Press Mentions
 
-23 entries · 23 self-hosted mentions (asrp.media) · 0 external third-party mentions archived yet
+23 entries · third-party coverage of ASRP, cached on asrp.media as mirror copies. 15 live originals
+confirmed (2026-07-10 web-search pass), 1 confirmed-dead (original text cites its outlet, URL 404s,
+no Wayback snapshot), 7 not yet found by web search.
 
 ---
 
@@ -10,14 +12,14 @@
 
 | Category | Entries | Description |
 |---|---|---|
-| [ASRP.media — Self-Hosted Mentions](asrp-media-self-hosted/) | 23 | Interview/article-style mention pages self-hosted at `asrp.media/{en,ru}/mentions/<uuid>`, extracted from the production DB dump (2026-07-09) with full multi-language text archived against link rot. |
+| [ASRP.media — Press Mention Mirrors](asrp-media-self-hosted/) | 23 | Interview/article-style press pieces about ASRP, mirrored/cached at `asrp.media/{en,ru}/mentions/<uuid>`, extracted from the production DB dump (2026-07-09) with full multi-language text archived against link rot. Each entry's `meta.yaml` carries `original_source_url` where confirmed by web search. |
 
-## Known External Outlets (not yet archived as individual entries)
+## Confirmed Original Outlets
 
-Seed list from web research (2026-07-07), see [repo root README §4.2](../README.md#42-верифицированные-внешние-публикации-третьи-лица--реестр-seed)
-for the full table: tproger.ru, samara.aif.ru, samaraonline24.ru, habr.com, ru.wikipedia.org,
-if24.ru. Several of these are live mirrors of the self-hosted mentions above (cross-referenced in
-each entry's `status`/`status_note`).
+Аргументы и факты (samara.aif.ru), tproger.ru, get-investor.ru, Московская правда (mospravda.ru),
+1prime.ru / РИА Новости, Аргументы недели (argumenti.ru), Московский экономический журнал (qje.su,
+confirmed-dead), postnews.ru (probable, unverified by text diff). Full per-entry mapping in
+[asrp-media-self-hosted/README.md](asrp-media-self-hosted/README.md#full-registry).
 
 ---
 

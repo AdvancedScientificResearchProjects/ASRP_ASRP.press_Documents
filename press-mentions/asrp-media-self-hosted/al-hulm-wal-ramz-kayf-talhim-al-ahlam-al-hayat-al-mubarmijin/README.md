@@ -3,9 +3,11 @@
 # Сон и код: как яркие сны вдохновляют программистов
 *2023-09 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2) · [EN](https://asrp.media/en/mentions/6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2)
+**Original source:** [https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov](https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov) (confirmed)
 
-**Status:** `live-mirrored` — Live — зеркало на tproger.ru (son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov).
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10, tproger.ru, Mykhailo Kapustin.
 
 **Excerpt:** В мире программирования есть нечто волшебное в их трудолюбии и выдающейся способности к решению сложных задач. Но что, если бы я сказал вам, что секретом их гениальности может быть… сон? Да, именно так, сладкий и полноценный сон может быть ключом к успеху и бесконечному креативному потенциалу программистов. Автор: Капустин Михаил, CTO представляющий компанию ASRP (Advanced Scientific Research Proj…
 

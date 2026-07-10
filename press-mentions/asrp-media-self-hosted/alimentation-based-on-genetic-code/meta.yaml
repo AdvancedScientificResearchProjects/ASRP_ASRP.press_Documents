@@ -3,15 +3,17 @@ type: media_mention
 title: "Nutrition Based on Genetic Code"
 title_ru: "Питание по генетическому коду"
 date: "2021-10-07"
-outlet: "asrp.media (self-hosted mention)"
-source_url: "https://asrp.media/ru/mentions/aa3bd1f8-449d-4838-942e-0828eb170e1f"
-source_url_en: "https://asrp.media/en/mentions/aa3bd1f8-449d-4838-942e-0828eb170e1f"
+original_source_url: ""
+outlet: "not found (self-hosted only)"
+mirror_url: "https://asrp.media/ru/mentions/aa3bd1f8-449d-4838-942e-0828eb170e1f"
+mirror_url_en: "https://asrp.media/en/mentions/aa3bd1f8-449d-4838-942e-0828eb170e1f"
 language: ru
 uuid: "aa3bd1f8-449d-4838-942e-0828eb170e1f"
-status: unverified
-status_note: "Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07."
+status: not-found
+status_note: "Не найдено; побочные детали от суммаризатора («Invest-Forecast», «ИВНД») не подтверждены первоисточником — отброшены как возможная галлюцинация."
 archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
 archived_copy: "all-languages.json"
 tags: [health, science]
 cluster_ids: [science]
 company: asrp
+source_confidence: not-found

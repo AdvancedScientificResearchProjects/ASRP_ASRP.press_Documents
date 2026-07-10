@@ -3,9 +3,11 @@
 # В России будут изучать осознанные сны
 *2022-01 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/f67be9d2-826f-48ec-9d71-0ecedb564edf) · [EN](https://asrp.media/en/mentions/f67be9d2-826f-48ec-9d71-0ecedb564edf)
+**Original source:** [https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya](https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya) (probable)
 
-**Status:** `unverified` — Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — ВЕРОЯТНОЕ совпадение — заголовок отличается («Будущее за снами...», 22.02.2022 vs дата в БД 2022-01-18), но тема и содержание (исследования ОС в РФ, ИВНД РАН, Т.Блохина) совпадают. Требует ручной сверки текста.
 
 **Excerpt:** После выхода статьи «Где хранятся ключи к подсознанию?», опубликованной в №46 еженедельника «Аргументы и Факты- Самара» от 17 ноября 2021 года, в нашей стране запланировали изучение феномена осознанных сновидений. Институт высшей нервной деятельности и нейрофизиологии РАН в лице заведующего лабораторией нейробиологии сна и бодрствования Владимира Дорохова и исследователя осознанных сновидений Дени…
 

@@ -3,9 +3,11 @@
 # Послеродовая депрессия не выдумка: как матери убивают своих новорожденных детей и почему им нужна помощь
 *2021-10 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/cbebf57f-91f7-4e87-9ba5-be2aafbab4b9) · [EN](https://asrp.media/en/mentions/cbebf57f-91f7-4e87-9ba5-be2aafbab4b9)
+**Original source:** [https://argumenti.ru/opinion/2021/10/744387](https://argumenti.ru/opinion/2021/10/744387) (confirmed)
 
-**Status:** `unverified` — Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Подтверждено ранее через data-url атрибут в HTML (маркер скрейпера) — 27.10.2021, argumenti.ru.
 
 **Excerpt:** В постсоветском обществе послеродовая депрессия считается проблемой не то чтобы несерьезной, а скорее даже надуманной. Женщины веками, мол, рожали и никаких проблем не было, включай материнский инстинкт и не ной. Однако раз за разом в новостных сводках появляются сообщения о том, как матери жестоко обращаются с младенцами или вовсе лишают жизни себя и своих новорожденных детей. И нет, это все не п…
 

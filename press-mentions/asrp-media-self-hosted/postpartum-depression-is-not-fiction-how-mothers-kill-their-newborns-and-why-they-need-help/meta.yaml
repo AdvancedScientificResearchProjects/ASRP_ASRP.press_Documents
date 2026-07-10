@@ -3,15 +3,17 @@ type: media_mention
 title: "Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help"
 title_ru: "Послеродовая депрессия не выдумка: как матери убивают своих новорожденных детей и почему им нужна помощь"
 date: "2021-10-27"
-outlet: "asrp.media (self-hosted mention)"
-source_url: "https://asrp.media/ru/mentions/cbebf57f-91f7-4e87-9ba5-be2aafbab4b9"
-source_url_en: "https://asrp.media/en/mentions/cbebf57f-91f7-4e87-9ba5-be2aafbab4b9"
+original_source_url: "https://argumenti.ru/opinion/2021/10/744387"
+outlet: "Аргументы недели (argumenti.ru)"
+mirror_url: "https://asrp.media/ru/mentions/cbebf57f-91f7-4e87-9ba5-be2aafbab4b9"
+mirror_url_en: "https://asrp.media/en/mentions/cbebf57f-91f7-4e87-9ba5-be2aafbab4b9"
 language: ru
 uuid: "cbebf57f-91f7-4e87-9ba5-be2aafbab4b9"
-status: unverified
-status_note: "Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07."
+status: live
+status_note: "Подтверждено ранее через data-url атрибут в HTML (маркер скрейпера) — 27.10.2021, argumenti.ru."
 archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
 archived_copy: "all-languages.json"
 tags: [health, science]
 cluster_ids: [science]
 company: asrp
+source_confidence: confirmed

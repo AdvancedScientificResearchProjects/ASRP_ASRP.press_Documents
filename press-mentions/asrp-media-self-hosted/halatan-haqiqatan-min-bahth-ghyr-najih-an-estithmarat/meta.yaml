@@ -3,15 +3,17 @@ type: media_mention
 title: "Two Real Cases of Unsuccessful Investment Searches"
 title_ru: "Два реальных кейса неудачных поисков инвестиций"
 date: "2023-09-15"
-outlet: "asrp.media (self-hosted mention)"
-source_url: "https://asrp.media/ru/mentions/f51c12c3-9425-49cb-8ee3-e6d2a034a5fa"
-source_url_en: "https://asrp.media/en/mentions/f51c12c3-9425-49cb-8ee3-e6d2a034a5fa"
+original_source_url: "https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij"
+outlet: "get-investor.ru"
+mirror_url: "https://asrp.media/ru/mentions/f51c12c3-9425-49cb-8ee3-e6d2a034a5fa"
+mirror_url_en: "https://asrp.media/en/mentions/f51c12c3-9425-49cb-8ee3-e6d2a034a5fa"
 language: ru
 uuid: "f51c12c3-9425-49cb-8ee3-e6d2a034a5fa"
-status: unverified
-status_note: "Проверить живость при следующем веб-проходе."
+status: live
+status_note: "Live 2026-07-10, get-investor.ru, 15.09.2023, авторы Денис Банченко и Константин Зусманович."
 archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
 archived_copy: "all-languages.json"
 tags: [markets, crypto, investment]
 cluster_ids: [commerce]
 company: asrp
+source_confidence: confirmed

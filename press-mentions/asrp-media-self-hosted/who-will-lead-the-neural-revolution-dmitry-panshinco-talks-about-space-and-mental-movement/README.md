@@ -3,9 +3,11 @@
 # Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике
 *2021-08 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/ee230ca4-6b78-4435-aaf3-4ca26fea470b) · [EN](https://asrp.media/en/mentions/ee230ca4-6b78-4435-aaf3-4ca26fea470b)
+**Original source:** [https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike](https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike) (confirmed)
 
-**Status:** `unverified` — Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10, samara.aif.ru, Марина Куцина, 10.08.2021.
 
 **Excerpt:** 2021 год объявлен в нашей стране годом науки и технологий. Не секрет, что прорыв в экономике и комфортная жизнь возможны лишь при высоком уровне научных разработок. Так в чём у нас есть потенциал, а где необходимо срочно догонять остальной мир? Об этом и не только наш корреспондент побеседовал с главой Европейского представительства международной робототехнической компании SMP Robotiсs Systems Cor…
 

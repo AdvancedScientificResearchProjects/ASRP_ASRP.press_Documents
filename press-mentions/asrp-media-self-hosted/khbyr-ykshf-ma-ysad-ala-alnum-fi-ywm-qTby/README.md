@@ -3,9 +3,11 @@
 # Эксперт рассказал, что поможет уснуть в полярный день
 *2023-04 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/d0992bfa-f049-489b-ac13-fef16a7179c6) · [EN](https://asrp.media/en/mentions/d0992bfa-f049-489b-ac13-fef16a7179c6)
+**Original source:** not found by web search (2026-07-10) — see `meta.yaml` for search notes
 
-**Status:** `unverified` — Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `not-found` — Веб-поиск (RU/EN + Банченко/mospravda/aif/argumenti/samaraonline24) не нашёл совпадений. Wayback не проверен напрямую.
 
 **Excerpt:** В Заполярье начинается сезон белых ночей, за которым наступит полярный день. Почему нельзя бороться с бессонницей с помощью аптечного мелатонина и что поможет нормально выспаться, СеверПост рассказал независимый исследователь, психокинетик, руководитель международной научно-исследовательской группы — Advanced Scientific Research Projects Денис Банченко. Эксперт пояснил, что организм человека реаги…
 

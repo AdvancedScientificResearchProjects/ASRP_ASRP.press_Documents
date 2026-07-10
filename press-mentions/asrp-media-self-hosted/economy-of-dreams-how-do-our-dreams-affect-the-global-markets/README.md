@@ -3,9 +3,11 @@
 # Экономика сновидений. Как наши сны влияют на мировые рынки?
 *2024-06 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/bca4a48c-51db-4136-a1d7-9ed9f4593be8) · [EN](https://asrp.media/en/mentions/bca4a48c-51db-4136-a1d7-9ed9f4593be8)
+**Original source:** [https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki](https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki) (confirmed)
 
-**Status:** `dead-archived` — Мёртв во внешнем интернете — только self-host копия.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10. Память ранее ошибочно считала мёртвым — исправлено.
 
 **Excerpt:** Казахстанско-российский учёный-энтузиаст Денис Банченко более 25 лет изучает феномен осознанных сновидений и сны. Благодаря своим изысканиям вместе с командой исследователей из международной независимой научно-исследовательской группы «Перспективные Научно-Исследовательские Разработки» (Advanced Scientific Resеаrch Projects) ему с коллегами удалось открыть и описать новое направление в мировой эко…
 

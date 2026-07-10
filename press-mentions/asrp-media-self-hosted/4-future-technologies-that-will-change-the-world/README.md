@@ -3,9 +3,11 @@
 # 4 технологии будущего, которые изменят мир
 *2023-09 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/22c8800c-cbd0-4fac-9f9d-aae4ad6f4a79) · [EN](https://asrp.media/en/mentions/22c8800c-cbd0-4fac-9f9d-aae4ad6f4a79)
+**Original source:** [https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij](https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij) (confirmed)
 
-**Status:** `live-mirrored` — Live — зеркало на tproger.ru (tehnologii-budushhego-vzglyad-v-mir-innovacij), 1604 просм.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10, tproger.ru, Mykhailo Kapustin.
 
 **Excerpt:** В наше время технологический прогресс и инновации развиваются с невероятной скоростью, меняя наш мир буквально на глазах. Давайте совершим увлекательное путешествие в будущее и рассмотрим некоторые из наиболее захватывающих технологий, которые перепишут правила игры в ближайшие десятилетия. Автор: Капустин Михаил, CTO представляющий компанию ASRP (Advanced Scientific Research Projects & Associatio…
 

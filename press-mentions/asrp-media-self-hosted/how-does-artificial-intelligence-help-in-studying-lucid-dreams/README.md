@@ -3,9 +3,11 @@
 # Как ИИ помогает изучать осознанные сновидения
 *2023-06 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/46b101a4-5dff-499c-972d-124da3b019c0) · [EN](https://asrp.media/en/mentions/46b101a4-5dff-499c-972d-124da3b019c0)
+**Original source:** [https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej](https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej) (confirmed)
 
-**Status:** `unverified` — Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10, tproger.ru — заголовок точно совпадает с EN-версией.
 
 **Excerpt:** Исследование сновидений и осознанных сновидений является увлекательной областью научных исследований. В последние годы все больше исследователей обращают внимание на потенциал искусственного интеллекта в изучении и анализе сновидений. В данной статье мы хотели бы представить вам уникальную модель на базе искусственного интеллекта, разработанную компанией ASRP (Advanced Scientific Research Projects…
 

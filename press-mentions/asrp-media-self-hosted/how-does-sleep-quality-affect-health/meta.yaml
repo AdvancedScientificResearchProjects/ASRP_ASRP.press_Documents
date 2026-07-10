@@ -3,15 +3,17 @@ type: media_mention
 title: "How Sleep Quality Affects Health"
 title_ru: "Как качество сна влияет на здоровье"
 date: "2024-01-10"
-outlet: "asrp.media (self-hosted mention)"
-source_url: "https://asrp.media/ru/mentions/2cc80a0a-831d-46dd-a97e-28c43b7aefa8"
-source_url_en: "https://asrp.media/en/mentions/2cc80a0a-831d-46dd-a97e-28c43b7aefa8"
+original_source_url: "https://postnews.ru/a/28162"
+outlet: "postnews.ru"
+mirror_url: "https://asrp.media/ru/mentions/2cc80a0a-831d-46dd-a97e-28c43b7aefa8"
+mirror_url_en: "https://asrp.media/en/mentions/2cc80a0a-831d-46dd-a97e-28c43b7aefa8"
 language: ru
 uuid: "2cc80a0a-831d-46dd-a97e-28c43b7aefa8"
-status: unverified
-status_note: "Проверить живость при следующем веб-проходе."
+status: live
+status_note: "ВЕРОЯТНОЕ совпадение — статья содержит цитаты Банченко (ASRP) по теме сна/здоровья, дата явно не указана на странице, но контекст соответствует. Требует ручной сверки текста."
 archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
 archived_copy: "all-languages.json"
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
+source_confidence: probable

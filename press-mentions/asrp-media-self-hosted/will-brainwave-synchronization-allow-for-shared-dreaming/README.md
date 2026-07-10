@@ -3,9 +3,11 @@
 # Синхронизация биоритмов мозга позволит попасть в общий сон?
 *2024-01 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/75137d67-dd08-47ea-a916-039fd322ed2d) · [EN](https://asrp.media/en/mentions/75137d67-dd08-47ea-a916-039fd322ed2d)
+**Original source:** not found by web search (2026-07-10) — see `meta.yaml` for search notes
 
-**Status:** `dead-archived` — Мёртв во внешнем интернете.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `not-found` — Веб-поиск и попытка Wayback CDX не нашли совпадений на известных изданиях.
 
 **Excerpt:** Среди дримеров популярна идея совместных сновидений. Группа авторов под руководством Дениса Банченко предположила, что существует биологическая среда, некое поле, внутри которого люди мысленно передают друг другу информацию, формируя коллективное сознание. И при совместных или синхронных занятиях (например, чтение текстов, просмотр фильмов, дискуссии в чате) возможна взаимная настройка и синхрониз…
 

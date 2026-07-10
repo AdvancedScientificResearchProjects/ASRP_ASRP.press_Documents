@@ -3,9 +3,11 @@
 # Биржа: что это такое, виды торговых площадок, как на них можно заработать
 *2023-08 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/0718ed9c-212b-47bb-8be9-b8867bb10643) · [EN](https://asrp.media/en/mentions/0718ed9c-212b-47bb-8be9-b8867bb10643)
+**Original source:** [https://1prime.ru/articles/20230718/841076462.html](https://1prime.ru/articles/20230718/841076462.html) (confirmed)
 
-**Status:** `dead-archived` — Мёртв во внешнем интернете.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10, 1prime.ru (ПРАЙМ), 18.07.2023.
 
 **Excerpt:** Биржа — что это такое простыми словами, как она устроена, какие бывают площадки, основные виды и участники, как работает фондовый рынок, зачем компании выпускают акции, облигации и другие ценные бумаги, в чем суть торгов, что означают основные термины биржевой торговли, основные риски и советы экспертов — в материале агентства «Прайм». Биржа «Биржа — это площадка для заключения сделок купли-продаж…
 

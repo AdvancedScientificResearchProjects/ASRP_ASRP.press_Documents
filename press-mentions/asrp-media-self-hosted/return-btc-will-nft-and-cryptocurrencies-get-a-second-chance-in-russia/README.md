@@ -3,9 +3,11 @@
 # Возвращение ВТС. У NFT и криптовалют в России откроется «второе» дыхание?
 *2022-09 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/2e1e48db-7241-4cfe-9e4d-98bb8dc835d6) · [EN](https://asrp.media/en/mentions/2e1e48db-7241-4cfe-9e4d-98bb8dc835d6)
+**Original source:** not found by web search (2026-07-10) — see `meta.yaml` for search notes
 
-**Status:** `unverified` — Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `not-found` — Не найдено ни прямым поиском, ни Wayback. В теле статьи нет ссылки на первоисточник.
 
 **Excerpt:** С начала года эксперты отмечают, что интерес к криптовалютам вырос на 20 %, а к NFT — на 40%. Что такое токен и в чём его ценность? Как заработать автору на своём творчестве и защитить свои права? Стоит ли сегодня инвестировать в NFT и криптовалюты? Разбираемся вместе с изобретателем и инжинером-программистом Денисом Банченко . ЧТО ТАКОЕ NFT? NFT или токен - это цифровая регистрация прав на интелл…
 

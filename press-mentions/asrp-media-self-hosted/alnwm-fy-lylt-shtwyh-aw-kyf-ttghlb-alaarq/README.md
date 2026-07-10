@@ -3,9 +3,11 @@
 # Сон в зимнюю ночь, или Как победить инсомнию
 *2022-12 — Self-hosted mention on asrp.media*
 
-**Outlet:** asrp.media (self-hosted mention page) — [RU](https://asrp.media/ru/mentions/2d57cedc-37ec-46fc-a7c2-8b29a766e443) · [EN](https://asrp.media/en/mentions/2d57cedc-37ec-46fc-a7c2-8b29a766e443)
+**Original source:** [https://mospravda.ru/2022/12/21/667657/](https://mospravda.ru/2022/12/21/667657/) (confirmed)
 
-**Status:** `unverified` — Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07.
+**Cached copy (this repo):** asrp.media self-hosted mirror
+
+**Status:** `live` — Live 2026-07-10, mospravda.ru, 21.12.2022.
 
 **Excerpt:** Выяснилось, что в ноябре продажи снотворного выросли на 43% по сравнению с летним периодом, седативных препаратов – на 50%, а число обращений к сомнологам увеличилось на 22%. Таковы результаты исследования сервиса Сбер ЕАПТЕКА, проведенного совместно со «СберЗдоровьем». О нарушениях сна, проблемах, связанных с инсомнией, или, проще говоря, бессонницей, об особенностях засыпания в разных условиях и…
 

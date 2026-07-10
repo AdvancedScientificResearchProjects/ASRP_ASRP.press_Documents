@@ -3,15 +3,17 @@ type: media_mention
 title: "How AI Helps to Study Lucid Dreaming"
 title_ru: "Как ИИ помогает изучать осознанные сновидения"
 date: "2023-06-16"
-outlet: "asrp.media (self-hosted mention)"
-source_url: "https://asrp.media/ru/mentions/46b101a4-5dff-499c-972d-124da3b019c0"
-source_url_en: "https://asrp.media/en/mentions/46b101a4-5dff-499c-972d-124da3b019c0"
+original_source_url: "https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej"
+outlet: "Типичный программист (tproger.ru)"
+mirror_url: "https://asrp.media/ru/mentions/46b101a4-5dff-499c-972d-124da3b019c0"
+mirror_url_en: "https://asrp.media/en/mentions/46b101a4-5dff-499c-972d-124da3b019c0"
 language: ru
 uuid: "46b101a4-5dff-499c-972d-124da3b019c0"
-status: unverified
-status_note: "Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07."
+status: live
+status_note: "Live 2026-07-10, tproger.ru — заголовок точно совпадает с EN-версией."
 archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
 archived_copy: "all-languages.json"
 tags: [lucid-dreaming, dreams, technology, ai]
 cluster_ids: [consciousness, rnd]
 company: asrp
+source_confidence: confirmed

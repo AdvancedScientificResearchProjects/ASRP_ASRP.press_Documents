@@ -3,15 +3,17 @@ type: media_mention
 title: "Will synchronizing brain biorhythms allow for entering a shared dream?"
 title_ru: "Синхронизация биоритмов мозга позволит попасть в общий сон?"
 date: "2024-01-18"
-outlet: "asrp.media (self-hosted mention)"
-source_url: "https://asrp.media/ru/mentions/75137d67-dd08-47ea-a916-039fd322ed2d"
-source_url_en: "https://asrp.media/en/mentions/75137d67-dd08-47ea-a916-039fd322ed2d"
+original_source_url: ""
+outlet: "not found (self-hosted only)"
+mirror_url: "https://asrp.media/ru/mentions/75137d67-dd08-47ea-a916-039fd322ed2d"
+mirror_url_en: "https://asrp.media/en/mentions/75137d67-dd08-47ea-a916-039fd322ed2d"
 language: ru
 uuid: "75137d67-dd08-47ea-a916-039fd322ed2d"
-status: dead-archived
-status_note: "Мёртв во внешнем интернете."
+status: not-found
+status_note: "Веб-поиск и попытка Wayback CDX не нашли совпадений на известных изданиях."
 archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
 archived_copy: "all-languages.json"
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
+source_confidence: not-found

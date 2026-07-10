@@ -3,15 +3,17 @@ type: media_mention
 title: "How to Learn Lucid Dreaming"
 title_ru: "Как научиться видеть осознанные сны"
 date: "2022-01-24"
-outlet: "asrp.media (self-hosted mention)"
-source_url: "https://asrp.media/ru/mentions/6bee8035-eba8-4962-8a58-a835c0d6277e"
-source_url_en: "https://asrp.media/en/mentions/6bee8035-eba8-4962-8a58-a835c0d6277e"
+original_source_url: ""
+outlet: "not found (self-hosted only)"
+mirror_url: "https://asrp.media/ru/mentions/6bee8035-eba8-4962-8a58-a835c0d6277e"
+mirror_url_en: "https://asrp.media/en/mentions/6bee8035-eba8-4962-8a58-a835c0d6277e"
 language: ru
 uuid: "6bee8035-eba8-4962-8a58-a835c0d6277e"
-status: unverified
-status_note: "Обнаружен в БД сверх исходного сида из 10 — не проверялся веб-ресёрчем 2026-07-07."
+status: not-found
+status_note: "Веб-поиск не нашёл внешней публикации с этим заголовком ни на известных изданиях, ни в общем поиске."
 archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
 archived_copy: "all-languages.json"
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
+source_confidence: not-found
