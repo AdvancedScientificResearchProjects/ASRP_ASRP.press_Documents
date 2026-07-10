@@ -6,9 +6,6 @@
 1 confirmed-dead (original text cites its outlet, URL 404s, no Wayback snapshot), 7 not yet found by
 web search.
 
-Third-party coverage of ASRP — as opposed to [`outreach-log/`](../outreach-log/), which is what ASRP
-publishes about itself.
-
 Each entry below is `press-mentions/<slug>/` with a short `README.md`, structured `meta.yaml`, and
 full-text `article.ru.md` / `article.en.md` / `article.es.md` / `article.de.md` — the Russian body is
 the original, extracted from the asrp.media production DB dump (2026-07-09); EN/ES/DE are LLM
