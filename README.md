@@ -2,7 +2,7 @@
 
 > Статус: **раскладка начата (2026-07-10)**. §4.1 выполнен: 23 self-hosted mention-документа
 > извлечены из БД-дампа asrp.media (`asrp.media-backup`, снятого 2026-07-09) и разложены в
-> [`press-mentions/asrp-media-self-hosted/`](./press-mentions/asrp-media-self-hosted/README.md)
+> [`press-mentions/`](./press-mentions/README.md)
 > (реестр + полный текст на всех доступных языках на запись — защита от link rot). Это на 13 записей
 > больше исходного сида из 10 (см. таблицу §4.1) — часть статусов помечена `unverified`, требуют
 > веб-проверки при следующем проходе. §4.2 (внешние публикации) и §5 (outreach-log) — ещё не разложены,
