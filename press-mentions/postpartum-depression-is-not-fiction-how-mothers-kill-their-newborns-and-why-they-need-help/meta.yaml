@@ -9,12 +9,8 @@ language: ru
 uuid: "cbebf57f-91f7-4e87-9ba5-be2aafbab4b9"
 status: live
 status_note: "Подтверждено ранее через data-url атрибут в HTML (маркер скрейпера) — 27.10.2021, argumenti.ru."
-archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
-archived_copy: "all-languages.json"
 tags: [health, science]
 cluster_ids: [science]
 company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
-raw_mirror: "all-languages.json"
-raw_mirror_caveat: "Only the ru body in all-languages.json is genuine per-language text; other language keys in that file duplicate the ru text verbatim and are not real translations. article.en.md/article.es.md/article.de.md are genuine LLM translations of the ru body."

@@ -9,12 +9,8 @@ language: ru
 uuid: "2e1e48db-7241-4cfe-9e4d-98bb8dc835d6"
 status: not-found
 status_note: "Не найдено ни прямым поиском, ни Wayback. В теле статьи нет ссылки на первоисточник."
-archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
-archived_copy: "all-languages.json"
 tags: [markets, crypto, investment]
 cluster_ids: [commerce]
 company: asrp
 source_confidence: not-found
 translations: [ru, en, es, de]
-raw_mirror: "all-languages.json"
-raw_mirror_caveat: "Only the ru body in all-languages.json is genuine per-language text; other language keys in that file duplicate the ru text verbatim and are not real translations. article.en.md/article.es.md/article.de.md are genuine LLM translations of the ru body."

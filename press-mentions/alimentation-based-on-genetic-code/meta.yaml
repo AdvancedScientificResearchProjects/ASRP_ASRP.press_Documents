@@ -9,12 +9,8 @@ language: ru
 uuid: "aa3bd1f8-449d-4838-942e-0828eb170e1f"
 status: not-found
 status_note: "Не найдено; побочные детали от суммаризатора («Invest-Forecast», «ИВНД») не подтверждены первоисточником — отброшены как возможная галлюцинация."
-archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
-archived_copy: "all-languages.json"
 tags: [health, science]
 cluster_ids: [science]
 company: asrp
 source_confidence: not-found
 translations: [ru, en, es, de]
-raw_mirror: "all-languages.json"
-raw_mirror_caveat: "Only the ru body in all-languages.json is genuine per-language text; other language keys in that file duplicate the ru text verbatim and are not real translations. article.en.md/article.es.md/article.de.md are genuine LLM translations of the ru body."

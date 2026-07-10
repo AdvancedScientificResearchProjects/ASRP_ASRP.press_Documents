@@ -2,17 +2,15 @@
 
 # Press Mentions
 
-23 entries · third-party coverage of ASRP, cached on asrp.media as mirror copies. 15 live originals
-confirmed (2026-07-10 web-search pass), 1 confirmed-dead (original text cites its outlet, URL 404s,
-no Wayback snapshot), 7 not yet found by web search.
+23 entries · third-party coverage of ASRP. 15 live originals confirmed (2026-07-10 web-search pass),
+1 confirmed-dead (original text cites its outlet, URL 404s, no Wayback snapshot), 7 not yet found by
+web search.
 
 Each entry below is `press-mentions/<slug>/` with a short `README.md`, structured `meta.yaml`, and
 full-text `article.ru.md` / `article.en.md` / `article.es.md` / `article.de.md` — the Russian body is
-the original (mirrored/cached at `asrp.media/{en,ru}/mentions/<uuid>`, extracted from the production DB
-dump 2026-07-09); EN/ES/DE are LLM translations of it (2026-07-10). The raw 13-language
-`all-languages.json` scrape is kept alongside each entry as an archival mirror against link rot, but only
-its `ru` key is genuine per-language text (see each entry's `meta.yaml` for the caveat). Each entry's
-`meta.yaml` carries `original_source_url` where confirmed by web search.
+the original, extracted from the asrp.media production DB dump (2026-07-09); EN/ES/DE are LLM
+translations of it (2026-07-10). Each entry's `meta.yaml` carries `original_source_url` where
+confirmed by web search.
 
 ---
 

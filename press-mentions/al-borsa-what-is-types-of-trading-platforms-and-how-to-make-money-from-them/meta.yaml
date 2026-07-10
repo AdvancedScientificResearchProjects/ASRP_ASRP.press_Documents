@@ -9,12 +9,8 @@ language: ru
 uuid: "0718ed9c-212b-47bb-8be9-b8867bb10643"
 status: live
 status_note: "Live 2026-07-10, 1prime.ru (ПРАЙМ), 18.07.2023."
-archived_languages: [ar, de, en, es, fa, fr, he, it, ko, pl, ru, ua, zh]
-archived_copy: "all-languages.json"
 tags: [markets, crypto, investment]
 cluster_ids: [commerce]
 company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
-raw_mirror: "all-languages.json"
-raw_mirror_caveat: "Only the ru body in all-languages.json is genuine per-language text; other language keys in that file duplicate the ru text verbatim and are not real translations. article.en.md/article.es.md/article.de.md are genuine LLM translations of the ru body."
