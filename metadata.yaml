@@ -1,0 +1,69 @@
+# Machine-readable point of truth for asrp.press.
+# Keep in sync with README.md. Archive (not an experimental study) — no protocols/results.
+
+id: asrp.press
+title: "ASRP Press Archive"
+title_ru: "Архив прессы ASRP"
+organization: AdvancedScientificResearchProjects
+type: press-archive
+mode: hub
+status: active
+data_classification: PUBLIC
+
+description: >-
+  Curated archive of third-party press coverage of ASRP (Advanced Scientific
+  Research Projects) — media mentions of the organization, its people, and its
+  research (lucid dreaming, sleep science, neurotechnology) in outside
+  publications, 2021–2024.
+description_ru: >-
+  Курируемый архив стороннего освещения ASRP (Advanced Scientific Research
+  Projects) в прессе — упоминаний организации, её людей и её исследований
+  (осознанные сновидения, сомнология, нейротехнологии) во внешних изданиях,
+  2021–2024.
+
+language: [en, ru]            # hub-level prose (EN+RU); per-article bodies carry ru/en/es/de
+languages_per_article: [ru, en, es, de]
+
+date_range:
+  start: "2021-08-10"
+  end: "2024-06-10"
+
+counts:
+  total_entries: 29
+  full_text_entries: 23        # carry article.ru/en/es/de.md
+  metadata_only_entries: 6     # README.md + meta.yaml only (added 2026-07-10)
+  entries_with_images: 8       # of the 23 full-text entries
+  live_total: 24               # 18 full-text + 6 metadata-only
+  live_full_text: 18
+  not_found: 5
+
+provenance:
+  original_text_source: "asrp.media production DB dump (2026-07-09)"
+  web_search_verification_pass: "2026-07-10"
+  translations: "LLM translations from Russian original (2026-07-10)"
+  honesty_note: >-
+    24 of 29 entries are confirmed live (18 with full text, 6 metadata-only);
+    5 were not resolved by the 2026-07-10 web-search pass and are kept as
+    not-found. Outlet names and dates are taken verbatim from the original
+    articles; none are invented.
+
+patents:
+  filing_for_this_repo: none   # a press archive is not IP; no patent basis
+  note: >-
+    asrp.press is a media-coverage record, not intellectual property. ASRP
+    organization grounding patents (Fractal Biomedical System, ASRP.art,
+    ASRP.drift, GFS, Biophotonic Neurodiagnostic, Inspira-X, Body Food System)
+    are cross-referenced in README.md but are not the basis for this repo.
+
+contact:
+  organization: 'ТОО "Перспективные Научно-Исследовательские Разработки" / Advanced Scientific Research Projects LLP'
+  country: "Republic of Kazakhstan / Республика Казахстан"
+  website: "https://asrp.tech"
+  email: "info@asrp.tech"
+
+registry:
+  readme: "press-mentions/README.md"
+  machine_index: "press-mentions/meta.yaml"
+  entries_glob: "press-mentions/*/meta.yaml"
+
+last_updated: "2026-07"
