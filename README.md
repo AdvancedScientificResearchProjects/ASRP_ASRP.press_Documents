@@ -25,20 +25,6 @@
 
 ---
 
-<div align="center">
-
-[![💛 Support our work / Поддержать](https://img.shields.io/badge/💛%20Support%20our%20work-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge)](https://asrp.tech/en/patrons)
-
-> **EN:** **If this work is valuable to you — support us.** 7 patron tiers from Principal Philanthropist to Individual Contributor.
-> **RU:** **Если эта работа вам полезна — поддержите нас.** 7 уровней меценатства — от Главного Филантропа до Индивидуального Вкладчика.
->
-> **Support / Поддержать:** <https://asrp.tech/en/patrons>
-> **Investment inquiries / Инвестиционные запросы:** _pending — provide URL when available / в ожидании — добавляется при предоставлении_
-
-</div>
-
----
-
 ## QUICK NAVIGATION / БЫСТРАЯ НАВИГАЦИЯ
 
 | Section / Раздел | Description / Описание | Status / Статус |
@@ -178,12 +164,6 @@ asrp.press/
 > **Patent status note / Примечание о статусе патентов:** applications are provisional/pending unless granted; patent status is not asserted as confirmed. / Заявки являются предварительными/на рассмотрении, пока не выдан патент; статус патента не утверждается как подтверждённый.
 
 ---
-
-<div align="center">
-
-[![💛 Support our work / Поддержать](https://img.shields.io/badge/💛%20Support%20our%20work-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge)](https://asrp.tech/en/patrons)
-
-</div>
 
 ## CONTACT / КОНТАКТЫ
 
