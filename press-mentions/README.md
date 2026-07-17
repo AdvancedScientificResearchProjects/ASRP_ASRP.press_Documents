@@ -1,41 +1,36 @@
 [← Back to Repo](../README.md)
 
-# Press Mentions
+# Press Mentions / Упоминания в прессе
 
-29 entries · third-party coverage of ASRP. 18 live originals confirmed with full text (2026-07-10
-web-search pass), 5 not yet found by web search, and 6 newly-added entries (2026-07-10) confirmed
-live via URLs supplied by the user but archived as metadata-only (title/date/outlet/status/link)
-rather than full text — see [Note on full-text entries](#note-on-full-text-entries) below.
+**EN:** 29 entries · third-party coverage of ASRP. 18 live originals confirmed with full text (2026-07-10 web-search pass), 5 not yet found by web search, and 6 newly-added entries (2026-07-10) confirmed live via URLs supplied by the user but archived as metadata-only (title/date/outlet/status/link) rather than full text — see [Note on full-text entries](#note-on-full-text-entries--примечание-о-записях-с-полным-текстом) below.
 
-Each entry below is `press-mentions/<slug>/` with a short `README.md` and structured `meta.yaml`. The
-23 original entries additionally carry full-text `article.ru.md` / `article.en.md` / `article.es.md`
-/ `article.de.md` — the Russian body is the original, extracted from the asrp.media production DB
-dump (2026-07-09); EN/ES/DE are LLM translations of it (2026-07-10). Each entry's `meta.yaml` carries
-`original_source_url` where confirmed by web search.
+**RU:** 29 записей · стороннее освещение ASRP. 18 живых оригиналов подтверждены полным текстом (проход веб-поиска 2026-07-10), 5 пока не найдены веб-поиском и 6 новых записей (2026-07-10), подтверждённых живыми через URL от пользователя, но архивированных только как метаданные (название/дата/издание/статус/ссылка), а не полным текстом — см. [Примечание о записях с полным текстом](#note-on-full-text-entries--примечание-о-записях-с-полным-текстом) ниже.
 
-## Note on full-text entries
+**EN:** Each entry below is `press-mentions/<slug>/` with a short `README.md` and structured `meta.yaml`. The 23 original entries additionally carry full-text `article.ru.md` / `article.en.md` / `article.es.md` / `article.de.md` — the Russian body is the original, extracted from the asrp.media production DB dump (2026-07-09); EN/ES/DE are LLM translations of it (2026-07-10). Each entry's `meta.yaml` carries `original_source_url` where confirmed by web search.
 
-The original 23 entries' Russian text came from ASRP's own `asrp.media` database dump — content the
-organization already held. The 6 entries added 2026-07-10 were found via URLs supplied directly by
-the user and confirmed live by fetching the third-party outlet's page directly; archiving the full
-text and translations of that freshly-fetched copyrighted journalism was out of scope, so those
-entries carry only metadata, status, and a link to the original for anyone who wants the full piece.
+**RU:** Каждая запись ниже расположена в `press-mentions/<slug>/` и содержит краткий `README.md` и структурированный `meta.yaml`. 23 оригинальные записи дополнительно содержат полные тексты `article.ru.md` / `article.en.md` / `article.es.md` / `article.de.md` — русская версия является оригиналом, извлечённым из дампа продакшен-БД asrp.media (2026-07-09); EN/ES/DE — машинный перевод (2026-07-10). В `meta.yaml` каждой записи указан `original_source_url`, где он подтверждён веб-поиском.
+
+## Note on full-text entries / Примечание о записях с полным текстом
+
+**EN:** The original 23 entries' Russian text came from ASRP's own `asrp.media` database dump — content the organization already held. The 6 entries added 2026-07-10 were found via URLs supplied directly by the user and confirmed live by fetching the third-party outlet's page directly; archiving the full text and translations of that freshly-fetched copyrighted journalism was out of scope, so those entries carry only metadata, status, and a link to the original for anyone who wants the full piece.
+
+**RU:** Русский текст 23 оригинальных записей взят из дампа базы данных `asrp.media`, принадлежащей самой ASRP, — контента, который уже был у организации. 6 записей, добавленных 2026-07-10, были найдены через URL, предоставленные напрямую пользователем, и подтверждены как живые путём прямого открытия страницы стороннего издания; архивирование полного текста и переводов этой заново загруженной защищённой авторским правой журналистики выходило за рамки задачи, поэтому эти записи содержат только метаданные, статус и ссылку на оригинал для тех, кому нужен полный текст.
 
 ---
 
-## By Status
+## By Status / По статусу
 
-| Status | Count | Entries |
+| Status / Статус | Count / Кол-во | Entries / Записи |
 |---|---|---|
-| Live — original found and loads, full text archived | 18 | [4 Future Technologies That Will Change the World](4-future-technologies-that-will-change-the-world/) · [Exchange: What Is It, Types of Trading Platforms, How to Make Money on Them](al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/) · [Dream and Code: How Vivid Dreams Inspire Programmers](al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/) · [Investor: What is the Nature of the Activity, How to Invest Capital to Make a Profit?](al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/) · [Goods and Services on the Lucid Dream Market](al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/) · [Sleep in a Winter Night, or How to Beat Insomnia](alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/) · [The Economy of Dreams. How do our dreams influence global markets?](economy-of-dreams-how-do-our-dreams-affect-the-global-markets/) · [From Pet Project to Scientific Research: The Path to Real Innovation](from-side-project-to-scientific-research-the-road-to-real-innovation/) · [Two Real Cases of Unsuccessful Investment Searches](halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/) · [How AI Helps to Study Lucid Dreaming](how-does-artificial-intelligence-help-in-studying-lucid-dreams/) · [How Sleep Quality Affects Health](how-does-sleep-quality-affect-health/) · [Keys to the Subconscious. What are Lucid Dreams and What Are They For?](keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/) · [Expert Reveals What Helps to Fall Asleep on a Polar Day](khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/) · [Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help](postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/) · [Lucid Dreams Will Be Studied in Russia](study-of-clear-dreams-in-russia/) · [What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?](what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/) · [Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis](who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/) · [Why is the IQ Level Decreasing?](why-does-the-intelligence-iq-level-decrease/) |
-| Live — metadata only, no full text archived (added 2026-07-10) | 6 | [Is the Moon Not Ours? Yenisei Rocket Development Paused at Progress](is-the-moon-not-ours-yenisei-rocket-development-paused/) · ["Havana Syndrome" or the Dark Side of Technology](havana-syndrome-or-the-dark-side-of-technology/) · ["A Living Person Is Needed for the Ritual": Teenager's Murder in Ryazan Region May Have Been Ritualistic](a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/) · [The Future Belongs to Dreams: Why the World's Intelligence Services Study Lucid Dreaming](the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/) · [Chipping Postponed: Moscow Metro Switches to FacePay](chipping-postponed-moscow-metro-switches-to-facepay/) · [The Word of God on a Smartphone. Will IT Help Believers Get Closer to the Church?](the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/) |
-| Original not found by web search | 5 | [Insomnia is not a sentence. What to do if you can't fall asleep?](al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/) · [Nutrition Based on Genetic Code](alimentation-based-on-genetic-code/) · [How to Learn Lucid Dreaming](how-to-learn-lucid-dreaming/) · [Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?](return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/) · [Will synchronizing brain biorhythms allow for entering a shared dream?](will-brainwave-synchronization-allow-for-shared-dreaming/) |
+| Live — original found and loads, full text archived / Живая — оригинал найден и доступен, полный текст архивирован | 18 | [4 Future Technologies That Will Change the World](4-future-technologies-that-will-change-the-world/) · [Exchange: What Is It, Types of Trading Platforms, How to Make Money on Them](al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/) · [Dream and Code: How Vivid Dreams Inspire Programmers](al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/) · [Investor: What is the Nature of the Activity, How to Invest Capital to Make a Profit?](al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/) · [Goods and Services on the Lucid Dream Market](al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/) · [Sleep in a Winter Night, or How to Beat Insomnia](alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/) · [The Economy of Dreams. How do our dreams influence global markets?](economy-of-dreams-how-do-our-dreams-affect-the-global-markets/) · [From Pet Project to Scientific Research: The Path to Real Innovation](from-side-project-to-scientific-research-the-road-to-real-innovation/) · [Two Real Cases of Unsuccessful Investment Searches](halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/) · [How AI Helps to Study Lucid Dreaming](how-does-artificial-intelligence-help-in-studying-lucid-dreams/) · [How Sleep Quality Affects Health](how-does-sleep-quality-affect-health/) · [Keys to the Subconscious. What are Lucid Dreams and What Are They For?](keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/) · [Expert Reveals What Helps to Fall Asleep on a Polar Day](khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/) · [Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help](postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/) · [Lucid Dreams Will Be Studied in Russia](study-of-clear-dreams-in-russia/) · [What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?](what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/) · [Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis](who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/) · [Why is the IQ Level Decreasing?](why-does-the-intelligence-iq-level-decrease/) |
+| Live — metadata only, no full text archived (added 2026-07-10) / Живая — только метаданные, без полного текста (добавлено 2026-07-10) | 6 | [Is the Moon Not Ours? Yenisei Rocket Development Paused at Progress](is-the-moon-not-ours-yenisei-rocket-development-paused/) · ["Havana Syndrome" or the Dark Side of Technology](havana-syndrome-or-the-dark-side-of-technology/) · ["A Living Person Is Needed for the Ritual": Teenager's Murder in Ryazan Region May Have Been Ritualistic](a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/) · [The Future Belongs to Dreams: Why the World's Intelligence Services Study Lucid Dreaming](the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/) · [Chipping Postponed: Moscow Metro Switches to FacePay](chipping-postponed-moscow-metro-switches-to-facepay/) · [The Word of God on a Smartphone. Will IT Help Believers Get Closer to the Church?](the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/) |
+| Original not found by web search / Оригинал не найден веб-поиском | 5 | [Insomnia is not a sentence. What to do if you can't fall asleep?](al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/) · [Nutrition Based on Genetic Code](alimentation-based-on-genetic-code/) · [How to Learn Lucid Dreaming](how-to-learn-lucid-dreaming/) · [Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?](return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/) · [Will synchronizing brain biorhythms allow for entering a shared dream?](will-brainwave-synchronization-allow-for-shared-dreaming/) |
 
 ---
 
-## Full Registry
+## Full Registry / Полный реестр
 
-| # | Mention | Date | Original Outlet | Status |
+| # | Mention / Упоминание | Date / Дата | Original Outlet / Оригинальное издание | Status / Статус |
 |---|---|---|---|---|
 | 1 | [Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis](who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/) | 2021-08-10 | Аргументы и факты — Самара | live |
 | 2 | [Is the Moon Not Ours? Yenisei Rocket Development Paused at Progress](is-the-moon-not-ours-yenisei-rocket-development-paused/) | 2021-09-21 | Аргументы и факты — Самара | live (metadata only) |
@@ -67,15 +62,18 @@ entries carry only metadata, status, and a link to the original for anyone who w
 | 28 | [Will synchronizing brain biorhythms allow for entering a shared dream?](will-brainwave-synchronization-allow-for-shared-dreaming/) | 2024-01-18 | — | not-found |
 | 29 | [The Economy of Dreams. How do our dreams influence global markets?](economy-of-dreams-how-do-our-dreams-affect-the-global-markets/) | 2024-06-10 | Аргументы и факты — Самара | live |
 
-## Confirmed Original Outlets
+## Confirmed Original Outlets / Подтверждённые оригинальные издания
 
 Аргументы и факты (samara.aif.ru), tproger.ru, get-investor.ru, Московская правда (mospravda.ru),
 1prime.ru / РИА Новости, Аргументы недели (argumenti.ru), Московский экономический журнал (qje.su,
 live mirror at phasetoday.com), postnews.ru (probable, unverified by text diff), Digital Report
 (digital-report.ru), Комсомольская правда (kp.ru), РЖД-Партнер (rzd-partner.ru).
 
+**EN:** Outlet names above are taken verbatim from the original articles; none are invented. `postnews.ru` is marked probable/unverified because it was not confirmed by a text diff. See each entry's `meta.yaml` for the resolved `original_source_url`.
+**RU:** Названия изданий выше приведены дословно из оригинальных статей; ни одно не выдумано. `postnews.ru` помечен как вероятный/непроверенный, поскольку не подтверждён текстовым сравнением. Разрешённый `original_source_url` указан в `meta.yaml` каждой записи.
+
 ---
 
 Meta: [meta.yaml](meta.yaml)
 
-[← Back to Repo](../README.md)
+[← Back to Repo / Назад к репозиторию](../README.md)
