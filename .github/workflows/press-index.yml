@@ -1,0 +1,46 @@
+name: press-index
+
+# Regenerate press-mentions/index.json when a meta.yaml, the generator script,
+# or the dependency manifest changes on main. press-mentions/index.json itself
+# is deliberately NOT in the paths filter, so the bot's own commit cannot
+# re-trigger this workflow (loop guard).
+on:
+  push:
+    branches: [main]
+    paths:
+      - "press-mentions/**/meta.yaml"
+      - "scripts/build-index.mjs"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/press-index.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build press-mentions/index.json
+        run: node scripts/build-index.mjs
+
+      - name: Commit regenerated index
+        run: |
+          if git diff --quiet -- press-mentions/index.json; then
+            echo "press-mentions/index.json is up to date; nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add press-mentions/index.json
+          git commit -m "chore(press): regenerate press-mentions/index.json"
+          git push

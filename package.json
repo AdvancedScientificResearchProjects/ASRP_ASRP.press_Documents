@@ -1,0 +1,16 @@
+{
+  "name": "asrp.press",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "asrp.press — press mentions archive. scripts/build-index.mjs regenerates press-mentions/index.json.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build:index": "node scripts/build-index.mjs"
+  },
+  "devDependencies": {
+    "yaml": "2.9.1"
+  }
+}
