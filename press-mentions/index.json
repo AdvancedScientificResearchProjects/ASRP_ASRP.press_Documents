@@ -1,0 +1,735 @@
+[
+  {
+    "uuid": "bca4a48c-51db-4136-a1d7-9ed9f4593be8",
+    "slug": "economy-of-dreams-how-do-our-dreams-affect-the-global-markets",
+    "status": "live",
+    "date": "2024-06-10",
+    "outlet": "Аргументы и факты — Самара",
+    "language": "ru",
+    "original_source_url": "https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki",
+    "title": {
+      "en": "The Economy of Dreams. How do our dreams influence global markets?",
+      "ru": "Экономика сновидений. Как наши сны влияют на мировые рынки?"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "75137d67-dd08-47ea-a916-039fd322ed2d",
+    "slug": "will-brainwave-synchronization-allow-for-shared-dreaming",
+    "status": "not-found",
+    "date": "2024-01-18",
+    "outlet": "not found (self-hosted only)",
+    "language": "ru",
+    "original_source_url": "",
+    "title": {
+      "en": "Will synchronizing brain biorhythms allow for entering a shared dream?",
+      "ru": "Синхронизация биоритмов мозга позволит попасть в общий сон?"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "2cc80a0a-831d-46dd-a97e-28c43b7aefa8",
+    "slug": "how-does-sleep-quality-affect-health",
+    "status": "live",
+    "date": "2024-01-10",
+    "outlet": "postnews.ru",
+    "language": "ru",
+    "original_source_url": "https://postnews.ru/a/28162",
+    "title": {
+      "en": "How Sleep Quality Affects Health",
+      "ru": "Как качество сна влияет на здоровье"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "0e306fae-742d-4292-a1ad-67ff654cb5f8",
+    "slug": "al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh",
+    "status": "live",
+    "date": "2023-10-01",
+    "outlet": "РИА Новости / ПРАЙМ (1prime.ru)",
+    "language": "ru",
+    "original_source_url": "https://1prime.ru/articles/20230731/841226220.html",
+    "title": {
+      "en": "Investor: What is the Nature of the Activity, How to Invest Capital to Make a Profit?",
+      "ru": "Инвестор: в чем суть деятельности, как вложить капитал, чтобы заработать?"
+    },
+    "tags": [
+      "markets",
+      "crypto",
+      "investment"
+    ],
+    "cluster_ids": [
+      "commerce"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "20820d89-6fe7-43a5-b1c5-952f8128658b",
+    "slug": "al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha",
+    "status": "live",
+    "date": "2023-09-22",
+    "outlet": "Московский экономический журнал (qje.su) — mirrored live at phasetoday.com",
+    "language": "ru",
+    "original_source_url": "https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/",
+    "title": {
+      "en": "Goods and Services on the Lucid Dream Market",
+      "ru": "Товары и услуги на рынке осознанных снов"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "f51c12c3-9425-49cb-8ee3-e6d2a034a5fa",
+    "slug": "halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat",
+    "status": "live",
+    "date": "2023-09-15",
+    "outlet": "get-investor.ru",
+    "language": "ru",
+    "original_source_url": "https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij",
+    "title": {
+      "en": "Two Real Cases of Unsuccessful Investment Searches",
+      "ru": "Два реальных кейса неудачных поисков инвестиций"
+    },
+    "tags": [
+      "markets",
+      "crypto",
+      "investment"
+    ],
+    "cluster_ids": [
+      "commerce"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "45085cc0-a6ce-4d04-80ea-c61186f6cc22",
+    "slug": "from-side-project-to-scientific-research-the-road-to-real-innovation",
+    "status": "live",
+    "date": "2023-09-05",
+    "outlet": "Типичный программист (tproger.ru)",
+    "language": "ru",
+    "original_source_url": "https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
+    "title": {
+      "en": "From Pet Project to Scientific Research: The Path to Real Innovation",
+      "ru": "От пет-проекта до научного исследования: путь к настоящей инновации"
+    },
+    "tags": [],
+    "cluster_ids": [
+      "media"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "22c8800c-cbd0-4fac-9f9d-aae4ad6f4a79",
+    "slug": "4-future-technologies-that-will-change-the-world",
+    "status": "live",
+    "date": "2023-09-03",
+    "outlet": "Типичный программист (tproger.ru)",
+    "language": "ru",
+    "original_source_url": "https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
+    "title": {
+      "en": "4 Future Technologies That Will Change the World",
+      "ru": "4 технологии будущего, которые изменят мир"
+    },
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "cluster_ids": [
+      "rnd"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2",
+    "slug": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
+    "status": "live",
+    "date": "2023-09-02",
+    "outlet": "Типичный программист (tproger.ru)",
+    "language": "ru",
+    "original_source_url": "https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov",
+    "title": {
+      "en": "Dream and Code: How Vivid Dreams Inspire Programmers",
+      "ru": "Сон и код: как яркие сны вдохновляют программистов"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "0718ed9c-212b-47bb-8be9-b8867bb10643",
+    "slug": "al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them",
+    "status": "live",
+    "date": "2023-08-18",
+    "outlet": "РИА Новости / ПРАЙМ (1prime.ru)",
+    "language": "ru",
+    "original_source_url": "https://1prime.ru/articles/20230718/841076462.html",
+    "title": {
+      "en": "Exchange: What Is It, Types of Trading Platforms, How to Make Money on Them",
+      "ru": "Биржа: что это такое, виды торговых площадок, как на них можно заработать"
+    },
+    "tags": [
+      "markets",
+      "crypto",
+      "investment"
+    ],
+    "cluster_ids": [
+      "commerce"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "46b101a4-5dff-499c-972d-124da3b019c0",
+    "slug": "how-does-artificial-intelligence-help-in-studying-lucid-dreams",
+    "status": "live",
+    "date": "2023-06-16",
+    "outlet": "Типичный программист (tproger.ru)",
+    "language": "ru",
+    "original_source_url": "https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej",
+    "title": {
+      "en": "How AI Helps to Study Lucid Dreaming",
+      "ru": "Как ИИ помогает изучать осознанные сновидения"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams",
+      "technology",
+      "ai"
+    ],
+    "cluster_ids": [
+      "consciousness",
+      "rnd"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "8c865b41-f50d-4863-a27f-78bf8e3b8eb1",
+    "slug": "why-does-the-intelligence-iq-level-decrease",
+    "status": "live",
+    "date": "2023-05-17",
+    "outlet": "Московская правда (mospravda.ru)",
+    "language": "ru",
+    "original_source_url": "https://mospravda.ru/2023/05/17/686367/",
+    "title": {
+      "en": "Why is the IQ Level Decreasing?",
+      "ru": "Почему снижается уровень IQ?"
+    },
+    "tags": [
+      "health",
+      "science"
+    ],
+    "cluster_ids": [
+      "science"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "d0992bfa-f049-489b-ac13-fef16a7179c6",
+    "slug": "khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby",
+    "status": "live",
+    "date": "2023-04-27",
+    "outlet": "СеверПост (severpost.ru)",
+    "language": "ru",
+    "original_source_url": "https://m.severpost.ru/read/152876/",
+    "title": {
+      "en": "Expert Reveals What Helps to Fall Asleep on a Polar Day",
+      "ru": "Эксперт рассказал, что поможет уснуть в полярный день"
+    },
+    "tags": [
+      "health",
+      "sleep"
+    ],
+    "cluster_ids": [
+      "media"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "0001b882-d7cb-41ee-8278-c70634c99154",
+    "slug": "al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm",
+    "status": "not-found",
+    "date": "2023-02-28",
+    "outlet": "not found (self-hosted only)",
+    "language": "ru",
+    "original_source_url": "",
+    "title": {
+      "en": "Insomnia is not a sentence. What to do if you can't fall asleep?",
+      "ru": "Бессонница не приговор. Что делать, если не получается заснуть?"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "12ea54e1-8f6b-4fd7-b24d-cc15d2a6ee82",
+    "slug": "the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church",
+    "status": "live",
+    "date": "2023-02-08",
+    "outlet": "Аргументы и факты — Самара (samara.aif.ru)",
+    "language": "ru",
+    "original_source_url": "https://samara.aif.ru/society/slovo_bozhe_v_smartfone_it_pomozhet_veruyushchim_byt_blizhe_k_cerkvi",
+    "title": {
+      "en": "The Word of God on a Smartphone. Will IT Help Believers Get Closer to the Church?",
+      "ru": "Слово Божье в смартфоне. IT поможет верующим быть ближе к церкви?"
+    },
+    "tags": [
+      "technology",
+      "ai",
+      "religion"
+    ],
+    "cluster_ids": [
+      "rnd"
+    ],
+    "translations": []
+  },
+  {
+    "uuid": "2d57cedc-37ec-46fc-a7c2-8b29a766e443",
+    "slug": "alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq",
+    "status": "live",
+    "date": "2022-12-21",
+    "outlet": "Московская правда (mospravda.ru)",
+    "language": "ru",
+    "original_source_url": "https://mospravda.ru/2022/12/21/667657/",
+    "title": {
+      "en": "Sleep in a Winter Night, or How to Beat Insomnia",
+      "ru": "Сон в зимнюю ночь, или Как победить инсомнию"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "2e1e48db-7241-4cfe-9e4d-98bb8dc835d6",
+    "slug": "return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia",
+    "status": "not-found",
+    "date": "2022-09-23",
+    "outlet": "not found (self-hosted only)",
+    "language": "ru",
+    "original_source_url": "",
+    "title": {
+      "en": "Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?",
+      "ru": "Возвращение ВТС. У NFT и криптовалют в России откроется «второе» дыхание?"
+    },
+    "tags": [
+      "markets",
+      "crypto",
+      "investment"
+    ],
+    "cluster_ids": [
+      "commerce"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "32ec4ef9-1f60-4f8d-82f5-f76c1cca6751",
+    "slug": "chipping-postponed-moscow-metro-switches-to-facepay",
+    "status": "live",
+    "date": "2022-03-22",
+    "outlet": "РЖД-Партнер (rzd-partner.ru)",
+    "language": "ru",
+    "original_source_url": "https://www.rzd-partner.ru/logistics/comments/chipirovanie-otkladyvaetsya-moskovskiy-metropoliten-perekhodit-na-facepay-/",
+    "title": {
+      "en": "Chipping Postponed: Moscow Metro Switches to FacePay",
+      "ru": "Чипирование откладывается: Московский метрополитен переходит на FacePay"
+    },
+    "tags": [
+      "technology",
+      "biometrics",
+      "privacy"
+    ],
+    "cluster_ids": [
+      "rnd"
+    ],
+    "translations": []
+  },
+  {
+    "uuid": "0f106b0a-7b62-4ab3-8f95-263079a2390d",
+    "slug": "the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming",
+    "status": "live",
+    "date": "2022-02-22",
+    "outlet": "Аргументы и факты — Самара (samara.aif.ru)",
+    "language": "ru",
+    "original_source_url": "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
+    "title": {
+      "en": "The Future Belongs to Dreams: Why the World's Intelligence Services Study Lucid Dreaming",
+      "ru": "Будущее за снами. Зачем спецслужбы мира изучают осознанные сновидения"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams",
+      "research"
+    ],
+    "cluster_ids": [
+      "consciousness",
+      "rnd"
+    ],
+    "translations": []
+  },
+  {
+    "uuid": "21123c76-92ff-4c66-bcc2-18151eea4ab8",
+    "slug": "what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams",
+    "status": "live",
+    "date": "2022-01-25",
+    "outlet": "Digital Report (digital-report.ru)",
+    "language": "ru",
+    "original_source_url": "https://digital-report.ru/chto-pobuzhdaet-bogatyh-i-vlijatelnyh-finansirovat-issledovanija-osoznannogo-sna/",
+    "title": {
+      "en": "What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?",
+      "ru": "Что побуждает богатых и влиятельных финансировать исследования осознанного сна?"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams",
+      "investment"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "6bee8035-eba8-4962-8a58-a835c0d6277e",
+    "slug": "how-to-learn-lucid-dreaming",
+    "status": "not-found",
+    "date": "2022-01-24",
+    "outlet": "not found (self-hosted only)",
+    "language": "ru",
+    "original_source_url": "",
+    "title": {
+      "en": "How to Learn Lucid Dreaming",
+      "ru": "Как научиться видеть осознанные сны"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "f67be9d2-826f-48ec-9d71-0ecedb564edf",
+    "slug": "study-of-clear-dreams-in-russia",
+    "status": "live",
+    "date": "2022-01-18",
+    "outlet": "Аргументы и факты — Самара",
+    "language": "ru",
+    "original_source_url": "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
+    "title": {
+      "en": "Lucid Dreams Will Be Studied in Russia",
+      "ru": "В России будут изучать осознанные сны"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "ad0f1804-f6cd-47b7-b082-e059cf94b65a",
+    "slug": "keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits",
+    "status": "live",
+    "date": "2021-11-17",
+    "outlet": "Аргументы и факты — Самара",
+    "language": "ru",
+    "original_source_url": "https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny",
+    "title": {
+      "en": "Keys to the Subconscious. What are Lucid Dreams and What Are They For?",
+      "ru": "Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "cbebf57f-91f7-4e87-9ba5-be2aafbab4b9",
+    "slug": "postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help",
+    "status": "live",
+    "date": "2021-10-27",
+    "outlet": "Аргументы недели (argumenti.ru)",
+    "language": "ru",
+    "original_source_url": "https://argumenti.ru/opinion/2021/10/744387",
+    "title": {
+      "en": "Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help",
+      "ru": "Послеродовая депрессия не выдумка: как матери убивают своих новорожденных детей и почему им нужна помощь"
+    },
+    "tags": [
+      "health",
+      "science"
+    ],
+    "cluster_ids": [
+      "science"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "4ea6d709-82b0-4d75-ad72-d4c86b67eb27",
+    "slug": "a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region",
+    "status": "live",
+    "date": "2021-10-14",
+    "outlet": "Комсомольская правда (kp.ru)",
+    "language": "ru",
+    "original_source_url": "https://www.kp.ru/daily/28343/4489660",
+    "title": {
+      "en": "\"A Living Person Is Needed for the Ritual\": Teenager's Murder in Ryazan Region May Have Been Ritualistic",
+      "ru": "«Для обряда нужен живой человек»: убийство подростка в Рязанской области могло быть ритуальным"
+    },
+    "tags": [
+      "crime",
+      "occultism",
+      "media-commentary"
+    ],
+    "cluster_ids": [
+      "media"
+    ],
+    "translations": []
+  },
+  {
+    "uuid": "aa3bd1f8-449d-4838-942e-0828eb170e1f",
+    "slug": "alimentation-based-on-genetic-code",
+    "status": "not-found",
+    "date": "2021-10-07",
+    "outlet": "not found (self-hosted only)",
+    "language": "ru",
+    "original_source_url": "",
+    "title": {
+      "en": "Nutrition Based on Genetic Code",
+      "ru": "Питание по генетическому коду"
+    },
+    "tags": [
+      "health",
+      "science"
+    ],
+    "cluster_ids": [
+      "science"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "b366dc9b-ab78-4fe5-954e-b356260766c5",
+    "slug": "havana-syndrome-or-the-dark-side-of-technology",
+    "status": "live",
+    "date": "2021-10-02",
+    "outlet": "Digital Report (digital-report.ru)",
+    "language": "ru",
+    "original_source_url": "https://digital-report.ru/gavanskij-sindrom-ili-tjomnaja-storona-tehnologij/",
+    "title": {
+      "en": "\"Havana Syndrome\" or the Dark Side of Technology",
+      "ru": "«Гаванский синдром» или тёмная сторона технологий"
+    },
+    "tags": [
+      "neurotechnology",
+      "security",
+      "research"
+    ],
+    "cluster_ids": [
+      "rnd"
+    ],
+    "translations": []
+  },
+  {
+    "uuid": "584dfc07-f992-4243-9be7-e94859653377",
+    "slug": "is-the-moon-not-ours-yenisei-rocket-development-paused",
+    "status": "live",
+    "date": "2021-09-21",
+    "outlet": "Аргументы и факты — Самара (samara.aif.ru)",
+    "language": "ru",
+    "original_source_url": "https://samara.aif.ru/society/luna_ne_nasha_na_progresse_priostanovili_razrabotku_rakety_enisey",
+    "title": {
+      "en": "Is the Moon Not Ours? Yenisei Rocket Development Paused at Progress",
+      "ru": "Луна не наша? На «Прогрессе» приостановили разработку ракеты «Енисей»"
+    },
+    "tags": [
+      "space",
+      "aerospace",
+      "technology"
+    ],
+    "cluster_ids": [
+      "rnd"
+    ],
+    "translations": []
+  },
+  {
+    "uuid": "ee230ca4-6b78-4435-aaf3-4ca26fea470b",
+    "slug": "who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement",
+    "status": "live",
+    "date": "2021-08-10",
+    "outlet": "Аргументы и факты — Самара",
+    "language": "ru",
+    "original_source_url": "https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike",
+    "title": {
+      "en": "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis",
+      "ru": "Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике"
+    },
+    "tags": [],
+    "cluster_ids": [
+      "media"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  }
+]
