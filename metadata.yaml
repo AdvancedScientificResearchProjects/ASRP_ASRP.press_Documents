@@ -67,3 +67,6 @@ registry:
   entries_glob: "press-mentions/*/meta.yaml"
 
 last_updated: "2026-07"
+
+# --- asrp.memory uniform passport (common keys; see asrp.memory index.md § Источники) ---
+memory_path: sources/press
