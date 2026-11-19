@@ -1,4 +1,7 @@
 # ASRP PRESS ARCHIVE
+
+<!-- asrp.memory:passport -->
+> **Passport / Паспорт:** `asrp.press` · status `active` · classification `PUBLIC` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/press` · machine-readable: [`metadata.yaml`](./metadata.yaml)
 # АРХИВ ПРЕССЫ ASRP
 
 **Archive of third-party press coverage of ASRP (Advanced Scientific Research Projects)**
