@@ -1,0 +1,1858 @@
+# Hub claims registry of the press corner (ASRP knowledge standard 1.2, §12 claim registry, §13 D6).
+# Statements ABOUT THE CORPUS, each carried by findings of at least two documents. Writer: agent:opus:run-press-0701.
+# Fields the registry schema has no slot for (kind, strength, basis, counter, record_status, evidence level) are in notes_en/ru;
+# see knowledge/hub.md 'Not expressible'. Research ids resolve with check_knowledge.py --corners.
+standard: asrp-knowledge/1.2
+corner: press
+claims:
+- id: c-daylight-sets-night-sleep
+  claim_en: Three pieces carrying Banchenko's name state, in nearly the same words, that night-sleep quality depends directly
+    on daytime natural light, even in cloudy weather; none names the study behind it.
+  claim_ru: Три материала под именем Банченко почти одними словами утверждают, что качество ночного сна прямо зависит от дневного
+    естественного света, даже в пасмурную погоду; исследование за этим ни один не называет.
+  members:
+  - finding: press:f-mp-insomnia-daylight-agree
+    relation: same
+    note_en: '2022-12-21, speaker: ''the latest scientific data show'''
+    note_ru: '2022-12-21, спикер: «последние научные данные»'
+  - finding: press:f-insomnia-daylight-determines-sleep
+    relation: same
+    note_en: 2023-02-28, same sentence in the author's voice
+    note_ru: 2023-02-28, та же фраза голосом автора
+  - finding: press:f-pn-sleep-daylight-sleep
+    relation: same
+    note_en: '2024-01-10, weaker: ''a link'' between daylight and sleep'
+    note_ru: '2024-01-10, мягче: «связь» дневного света и сна'
+  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2022-12 to 2024-01; direct quotes; wording stable,
+    postnews softens ''depends directly'' to ''a link''. · basis: An implicit catch-all (''latest scientific data''); in one
+    piece the editor names an American daylight study without a reference (f-mp-insomnia-us-daylight-study). · counter: none
+    in the corpus · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2022-12 — 2024-01; прямые цитаты; формулировка устойчива,
+    postnews смягчает «прямо зависит» до «связи». · основание: Неявная ссылка («последние научные данные»); в одном материале
+    редакция называет американское исследование дневного света без ссылки (f-mp-insomnia-us-daylight-study). · против: в корпусе
+    нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-retina-light-melatonin-chain
+  claim_en: 'The corpus repeats one light-to-melatonin mechanism: special retinal areas react to near-infrared and near-ultraviolet
+    light and drive serotonin and then melatonin synthesis; a 2023 news item shortens it to ''near-infrared light starts melatonin
+    synthesis''. No piece names a source.'
+  claim_ru: 'Корпус повторяет один механизм «свет — мелатонин»: особые зоны сетчатки реагируют на ближний инфракрасный и ультрафиолет
+    и запускают синтез серотонина, а затем мелатонина; новость 2023 года сокращает его до «ближний инфракрасный свет запускает
+    синтез мелатонина». Источник не назван ни в одном материале.'
+  members:
+  - finding: press:f-mp-insomnia-retina-regions
+    relation: same
+    note_en: 2022-12-21, speaker
+    note_ru: 2022-12-21, спикер
+  - finding: press:f-mp-insomnia-serotonin-melatonin-chain
+    relation: same
+    note_en: '2022-12-21: red and infrared signal after sunset'
+    note_ru: '2022-12-21: сигнал красного и инфракрасного света после заката'
+  - finding: press:f-insomnia-retina-nir-uv-serotonin
+    relation: same
+    note_en: 2023-02-28, author's voice
+    note_ru: 2023-02-28, голос автора
+  - finding: press:f-polar-sleep-nir-triggers-melatonin
+    relation: qualifies
+    note_en: '2023-04-27: shortened to NIR alone, without the retina or serotonin step'
+    note_ru: '2023-04-27: сокращено до одного ближнего ИК, без сетчатки и серотонина'
+  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2022-12 to 2023-04; direct quotes; the chain shortens
+    over time. · basis: Implicit literature only (mp-sleep-literature-implicit, insomnia-literature-implicit) or the speaker''s
+    own voice. · counter: Two pieces also list ultraviolet among factors that harm sleep; both records of that inconsistency
+    are open (rejected by the verifier), so it is not lifted here. · record_status: stated (writer''s record, not verified)
+    · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2022-12 — 2023-04; прямые цитаты; цепочка со временем
+    сокращается. · основание: Только неявная литература (mp-sleep-literature-implicit, insomnia-literature-implicit) или собственный
+    голос спикера. · против: Два материала также относят ультрафиолет к вредящим сну факторам; обе записи этого противоречия
+    open (отклонены верификатором), поэтому сюда не подняты. · record_status: stated (запись автора, не проверена) · evidence_level:
+    E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-red-lamps-for-sleep
+  claim_en: 'Red lamps are the corpus''s recurring practical sleep advice: they imitate sunset, help one sleep and recover,
+    and stand in when daylight is short; the speaker''s own team is said to use them, and one piece limits them (useless without
+    enough daylight). No piece names a study or data.'
+  claim_ru: 'Красные лампы — повторяющийся практический совет корпуса о сне: они имитируют закат, помогают спать и восстанавливаться
+    и заменяют недостающий дневной свет; сказано, что ими пользуется команда спикера, и в одном материале их действие ограничено
+    (бесполезны без достаточного дневного света). Исследование или данные не названы ни разу.'
+  members:
+  - finding: press:f-polar-sleep-red-lamps-better-sleep
+    relation: same
+    note_en: '2023-04-27'
+    note_ru: '2023-04-27'
+  - finding: press:f-mp-insomnia-red-lamps-in-research
+    relation: same
+    note_en: '2022-12-21: personal account, the team uses red lamps in its work and research'
+    note_ru: '2022-12-21: личный рассказ, команда использует красные лампы в работе и исследованиях'
+  - finding: press:f-pn-sleep-red-lamps
+    relation: same
+    note_en: '2024-01-10: if one cannot walk outdoors by day'
+    note_ru: '2024-01-10: если нельзя гулять днём'
+  - finding: press:f-mp-insomnia-red-lamps-limit
+    relation: qualifies
+    note_en: 'Same speaker: not effective after little time in natural light'
+    note_ru: 'Тот же спикер: неэффективны, если мало времени на естественном свете'
+  - finding: research-hub:c-red-light-restores-pineal-melatonin
+    relation: same
+    note_en: The research hub records this as a claim of ASRP papers; the press never names the paper.
+    note_ru: Хаб исследований фиксирует это как утверждение статей ASRP; пресса статью не называет.
+  - finding: research-hub:c-asrp-citations-misreport-sources
+    relation: qualifies
+    note_en: The research hub lists red light among sources overstated in ASRP papers.
+    note_ru: Хаб исследований относит красный свет к источникам, которые статьи ASRP завышают.
+  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2022-12 to 2024-01; direct; thematic link to research
+    (no study named). · basis: The speaker''s own practice and authority; one personal account of team use; nothing cited.
+    · counter: f-mp-insomnia-red-lamps-limit (the same speaker limits the advice). · record_status: stated (writer''s record,
+    not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2022-12 — 2024-01; прямые цитаты; связь с исследованиями
+    тематическая (исследование не названо). · основание: Собственная практика и авторитет спикера; один рассказ об использовании
+    командой; ссылок нет. · против: f-mp-insomnia-red-lamps-limit (тот же спикер ограничивает совет). · record_status: stated
+    (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-incandescent-lamp-basis-shifts
+  claim_en: The statement that the tungsten incandescent lamp is the only artificial light with a smooth, near-solar spectrum
+    appears in 2022 as general knowledge and in 2024 as a result of studies by Banchenko and colleagues; the studies are not
+    named in either.
+  claim_ru: Утверждение, что лампа накаливания с вольфрамовой нитью — единственный искусственный свет с ровным, близким к
+    солнечному спектром, в 2022 году подано как общее знание, а в 2024 — как результат исследований Банченко и коллег; исследования
+    не названы ни там, ни там.
+  members:
+  - finding: press:f-mp-insomnia-incandescent-spectrum
+    relation: same
+    note_en: 2022-12-21, implicit literature
+    note_ru: 2022-12-21, неявная литература
+  - finding: press:f-pn-sleep-tungsten-lamp
+    relation: same
+    note_en: 2024-01-10, now 'studies by Banchenko and colleagues' (pn-light-study, unresolved)
+    note_ru: 2024-01-10, теперь «исследования Банченко и коллег» (pn-light-study, не идентифицировано)
+  notes_en: 'kind: basis-drift · documents: 2 · strength: 2 documents, 13 months apart; raw findings, record stated. · basis:
+    Moves from an unnamed literature claim to an unnamed own-team study. · counter: none · record_status: stated (writer''s
+    record, not verified) · evidence_level: E0 (highest member level is E1)'
+  notes_ru: 'вид: basis-drift · документов: 2 · сила: 2 документа с разницей 13 месяцев; сырые находки, запись stated. · основание:
+    Переходит от неназванной литературы к неназванному исследованию своей команды. · против: нет · record_status: stated (запись
+    автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-sleep-drugs-warning-escalates
+  claim_en: The corpus warns against sleep medication without a doctor (dependence, overdose, relapse; drugs and herbs only
+    with a doctor), and one 2023 news item escalates this to pharmacy melatonin lowering the body's own melatonin and possibly
+    leading to cancer, with no study named.
+  claim_ru: Корпус предостерегает от снотворных без врача (зависимость, передозировка, рецидив; препараты и травы — только
+    с врачом), а одна новость 2023 года усиливает это до того, что аптечный мелатонин снижает собственный мелатонин и может
+    привести к раку; исследование не названо.
+  members:
+  - finding: press:f-insomnia-sleeping-pills
+    relation: same
+    note_en: '2023-02-28'
+    note_ru: '2023-02-28'
+  - finding: press:f-mp-insomnia-sleeping-pills-risk
+    relation: same
+    note_en: 2022-12-21, explainer block
+    note_ru: 2022-12-21, блок-справка
+  - finding: press:f-ldmarket-safety-disclaimer
+    relation: same
+    note_en: '2023-09-22: drugs and herbs only with a doctor'
+    note_ru: '2023-09-22: препараты и травы — только с врачом'
+  - finding: press:f-polar-sleep-pharmacy-melatonin-cancer
+    relation: qualifies
+    note_en: '2023-04-27: the strongest health claim of the corpus, unsourced'
+    note_ru: '2023-04-27: самое сильное утверждение о здоровье в корпусе, без источника'
+  - finding: press:f-polar-sleep-pharmacy-melatonin-dangerous
+    relation: qualifies
+  notes_en: 'kind: gap · documents: 4 · strength: 4 documents for the general warning; 1 document for the cancer statement.
+    · basis: No source anywhere; the cancer statement rests on the speaker''s authority only. · counter: none · record_status:
+    stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: gap · документов: 4 · сила: 4 документа — общее предостережение; 1 документ — утверждение о раке. · основание:
+    Источника нет нигде; утверждение о раке опирается только на авторитет спикера. · против: нет · record_status: stated (запись
+    автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-insomnia-explainer-reused
+  claim_en: 'The same insomnia explainer (three types, a too-short slow-wave phase, the toilet trick, anapanasati breathing,
+    apnoea, risk groups) appears in two documents: as an unattributed block in the Moskovskaya Pravda interview (2022-12-21)
+    and as the body of the piece bylined to Banchenko (2023-02-28).'
+  claim_ru: 'Одна и та же справка о бессоннице (три типа, слишком короткая фаза медленного сна, «трюк с туалетом», дыхание
+    анапанасати, апноэ, группы риска) есть в двух документах: как блок без автора в интервью «Московской правде» (2022-12-21)
+    и как основной текст материала за подписью Банченко (2023-02-28).'
+  members:
+  - finding: press:f-insomnia-three-types
+    relation: same
+  - finding: press:f-mp-insomnia-insomnia-types
+    relation: same
+  - finding: press:f-insomnia-main-feature-short-slow-wave
+    relation: same
+  - finding: press:f-mp-insomnia-slow-sleep-short
+    relation: same
+  - finding: press:f-insomnia-tip-toilet-trick
+    relation: same
+  - finding: press:f-mp-insomnia-toilet-trick
+    relation: same
+  - finding: press:f-insomnia-tip-anapanasati
+    relation: same
+    note_en: 'Both attribute the practice to yoga (two source records: anapanasati-yoga-tradition, mp-anapanasati)'
+    note_ru: 'Оба приписывают практику йоге (две записи источника: anapanasati-yoga-tradition, mp-anapanasati)'
+  - finding: press:f-mp-insomnia-anapanasati-advice
+    relation: same
+  - finding: press:f-insomnia-apnea
+    relation: same
+  - finding: press:f-mp-insomnia-apnea
+    relation: same
+  notes_en: 'kind: shared-text · documents: 2 · strength: 2 documents, 5 matched statement pairs; direct. · basis: No source
+    in either; the records classify the same text as own-text (proven) in one document and study-text (stated) in the other.
+    · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is
+    E0)'
+  notes_ru: 'вид: shared-text · документов: 2 · сила: 2 документа, 5 совпадающих пар утверждений; прямые цитаты. · основание:
+    Источника нет ни в одном; записи классифицируют один и тот же текст как own-text (proven) в одном документе и study-text
+    (stated) в другом. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший
+    уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-sleep-hygiene-then-doctor
+  claim_en: 'Sleep pieces of the corpus give the same conventional advice — regular schedule, dark quiet room, no caffeine
+    or heavy food before bed — and the same route: a general practitioner first, then specialists, a somnologist last.'
+  claim_ru: 'Материалы корпуса о сне дают одинаковый привычный совет — режим, тёмная тихая комната, без кофеина и тяжёлой
+    еды перед сном — и один маршрут: сначала терапевт, затем специалисты, сомнолог в последнюю очередь.'
+  members:
+  - finding: press:f-insomnia-sleep-hygiene-caffeine
+    relation: same
+    note_en: '2023-02-28'
+    note_ru: '2023-02-28'
+  - finding: press:f-insomnia-healthy-lifestyle-and-doctors
+    relation: same
+  - finding: press:f-pn-sleep-hygiene-one
+    relation: same
+    note_en: '2024-01-10'
+    note_ru: '2024-01-10'
+  - finding: press:f-mp-insomnia-when-to-see-somnologist
+    relation: same
+    note_en: 2022-12-21, speaker
+    note_ru: 2022-12-21, спикер
+  - finding: press:f-mp-insomnia-see-therapist-first
+    relation: same
+  - finding: press:f-tproger-sleep-conditions-advice
+    relation: same
+    note_en: '2023-09-02: dark room, comfortable bed'
+    note_ru: '2023-09-02: тёмная комната, удобная кровать'
+  notes_en: 'kind: recurring-idea · documents: 4 · strength: 4 documents, 2022-12 to 2024-01; direct. · basis: Stated as teaching;
+    no guideline is named. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest
+    member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 4 · сила: 4 документа, 2022-12 — 2024-01; прямые цитаты. · основание: Подано
+    как наставление; рекомендация (гайдлайн) не названа. · против: нет · record_status: stated (запись автора, не проверена)
+    · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-sleep-as-health-lever
+  claim_en: 'Sleep is presented as a lever of general health and thinking: deficit impairs memory, attention and immunity
+    and raises disease risk, good sleep improves cognition and creativity, and tracking body rhythms is said to predict disease.'
+  claim_ru: 'Сон подаётся как рычаг общего здоровья и мышления: недосып ухудшает память, внимание и иммунитет и повышает риск
+    болезней, хороший сон улучшает познание и творчество, а отслеживание ритмов тела, как сказано, позволяет предсказывать
+    болезни.'
+  members:
+  - finding: press:f-pn-sleep-team-deficit-cognition
+    relation: same
+    note_en: 2024-01-10, attributed to an unnamed team study
+    note_ru: 2024-01-10, приписано неназванному исследованию команды
+  - finding: press:f-pn-sleep-team-deficit-diseases
+    relation: same
+  - finding: press:f-pn-sleep-cold-study
+    relation: same
+    note_en: The one outside experiment retold (153 volunteers, rhinovirus), source probable
+    note_ru: Единственный пересказанный внешний эксперимент (153 добровольца, риновирус), источник probable
+  - finding: press:f-tproger-good-sleep-benefits
+    relation: same
+    note_en: '2023-09-02'
+    note_ru: '2023-09-02'
+  - finding: press:f-mp-insomnia-rhythm-correction-predicts-disease
+    relation: same
+    note_en: 2022-12-21, attributed to the team's SPCN 2022 report
+    note_ru: 2022-12-21, приписано докладу команды на SPCN 2022
+  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents; direct. · basis: Mostly own-team studies that are
+    not named, one retold outside experiment, and the author''s voice. · counter: none · record_status: stated (writer''s
+    record, not verified) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа; прямые цитаты. · основание: В основном неназванные исследования
+    своей команды, один пересказанный внешний эксперимент и голос автора. · против: нет · record_status: stated (запись автора,
+    не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-own-team-studies-unnamed
+  claim_en: 'When Banchenko supports a sleep or dream statement with his team''s work, the work is not identifiable: an unnamed
+    recent team study, unnamed lamp studies, an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data
+    and a forthcoming joint study with Grivtsova.'
+  claim_ru: 'Когда Банченко подкрепляет утверждение о сне или снах работой своей команды, эту работу нельзя идентифицировать:
+    неназванное недавнее исследование команды, неназванные исследования ламп, доклад на SPCN 2022 без ссылки, «подтверждённая»
+    гипотеза о какао без данных и готовящаяся совместная работа с Гривцовой.'
+  members:
+  - finding: press:f-pn-sleep-team-deficit-cognition
+    relation: same
+    note_en: 'pn-team-study: implicit, unresolved'
+    note_ru: 'pn-team-study: неявный, не идентифицирован'
+  - finding: press:f-pn-sleep-tungsten-lamp
+    relation: same
+    note_en: 'pn-light-study: implicit, unresolved'
+    note_ru: 'pn-light-study: неявный, не идентифицирован'
+  - finding: press:f-mp-insomnia-spcn-report
+    relation: same
+    note_en: 'mp-spcn-2022-report: named, unresolved'
+    note_ru: 'mp-spcn-2022-report: назван, не идентифицирован'
+  - finding: press:f-ed-econ-cocoa-hypothesis-confirmed
+    relation: same
+    note_en: Own voice, no data
+    note_ru: Собственный голос, данных нет
+  - finding: press:f-ed-econ-dream-content-rebuilt
+    relation: same
+    note_en: 'ed-grivtsova-joint-work: forthcoming, unresolved'
+    note_ru: 'ed-grivtsova-joint-work: готовится, не идентифицирован'
+  - finding: research-hub:c-alpha-eeg-audio-normalises-stress
+    relation: qualifies
+    note_en: The research hub holds the Grivtsova EEG-audio claim; the press names the collaboration, not the method.
+    note_ru: Хаб исследований содержит утверждение Гривцовой об аудио по ЭЭГ; пресса называет сотрудничество, а не метод.
+  notes_en: 'kind: gap · documents: 3 · strength: 3 documents (2022-12, 2024-01, 2024-06); direct. · basis: Self-reference
+    without a checkable record. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
+    E1 (highest member level is E1)'
+  notes_ru: 'вид: gap · документов: 3 · сила: 3 документа (2022-12, 2024-01, 2024-06); прямые цитаты. · основание: Ссылка
+    на себя без проверяемой записи. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level:
+    E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-lucid-dreaming-learnable-skill
+  claim_en: 'Lucid dreaming is taught as a learnable skill with techniques: dream diary, reality checks, a dream plan, self-suggestion
+    and waking after about 4.5 hours (an RAS laboratory employee); Banchenko''s ''several effective methods'' are said to
+    stand beside MILD and WILD. No piece shows a success rate.'
+  claim_ru: 'Осознанные сновидения преподносятся как навык, которому можно научиться техниками: дневник снов, проверки реальности,
+    план сна, самовнушение и пробуждение примерно через 4,5 часа (сотрудница лаборатории РАН); «несколько эффективных методик»
+    Банченко названы рядом с MILD и WILD. Доли успеха не приводит ни один материал.'
+  members:
+  - finding: press:f-ld-learn-blokhina-diary
+    relation: same
+    note_en: '2022-01-24'
+    note_ru: '2022-01-24'
+  - finding: press:f-ld-learn-blokhina-reality-checks
+    relation: same
+  - finding: press:f-ld-learn-blokhina-alarm
+    relation: same
+  - finding: press:f-mot-lead-methods
+    relation: same
+    note_en: '2022-01-25: ''effective'' methods, no data'
+    note_ru: '2022-01-25: «эффективные» методики, данных нет'
+  - finding: press:f-keys-aif-over-thousand-techniques
+    relation: same
+    note_en: '2021-11-17: ''more than a thousand techniques'''
+    note_ru: '2021-11-17: «более тысячи техник»'
+  - finding: press:f-ld-learn-blokhina-caution
+    relation: qualifies
+    note_en: The waking technique should not be used often
+    note_ru: Технику пробуждения не следует применять часто
+  - finding: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: qualifies
+    note_en: The research hub records the algorithm's induction claim from 18 volunteers, 11 dropouts, self-report only.
+    note_ru: 'Хаб исследований фиксирует заявку алгоритма об индукции: 18 добровольцев, 11 выбыли, только самоотчёт.'
+  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2021-11 to 2022-01; direct. · basis: Speakers''
+    own teaching and experience; LaBerge named for MILD/WILD; no study of efficacy. · counter: f-ld-learn-blokhina-caution
+    · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2021-11 — 2022-01; прямые цитаты. · основание: Собственное
+    наставление и опыт спикеров; LaBerge назван для MILD/WILD; исследования эффективности нет. · против: f-ld-learn-blokhina-caution
+    · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-lucid-dream-definitions-drift
+  claim_en: 'The corpus defines a lucid dream in different registers that do not conflict: as personal consciousness waking
+    during subconscious activity with all but motor areas available (2022), as the prefrontal cortex waking (editor, 2022),
+    as levels of awareness and control (2022), and as knowing one sleeps, steering the plot and remembering oneself, registered
+    by polysomnography (2024).'
+  claim_ru: 'Корпус определяет осознанный сон в разных регистрах, которые не противоречат друг другу: как пробуждение личного
+    сознания при активной работе подсознания, когда доступны все зоны, кроме моторных (2022); как пробуждение префронтальной
+    коры (редакция, 2022); как уровни осознания и контроля (2022); и как знание, что спишь, управление сюжетом и память о
+    себе, регистрируемые полисомнографией (2024).'
+  members:
+  - finding: press:f-ld-learn-banchenko-definition
+    relation: same
+  - finding: press:f-ld-learn-pfc-awakens
+    relation: same
+  - finding: press:f-ld-learn-blokhina-levels
+    relation: same
+  - finding: press:f-ed-econ-ld-definition
+    relation: same
+  - finding: press:f-keys-aif-control-interface
+    relation: qualifies
+    note_en: '2021: adds a ''control interface'' to the body'
+    note_ru: '2021: добавляет «интерфейс управления» телом'
+  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2021-11 to 2024-06; direct. · basis: Speakers''
+    own definitions; one unnamed ''current scientific research'' (PFC). · counter: none — differences of register, not contradictions
+    · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2021-11 — 2024-06; прямые цитаты. · основание: Собственные
+    определения спикеров; одно неназванное «современное научное исследование» (префронтальная кора). · против: нет — различия
+    регистра, а не противоречия · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень
+    членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-lucid-dream-body-health-claims
+  claim_en: Banchenko's 2021 interview gives lucid dreams powers over body and health — a control interface to autonomic processes,
+    rejuvenation, restored memory, learning languages and martial arts — and his 2024 interview expects treatment without
+    drugs through sleep correction and lucid dreams; none of this names a source.
+  claim_ru: Интервью Банченко 2021 года приписывает осознанным снам власть над телом и здоровьем — интерфейс управления вегетативными
+    процессами, омоложение, восстановление памяти, обучение языкам и единоборствам, — а интервью 2024 года ожидает лечения
+    без лекарств через коррекцию сна и осознанные сны; источник не назван нигде.
+  members:
+  - finding: press:f-keys-aif-control-interface
+    relation: same
+  - finding: press:f-keys-aif-health-rejuvenation-memory
+    relation: same
+  - finding: press:f-keys-aif-learn-skills-in-ld
+    relation: same
+  - finding: press:f-ed-econ-market-boom-forecast
+    relation: same
+    note_en: '2024-06-10'
+    note_ru: '2024-06-10'
+  - finding: press:f-mot-more-than-awareness
+    relation: same
+    note_en: '2022-01-25: ''more than awareness'' is possible'
+    note_ru: '2022-01-25: возможно «нечто большее, чем осознание»'
+  - finding: press:f-keys-aif-polyakov-may-provoke-disorders
+    relation: undermines
+    note_en: 'Same 2021 piece: an invited somnologist warns of mental disorders'
+    note_ru: 'Тот же материал 2021: приглашённый сомнолог предупреждает о психических расстройствах'
+  notes_en: 'kind: gap · documents: 3 · strength: 3 documents, 2021-11 to 2024-06; direct. · basis: Speaker''s own voice;
+    the 2022 opinion piece rests on unnamed ''data''. · counter: f-keys-aif-polyakov-may-provoke-disorders · record_status:
+    stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: gap · документов: 3 · сила: 3 документа, 2021-11 — 2024-06; прямые цитаты. · основание: Собственный голос
+    спикера; мнение 2022 года опирается на неназванные «данные». · против: f-keys-aif-polyakov-may-provoke-disorders · record_status:
+    stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-lucid-dream-risk-stances
+  claim_en: 'On the safety of lucid-dream practice the corpus holds different stances, not a contradiction: one piece prints
+    two experts who disagree (no harm vs possible mental disorders), Banchenko calls the field serious and dangerous beyond
+    a threshold, a laboratory employee limits the waking technique, and a market digest warns against self-experiment with
+    drugs and herbs.'
+  claim_ru: 'О безопасности практики осознанных снов в корпусе разные позиции, а не противоречие: один материал печатает двух
+    экспертов, которые расходятся (вреда нет — возможны психические расстройства), Банченко называет область серьёзной и опасной
+    за определённым порогом, сотрудница лаборатории ограничивает технику пробуждения, а обзор рынка предостерегает от самоэкспериментов
+    с препаратами и травами.'
+  members:
+  - finding: press:f-keys-aif-harm-speakers-disagree
+    relation: same
+    note_en: 2021-11-17, internal inconsistency of the piece
+    note_ru: 2021-11-17, внутреннее противоречие материала
+  - finding: press:f-keys-aif-polyakov-may-provoke-disorders
+    relation: same
+  - finding: press:f-ld-learn-banchenko-serious
+    relation: same
+    note_en: '2022-01-24'
+    note_ru: '2022-01-24'
+  - finding: press:f-ld-learn-blokhina-caution
+    relation: same
+  - finding: press:f-ldmarket-safety-disclaimer
+    relation: same
+    note_en: '2023-09-22'
+    note_ru: '2023-09-22'
+  notes_en: 'kind: tension · documents: 3 · strength: 3 documents; direct. · basis: Experts'' opinions; no data on harm in
+    any piece. · counter: f-keys-aif-dorokhov-no-harm is open (rejected), so the ''no harm'' side is carried only by the inconsistency
+    record. · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: tension · документов: 3 · сила: 3 документа; прямые цитаты. · основание: Мнения экспертов; данных о вреде
+    нет ни в одном материале. · против: f-keys-aif-dorokhov-no-harm — open (отклонена), поэтому сторона «вреда нет» представлена
+    только записью о противоречии. · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший
+    уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-dreams-carry-hidden-information
+  claim_en: 'A recurring idea is that dreams carry information that can be decoded: all dreams are prophetic and only decoding
+    algorithms are lacking (2021), an AI model trained on a dream database reveals hidden patterns (2023), and a new generation
+    of highly accurate dream books will come from the group''s work (2024). The 2021 statement predates the ASRP forecasting
+    papers.'
+  claim_ru: 'Повторяющаяся идея: сны несут информацию, которую можно расшифровать: все сны вещие, не хватает лишь алгоритмов
+    расшифровки (2021); модель ИИ, обученная на базе снов, выявляет скрытые закономерности (2023); из работы группы появится
+    новое поколение сонников с очень высокой точностью (2024). Утверждение 2021 года предшествует статьям ASRP о прогнозировании.'
+  members:
+  - finding: press:f-keys-aif-all-dreams-prophetic
+    relation: hypothesis_source
+    note_en: '2021-11-17'
+    note_ru: '2021-11-17'
+  - finding: press:f-ai-dream-model-trained-on-database
+    relation: same
+    note_en: 2023-06-16; database not described
+    note_ru: 2023-06-16; база не описана
+  - finding: press:f-ed-econ-new-dream-books
+    relation: same
+    note_en: 2024-06-10; forthcoming study
+    note_ru: 2024-06-10; готовящееся исследование
+  - finding: press:f-mot-hidden-information
+    relation: same
+    note_en: '2022-01-25: part of the information is guarded'
+    note_ru: '2022-01-25: часть информации охраняется'
+  - finding: research-hub:c-dreams-forecast-events-unproven
+    relation: qualifies
+    note_en: The research hub records dream-based forecasting as unproven (tiny data, null regression).
+    note_ru: Хаб исследований фиксирует прогнозирование по снам как недоказанное (крошечные данные, нулевая регрессия).
+  notes_en: 'kind: recurring-idea · documents: 4 · strength: 4 documents, 2021-11 to 2024-06; direct; thematic link to research.
+    · basis: Speaker''s voice; an undescribed dream database; a forthcoming study. · counter: none in the corpus · record_status:
+    stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 4 · сила: 4 документа, 2021-11 — 2024-06; прямые цитаты; тематическая связь
+    с исследованиями. · основание: Голос спикера; неописанная база снов; готовящееся исследование. · против: в корпусе нет
+    · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-field-hidden-or-military
+  claim_en: 'Lucid-dream and consciousness research is presented as hidden: used unofficially for military purposes, surrounded
+    by an aura of a forbidden topic, with part of the information guarded, and long under a tacit ban in science; no piece
+    names a document for any of this.'
+  claim_ru: 'Исследования осознанных снов и сознания преподносятся как скрытые: неофициально применяются в военных целях,
+    окружены аурой «запретной темы», часть информации охраняется, а в науке долго действовал негласный запрет; ни один материал
+    не называет для этого документа.'
+  members:
+  - finding: press:f-keys-aif-military-use-unofficial
+    relation: same
+    note_en: '2021-11-17'
+    note_ru: '2021-11-17'
+  - finding: press:f-mot-forbidden-topic-aura
+    relation: same
+    note_en: '2022-01-25'
+    note_ru: '2022-01-25'
+  - finding: press:f-mot-hidden-information
+    relation: same
+  - finding: press:f-ed-econ-ban-reasons
+    relation: same
+    note_en: '2024-06-10: no applied value seen, conservatism of the scientific community'
+    note_ru: '2024-06-10: не видели прикладной ценности, консерватизм научного сообщества'
+  - finding: press:f-keys-aif-no-large-research-russia
+    relation: same
+  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2021-11 to 2024-06; direct. · basis: Speaker''s
+    and author''s own voice; nothing cited. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
+    E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2021-11 — 2024-06; прямые цитаты. · основание: Собственный
+    голос спикера и автора; ссылок нет. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level:
+    E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-mod-2019-article-two-names
+  claim_en: Two interviews cite one February 2019 Russian Ministry of Defence journal article for psi-type technology, but
+    name the journal differently ('Армейский Вестник', 26 February 2019, on 'metacontact'; 'Армейский сборник', February 2019,
+    on penetrating enemy thoughts and dreams including by dream synchronisation); the corpus holds two separate source records,
+    neither opened.
+  claim_ru: Два интервью ссылаются на одну статью журнала Министерства обороны России за февраль 2019 года о пси-технологиях,
+    но называют журнал по-разному («Армейский Вестник», 26 февраля 2019, о «метаконтакте»; «Армейский сборник», февраль 2019,
+    о проникновении в мысли и сны противника, в том числе через синхронизацию снов); в корпусе две отдельные записи источника,
+    ни одна не открыта.
+  members:
+  - finding: press:f-nrev-metacontact-article-2019
+    relation: same
+    note_en: 2021-08-10, source nrev-armeyskiy-vestnik-2019
+    note_ru: 2021-08-10, источник nrev-armeyskiy-vestnik-2019
+  - finding: press:f-ed-econ-army-collection-2019
+    relation: same
+    note_en: 2024-06-10, source ed-army-collection-2019
+    note_ru: 2024-06-10, источник ed-army-collection-2019
+  notes_en: 'kind: shared-source · documents: 2 · strength: 2 documents, ~3 years apart; same speaker; direct. · basis: A
+    named but unresolved media article; whether it is one work is not established. · counter: none · record_status: stated
+    (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: shared-source · документов: 2 · сила: 2 документа с разницей ~3 года; один спикер; прямые цитаты. · основание:
+    Названная, но не идентифицированная статья; что это одна работа, не установлено. · против: нет · record_status: stated
+    (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-who-leads-the-field
+  claim_en: 'Where the field is led differs by topic, without contradiction: Banchenko says Russia has no large official dream
+    research unlike the USA (2021) and that Japan, the USA and Europe lead (2021); in 2024 French researchers led, then the
+    USA, with others catching up; but in wireless neurointerfaces and biological communication he says Russia holds primacy
+    (2021).'
+  claim_ru: 'Кто лидирует, зависит от темы, и противоречия здесь нет: Банченко говорит, что в России нет крупных официальных
+    исследований снов в отличие от США (2021) и что лидируют Япония, США и Европа (2021); в 2024 году — что лидировали французы,
+    затем США, а другие догоняют; но в беспроводных нейроинтерфейсах и биологической связи, по его словам, первенство у России
+    (2021).'
+  members:
+  - finding: press:f-keys-aif-no-large-research-russia
+    relation: same
+  - finding: press:f-keys-aif-leaders-japan-us-europe
+    relation: same
+  - finding: press:f-ed-econ-ld-research-geography
+    relation: same
+  - finding: press:f-nrev-russia-leads-bio-comm
+    relation: qualifies
+    note_en: Different field (biological communication), so not a contradiction
+    note_ru: Другая область (биологическая связь), поэтому не противоречие
+  notes_en: 'kind: tension · documents: 3 · strength: 3 documents, one speaker; direct. · basis: Speaker''s statements; the
+    biological-communication primacy leans on unnamed Russian publications. · counter: none · record_status: stated (writer''s
+    record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: tension · документов: 3 · сила: 3 документа, один спикер; прямые цитаты. · основание: Утверждения спикера;
+    первенство в биологической связи опирается на неназванные российские публикации. · против: нет · record_status: stated
+    (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-lucid-dream-history-canon
+  claim_en: The history the corpus tells of dream and lucid-dream research rests on a small canon of named classics — Freud
+    (in two documents), Hervey de Saint-Denys's 1867 work, van Eeden 1913 and LaBerge — each retold in one sentence and not
+    opened.
+  claim_ru: История исследований снов и осознанных снов в корпусе опирается на небольшой канон названных классиков — Фрейд
+    (в двух документах), труд 1867 года из Франции, ван Эден 1913 и Лаберж — каждый пересказан одной фразой и не открыт.
+  members:
+  - finding: press:f-keys-aif-freud-royal-road
+    relation: same
+    note_en: 2021-11-17, freud-royal-road-keys-aif
+    note_ru: 2021-11-17, freud-royal-road-keys-aif
+  - finding: press:f-mot-freud-legitimacy
+    relation: same
+    note_en: 2022-01-25, mot-freud-1900
+    note_ru: 2022-01-25, mot-freud-1900
+  - finding: press:f-mot-work-1867
+    relation: same
+  - finding: press:f-mot-van-eeden-1913
+    relation: same
+  - finding: press:f-mot-laberge-device
+    relation: same
+  - finding: press:f-ed-econ-ld-research-history
+    relation: same
+    note_en: '2024-06-10: ignored by journals until 1979, no work named'
+    note_ru: '2024-06-10: журналы игнорировали до 1979, работа не названа'
+  notes_en: 'kind: shared-source · documents: 3 · strength: 3 documents; Freud is the only classic of the field named in two
+    documents. · basis: Named classics (book, article); one-sentence retellings. · counter: none · record_status: stated (writer''s
+    record, not verified) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: shared-source · документов: 3 · сила: 3 документа; Фрейд — единственный классик области, названный в двух
+    документах. · основание: Названные классики (книга, статья); пересказ в одну фразу. · против: нет · record_status: stated
+    (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-lucid-dream-market-exists
+  claim_en: 'A market of lucid dreams exists in the corpus from 2023: a digest says one large market review was made by a
+    group led by Banchenko (2023-09), and in 2024 Banchenko calls it the ''Banchenko Market'', a paradigm of his group''s
+    August 2023 economic paper that already influences world markets.'
+  claim_ru: 'Рынок осознанных снов существует в корпусе с 2023 года: обзор сообщает, что большой обзор рынка сделала группа
+    под руководством Банченко (2023-09), а в 2024 году Банченко называет его «Рынком Банченко» — парадигмой экономической
+    статьи его группы августа 2023 года, которая уже влияет на мировые рынки.'
+  members:
+  - finding: press:f-ldmarket-market-exists
+    relation: same
+    note_en: '2023-09-22'
+    note_ru: '2023-09-22'
+  - finding: press:f-ldmarket-review-by-banchenko-group
+    relation: same
+    note_en: Source banchenko-lucid-dream-market-review (unresolved, no asrp_ref)
+    note_ru: Источник banchenko-lucid-dream-market-review (не идентифицирован, без asrp_ref)
+  - finding: press:f-ed-econ-ld-market-exists
+    relation: same
+    note_en: '2024-06-10'
+    note_ru: '2024-06-10'
+  - finding: press:f-ed-econ-market-paper
+    relation: explains
+    note_en: Retells the ASRP market paper
+    note_ru: Пересказывает статью ASRP о рынке
+  - finding: press:f-ed-econ-economy-new-reality
+    relation: same
+  - finding: research-hub:c-dream-market-not-deployed
+    relation: qualifies
+    note_en: The research hub records the dream exchange as a conceptual proposal, not an operating market; the press speaks
+      of a goods market, which is a different object.
+    note_ru: Хаб исследований фиксирует биржу снов как концепцию, а не действующий рынок; пресса говорит о рынке товаров,
+      это другой объект.
+  - finding: research-hub:c-asrp-names-reused-for-different-things
+    relation: qualifies
+    note_en: '''Banchenko Market'' names both a goods market and an NFT funding model here.'
+    note_ru: «Рынок Банченко» здесь называет и рынок товаров, и модель NFT-финансирования.
+  notes_en: 'kind: presentation-over-time · documents: 2 · strength: 2 documents, 2023-09 and 2024-06; direct. · basis: ASRP''s
+    own market paper and the speaker''s statements; no market figures in either piece. · counter: none · record_status: stated
+    (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: presentation-over-time · документов: 2 · сила: 2 документа, 2023-09 и 2024-06; прямые цитаты. · основание:
+    Собственная статья ASRP о рынке и утверждения спикера; цифр рынка нет ни в одном материале. · против: нет · record_status:
+    stated (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-cocoa-hypothesis-to-confirmed
+  claim_en: 'Cocoa and lucid dreams move from hypothesis to confirmation without data: the 2023 market digest says ''a hypothesis
+    exists'' that cocoa influences lucid-dream induction; the 2024 interview says the group obtained confirmation and links
+    a rise of almost 90% in a cocoa importer''s shares and in cocoa futures to the release of its economic paper.'
+  claim_ru: 'Какао и осознанные сны переходят от гипотезы к подтверждению без данных: обзор рынка 2023 года говорит, что «существует
+    гипотеза» о влиянии какао на индукцию осознанных снов; интервью 2024 года — что группа получила подтверждение, и связывает
+    рост почти на 90% акций импортёра какао и фьючерсов на какао с выходом её экономической статьи.'
+  members:
+  - finding: press:f-ldmarket-cocoa-hypothesis
+    relation: same
+    note_en: 2023-09-22, hypothesis
+    note_ru: 2023-09-22, гипотеза
+  - finding: press:f-ed-econ-cocoa-hypothesis-confirmed
+    relation: qualifies
+    note_en: 2024-06-10, 'confirmation', no data
+    note_ru: 2024-06-10, «подтверждение», данных нет
+  - finding: press:f-ed-econ-cocoa-stock-rise
+    relation: explains
+    note_en: Retells the market paper and adds a market-move correlation
+    note_ru: Пересказывает статью о рынке и добавляет корреляцию с движением рынка
+  notes_en: 'kind: presentation-over-time · documents: 2 · strength: 2 documents, 9 months apart; direct. · basis: 2023: unnamed
+    literature; 2024: own voice and ASRP''s paper; no test, sample or price data shown. · counter: none · record_status: stated
+    (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: presentation-over-time · документов: 2 · сила: 2 документа с разницей 9 месяцев; прямые цитаты. · основание:
+    2023: неназванная литература; 2024: собственный голос и статья ASRP; ни проверки, ни выборки, ни ценовых данных. · против:
+    нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-market-lists-shared-2023-2024
+  claim_en: The 2023 market digest and the 2024 interview carry the same lists — essential oils for brighter dreams per aromatherapists,
+    pu-shong tea, mugwort and galangal tea, and a diet of vitamin B6, potassium, magnesium, choline and tryptophan with egg
+    yolks, bananas, milk, yoghurt, oatmeal and nuts — and the interview ties the diet to the group's market paper.
+  claim_ru: Обзор рынка 2023 года и интервью 2024 года содержат одни и те же списки — эфирные масла для ярких снов по словам
+    ароматерапевтов, чай пушонг, полынь и калган, и диета с витамином B6, калием, магнием, холином и триптофаном из желтков,
+    бананов, молока, йогурта, овсянки и орехов, — а интервью связывает диету со статьёй группы о рынке.
+  members:
+  - finding: press:f-ldmarket-aromatherapists-oils
+    relation: same
+    note_en: '2023-09-22'
+    note_ru: '2023-09-22'
+  - finding: press:f-ed-econ-essential-oils
+    relation: same
+    note_en: '2024-06-10'
+    note_ru: '2024-06-10'
+  - finding: press:f-ed-econ-herbs-teas
+    relation: same
+  - finding: press:f-ed-econ-nutrients-diet
+    relation: explains
+    note_en: Rests on the ASRP market paper
+    note_ru: Опирается на статью ASRP о рынке
+  notes_en: 'kind: shared-text · documents: 2 · strength: 2 documents; direct. The digest''s herb and diet records are open
+    (rejected), so only the oils pair is matched there. · basis: Aromatherapists (tradition), unnamed scientists, ASRP''s
+    market paper. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member
+    level is E0)'
+  notes_ru: 'вид: shared-text · документов: 2 · сила: 2 документа; прямые цитаты. Записи обзора о травах и диете — open (отклонены),
+    поэтому сопоставлена только пара о маслах. · основание: Ароматерапевты (традиция), неназванные учёные, статья ASRP о рынке.
+    · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов —
+    E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-bfs-purpose-drifts
+  claim_en: 'ASRP''s Body Food System appears in three documents and its purpose drifts: a 2018 concept of food chosen by
+    genetic tests against disease risk (2021), food by the person''s and the microbiome''s genetic code born from an observation
+    about staff diet (2023), and a system that picks a diet from DNA tests for the most effective lucid-dream induction and
+    sleep (2024).'
+  claim_ru: 'Body Food System ASRP появляется в трёх документах, и его назначение смещается: концепция 2018 года — подбор
+    еды по генетическим тестам против риска болезней (2021); еда по генетическому коду человека и микробиома, родившаяся из
+    наблюдения за питанием сотрудников (2023); система, подбирающая диету по ДНК-тестам для самой эффективной индукции осознанных
+    снов и качества сна (2024).'
+  members:
+  - finding: press:f-geneticfood-bfs-2018-concept
+    relation: same
+    note_en: '2021-10-07'
+    note_ru: '2021-10-07'
+  - finding: press:f-geneticfood-bfs-how-it-works
+    relation: same
+  - finding: press:f-invest-fail-bfs-idea
+    relation: same
+    note_en: '2023-09-15'
+    note_ru: '2023-09-15'
+  - finding: press:f-ed-econ-body-food-system
+    relation: qualifies
+    note_en: '2024-06-10: purpose now lucid-dream induction and sleep'
+    note_ru: '2024-06-10: назначение теперь — индукция осознанных снов и сон'
+  - finding: press:f-geneticfood-nutrigenetics-disputed
+    relation: qualifies
+    note_en: The 2021 piece itself says nutrigenetics is disputed
+    note_ru: Сам материал 2021 года говорит, что нутригенетика спорна
+  notes_en: 'kind: presentation-over-time · documents: 3 · strength: 3 documents, 2021-10 to 2024-06; direct. · basis: A US
+    Copyright Office record (a registration, not a patent) and the authors'' own account; no product, user or result. · counter:
+    f-geneticfood-nutrigenetics-disputed · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest
+    member level is E1)'
+  notes_ru: 'вид: presentation-over-time · документов: 3 · сила: 3 документа, 2021-10 — 2024-06; прямые цитаты. · основание:
+    Запись Бюро авторского права США (регистрация, не патент) и собственный рассказ авторов; ни продукта, ни пользователей,
+    ни результатов. · против: f-geneticfood-nutrigenetics-disputed · record_status: stated (запись автора, не проверена) ·
+    evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-bfs-copyright-record-shared
+  claim_en: 'Two documents rest the BFS concept on one record, a US Copyright Office public record: one says ASRP developed
+    the concept in 2018, the other that the narrator registered a vision document ''in the Library of Congress''; it is a
+    copyright registration, not a patent, and neither piece calls it a patent.'
+  claim_ru: 'Два документа опирают концепцию BFS на одну запись — публичную запись Бюро авторского права США: один говорит,
+    что ASRP разработала концепцию в 2018 году, другой — что рассказчик зарегистрировал «документ видения» «в Библиотеке Конгресса»;
+    это регистрация авторского права, не патент, и ни один материал не называет её патентом.'
+  members:
+  - finding: press:f-geneticfood-bfs-2018-concept
+    relation: same
+  - finding: press:f-invest-fail-vision-doc-registered
+    relation: same
+  notes_en: 'kind: shared-source · documents: 2 · strength: 2 documents, 2021-10 and 2023-09; direct; the corpus''s only resolved
+    ASRP-owned record besides the papers. · basis: asrp-body-food-system-record (own-publication, explicit, resolved). · counter:
+    none · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: shared-source · документов: 2 · сила: 2 документа, 2021-10 и 2023-09; прямые цитаты; единственная идентифицированная
+    собственная запись ASRP в корпусе помимо статей. · основание: asrp-body-food-system-record (own-publication, explicit,
+    resolved). · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E1 (наибольший уровень
+    членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-finland-diet-story-unreferenced
+  claim_en: 'Finland is the corpus''s recurring diet evidence and is never referenced: one piece cites studies ''in many countries,
+    for example Finland'' linking food quality to chronic disease, the other retells a Finnish regional diet intervention
+    that raised life expectancy; two separate source records, no study named.'
+  claim_ru: 'Финляндия — повторяющийся довод корпуса о питании, и ссылки на неё нет: один материал ссылается на исследования
+    «во многих странах, например в Финляндии», связывающие качество еды с хроническими болезнями, другой пересказывает финскую
+    региональную диетическую программу, увеличившую продолжительность жизни; две отдельные записи источника, исследование
+    не названо.'
+  members:
+  - finding: press:f-geneticfood-country-studies-correlation
+    relation: same
+    note_en: '2021-10-07'
+    note_ru: '2021-10-07'
+  - finding: press:f-invest-fail-finland-mortality-diet
+    relation: same
+    note_en: '2023-09-15'
+    note_ru: '2023-09-15'
+  notes_en: 'kind: gap · documents: 2 · strength: 2 documents sharing an author; raw findings, record stated. · basis: Implicit
+    (finland-and-other-country-nutrition-studies unresolved; finland-diet-studies probable). · counter: none · record_status:
+    stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: gap · документов: 2 · сила: 2 документа с общим автором; сырые находки, запись stated. · основание: Неявные
+    (finland-and-other-country-nutrition-studies — не идентифицирован; finland-diet-studies — probable). · против: нет · record_status:
+    stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-dream-sync-retold-stronger
+  claim_en: 'Three press pieces retell ASRP''s dream-synchronisation pilot: the CTO''s 2023 column states more than the study
+    concludes (hypothesis ''confirmed'', including lucid dreams, ''a discovery''); the 2024 interview matches the study''s
+    own conclusion (''learned to partially synchronise dreams'') but drops its caveats; the January 2024 news item keeps ''according
+    to the authors''. The research corners record the study as an 8-person uncontrolled pilot that cannot show causation.'
+  claim_ru: 'Три материала пересказывают пилот ASRP по синхронизации снов: колонка CTO 2023 года говорит больше, чем заключает
+    исследование (гипотеза «подтвердилась», включая осознанные сны, «открытие»); интервью 2024 года совпадает с собственным
+    выводом исследования («научились частично синхронизировать сны»), но без его оговорок; новость января 2024 года сохраняет
+    «по словам авторов». Исследовательские уголки фиксируют исследование как неконтролируемый пилот на 8 человек, который
+    не может показать причинность.'
+  members:
+  - finding: press:f-tp-pet-result-one
+    relation: explains
+    note_en: '2023-09-05: ''confirmed'', no numbers'
+    note_ru: '2023-09-05: «подтвердилась», без цифр'
+  - finding: press:f-tp-pet-conclusion-discovery
+    relation: qualifies
+    note_en: Calls the study a scientific discovery
+    note_ru: Называет исследование научным открытием
+  - finding: press:f-ed-econ-sync-partial
+    relation: explains
+    note_en: '2024-06-10'
+    note_ru: '2024-06-10'
+  - finding: press:f-sync-dream-sync-real-says-authors
+    relation: explains
+    note_en: '2024-01-18: attributed to the authors'
+    note_ru: '2024-01-18: со ссылкой на авторов'
+  - finding: press:f-sync-dream-dreams-2-5x
+    relation: explains
+    note_en: The only figure retold (2.5 times)
+    note_ru: Единственная пересказанная цифра (в 2,5 раза)
+  - finding: banchenko-dream-research:p-content-change
+    relation: same
+    note_en: 'Study premise: group-featuring dreams 21 to 55'
+    note_ru: 'Посылка исследования: сны с группой 21 → 55'
+  - finding: banchenko-dream-research:p-pilot-small-uncontrolled
+    relation: undermines
+    note_en: '8 people, no control: causation not shown'
+    note_ru: '8 человек, без контроля: причинность не показана'
+  - finding: research-hub:c-dream-sync-pilot-confounded-no-control
+    relation: undermines
+  notes_en: 'kind: chain-stronger-than-study · documents: 3 · strength: 3 documents, 2023-09 to 2024-06; 2 direct links (news
+    item), others thematic. · basis: ASRP''s own study (OSF record and preprint); retold by an ASRP author, by the PI in interview,
+    and by an unidentified outlet. · counter: banchenko-dream-research:p-pilot-small-uncontrolled; research-hub:c-dream-sync-pilot-confounded-no-control
+    · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: chain-stronger-than-study · документов: 3 · сила: 3 документа, 2023-09 — 2024-06; 2 прямые связи (новость),
+    остальные тематические. · основание: Собственное исследование ASRP (запись OSF и препринт); пересказано автором из ASRP,
+    руководителем в интервью и неустановленным изданием. · против: banchenko-dream-research:p-pilot-small-uncontrolled; research-hub:c-dream-sync-pilot-confounded-no-control
+    · record_status: stated (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-dream-sync-lucid-result-diverges
+  claim_en: 'On lucid dreams the retellings diverge: the 2023 column says dreams synchronised ''including lucid dreams'',
+    while the 2024 news item says the number of lucid dreams did not increase, as the study reports (62 to 48). The two statements
+    can both hold, so this is a divergence of emphasis, not a contradiction.'
+  claim_ru: 'Об осознанных снах пересказы расходятся: колонка 2023 года говорит, что сны синхронизировались «включая осознанные»,
+    а новость 2024 года — что число осознанных снов не выросло, как и сообщает исследование (62 → 48). Оба утверждения могут
+    быть верны одновременно, поэтому это расхождение акцентов, а не противоречие.'
+  members:
+  - finding: press:f-tp-pet-result-one
+    relation: explains
+  - finding: press:f-sync-dream-lucid-not-increased
+    relation: explains
+    note_en: Matches the study
+    note_ru: Совпадает с исследованием
+  - finding: banchenko-dream-research:p-lucid-not-raised
+    relation: same
+  - finding: research-hub:c-dream-sync-lucid-not-raised
+    relation: same
+  notes_en: 'kind: tension · documents: 2 · strength: 2 documents, 4 months apart; one direct, one thematic link. · basis:
+    ASRP study. · counter: banchenko-dream-research:p-lucid-not-raised cuts against the 2023 emphasis. · record_status: stated
+    (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: tension · документов: 2 · сила: 2 документа с разницей 4 месяца; одна прямая, одна тематическая связь. ·
+    основание: Исследование ASRP. · против: banchenko-dream-research:p-lucid-not-raised противоречит акценту 2023 года. ·
+    record_status: stated (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-dream-sync-group-size-drift
+  claim_en: 'The group behind dream synchronisation is sized differently: a group of seven in the 2024 interview, an assumed
+    minimum of seven (six in ordinary sleep, one lucid) in the January 2024 news item, against 8 participants in the study.'
+  claim_ru: 'Размер группы в синхронизации снов указан по-разному: группа из семи в интервью 2024 года, предполагаемый минимум
+    семь (шесть в обычном сне, один в осознанном) в новости января 2024 года — против 8 участников в исследовании.'
+  members:
+  - finding: press:f-ed-econ-sync-partial
+    relation: explains
+    note_en: '''a group of seven people'''
+    note_ru: «группа из семи человек»
+  - finding: press:f-sync-dream-min-seven-people
+    relation: explains
+    note_en: A design assumption, not the sample
+    note_ru: Допущение дизайна, а не выборка
+  - finding: banchenko-dream-research:f-p1-dream-sync-participants
+    relation: qualifies
+    note_en: 8 participants
+    note_ru: 8 участников
+  notes_en: 'kind: chain-drift · documents: 2 · strength: 2 documents; thematic. · basis: ASRP study. · counter: banchenko-dream-research:f-p1-dream-sync-participants
+    · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: chain-drift · документов: 2 · сила: 2 документа; тематически. · основание: Исследование ASRP. · против:
+    banchenko-dream-research:f-p1-dream-sync-participants · record_status: stated (запись автора, не проверена) · evidence_level:
+    E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-dream-ai-model-accuracy-claimed
+  claim_en: 'ASRP''s AI dream-matching model is presented as accurate without any figure: ''unique'' and ''indispensable''
+    (2023-06), ''statistically significant increase in accuracy'' and ''recognises matches with high accuracy'' (2023-09),
+    and as having identified common elements in the whole group''s dreams (2024-06). The research corners record its code,
+    data and hold-out check as unpublished.'
+  claim_ru: 'Модель ИИ ASRP для сопоставления снов преподносится как точная без единой цифры: «уникальная» и «незаменимая»
+    (2023-06), «статистически значимый рост точности» и «распознаёт совпадения с высокой точностью» (2023-09), выявила общие
+    элементы снов всей группы (2024-06). Исследовательские уголки фиксируют, что её код, данные и проверка на отложенной выборке
+    не опубликованы.'
+  members:
+  - finding: press:f-ai-dream-model-model-presented
+    relation: same
+    note_en: '2023-06-16'
+    note_ru: '2023-06-16'
+  - finding: press:f-ai-dream-model-indispensable-claim
+    relation: same
+  - finding: press:f-tp-pet-result-accuracy
+    relation: explains
+    note_en: 2023-09-05, no figure, test or p-value
+    note_ru: 2023-09-05, без цифры, теста и p
+  - finding: press:f-tp-pet-result-ai-recognises
+    relation: explains
+  - finding: press:f-ed-econ-ai-common-elements
+    relation: explains
+    note_en: '2024-06-10'
+    note_ru: '2024-06-10'
+  - finding: banchenko-dream-research:p-ai-matching
+    relation: same
+  - finding: research-hub:c-ai-dream-matching-unpublished
+    relation: undermines
+  - finding: research-hub:c-kapustin-matching-algorithm-unverifiable
+    relation: undermines
+  notes_en: 'kind: chain-stronger-than-study · documents: 3 · strength: 3 documents, 2023-06 to 2024-06; direct links in 2
+    documents. · basis: ASRP''s own study and own model; named software products; no evaluation. · counter: research-hub:c-ai-dream-matching-unpublished;
+    research-hub:c-kapustin-matching-algorithm-unverifiable · record_status: stated (writer''s record, not verified) · evidence_level:
+    E1 (highest member level is E1)'
+  notes_ru: 'вид: chain-stronger-than-study · документов: 3 · сила: 3 документа, 2023-06 — 2024-06; прямые связи в 2 документах.
+    · основание: Собственное исследование и модель ASRP; названные программные продукты; оценки нет. · против: research-hub:c-ai-dream-matching-unpublished;
+    research-hub:c-kapustin-matching-algorithm-unverifiable · record_status: stated (запись автора, не проверена) · evidence_level:
+    E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-sync-mechanism-field-or-rhythm
+  claim_en: 'The mechanism offered for linking minds is a field or rhythm hypothesis throughout: a biological medium, a kind
+    of field, forming a collective consciousness, and brain-rhythm coordination (2024); meme theory plus brain-rhythm synchronisation
+    (2023); the brain synchronising with natural radio emission and the Schumann resonance (2022); the brain as interface
+    to consciousness as a field form of life (2021). No piece measures a signal.'
+  claim_ru: 'Механизм связи между сознаниями везде — гипотеза поля или ритма: биологическая среда, некое поле, образующее
+    коллективное сознание, и координация ритмов мозга (2024); теория мемов плюс синхронизация ритмов мозга (2023); мозг синхронизируется
+    с естественным радиоизлучением и резонансом Шумана (2022); мозг как интерфейс к сознанию — полевой форме жизни (2021).
+    Ни один материал не измеряет сигнал.'
+  members:
+  - finding: press:f-sync-dream-banchenko-hypothesis
+    relation: same
+    note_en: '2024-01-18'
+    note_ru: '2024-01-18'
+  - finding: press:f-sync-dream-rhythm-coordination
+    relation: same
+  - finding: press:f-tp-pet-hypothesis-memes
+    relation: explains
+    note_en: '2023-09-05'
+    note_ru: '2023-09-05'
+  - finding: press:f-mp-insomnia-schumann-urban-em
+    relation: same
+    note_en: '2022-12-21'
+    note_ru: '2022-12-21'
+  - finding: press:f-nrev-brain-biological-interface
+    relation: same
+    note_en: '2021-08-10'
+    note_ru: '2021-08-10'
+  - finding: research-hub:c-em-schumann-mechanism-is-hypothesis
+    relation: same
+  - finding: research-hub:c-sync-pilot-measured-no-brain-signal
+    relation: qualifies
+  notes_en: 'kind: basis · documents: 4 · strength: 4 documents, 2021-08 to 2024-01; thematic. · basis: Unnamed brain-rhythm
+    science, meme theory (probable), the Blokhin concept, the speaker''s own voice. · counter: research-hub:c-sync-pilot-measured-no-brain-signal
+    · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: basis · документов: 4 · сила: 4 документа, 2021-08 — 2024-01; тематически. · основание: Неназванная наука
+    о ритмах мозга, теория мемов (probable), концепция Блохина, собственный голос спикера. · против: research-hub:c-sync-pilot-measured-no-brain-signal
+    · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-sync-caveats-only-outside-asrp
+  claim_en: Among pieces retelling the synchronisation study, only the January 2024 news item — authorship unknown, no ASRP
+    person quoted — says the work has not passed peer review and the method has no confirmation; the ASRP CTO's column calls
+    the result a discovery and the PI's interview states it without limits.
+  claim_ru: Из материалов, пересказывающих исследование синхронизации, только новость января 2024 года — автор неизвестен,
+    никто из ASRP не цитируется — говорит, что работа не проходила рецензирование, а метод не имеет подтверждений; колонка
+    CTO ASRP называет результат открытием, а интервью руководителя излагает его без оговорок.
+  members:
+  - finding: press:f-sync-dream-not-peer-reviewed
+    relation: same
+    note_en: Editor's statement about the piece's subject
+    note_ru: Утверждение редакции о предмете материала
+  - finding: press:f-sync-dream-method-unconfirmed
+    relation: same
+  - finding: press:f-tp-pet-conclusion-discovery
+    relation: undermines
+    note_en: No caveat in the ASRP-authored column
+    note_ru: В колонке автора из ASRP оговорок нет
+  - finding: press:f-ed-econ-sync-partial
+    relation: explains
+  notes_en: 'kind: presentation · documents: 3 · strength: 3 documents; direct. · basis: Editorial caveat in one piece; none
+    elsewhere. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest member
+    level is E1)'
+  notes_ru: 'вид: presentation · документов: 3 · сила: 3 документа; прямые цитаты. · основание: Редакционная оговорка в одном
+    материале; в остальных нет. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E1 (наибольший
+    уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-banchenko-algorithm-paper-cited-for-different-things
+  claim_en: 'One ASRP paper, the Banchenko Algorithm study, is the corpus''s most-used source (4 documents) and is cited for
+    different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis
+    of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly people
+    (2024-01). The research hub records the paper as an induction study of 18 volunteers with 11 dropouts and self-report.'
+  claim_ru: 'Одна статья ASRP — исследование «Алгоритм Банченко» — самый используемый источник корпуса (4 документа), и на
+    неё ссылаются ради разных результатов: программисты лидировали во входе в осознанные сны и видели более длинные и яркие
+    сны (2023-09); она — основа ИИ-экосистемы для снов (2023-06); кальцификация шишковидной железы — главная причина нарушений
+    сна у относительно здоровых пожилых (2024-01). Хаб исследований фиксирует статью как исследование индукции на 18 добровольцах,
+    11 из которых выбыли, с самоотчётом.'
+  members:
+  - finding: press:f-tproger-banchenko-algorithm-professions
+    relation: explains
+    note_en: Profession breakdown not in the research record
+    note_ru: Разбивки по профессиям в записи исследования нет
+  - finding: press:f-tproger-programmers-lucid-more-often
+    relation: explains
+  - finding: press:f-ai-dream-model-ecosystem-based-on-study
+    relation: explains
+  - finding: press:f-pn-sleep-pineal-calcification
+    relation: explains
+    note_en: Source alias pn-calcification-paper merged into banchenko-algorithm-paper at assembly
+    note_ru: Алиас источника pn-calcification-paper объединён с banchenko-algorithm-paper при сборке
+  - finding: press:f-tproger-bukach-banchenko-algorithm-article
+    relation: qualifies
+    note_en: '2023-09-03: a neurologist says a ''British journal'' article on the algorithm confirms lifelong neuroplasticity;
+      separate unresolved source'
+    note_ru: '2023-09-03: невролог говорит, что статья «британского журнала» об алгоритме подтверждает пожизненную нейропластичность;
+      отдельный неидентифицированный источник'
+  - finding: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: qualifies
+  - finding: research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18
+    relation: undermines
+  - finding: research-hub:c-lucid-dreams-judged-without-eeg
+    relation: qualifies
+  notes_en: 'kind: chain-stronger-than-study · documents: 4 · strength: 4 documents (5 with the unresolved ''British journal''
+    quote), 2023-06 to 2024-01; 3 direct. · basis: ASRP''s own paper (banchenko-algorithm-paper, asrp_ref banchenko-dream-research).
+    · counter: research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18 · record_status: stated (writer''s record, not verified)
+    · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: chain-stronger-than-study · документов: 4 · сила: 4 документа (5 с неидентифицированной цитатой о «британском
+    журнале»), 2023-06 — 2024-01; 3 прямые. · основание: Собственная статья ASRP (banchenko-algorithm-paper, asrp_ref banchenko-dream-research).
+    · против: research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18 · record_status: stated (запись автора, не проверена)
+    · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-asrp-research-retold-by-asrp-voices
+  claim_en: 'ASRP research reaches the press mostly through ASRP voices: of the 5 documents with findings resting on an ASRP
+    study record, 3 are bylined by ASRP''s CTO and 2 present Banchenko as speaker or author; the one retelling with no ASRP
+    byline or speaker (January 2024, authorship unknown) cites the preprint, which the source records do not mark as ASRP
+    research.'
+  claim_ru: 'Исследования ASRP попадают в прессу в основном голосами ASRP: из 5 документов с находками на записях исследований
+    ASRP 3 подписаны CTO ASRP и 2 подают Банченко как спикера или автора; единственный пересказ без подписи и спикера ASRP
+    (январь 2024, автор неизвестен) ссылается на препринт, который записи источников не помечают как исследование ASRP.'
+  members:
+  - finding: press:f-tproger-author-cto-asrp
+    relation: same
+  - finding: press:f-tp-pet-byline
+    relation: same
+  - finding: press:f-ai-dream-model-byline
+    relation: same
+  - finding: press:f-pn-sleep-byline
+    relation: same
+    note_en: Banchenko named as author of the material
+    note_ru: Банченко назван автором материала
+  - finding: press:f-ed-econ-market-paper
+    relation: explains
+    note_en: Interview, Banchenko as speaker
+    note_ru: Интервью, Банченко — спикер
+  - finding: press:f-sync-dream-preprint-osf-jan-2024
+    relation: explains
+    note_en: Source pr-preprint has no asrp_ref
+    note_ru: У источника pr-preprint нет asrp_ref
+  notes_en: 'kind: presentation · documents: 6 · strength: 6 documents; counts computed from sources.yaml (asrp_ref) and findings.
+    · basis: Bylines and source records. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
+    E1 (highest member level is E1)'
+  notes_ru: 'вид: presentation · документов: 6 · сила: 6 документов; подсчёт по sources.yaml (asrp_ref) и находкам. · основание:
+    Подписи и записи источников. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E1
+    (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-banchenko-titles-vary
+  claim_en: 'Outlets introduce Banchenko under changing titles: psychokinetic, mystic and lucid-dream researcher (2021-2023),
+    head of a robotics company''s European office (2021), inventor and software engineer (2022), writer, inventor and entrepreneur
+    (2023), investor and head of the international research group ASRP (2023), and enthusiast scientist heading the group
+    (2024).'
+  claim_ru: 'Издания представляют Банченко под меняющимися титулами: психокинетик, мистик и исследователь осознанных снов
+    (2021–2023), глава европейского представительства робототехнической компании (2021), изобретатель и программист (2022),
+    писатель, изобретатель и предприниматель (2023), инвестор и руководитель международной исследовательской группы ASRP (2023),
+    учёный-энтузиаст во главе группы (2024).'
+  members:
+  - finding: press:f-nrev-intro-role
+    relation: same
+    note_en: '2021-08-10'
+    note_ru: '2021-08-10'
+  - finding: press:f-ppd-arg-banchenko-intro
+    relation: same
+    note_en: '2021-10-27'
+    note_ru: '2021-10-27'
+  - finding: press:f-keys-aif-banchenko-intro
+    relation: same
+    note_en: '2021-11-17'
+    note_ru: '2021-11-17'
+  - finding: press:f-btc-nft-banchenko-intro
+    relation: same
+    note_en: '2022-09-23'
+    note_ru: '2022-09-23'
+  - finding: press:f-mp-insomnia-intro-titles
+    relation: same
+    note_en: '2022-12-21'
+    note_ru: '2022-12-21'
+  - finding: press:f-insomnia-intro-psychokinetic
+    relation: same
+    note_en: '2023-02-28'
+    note_ru: '2023-02-28'
+  - finding: press:f-polar-sleep-banchenko-intro
+    relation: same
+    note_en: '2023-04-27'
+    note_ru: '2023-04-27'
+  - finding: press:f-iqdrop-banchenko-role
+    relation: same
+    note_en: '2023-05-17'
+    note_ru: '2023-05-17'
+  - finding: press:f-prime-banchenko-introduced
+    relation: same
+    note_en: '2023-08-18'
+    note_ru: '2023-08-18'
+  - finding: press:f-primeinv-banchenko-introduced
+    relation: same
+    note_en: '2023-10-01'
+    note_ru: '2023-10-01'
+  - finding: press:f-ed-econ-intro-role
+    relation: same
+    note_en: '2024-06-10'
+    note_ru: '2024-06-10'
+  notes_en: 'kind: presentation-over-time · documents: 11 · strength: 11 documents, 2021-08 to 2024-06; direct (editor''s
+    introductions). · basis: Editors'' introductions. · counter: none · record_status: stated (writer''s record, not verified)
+    · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: presentation-over-time · документов: 11 · сила: 11 документов, 2021-08 — 2024-06; прямые цитаты (представления
+    редакции). · основание: Представления редакции. · против: нет · record_status: stated (запись автора, не проверена) ·
+    evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-asrp-named-from-2023
+  claim_en: 'ASRP''s name enters the corpus mainly from 2023: the article text names ASRP (abbreviation or full name) in 2
+    of the 9 documents dated 2021-2022 (as the company behind BFS, and as a St Petersburg company in a 2021 dossier), and
+    neither presents him as head of the ASRP research group, but in 11 of the 14 documents dated 2023-2024, where outlets
+    introduce him as head of the research group Advanced Scientific Research Projects and ASRP''s CTO signs columns.'
+  claim_ru: 'Название ASRP входит в корпус в основном с 2023 года: текст статьи называет ASRP (аббревиатурой или полным названием)
+    в 2 из 9 документов 2021–2022 годов (как компания BFS и как петербургская компания в досье 2021 года), и ни один не представляет
+    его руководителем исследовательской группы ASRP, — но в 11 из 14 документов 2023–2024 годов, где издания представляют
+    его руководителем исследовательской группы Advanced Scientific Research Projects, а CTO ASRP подписывает колонки.'
+  members:
+  - finding: press:f-ppd-arg-banchenko-intro
+    relation: same
+    note_en: '2021-10-27: ''ASRP is not named'''
+    note_ru: '2021-10-27: «ASRP не названа»'
+  - finding: press:f-btc-nft-banchenko-intro
+    relation: same
+    note_en: '2022-09-23: ''ASRP is not named'''
+    note_ru: '2022-09-23: «ASRP не названа»'
+  - finding: press:f-geneticfood-bfs-2018-concept
+    relation: qualifies
+    note_en: '2021-10-07: ASRP named as the company behind BFS, not as Banchenko''s role'
+    note_ru: '2021-10-07: ASRP названа как компания BFS, а не как роль Банченко'
+  - finding: press:f-polar-sleep-banchenko-intro
+    relation: same
+    note_en: '2023-04-27: head of ASRP'
+    note_ru: '2023-04-27: руководитель ASRP'
+  - finding: press:f-prime-banchenko-introduced
+    relation: same
+    note_en: '2023-08-18'
+    note_ru: '2023-08-18'
+  - finding: press:f-primeinv-banchenko-introduced
+    relation: same
+    note_en: '2023-10-01'
+    note_ru: '2023-10-01'
+  - finding: press:f-tproger-author-cto
+    relation: same
+    note_en: 2023-09-03 CTO byline
+    note_ru: 2023-09-03 подпись CTO
+  notes_en: 'kind: presentation-over-time · documents: 7 · strength: Counts computed by searching the original-language article
+    text of each document for ASRP, Advanced Scientific, Перспективные научно or Sleep Research (2 of 9; 11 of 14). · basis:
+    Article texts, editors'' introductions and bylines. · counter: f-nrev-intro-role: the 2021 dossier mentions a company
+    with the group''s Russian name. · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest
+    member level is E1)'
+  notes_ru: 'вид: presentation-over-time · документов: 7 · сила: Числа получены поиском в тексте статьи на языке оригинала
+    по ASRP, Advanced Scientific, «Перспективные научно» или Sleep Research (2 из 9; 11 из 14). · основание: Тексты статей,
+    представления редакции и подписи. · против: f-nrev-intro-role: в досье 2021 года упомянута компания с русским названием
+    группы. · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-asrp-name-expanded-differently
+  claim_en: 'ASRP is expanded in three ways: ''Advanced Scientific Research Projects & Association of Sleep Research Projects''
+    in the CTO''s bylines, ''Перспективные научно-исследовательские разработки'' with an association of Sleep Research Projects
+    in Banchenko''s pieces, and a misspelt ''Advaced Scientific Reserch Projects'' in one agency piece.'
+  claim_ru: 'ASRP расшифровывается тремя способами: «Advanced Scientific Research Projects & Association of Sleep Research
+    Projects» в подписях CTO, «Перспективные научно-исследовательские разработки» с ассоциацией Sleep Research Projects в
+    материалах Банченко и с ошибкой «Advaced Scientific Reserch Projects» в одном материале агентства.'
+  members:
+  - finding: press:f-tproger-asrp-expansion
+    relation: same
+  - finding: press:f-tp-pet-byline
+    relation: same
+  - finding: press:f-ai-dream-model-model-presented
+    relation: same
+  - finding: press:f-pn-sleep-expert-intro
+    relation: same
+  - finding: press:f-ed-econ-group-description
+    relation: same
+  - finding: press:f-prime-banchenko-introduced
+    relation: same
+    note_en: Spelling as printed
+    note_ru: Написание как в тексте
+  notes_en: 'kind: presentation · documents: 6 · strength: 6 documents; direct. · basis: Bylines and introductions. · counter:
+    none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: presentation · документов: 6 · сила: 6 документов; прямые цитаты. · основание: Подписи и представления.
+    · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов —
+    E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-banchenko-credited-as-author-of-interviews
+  claim_en: Several pieces built on Banchenko's answers credit him as 'author of the material', with ASRP's Mykhailo Kapustin
+    for translation and editing — an interview with a named interviewer (2022-12), an insomnia guide (2023-02) and an expert
+    explainer (2024-01) — so the speaker's voice and the authorship coincide.
+  claim_ru: 'Несколько материалов, построенных на ответах Банченко, указывают его «автором материала», а Михаила Капустина
+    из ASRP — переводчиком и редактором: интервью с названным интервьюером (2022-12), руководство о бессоннице (2023-02) и
+    экспертная справка (2024-01), — поэтому голос спикера и авторство совпадают.'
+  members:
+  - finding: press:f-mp-insomnia-byline-credits
+    relation: same
+  - finding: press:f-insomnia-bylines
+    relation: same
+  - finding: press:f-pn-sleep-byline
+    relation: same
+  notes_en: 'kind: presentation · documents: 3 · strength: 3 documents, 2022-12 to 2024-01; direct. · basis: Bylines. · counter:
+    none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: presentation · документов: 3 · сила: 3 документа, 2022-12 — 2024-01; прямые цитаты. · основание: Подписи.
+    · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов —
+    E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-banchenko-expert-outside-asrp-research
+  claim_en: In 6 of 23 documents Banchenko is quoted as an expert on topics outside ASRP research — exchange trading, investing,
+    cryptocurrency and NFTs, postpartum depression, falling IQ, and space and neurointerfaces — giving general advice or opinions
+    without data.
+  claim_ru: В 6 из 23 документов Банченко цитируется как эксперт по темам вне исследований ASRP — биржевая торговля, инвестиции,
+    криптовалюта и NFT, послеродовая депрессия, снижение IQ, космос и нейроинтерфейсы — с общими советами или мнениями без
+    данных.
+  members:
+  - finding: press:f-prime-banchenko-how-to-earn
+    relation: same
+  - finding: press:f-primeinv-banchenko-four-rules
+    relation: same
+  - finding: press:f-btc-nft-invest-in-canned-food
+    relation: same
+  - finding: press:f-ppd-arg-recognise-both-parents
+    relation: same
+  - finding: press:f-iqdrop-banchenko-mental-laziness
+    relation: same
+  - finding: press:f-nrev-neuralink-pale-shadow
+    relation: same
+  notes_en: 'kind: presentation · documents: 6 · strength: 6 documents (2021-08 to 2023-10); direct; topic classified from
+    the document records'' thesis and asrp_role. · basis: Speaker''s opinion and general knowledge; in the IQ piece, named
+    works retold in a sentence. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
+    E0 (highest member level is E1)'
+  notes_ru: 'вид: presentation · документов: 6 · сила: 6 документов (2021-08 — 2023-10); прямые цитаты; тема определена по
+    thesis и asrp_role записей документов. · основание: Мнение спикера и общие знания; в материале об IQ — названные работы,
+    пересказанные одной фразой. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший
+    уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-cto-column-in-programmer-outlet
+  claim_en: 'ASRP has its own column in a programmer outlet: four 2023 tproger pieces are bylined ''Kapustin Mikhail, CTO
+    representing ASRP'' and carry ASRP''s dream AI model, dream study and the Banchenko Algorithm to a developer audience,
+    framed as creativity and pet-project stories.'
+  claim_ru: 'У ASRP есть своя колонка в издании для программистов: четыре материала tproger 2023 года подписаны «Капустин
+    Михаил, CTO, представляющий ASRP» и доносят до разработчиков модель ИИ для снов, исследование снов и «Алгоритм Банченко»
+    в рамке историй о творчестве и пет-проектах.'
+  members:
+  - finding: press:f-tproger-author-cto
+    relation: same
+    note_en: '2023-09-03'
+    note_ru: '2023-09-03'
+  - finding: press:f-tproger-author-cto-asrp
+    relation: same
+    note_en: '2023-09-02'
+    note_ru: '2023-09-02'
+  - finding: press:f-tp-pet-byline
+    relation: same
+    note_en: '2023-09-05'
+    note_ru: '2023-09-05'
+  - finding: press:f-ai-dream-model-byline
+    relation: same
+    note_en: '2023-06-16'
+    note_ru: '2023-06-16'
+  - finding: press:f-tp-pet-pet-lesson
+    relation: same
+  - finding: press:f-tproger-sleep-secret-of-genius
+    relation: same
+  notes_en: 'kind: presentation · documents: 4 · strength: 4 documents; direct. Dates are the archive''s; the live site shows
+    other dates for three (see hub.md). · basis: Bylines. · counter: none · record_status: stated (writer''s record, not verified)
+    · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: presentation · документов: 4 · сила: 4 документа; прямые цитаты. Даты — из архива; на живом сайте у трёх
+    другие даты (см. hub.md). · основание: Подписи. · против: нет · record_status: stated (запись автора, не проверена) ·
+    evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-ras-joint-experiment-announced-only
+  claim_en: In one week of January 2022 three pieces announce a joint lucid-dream study of an RAS neurophysiology institute
+    laboratory and Banchenko (an agreement, a joint fundamental study, a project 'developing successfully'), timed with an
+    NFT token; no later document in the corpus mentions the institute or an outcome.
+  claim_ru: За одну неделю января 2022 года три материала объявляют совместное исследование осознанных снов лабораторией института
+    нейрофизиологии РАН и Банченко (договорённость, совместное фундаментальное исследование, проект «успешно развивается»),
+    приуроченное к NFT-токену; ни один более поздний документ корпуса не упоминает институт или результат.
+  members:
+  - finding: press:f-aif-ldru-agreement
+    relation: same
+    note_en: '2022-01-18'
+    note_ru: '2022-01-18'
+  - finding: press:f-ld-learn-interview-intro
+    relation: same
+    note_en: '2022-01-24'
+    note_ru: '2022-01-24'
+  - finding: press:f-mot-lead-project
+    relation: same
+    note_en: '2022-01-25'
+    note_ru: '2022-01-25'
+  - finding: press:f-aif-ldru-publication-plan
+    relation: same
+    note_en: Planned articles for a peer-reviewed journal, none named
+    note_ru: Планируемые статьи в рецензируемом журнале, журнал не назван
+  - finding: press:f-aif-ldru-nft-release
+    relation: same
+  - finding: press:f-mot-institute-named-two-ways
+    relation: qualifies
+    note_en: The institute is named two ways in one piece
+    note_ru: Институт назван двумя способами в одном материале
+  notes_en: 'kind: presentation-over-time · documents: 3 · strength: 3 documents within 8 days; direct; absence later computed
+    by search of findings for the institute''s names. · basis: Editor''s statements; no agreement document named. · counter:
+    none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E1)'
+  notes_ru: 'вид: presentation-over-time · документов: 3 · сила: 3 документа в пределах 8 дней; прямые цитаты; отсутствие
+    позже установлено поиском названий института по находкам. · основание: Утверждения редакции; документ о договорённости
+    не назван. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень
+    членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-nft-role-drifts
+  claim_en: 'NFTs change role across the corpus: a token as a data container timed to the start of a study (2022-01), NFTs
+    as fast registration of intellectual rights that works only with mass adoption (2022-09), and NFT financing of research
+    as the chance origin of the ''Banchenko Market'' paradigm (2024-06).'
+  claim_ru: 'Роль NFT в корпусе меняется: токен как контейнер данных, приуроченный к старту исследования (2022-01); NFT как
+    быстрая регистрация интеллектуальных прав, работающая только при массовом принятии (2022-09); NFT-финансирование исследований
+    как случайное происхождение парадигмы «Рынка Банченко» (2024-06).'
+  members:
+  - finding: press:f-aif-ldru-nft-release
+    relation: same
+    note_en: '2022-01-18'
+    note_ru: '2022-01-18'
+  - finding: press:f-btc-nft-nft-definition
+    relation: same
+    note_en: '2022-09-23'
+    note_ru: '2022-09-23'
+  - finding: press:f-btc-nft-nft-works-when-mass-adopted
+    relation: same
+  - finding: press:f-ed-econ-discovery-by-chance
+    relation: same
+    note_en: '2024-06-10'
+    note_ru: '2024-06-10'
+  - finding: press:f-ed-econ-paper-two-in-one
+    relation: explains
+  - finding: research-hub:c-asrp-names-reused-for-different-things
+    relation: qualifies
+  notes_en: 'kind: presentation-over-time · documents: 3 · strength: 3 documents, 2022-01 to 2024-06; direct. · basis: Editor''s
+    and speaker''s statements; one token link; ASRP''s market paper. · counter: none · record_status: stated (writer''s record,
+    not verified) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: presentation-over-time · документов: 3 · сила: 3 документа, 2022-01 — 2024-06; прямые цитаты. · основание:
+    Утверждения редакции и спикера; одна ссылка на токен; статья ASRP о рынке. · против: нет · record_status: stated (запись
+    автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-cautious-investing-advice
+  claim_en: 'Banchenko''s finance advice is consistently cautious across three pieces: no guaranteed profit, study markets,
+    keep discipline, do not put everything in one asset (2023); risks of capital loss and liquidity (2023); and in 2022 prefer
+    material goods such as canned food to the unstable crypto market. Stances differ in object, not in direction.'
+  claim_ru: 'Финансовые советы Банченко в трёх материалах последовательно осторожны: прибыль не гарантирована, изучайте рынки,
+    соблюдайте дисциплину, не вкладывайте всё в один актив (2023); риски потери капитала и ликвидности (2023); а в 2022 —
+    лучше материальные блага вроде консервов, чем нестабильный криптовалютный рынок. Позиции различаются предметом, а не направлением.'
+  members:
+  - finding: press:f-primeinv-banchenko-no-guarantee
+    relation: same
+  - finding: press:f-primeinv-banchenko-four-rules
+    relation: same
+  - finding: press:f-prime-banchenko-risks
+    relation: same
+  - finding: press:f-btc-nft-invest-in-canned-food
+    relation: same
+  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents; direct. · basis: Speaker''s experience; no data.
+    · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is
+    E0)'
+  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа; прямые цитаты. · основание: Опыт спикера; данных нет.
+    · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов —
+    E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-soviet-psi-tradition-as-basis
+  claim_en: 'Banchenko''s psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works:
+    rabbit ''telepathy'' experiments (1965-1967, published 1978 and 1984), a 1981 book on ultra-weak emissions registered
+    as a discovery, and Ministry of Defence journal articles of 2019; he also claims personal use of ''metacontact'' with
+    no details.'
+  claim_ru: 'Утверждения Банченко о пси и нейроинтерфейсах опираются на советскую и российскую традицию названных, но не открытых
+    работ: опыты по «телепатии» с кроликами (1965–1967, опубликованы в 1978 и 1984), книга 1981 года о сверхслабых излучениях,
+    зарегистрированная как открытие, и статьи журналов Министерства обороны 2019 года; он также заявляет о личном применении
+    «метаконтакта» без подробностей.'
+  members:
+  - finding: press:f-nrev-telepathy-rabbits-1978-1984
+    relation: same
+  - finding: press:f-nrev-rabbit-experiments-perov
+    relation: same
+  - finding: press:f-nrev-discovery-1981-book
+    relation: same
+  - finding: press:f-nrev-metacontact-article-2019
+    relation: same
+  - finding: press:f-nrev-personal-use-claim
+    relation: same
+    note_en: Personal account, no details
+    note_ru: Личный рассказ, подробностей нет
+  - finding: press:f-ed-econ-army-collection-2019
+    relation: same
+    note_en: 2024 interview
+    note_ru: Интервью 2024
+  - finding: research-hub:c-percipient-and-psi-style-reports-unestablished
+    relation: qualifies
+  notes_en: 'kind: basis · documents: 2 · strength: 2 documents, 2021-08 and 2024-06; direct; one speaker. · basis: Named
+    books and articles (explicit or named, all unresolved) and personal experience. · counter: research-hub:c-percipient-and-psi-style-reports-unestablished
+    · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: basis · документов: 2 · сила: 2 документа, 2021-08 и 2024-06; прямые цитаты; один спикер. · основание: Названные
+    книги и статьи (explicit или named, все не идентифицированы) и личный опыт. · против: research-hub:c-percipient-and-psi-style-reports-unestablished
+    · record_status: stated (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-establishment-dismisses-the-field
+  claim_en: 'A recurring stance is that scientific establishments wrongly dismiss the field: Russian science trying to declare
+    psychokinetic research pseudoscience is a danger, as with cybernetics and genetics (2021); lucid-dream research was long
+    under a tacit ban from conservatism (2024); and too little reliable information is open (2021).'
+  claim_ru: 'Повторяющаяся позиция: научный истеблишмент ошибочно отвергает область: попытка российской науки объявить психокинетические
+    исследования лженаукой опасна, как было с кибернетикой и генетикой (2021); исследования осознанных снов долго были под
+    негласным запретом из-за консерватизма (2024); в открытом доступе слишком мало достоверной информации (2021).'
+  members:
+  - finding: press:f-nrev-psychokinesis-pseudoscience-danger
+    relation: same
+  - finding: press:f-nrev-dismissal-means-catastrophe
+    relation: same
+  - finding: press:f-ed-econ-ban-reasons
+    relation: same
+  - finding: press:f-keys-aif-not-enough-reliable-info
+    relation: same
+  - finding: press:f-keys-aif-polyakov-neurologists-oppose
+    relation: qualifies
+    note_en: An invited expert reports neurologists and psychiatrists oppose wide use
+    note_ru: Приглашённый эксперт сообщает, что неврологи и психиатры против широкого применения
+  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, one speaker; direct. · basis: Speaker''s opinion;
+    historical analogy. · counter: f-keys-aif-polyakov-neurologists-oppose · record_status: stated (writer''s record, not
+    verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, один спикер; прямые цитаты. · основание: Мнение спикера;
+    историческая аналогия. · против: f-keys-aif-polyakov-neurologists-oppose · record_status: stated (запись автора, не проверена)
+    · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-neurointerfaces-coming-revolution
+  claim_en: 'Neurointerfaces are framed as a coming revolution in two registers: a neutral technology definition with a call
+    for ethical adoption in the CTO''s 2023 column, and a geopolitical revolution of which Neuralink is ''a pale shadow''
+    in Banchenko''s 2021 interview; his 2024 interview expects new professions such as a neuroengineer for reformatting personality.'
+  claim_ru: 'Нейроинтерфейсы подаются как грядущая революция в двух регистрах: нейтральное определение технологии с призывом
+    к этичному внедрению в колонке CTO 2023 года и геополитическая революция, «бледной тенью» которой назван Neuralink, в
+    интервью Банченко 2021 года; интервью 2024 года ожидает новых профессий вроде нейроинженера для переформатирования личности.'
+  members:
+  - finding: press:f-tproger-neurointerface-definition
+    relation: same
+  - finding: press:f-tproger-ethics-conclusion
+    relation: qualifies
+  - finding: press:f-nrev-neuralink-pale-shadow
+    relation: same
+  - finding: press:f-nrev-direct-to-brain-display
+    relation: same
+  - finding: press:f-ed-econ-new-professions
+    relation: same
+  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2021-08 to 2024-06; direct. · basis: Opinion and
+    prediction; Neuralink named. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
+    E0 (highest member level is E1)'
+  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2021-08 — 2024-06; прямые цитаты. · основание: Мнение
+    и прогноз; назван Neuralink. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0
+    (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-inception-promise-to-danger
+  claim_en: 'The film Inception frames dream intrusion twice with opposite valence: in 2022 Banchenko says we will soon learn
+    whether its technologies are realistic; in 2024 he warns that, as in Inception, ideas could be implanted or information
+    extracted unnoticed, alongside a retold advertising-in-dreams test.'
+  claim_ru: 'Фильм «Начало» дважды задаёт рамку вторжения в сны с противоположным знаком: в 2022 году Банченко говорит, что
+    скоро станет ясно, реальны ли его технологии; в 2024 — предупреждает, что, как в «Начале», можно незаметно внедрить идею
+    или извлечь информацию, рядом с пересказом теста рекламы во сне.'
+  members:
+  - finding: press:f-aif-ldru-inception-tease
+    relation: same
+    note_en: '2022-01-18'
+    note_ru: '2022-01-18'
+  - finding: press:f-ed-econ-dream-intrusion-danger
+    relation: same
+    note_en: '2024-06-10'
+    note_ru: '2024-06-10'
+  - finding: press:f-ed-econ-tdi-advertising-test
+    relation: same
+    note_en: Retold from an MIT, Harvard and Montreal essay (unresolved)
+    note_ru: Пересказ эссе MIT, Гарварда и Монреаля (не идентифицировано)
+  notes_en: 'kind: presentation-over-time · documents: 2 · strength: 2 documents; direct. · basis: A film; an unresolved essay.
+    · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is
+    E1)'
+  notes_ru: 'вид: presentation-over-time · документов: 2 · сила: 2 документа; прямые цитаты. · основание: Фильм; неидентифицированное
+    эссе. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов
+    — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-implicit-science-catch-all
+  claim_en: '''Scientists say'' is the corpus''s most common basis beyond the texts'' own voice: 75 findings in 18 of 23 documents
+    rest only on implicit sources (unnamed ''latest scientific data'', ''research shows'', ''American scientists''), 22 of
+    them core.'
+  claim_ru: '«Учёные говорят» — самое частое основание корпуса после собственного голоса текстов: 75 находок в 18 из 23 документов
+    опираются только на неявные источники (неназванные «последние научные данные», «исследования показывают», «американские
+    учёные»), 22 из них — core.'
+  members:
+  - finding: press:f-mp-insomnia-daylight-agree
+    relation: same
+  - finding: press:f-iqdrop-lead-falling-iq
+    relation: same
+  - finding: press:f-pn-sleep-us-hypertension
+    relation: same
+  - finding: press:f-ld-learn-pfc-awakens
+    relation: same
+  - finding: press:f-tproger-dream-activates-creative-areas
+    relation: same
+  - finding: press:f-ppd-arg-prevalence-10-20
+    relation: same
+  - finding: press:f-nrev-russia-leads-bio-comm
+    relation: same
+  - finding: press:f-mot-more-than-awareness
+    relation: same
+  notes_en: 'kind: gap · documents: 8 · strength: Counts computed from findings and sources.yaml (attribution: implicit).
+    · basis: Implicit sources (27 records). · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
+    E0 (highest member level is E0)'
+  notes_ru: 'вид: gap · документов: 8 · сила: Числа вычислены по находкам и sources.yaml (attribution: implicit). · основание:
+    Неявные источники (27 записей). · против: нет · record_status: stated (запись автора, не проверена) · evidence_level:
+    E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-named-works-retold-not-opened
+  claim_en: 'Where pieces do name outside work, they retell it in one sentence without a reference that was opened: Lynn,
+    Stanford and Erlangen on IQ, the WHO figures and a JACC study on diet, Soviet books on biocommunication, and van Eeden
+    on lucid dreams; of the corpus''s 138 sources, 74 are unresolved.'
+  claim_ru: 'Когда материалы называют внешние работы, они пересказывают их одной фразой без открытой ссылки: Линн, Стэнфорд
+    и Эрланген об IQ, цифры ВОЗ и исследование в JACC о питании, советские книги о биосвязи, ван Эден об осознанных снах;
+    из 138 источников корпуса 74 не идентифицированы.'
+  members:
+  - finding: press:f-iqdrop-banchenko-lynn-2014
+    relation: same
+  - finding: press:f-iqdrop-banchenko-erlangen-holiday
+    relation: same
+  - finding: press:f-geneticfood-who-death-figures
+    relation: same
+  - finding: press:f-geneticfood-mediterranean-only-proven
+    relation: same
+  - finding: press:f-nrev-discovery-1981-book
+    relation: same
+  - finding: press:f-mot-van-eeden-1913
+    relation: same
+  notes_en: 'kind: basis · documents: 4 · strength: 4 documents for the members; source counts computed from sources.yaml.
+    · basis: Named or explicit but unresolved sources. · counter: none · record_status: stated (writer''s record, not verified)
+    · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: basis · документов: 4 · сила: 4 документа у членов; числа источников вычислены по sources.yaml. · основание:
+    Названные или явные, но не идентифицированные источники. · против: нет · record_status: stated (запись автора, не проверена)
+    · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
+- id: c-texts-contradict-themselves
+  claim_en: 'Several texts contradict themselves inside one piece: two experts disagree on harm (2021), one institute is named
+    two ways (2022), and ''seven causes'' become ''the top three'' and then four listed causes that do not sum to the stated
+    54% (2021).'
+  claim_ru: 'Несколько текстов противоречат сами себе внутри одного материала: два эксперта расходятся во вреде (2021), один
+    институт назван двумя способами (2022), а «семь причин» становятся «тремя главными», а затем четырьмя перечисленными,
+    которые не дают заявленных 54% (2021).'
+  members:
+  - finding: press:f-keys-aif-harm-speakers-disagree
+    relation: same
+  - finding: press:f-mot-institute-named-two-ways
+    relation: same
+  - finding: press:f-geneticfood-inconsistency-seven-three-four
+    relation: same
+  notes_en: 'kind: tension · documents: 3 · strength: 3 documents; internal-inconsistency records with proven status (five
+    more such records are open and not lifted). · basis: The texts themselves. · counter: none · record_status: stated (writer''s
+    record, not verified) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: tension · документов: 3 · сила: 3 документа; записи internal-inconsistency со статусом proven (ещё пять
+    таких записей — open и не подняты). · основание: Сами тексты. · против: нет · record_status: stated (запись автора, не
+    проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:opus:run-press-0701
