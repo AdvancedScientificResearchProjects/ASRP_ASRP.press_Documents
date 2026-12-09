@@ -1,0 +1,498 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-primeinv-banchenko-introduced
+  claim_en: The piece introduces Denis Banchenko as 'инвестор, руководитель международной научно-исследовательской группы
+    Advanced Scientific Research Projects'.
+  claim_ru: Материал представляет Дениса Банченко как «инвестор, руководитель международной научно-исследовательской группы
+    Advanced Scientific Research Projects».
+  type: observation
+  polarity: positive
+  scope_en: Title as the outlet prints it; no ASRP product, study or patent is mentioned anywhere in the piece.
+  scope_ru: Должность как её печатает издание; ни продукта, ни исследования, ни патента ASRP в материале не упомянуто.
+  tier: core
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:97
+    quote: Денис Банченко, инвестор, руководитель международной научно-исследовательской  группы Advanced Scientific Research
+      Projects
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-primeinv-banchenko-where-to-find
+  claim_en: Banchenko, introduced as investor and head of an ASRP research group, says angel investors often take part in
+    startup communities or venture events, and institutional investors can be reached through professional investment consulting
+    or funds.
+  claim_ru: Банченко, представленный как инвестор и руководитель исследовательской группы ASRP, говорит, что «ангельские»
+    инвесторы часто участвуют в стартап-сообществах и венчурных мероприятиях, а институциональных можно найти через профессиональные
+    инвестиционные консультации или фонды.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: denis-banchenko-speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:97
+    quote: '"ангельские" инвесторы часто участвуют в стартап-сообществах или венчурных мероприятиях'
+    relation: supports
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:97
+    quote: Институциональные инвесторы могут быть доступны через профессиональные инвестиционные консультации или фонды
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-primeinv-banchenko-investor-role
+  claim_en: The piece says Banchenko holds that an investor's main role is to find and analyse opportunities, decide to invest
+    and monitor the investments, with tasks of risk assessment, portfolio allocation and management in line with financial
+    goals.
+  claim_ru: Материал сообщает, что, по мнению Банченко, основная роль инвестора — выявлять и анализировать возможности, решать
+    о вложении и следить за инвестициями; задачи — оценка рисков, распределение портфеля и управление в соответствии с финансовыми
+    целями.
+  type: opinion
+  polarity: positive
+  scope_en: Reported speech, not a direct quote.
+  scope_ru: Косвенная речь, не прямая цитата.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: denis-banchenko-speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:107
+    quote: Денис Банченко считает, что основная роль инвестора заключается в выявлении и анализе потенциальных возможностей
+      для инвестирования
+    relation: supports
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:107
+    quote: Их задачи включают оценку рисков и возможностей, распределение портфеля
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-primeinv-banchenko-state-risks
+  claim_en: The piece says that, per Banchenko, state risks come from political instability, changes in legislation or the
+    economic situation of the investment country.
+  claim_ru: Материал сообщает, что, по словам Банченко, государственные риски связаны с политической нестабильностью, изменениями
+    законодательства или экономической ситуацией в стране вложения.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: denis-banchenko-speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:140
+    quote: По словам Дениса Банченко, государственные риски связаны с политической нестабильностью, изменениями законодательства
+      или экономической ситуацией в стране
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-primeinv-banchenko-learning-resources
+  claim_en: Banchenko says many books, online courses and seminars are available for learning the basics of investing.
+  claim_ru: Банченко говорит, что множество книг, онлайн-курсов и семинаров доступны для изучения основ инвестирования.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: denis-banchenko-speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:163
+    quote: Множество книг, онлайн-курсов и семинаров доступны для изучения основ инвестирования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-primeinv-banchenko-no-guarantee
+  claim_en: Banchenko warns that investing always carries risk and there is no guarantee of profit, and urges responsibility
+    and awareness in investment decisions.
+  claim_ru: Банченко предупреждает, что инвестирование всегда связано с рисками и нет гарантии прибыли, и призывает к ответственности
+    и осознанности при решениях.
+  type: teaching
+  polarity: positive
+  scope_en: Self-limiting caveat.
+  scope_ru: Самоограничивающая оговорка.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: denis-banchenko-speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:175
+    quote: Имейте в виду, что инвестирование всегда связано с рисками и нет гарантии получения прибыли
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-primeinv-banchenko-four-rules
+  claim_en: 'Banchenko advises: study markets and companies, keep discipline and follow the plan rather than emotions, manage
+    risk and not put everything in one asset, and not expect instant results.'
+  claim_ru: 'Банченко советует: изучать рынки и компании, соблюдать дисциплину и придерживаться плана, а не эмоций, управлять
+    рисками и не вкладывать всё в один актив, не ждать мгновенных результатов.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: denis-banchenko-speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:181
+    quote: Изучать рынки и компании
+    relation: supports
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:182
+    quote: Соблюдать дисциплину
+    relation: supports
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:183
+    quote: Управлять рисками
+    relation: supports
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:184
+    quote: Не ожидать мгновенных результатов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-primeinv-general-investor-definition
+  claim_en: The piece defines an investor as a person or organisation that places money or other resources in assets or projects
+    to gain profit or capital growth.
+  claim_ru: Материал определяет инвестора как лицо или организацию, вкладывающую деньги или иные ресурсы в активы или проекты
+    ради прибыли или роста капитала.
+  type: definition
+  polarity: positive
+  scope_en: General content unrelated to ASRP.
+  scope_ru: Общее содержание, не связанное с ASRP.
+  tier: core
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:19
+    quote: Инвестор — это лицо или организация, которое вкладывает свои деньги или другие ресурсы в различные активы или проекты
+      с целью получения прибыли или роста капитала в будущем
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-primeinv-general-25m-moex
+  claim_en: The piece says that by April 2023 the number of private investors on the Moscow Exchange exceeded 25 million,
+    citing a linked 1prime.ru item.
+  claim_ru: Материал сообщает, что к апрелю 2023 года число частных инвесторов на Мосбирже превысило 25 млн, со ссылкой на
+    материал 1prime.ru.
+  type: observation
+  polarity: positive
+  scope_en: General content unrelated to ASRP.
+  scope_ru: Общее содержание, не связанное с ASRP.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: prime-moex-25m-investors
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:27
+    quote: по итогам апреля 2023 года их количество на Мосбирже
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-primeinv-general-tolgsky-5m-accounts
+  claim_en: Vladimir Tolgsky, introduced as a sole proprietor, says that in 2020 alone 5 million accounts were opened on the
+    Moscow Exchange, as many as in all earlier history.
+  claim_ru: Владимир Толгский, представленный как индивидуальный предприниматель, говорит, что только за 2020 год на Московской
+    бирже открыто 5 млн счетов — столько же, сколько за всю предыдущую историю.
+  type: observation
+  polarity: positive
+  scope_en: General content unrelated to ASRP; no source for the figure.
+  scope_ru: Общее содержание, не связанное с ASRP; источника цифры нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: vladimir-tolgsky-speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:31
+    quote: Только за 2020 год на "Московской бирже" было открыто 5 млн счетов — столько же, сколько за всю историю до этого
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-primeinv-general-traders-lose
+  claim_en: The piece says practice shows that most traders lose money on their operations and, if they used borrowed funds,
+    end in debt.
+  claim_ru: Материал сообщает, что, как показывает практика, основная часть трейдеров теряет деньги, а при заёмных средствах
+    оказывается в долгах.
+  type: observation
+  polarity: positive
+  scope_en: General content unrelated to ASRP; no data cited.
+  scope_ru: Общее содержание, не связанное с ASRP; данных нет.
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:171
+    quote: Практика показывает, что основная часть трейдеров теряет деньги на своих операциях
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302

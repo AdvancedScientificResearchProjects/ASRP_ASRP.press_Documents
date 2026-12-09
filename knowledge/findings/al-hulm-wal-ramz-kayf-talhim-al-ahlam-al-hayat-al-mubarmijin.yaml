@@ -1,0 +1,797 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-tproger-sleep-secret-of-genius
+  claim_en: The author floats the idea that sound, full sleep may be the secret of programmers' genius and the key to their
+    creative potential.
+  claim_ru: Автор высказывает мысль, что секрет гениальности программистов может быть в полноценном сне, который открывает
+    их творческий потенциал.
+  type: opinion
+  polarity: positive
+  scope_en: Opening rhetorical claim; no data.
+  scope_ru: Вступительный риторический тезис; данных нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:7
+    quote: секретом их гениальности может быть… сон
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative; the record is wrong only if the quote does not stand at the locator
+  falsifiable_by_ru: нет — нормативное; запись неверна только если цитаты нет по указанному месту
+  alternatives_en:
+  - This is the author's position; other authors or sources may hold a different view.
+  alternatives_ru:
+  - Это позиция автора; другие авторы или источники могут придерживаться иного взгляда.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-author-cto-asrp
+  claim_en: The piece is bylined 'Капустин Михаил, CTO представляющий компанию ASRP', and expands ASRP as 'Advanced Scientific
+    Research Projects & Association of Sleep Research Projects'.
+  claim_ru: Материал подписан «Капустин Михаил, CTO представляющий компанию ASRP»; ASRP расшифровано как «Advanced Scientific
+    Research Projects & Association of Sleep Research Projects».
+  type: observation
+  polarity: positive
+  scope_en: Byline as printed; the title is the article's own wording.
+  scope_ru: Подпись как напечатана; должность — формулировка самой статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:13
+    quote: 'Автор: Капустин Михаил, CTO представляющий компанию ASRP (Advanced Scientific Research Projects & Association
+      of Sleep Research Projects)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-programmers-recall-vivid-dreams
+  claim_en: The article presupposes that programmers, more than anyone, most often recall vivid dreams.
+  claim_ru: Статья исходит из того, что именно программисты чаще других вспоминают яркие сны.
+  type: observation
+  polarity: positive
+  scope_en: Stated as a premise of the piece; the only support is the Banchenko Algorithm retelling below.
+  scope_ru: Подано как посылка статьи; единственная опора — пересказ «Алгоритма Банченко» ниже.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:19
+    quote: почему именно они, среди всех, чаще всего вспоминают о ярких снах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-programmers-see-logic-paths
+  claim_en: The article says programmers have a remarkable ability to see logical paths and solutions unavailable to ordinary
+    people, and that they have always drawn attention with unusual dreams.
+  claim_ru: Статья говорит, что программисты видят логические пути и решения, недоступные обычным людям, и что они всегда
+    привлекали внимание необычными снами.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:31
+    quote: Программисты обладают невероятной способностью видеть логические пути и решения, недоступные для обычных смертных
+    relation: supports
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:31
+    quote: они всегда привлекали внимание своими необычными снами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges two distinct statements (ability to see logical paths; always drew attention with unusual dreams).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-banchenko-algorithm-professions
+  claim_en: The article says the recent study 'Алгоритм Банченко' examined lucid-dream induction methods and included representatives
+    of different professions, among whom programmers were leaders.
+  claim_ru: Статья говорит, что в недавнем исследовании «Алгоритм Банченко» изучали методы индукции осознанных сновидений
+    на представителях разных профессий и программисты оказались среди лидеров.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of an ASRP-affiliated study; no sample size, comparison groups or numbers given.
+  scope_ru: Пересказ исследования, связанного с ASRP; размер выборки, группы сравнения и числа не приведены.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-algorithm-paper
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:51
+    quote: где изучали методы индукции осознанных сновидений и участвовали представители разных профессий
+    relation: supports
+  - source: banchenko-algorithm-paper
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:51
+    quote: программисты оказались среди лидеров
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative or definitional; the record is wrong only if the quote does not stand at the locator
+    or is not said by the named voice
+  falsifiable_by_ru: нет — нормативное или определяющее утверждение; запись неверна, только если цитаты нет по указанному
+    месту или её произносит не названный голос
+  alternatives_en:
+  - This is the author's position; other authors or sources may hold a different view.
+  alternatives_ru:
+  - Это позиция автора; другие авторы или источники могут придерживаться иного взгляда.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-programmers-lucid-more-often
+  claim_en: The article says programmers entered lucid dreaming more often than representatives of other professions.
+  claim_ru: Статья говорит, что программисты чаще других профессий переходили в состояние осознанных сновидений.
+  type: observation
+  polarity: positive
+  scope_en: No numbers; lucid dreams in this programme are self-reported.
+  scope_ru: Чисел нет; осознанные сны в программе фиксируются по самоотчёту.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-algorithm-paper
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:51
+    quote: Они не только чаще переходили в состояние осознанных сновидений по сравнению с представителями других профессий
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative or definitional; the record is wrong only if the quote does not stand at the locator
+    or is not said by the named voice
+  falsifiable_by_ru: нет — нормативное или определяющее утверждение; запись неверна, только если цитаты нет по указанному
+    месту или её произносит не названный голос
+  alternatives_en:
+  - This is the author's position; other authors or sources may hold a different view.
+  alternatives_ru:
+  - Это позиция автора; другие авторы или источники могут придерживаться иного взгляда.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-programmers-dreams-vivid-longer
+  claim_en: The article says programmers' dreams were also more vivid and longer than those of other professions.
+  claim_ru: Статья говорит, что сны программистов были также ярче и продолжительнее, чем у других профессий.
+  type: observation
+  polarity: positive
+  scope_en: No measure of vividness or duration is named.
+  scope_ru: Мера яркости и длительности не названа.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-algorithm-paper
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:51
+    quote: но и их сновидения были более яркими и продолжительными
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative or definitional; the record is wrong only if the quote does not stand at the locator
+    or is not said by the named voice
+  falsifiable_by_ru: нет — нормативное или определяющее утверждение; запись неверна, только если цитаты нет по указанному
+    месту или её произносит не названный голос
+  alternatives_en:
+  - This is the author's position; other authors or sources may hold a different view.
+  alternatives_ru:
+  - Это позиция автора; другие авторы или источники могут придерживаться иного взгляда.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-workload-explains-vivid-dreams
+  claim_en: 'The author explains the finding by saying that programmers'' high-load work may make them prone to vivid dreams:
+    the brain works at the limit by day and the imagination ''plays out'' at night.'
+  claim_ru: 'Автор объясняет находку тем, что высоконагруженная работа может делать программистов склонными к ярким снам:
+    днём мозг работает на пределе, а ночью воображение «разыгрывается».'
+  type: hypothesis
+  polarity: positive
+  scope_en: Offered as explanation without test or source.
+  scope_ru: Объяснение дано без проверки и источника.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-algorithm-paper
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:57
+    quote: высоконагруженная работа программистов может делать их склонными к ярким снам
+    relation: supports
+  - source: banchenko-algorithm-paper
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:57
+    quote: Их мозг работает на пределе возможностей во время рабочего дня
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: In a sample controlled for workload, programmers do not report more vivid dreams than other professions,
+    or high-load non-programmers do not report vivid dreams.
+  falsifiable_by_ru: В выборке с учётом нагрузки программисты не сообщают о более ярких снах, чем другие профессии, либо высоконагруженные
+    не-программисты не видят ярких снов.
+  alternatives_en:
+  - Programmers may recall or report dreams more because of selection or interest, or the study group was unrepresentative.
+  alternatives_ru:
+  - Программисты могут чаще помнить и описывать сны из-за самоотбора или интереса, либо группа исследования нерепрезентативна.
+  assumptions_en:
+  - The profession breakdown reported from the study is correct; programmers' work is high-load.
+  assumptions_ru:
+  - Описанная разбивка по профессиям верна; работа программистов высоконагруженная.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-sleep-builds-creative-connections
+  claim_en: 'The article states that sleep plays a central role in forming creative neural connections: during sleep the brain
+    processes the day''s information and creates new associations.'
+  claim_ru: 'Статья утверждает, что сон играет центральную роль в формировании креативных нейронных связей: во сне мозг обрабатывает
+    информацию дня и создаёт новые ассоциации.'
+  type: mechanism
+  polarity: positive
+  scope_en: Stated as common knowledge; nothing cited.
+  scope_ru: Подано как общеизвестное; ссылок нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:69
+    quote: Сон играет центральную роль в формировании креативных нейронных связей в мозге
+    relation: supports
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:69
+    quote: создает новые ассоциации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Studies show no link between sleep and the formation of new associations, or sleep-deprived people form
+    associations as well as rested ones.
+  falsifiable_by_ru: Исследования не показывают связи сна и образования новых ассоциаций, либо лишённые сна формируют ассоциации
+    не хуже отдохнувших.
+  alternatives_en:
+  - Creative gains after sleep may come from rest, incubation time or restored attention rather than new neural connections.
+  alternatives_ru:
+  - Творческий выигрыш после сна может быть от отдыха, времени инкубации или восстановленного внимания, а не от новых нейронных
+    связей.
+  assumptions_en:
+  - Processing of the day's information in sleep is what creates new associations.
+  assumptions_ru:
+  - Именно обработка дневной информации во сне создаёт новые ассоциации.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-dream-activates-creative-areas
+  claim_en: The article says 'research shows' that brain areas responsible for creative thinking are activated during dreams,
+    so programmers who keep healthy sleep may find non-standard solutions.
+  claim_ru: Статья говорит, что «исследования показывают» активацию во сне областей мозга, отвечающих за креативное мышление,
+    поэтому программисты со здоровым сном могут находить нестандартные решения.
+  type: review-statement
+  polarity: positive
+  scope_en: No study named.
+  scope_ru: Исследование не названо.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tproger-sleep-literature-implicit
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:75
+    quote: Исследования показывают, что во время сновидений активизируются области мозга, ответственные за креативное мышление
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: none — normative or definitional; the record is wrong only if the quote does not stand at the locator
+    or is not said by the named voice
+  falsifiable_by_ru: нет — нормативное или определяющее утверждение; запись неверна, только если цитаты нет по указанному
+    месту или её произносит не названный голос
+  alternatives_en:
+  - This is the author's position; other authors or sources may hold a different view.
+  alternatives_ru:
+  - Это позиция автора; другие авторы или источники могут придерживаться иного взгляда.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-night-coding-disrupts-sleep
+  claim_en: The article says night coding may be part of the work but can upset sleep; mismatched sleep and wake can disturb
+    circadian rhythm and reduce creativity and productivity.
+  claim_ru: Статья говорит, что ночное программирование может быть частью работы, но влияет на сон; неправильное распределение
+    сна и бодрствования может нарушить циркадный ритм и снизить креативность и продуктивность.
+  type: causal
+  polarity: positive
+  scope_en: Hedged with 'may'; no source.
+  scope_ru: Оговорка «может»; источника нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:87
+    quote: Ночное программирование может быть неотъемлемой частью работы, но оно также может сказаться на режиме сна программистов
+    relation: supports
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:93
+    quote: Неправильное распределение сна и бодрствования может нарушить циркадный ритм и способствовать снижению креативности
+      и продуктивности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges statements from two separate paragraphs (night coding may affect sleep regime; wrong sleep-wake distribution
+      may disturb circadian rhythm and reduce creativity).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-sleep-conditions-advice
+  claim_en: 'The article advises reducing the harm of night coding by arranging sleep conditions: a dark room and a comfortable
+    bed.'
+  claim_ru: 'Статья советует снизить вред ночного программирования созданием условий для сна: тёмной комнатой и удобной постелью.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:99
+    quote: следует создать оптимальные условия для сна, такие как темное помещение и комфортная постель
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-rem-creative-process
+  claim_en: The article says REM sleep is an important part of sleep in which a creative process takes place and the brain
+    creates new links between neurons.
+  claim_ru: Статья говорит, что быстрый сон (БГС) — важная часть сна, в которой идёт творческий процесс и мозг создаёт новые
+    связи между нейронами.
+  type: mechanism
+  polarity: positive
+  scope_en: Stated as fact; no source.
+  scope_ru: Подано как факт; источника нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:111
+    quote: Важной составной частью сна является быстрый глазодвигательный сон (БГС), во время которого происходит увлекательный
+      творческий процесс
+    relation: supports
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:111
+    quote: создает новые связи между нейронами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-dreams-free-work-with-subconscious
+  claim_en: The article says 'research also indicates' that during dreams the brain can freely work with information stored
+    in the subconscious, so work problems may find solutions in dreams.
+  claim_ru: 'Статья говорит, что «исследования также свидетельствуют»: во сне мозг может свободно работать с информацией,
+    хранящейся в подсознании, поэтому рабочие задачи могут находить решения в снах.'
+  type: review-statement
+  polarity: positive
+  scope_en: No study named.
+  scope_ru: Исследование не названо.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tproger-sleep-literature-implicit
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:117
+    quote: Исследования также свидетельствуют о том, что во время сновидений возможна свободная работа мозга с информацией,
+      сохраненной в подсознании
+    relation: supports
+  - source: tproger-sleep-literature-implicit
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:117
+    quote: даже те проблемы или задачи, с которыми программист сталкивается во время рабочего дня, могут внезапно находить
+      свои решения в снах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-best-solutions-in-sleep
+  claim_en: The article says that when a programmer lets the brain enter dreams the ability to generate ideas strengthens,
+    and sometimes the best solutions come in sleep.
+  claim_ru: Статья говорит, что когда программист даёт мозгу погрузиться в сны, способность генерировать идеи усиливается
+    и иногда лучшие решения приходят именно во сне.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:123
+    quote: Иногда лучшие решения могут прийти в голову именно во сне
+    relation: supports
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:123
+    quote: способность к генерации новых идей и инноваций усиливается
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-sleep-to-create-rule
+  claim_en: 'The article closes with the ''golden rule'' of sleeping in order to create: programmers who care for their sleep
+    may raise creativity, productivity and capacity for innovation.'
+  claim_ru: 'Статья завершается «золотым правилом» «спать, чтобы создавать»: программисты, заботящиеся о сне, могут повысить
+    креативность, продуктивность и способность к инновациям.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:133
+    quote: следуя золотому правилу “спать, чтобы создавать,” программисты могут повысить свою креативность, продуктивность
+      и способность приносить инновации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-tproger-good-sleep-benefits
+  claim_en: The conclusion states that good sleep can improve cognitive abilities, stimulate creative thinking and support
+    physical and emotional health, and calls sleep an investment, not a luxury.
+  claim_ru: В заключении сказано, что хороший сон может улучшить когнитивные способности, стимулировать творческое мышление
+    и поддерживать физическое и эмоциональное здоровье; сон назван инвестицией, а не роскошью.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:145
+    quote: Сон – не роскошь, а инвестиция в продуктивность и креативность
+    relation: supports
+  - source: self
+    locator: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:145
+    quote: Хороший сон может улучшить когнитивные способности, стимулировать креативное мышление и поддерживать физическое
+      и эмоциональное здоровье
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302

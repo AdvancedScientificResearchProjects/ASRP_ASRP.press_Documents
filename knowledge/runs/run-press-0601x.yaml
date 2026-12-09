@@ -1,0 +1,87 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0601x
+date: '2026-12-09'
+corner: press
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation
+  sha256: null
+- path: press-mentions/how-does-sleep-quality-affect-health
+  sha256: null
+- path: press-mentions/how-to-learn-lucid-dreaming
+  sha256: null
+- path: press-mentions/study-of-clear-dreams-in-russia
+  sha256: null
+outputs:
+- path: knowledge/findings/from-side-project-to-scientific-research-the-road-to-real-innovation.yaml
+  sha256: null
+- path: knowledge/findings/how-does-sleep-quality-affect-health.yaml
+  sha256: null
+- path: knowledge/findings/how-to-learn-lucid-dreaming.yaml
+  sha256: null
+- path: knowledge/findings/study-of-clear-dreams-in-russia.yaml
+  sha256: null
+counts:
+  findings_checked: 73
+  passed: 73
+  failed: 0
+  promoted_core: 31
+  sources_added: 1
+  links_removed: 1
+documents:
+- path: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation
+  findings_checked: 18
+  passed: 18
+  failed: 0
+  failed_ids: []
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: '18 findings read in context; all pass. Two narrative findings (origin-pet, founders-aim) lean on the ASRP study
+    and were moved from own-text to study-text with source tp-osf-study. Core: results, hypotheses, model, conclusion, pet-project
+    lesson; hypothesis findings got falsifiability fields. Links: lucid-dream link changed from qualifies to disputed_by (article
+    says lucid dreams synchronised, hub records they fell); sync-changes link downgraded to thematic because the OSF record
+    is only probably the hub pilot.'
+- path: press-mentions/how-does-sleep-quality-affect-health
+  findings_checked: 28
+  passed: 28
+  failed: 0
+  failed_ids: []
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: '28 findings read in context; all pass. Nine core findings carry the thesis (team-study effects, rhinovirus and
+    hypertension retellings, no banking of sleep, catch-up cycle, pineal calcification, hygiene advice) and got falsifiability
+    fields. Fixes: the internal link claimed the pineal passage repeats in the winter-night sleep piece, but only the tungsten
+    and red-lamp passage does (text corrected); PubMed 9690142 source raised from unresolved to probable because an unresolved
+    source may not carry a PMID. The team-diseases finding is kept because the quote flows from ''as the study shows''; the
+    unnamed studies stay unchecked.'
+- path: press-mentions/how-to-learn-lucid-dreaming
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  failed_ids: []
+  promoted_core: 8
+  sources_added: 1
+  links_removed: 0
+  notes_en: '19 findings read in context; all pass. Eight core findings carry the thesis (prefrontal lead, levels of lucidity,
+    definition, main techniques and caution, the closing warning). Fixes: research link to the Banchenko algorithm claim removed
+    (the interview gives common techniques and never names the algorithm); two internal link notes corrected (the interview
+    does not name the laboratory head; metadata of the AiF piece does not name a laboratory researcher); Pravda.Ru named in
+    line 15 added as a source. Findings about speakers are own-text with voice speaker, as required.'
+- path: press-mentions/study-of-clear-dreams-in-russia
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  sources_added: 0
+  links_removed: 1
+  notes_en: '8 findings read in context; all pass. Five core findings (trigger, agreement, funding, spending, NFT release)
+    carry the thesis; the piece reports a plan, not results. The research link to c-asrp-names-reused-for-different-things
+    was removed: the piece never names Banchenko-Market or a funding model, only an NFT token release. Agreement and NFT findings
+    set asrp_affiliated yes (Banchenko is a named party).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

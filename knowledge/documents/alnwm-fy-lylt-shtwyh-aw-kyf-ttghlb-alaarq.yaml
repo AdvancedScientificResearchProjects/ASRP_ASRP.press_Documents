@@ -1,0 +1,112 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-mospravda-sleep-winter-night-insomnia
+  title_en: Sleep in a Winter Night, or How to Beat Insomnia
+  title_ru: Сон в зимнюю ночь, или Как победить инсомнию
+  genre: interview
+  topic: mospravda
+  outlet: Московская правда (mospravda.ru)
+  published: '2022-12-21'
+  url: https://mospravda.ru/2022/12/21/667657/
+  byline_asrp: 'yes'
+  asrp_role_en: Denis Banchenko is the interviewee and is credited as author of the material; his team's red-lamp work and
+    an SPCN 2022 report are mentioned; Mykhailo Kapustin is credited with translation and editing.
+  asrp_role_ru: Денис Банченко — собеседник и указан автором материала; упомянуты красные лампы в работе его команды и доклад
+    на SPCN 2022; Mykhailo Kapustin указан в переводе и редактировании.
+  thesis_en: Night-sleep quality depends directly on daytime natural light, and in the dark season artificial light that imitates
+    the sun (red lamps) can only top it up; the piece pairs this interview with a general explainer on insomnia.
+  thesis_ru: Качество ночного сна напрямую зависит от дневного естественного света, а в тёмное время года искусственный свет,
+    имитирующий солнце (красные лампы), лишь дополняет его; материал сопровождает интервью общим пояснением о бессоннице.
+  rests_on:
+  - finding: f-mp-insomnia-daylight-agree
+    relation: supports
+  - finding: f-mp-insomnia-retina-regions
+    relation: hypothesis_source
+  - finding: f-mp-insomnia-serotonin-melatonin-chain
+    relation: hypothesis_source
+  - finding: f-mp-insomnia-red-lamps-limit
+    relation: qualifies
+  - finding: f-mp-insomnia-red-lamps-in-research
+    relation: supports
+  - finding: f-mp-insomnia-sun-simulating-lamps
+    relation: hypothesis_source
+  - finding: f-mp-insomnia-schumann-urban-em
+    relation: hypothesis_source
+  - finding: f-mp-insomnia-rhythm-correction-predicts-disease
+    relation: hypothesis_source
+  - finding: f-mp-insomnia-intro-titles
+    relation: supports
+  source_base_en: The interview rests on the speaker's own practice and on unnamed 'latest scientific data'; one study is
+    named by the editor (American daylight data, no reference) and one by the speaker (his team's SPCN 2022 report, not linked).
+    The explainer block (lines 57-122) has no stated author and names no study. No data, protocol or reference list is given
+    anywhere.
+  source_base_ru: Интервью опирается на собственную практику спикера и безымянные «последние научные данные»; одно исследование
+    названо редакцией (американские данные о дневном свете, без ссылки) и одно спикером (доклад его команды на SPCN 2022,
+    без ссылки). Пояснительный блок (строки 57-122) без автора и без названных исследований. Данных, протокола и списка литературы
+    нет.
+  author_en: Denis Banchenko (credited as author of the material); conversation by Alena Bodrienko; translation and editing
+    Mykhailo Kapustin
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby
+    relation: repeats_idea
+    note_en: Another press item with Banchenko on red lamps and near-infrared light as a sunset signal for sleep.
+    note_ru: Другая публикация с Банченко о красных лампах и ближнем инфракрасном свете как сигнале заката для сна.
+    evidence: thematic
+  - document: press-mentions/how-does-sleep-quality-affect-health
+    relation: repeats_idea
+    note_en: Repeats the 'latest scientific data' daylight-and-sleep wording and the advice on lamps.
+    note_ru: Повторяет формулировку о «последних научных данных» про дневной свет и сон и совет о лампах.
+    evidence: thematic
+  - document: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
+    relation: repeats_idea
+    note_en: Contains the same explainer sentence about daytime light and night sleep (line 72 there).
+    note_ru: Содержит то же пояснительное предложение о дневном свете и ночном сне (строка 72 там).
+    evidence: thematic
+  - document: press-mentions/why-does-the-intelligence-iq-level-decrease
+    relation: related
+    note_en: Another item in the same outlet (Moskovskaya Pravda).
+    note_ru: Другая публикация в том же издании (Московская правда).
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-red-light-restores-pineal-melatonin
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim says evening red light restores pineal melatonin; here the speaker says red and infrared signal
+      after sunset drives melatonin synthesis and that his team uses red lamps. The piece names no study.
+    note_ru: 'Утверждение хаба: вечерний красный свет восстанавливает мелатонин эпифиза; здесь спикер говорит, что сигнал
+      красного и инфракрасного света после заката запускает синтез мелатонина и что его команда использует красные лампы.
+      Исследование не названо.'
+    finding: f-mp-insomnia-serotonin-melatonin-chain
+  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
+    relation: same_topic
+    strength: thematic
+    note_en: The hub treats the Schumann-resonance channel as an untested hypothesis; the speaker names it as a sleep factor.
+    note_ru: Хаб считает канал резонанса Шумана непроверенной гипотезой; спикер называет его фактором сна.
+    finding: f-mp-insomnia-schumann-urban-em
+  links_other_hubs:
+  - target: 'conference: SPCN 2022, St Petersburg'
+    relation: mentions
+    note_en: Venue of the team's report on body rhythms.
+    note_ru: Площадка доклада команды о ритмах организма.
+  open_questions_en:
+  - Which American daylight study did the editor mean (line 9)?
+  - What is the SPCN 2022 report (title, authors, text) and does it state the disease-prediction claim?
+  - Who wrote the explainer block (lines 57-122)? It is not marked as separate from Banchenko's credited authorship (line
+    126).
+  - Does the near-UV claim (line 13) agree with listing UV light as harmful (line 67)?
+  open_questions_ru:
+  - Какое американское исследование о дневном свете имела в виду редакция (строка 9)?
+  - Что за доклад SPCN 2022 (название, авторы, текст) и содержит ли он утверждение о предсказании болезней?
+  - Кто написал пояснительный блок (строки 57-122)? Он не отделён от авторства Банченко (строка 126).
+  - Согласуется ли утверждение о ближнем УФ (строка 13) с тем, что УФ-свет назван вредным (строка 67)?
+  path: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
+  origin: agent:2026-12-09:run-press-0303
+  as_of: '2026-12-09'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null

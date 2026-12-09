@@ -1,0 +1,112 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-how-does-artificial-intelligence-help-in-studying-lucid-dr
+  path: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams
+  title_en: How AI Helps to Study Lucid Dreaming
+  title_ru: Как ИИ помогает изучать осознанные сновидения
+  outlet: Типичный программист (tproger.ru)
+  published: '2023-06-16'
+  url: https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej
+  byline_asrp: 'yes'
+  asrp_role_en: 'ASRP is the subject and the author''s employer: the piece, signed by an ASRP representative, presents ASRP''s
+    AI dream-analysis model and a lucid-dream market proposed in an ASRP study.'
+  asrp_role_ru: 'ASRP — предмет статьи и работодатель автора: материал, подписанный представителем ASRP, представляет модель
+    ИИ ASRP для анализа снов и рынок осознанных снов из исследования ASRP.'
+  genre: explainer
+  topic: tipichnyy-programmist-tproger-ru
+  author_en: Mikhail Kapustin, CTO of the department of AI-based project development, representing ASRP (as signed)
+  series: null
+  thesis_en: ASRP presents an AI dream-analysis model (microservices on Pinecone, Elasticsearch, ChatGPT-3.5, TypeScript,
+    Docker) as an indispensable tool for dream research, therapy and creativity, and expects it to take a role in a blockchain-based
+    lucid-dream market proposed in an ASRP study.
+  thesis_ru: ASRP представляет модель ИИ для анализа снов (микросервисы на Pinecone, Elasticsearch, ChatGPT-3.5, TypeScript,
+    Docker) как незаменимый инструмент для исследования снов, терапии и творчества и ожидает для неё роли на рынке осознанных
+    снов на блокчейне, предложенном в исследовании ASRP.
+  rests_on:
+  - finding: f-ai-dream-model-model-presented
+    relation: supports
+  - finding: f-ai-dream-model-ecosystem-based-on-study
+    relation: supports
+  - finding: f-ai-dream-model-trained-on-database
+    relation: supports
+  - finding: f-ai-dream-model-indispensable-claim
+    relation: supports
+  - finding: f-ai-dream-model-use-therapy
+    relation: hypothesis_source
+  - finding: f-ai-dream-model-model-role-in-market
+    relation: supports
+  source_base_en: A promotional explainer by an ASRP representative. It leans on two ASRP studies named with links (the Banchenko
+    Algorithm paper and the Banchenko Market study), on named software products (Pinecone, Elasticsearch, ChatGPT-3.5, TypeScript,
+    Docker) described without reference, and on an unnamed dream database. No accuracy, validation, user numbers or sample
+    output are shown, and the claims about therapy and creativity are stated as possibilities.
+  source_base_ru: Рекламный пояснительный текст представителя ASRP. Опирается на два исследования ASRP со ссылками (работа
+    о Banchenko Algorithm и исследование Banchenko Market), на названные программные продукты (Pinecone, Elasticsearch, ChatGPT-3.5,
+    TypeScript, Docker) без ссылок и на безымянную базу снов. Точность, валидация, число пользователей и примеры выдачи не
+    показаны; утверждения о терапии и творчестве сформулированы как возможности.
+  links_internal:
+  - document: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+    relation: related
+    note_en: Same company, same dream-market and dream-data theme.
+    note_ru: Та же компания, та же тема рынка и данных снов.
+    evidence: thematic
+  - document: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming
+    relation: related
+    note_en: Same ASRP dream-research programme; no textual link found.
+    note_ru: Та же программа исследований снов ASRP; текстовой связи не найдено.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-dream-market-not-deployed
+    relation: same_topic
+    strength: thematic
+    finding: null
+    note_en: The article names the Banchenko Market study and calls the lucid-dream market a forecast; the hub records the
+      dream and consciousness-state exchange as a conceptual proposal. The article does not claim a working market, so it
+      does not dispute the hub claim.
+    note_ru: Статья называет исследование Banchenko Market и называет рынок осознанных снов прогнозом; хаб фиксирует биржу
+      снов и состояний сознания как концептуальное предложение. Статья не утверждает, что рынок работает, поэтому хабу не
+      противоречит.
+  - target: research-hub:c-ai-dream-matching-unpublished
+    relation: same_topic
+    strength: thematic
+    finding: null
+    note_en: The hub records an unpublished ASRP AI model for dream analysis (code, training data and validation not published);
+      this article describes an AI dream-analysis model with the same gaps, but does not name the hub's model, so the identity
+      is not established.
+    note_ru: Хаб фиксирует неопубликованную модель ИИ ASRP для анализа снов (код, данные обучения и проверка не опубликованы);
+      статья описывает модель ИИ для анализа снов с теми же пробелами, но не называет модель хаба, поэтому тождество не установлено.
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: direct
+    finding: f-ai-dream-model-ecosystem-based-on-study
+    note_en: The article names the Banchenko Algorithm paper as the basis of the ecosystem but does not retell its result.
+    note_ru: Статья называет работу о Banchenko Algorithm основой экосистемы, но её результат не пересказывает.
+  links_other_hubs:
+  - target: 'products: Pinecone, Elasticsearch, OpenAI ChatGPT-3.5, TypeScript, Docker'
+    relation: mentions
+    note_en: Third-party software named as the stack of the model.
+    note_ru: Стороннее ПО, названное стеком модели.
+  - target: 'study: Banchenko Market (Lucid Dreams Market), OSF a26jp'
+    relation: cites
+    note_en: ASRP study on blockchain-based funding and a lucid-dream market.
+    note_ru: Исследование ASRP о финансировании на блокчейне и рынке осознанных снов.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Is the described model the same system as the hub's unpublished dream-matching model, and is it deployed anywhere with
+    the API the article mentions?
+  - What the "extensive dream database" is, who collected the dreams and with what consent.
+  - How the lucid-induction paper (Banchenko Algorithm) underlies a dream-text analysis tool.
+  - Whether any accuracy or user result exists; none is shown.
+  open_questions_ru:
+  - Совпадает ли описанная модель с неопубликованной моделью сопоставления снов из хаба и развёрнута ли она где-либо с API,
+    о котором говорит статья?
+  - Что такое «обширная база сновидений», кто собрал сны и на каком согласии.
+  - Как работа об индукции осознанных снов (Banchenko Algorithm) лежит в основе инструмента анализа текстов снов.
+  - Есть ли какие-либо результаты точности или использования; показаны не были.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304

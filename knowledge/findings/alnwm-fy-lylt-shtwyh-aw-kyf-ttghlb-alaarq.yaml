@@ -1,0 +1,1677 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-mp-insomnia-intro-titles
+  claim_en: The editor introduces Denis Banchenko as a psychokinetic, inventor, researcher of sleep and dreams and author
+    of a unique system of harmonisation and correction of sleep.
+  claim_ru: Редакция представляет Дениса Банченко как психокинетика, изобретателя, исследователя сна и сновидений, автора
+    уникальной системы гармонизации и коррекции сна.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:5
+    quote: психокинетиком, изобретателем, исследователем сна и сновидений, автором уникальной системы гармонизации и коррекции
+      сна Денисом Банченко
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-byline-credits
+  claim_en: 'The piece is credited: conversation conducted by Alena Bodrienko, author of the material Denis Banchenko, translation
+    and editing Mykhailo Kapustin.'
+  claim_ru: 'Материал подписан: беседу вела Алёна Бодриенко, автор материала Денис Банченко, перевод и редактирование Mykhailo
+    Kapustin.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:124
+    quote: Беседу вела Алёна Бодриенко.
+    relation: supports
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:126
+    quote: 'Автор материала: Денис Банченко'
+    relation: supports
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:128
+    quote: 'Перевод и редактирование: Mykhailo Kapustin'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-sber-sales-study
+  claim_en: The editor says a Sber EAPTEKA study with SberZdorovye found that in November sleeping-pill sales were 43% higher
+    than in summer, sedatives 50% higher, and visits to somnologists 22% higher.
+  claim_ru: 'Редакция сообщает, что исследование Сбер ЕАПТЕКА совместно со «СберЗдоровьем» показало: в ноябре продажи снотворного
+    выросли на 43% к лету, седативных на 50%, обращения к сомнологам на 22%.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mp-sber-eapteka-study
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:3
+    quote: в ноябре продажи снотворного выросли на 43% по сравнению с летним периодом, седативных препаратов – на 50%, а число
+      обращений к сомнологам увеличилось на 22%
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-us-daylight-study
+  claim_en: The editor's question says American scientists published data showing that daytime light affects quality and duration
+    of sleep.
+  claim_ru: 'Вопрос редакции говорит, что американские учёные опубликовали данные: на качество и продолжительность сна влияет
+    дневной свет.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mp-us-daylight-study
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:9
+    quote: американские ученые опубликовали данные исследования, согласно которому выяснилось, что на качество и продолжительность
+      сна влияет дневной свет
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-daylight-agree
+  claim_en: Banchenko, introduced as researcher of sleep, agrees completely and says the latest scientific data show that
+    night-sleep quality depends directly on daytime natural light and time spent in it, even in cloudy weather.
+  claim_ru: 'Банченко, представленный как исследователь сна, полностью согласен и говорит, что последние научные данные показывают:
+    качество ночного сна напрямую зависит от дневного естественного освещения и времени под ним, даже в пасмурную погоду.'
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:13
+    quote: Последние научные данные говорят о том, что качество ночного сна напрямую зависит от дневного естественного освещения
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A study of people with matched night conditions showing no difference in night-sleep quality between
+    low and high daytime natural-light exposure, including on cloudy days.
+  falsifiable_by_ru: Исследование людей при одинаковых ночных условиях, не показавшее различия в качестве ночного сна между
+    малой и большой дневной экспозицией естественного света, в том числе в пасмурную погоду.
+  alternatives_en:
+  - Better night sleep and more daytime outdoor time may both follow from activity level, season or health rather than from
+    light itself.
+  alternatives_ru:
+  - Лучший ночной сон и больше времени на улице днём могут оба следовать из уровня активности, сезона или здоровья, а не из
+    самого света.
+  assumptions_en:
+  - The unnamed 'latest scientific data' exist and say this; 'depends directly' is read as a causal link.
+  assumptions_ru:
+  - Неназванные «последние научные данные» существуют и говорят об этом; «зависит напрямую» понимается как причинная связь.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-retina-regions
+  claim_en: Banchenko says the retina has special areas that react to near-infrared and near-ultraviolet light and, as signal
+    sources, take part in the synthesis of serotonin and melatonin.
+  claim_ru: Банченко говорит, что на сетчатке есть особые области, реагирующие на ближний инфракрасный и ближний ультрафиолетовый
+    свет и как источники сигнала участвующие в синтезе серотонина и мелатонина.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:13
+    quote: на сетчатке глаз есть специальные области, которые реагируют на ближний инфракрасный и ближний ультрафиолетовый
+      спектр и как источники сигнала участвуют в синтезе серотонина и мелатонина
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Retinal physiology data showing no retinal regions that respond to near-infrared or near-ultraviolet
+    light, or no link of their signal to serotonin or melatonin synthesis.
+  falsifiable_by_ru: Данные по физиологии сетчатки, не показывающие областей, реагирующих на ближний инфракрасный или ближний
+    ультрафиолетовый свет, либо связи их сигнала с синтезом серотонина или мелатонина.
+  alternatives_en:
+  - Light affects melatonin mainly through other retinal pathways (for example melanopsin-containing cells) and not through
+    the areas the speaker describes.
+  alternatives_ru:
+  - Свет влияет на мелатонин в основном через другие пути сетчатки (например, клетки с меланопсином), а не через описанные
+    спикером области.
+  assumptions_en:
+  - The speaker's description of 'special areas' refers to a real, identifiable retinal structure.
+  assumptions_ru:
+  - Описание «специальных областей» спикером относится к реальной, идентифицируемой структуре сетчатки.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-serotonin-melatonin-chain
+  claim_en: Banchenko says that the longer a person stays in natural light in autumn and winter, the more serotonin is made,
+    and that after sunset, on a red and infrared signal, it is synthesised into endogenous melatonin, which is essential for
+    good night sleep.
+  claim_ru: 'Банченко говорит: чем дольше человек находится при естественном свете осенью и зимой, тем больше вырабатывается
+    серотонина, который после заката по сигналу красного и инфракрасного спектра синтезируется в эндогенный мелатонин, важный
+    для качественного сна.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:13
+    quote: после заката по сигналу красного и инфракрасного спектра синтезируется в эндогенный мелатонин
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Measurements showing that longer autumn-winter daylight exposure does not raise serotonin, or that a
+    red and infrared signal after sunset does not drive its conversion to melatonin.
+  falsifiable_by_ru: Измерения, показывающие, что более долгое осенне-зимнее пребывание на свету не повышает серотонин, либо
+    что красный и инфракрасный сигнал после заката не запускает его превращение в мелатонин.
+  alternatives_en:
+  - Melatonin onset is set mainly by the absence of short-wavelength light and by the circadian clock, not by a red or infrared
+    signal.
+  alternatives_ru:
+  - Начало выработки мелатонина определяется главным образом отсутствием коротковолнового света и циркадными часами, а не
+    красным или инфракрасным сигналом.
+  assumptions_en:
+  - The chain daylight, serotonin, melatonin works as the speaker describes it and 'grossly speaking' is a fair summary.
+  assumptions_ru:
+  - Цепочка дневной свет, серотонин, мелатонин работает так, как описывает спикер, а «грубо говоря» — честное резюме.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-red-lamps-in-research
+  claim_en: Banchenko says that he and colleagues have worked on sleep quality for several years and use red lamps in their
+    work and research.
+  claim_ru: Банченко говорит, что он с коллегами несколько лет занимается качеством сна и использует красные лампы в работе
+    и исследованиях.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:21
+    quote: Мы с коллегами несколько лет занимаемся вопросами качества сна. В своей работе и при проведении исследований мы
+      используем красные лампы.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-incandescent-spectrum
+  claim_en: Banchenko says that of all artificial light sources only tungsten-filament incandescent lamps have a smooth spectrum
+    fairly close to sunlight.
+  claim_ru: Банченко говорит, что из всех искусственных источников света лишь лампы накаливания с вольфрамовой нитью имеют
+    плавный спектр, достаточно близкий к солнечному.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:21
+    quote: лишь лампы накаливания с вольфрамовой нитью имеют плавный спектр, относительно близкий к солнечному излучению
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-led-mercury-harm
+  claim_en: Banchenko says LED and mercury lamps do strong harm to melatonin synthesis and distort the normal work of sleep
+    cycles.
+  claim_ru: Банченко говорит, что светодиодные и ртутные лампы сильно вредят синтезу мелатонина и искажают нормальную работу
+    циклов сна.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:21
+    quote: Светодиодные же лампы и прочие – ртутные, например, – наносят сильный вред в плане синтеза мелатонина
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-sun-simulating-lamps
+  claim_en: Banchenko recommends making up for a missing sunny day with lamps that imitate solar radiation, such as those
+    used to test spacecraft solar panels, and says he noticed this while working at the Baikonur cosmodrome.
+  claim_ru: Банченко рекомендует добирать недостающий солнечный день лампами, имитирующими солнечное излучение, например теми,
+    что используют для проверки солнечных панелей космических аппаратов, и говорит, что заметил это в период работы на космодроме
+    Байконур.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:21
+    quote: добирать недостающий солнечный день эффективно лампами, имитирующими солнечное излучение
+    relation: supports
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:21
+    quote: Это я еще успел заметить в период своей работы на космодроме Байконур.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-red-lamps-limit
+  claim_en: Banchenko says red lamps will not be effective if a person has spent little time in natural light, so in autumn
+    and winter he recommends staying outdoors as long as possible in daylight.
+  claim_ru: Банченко говорит, что красные лампы не будут эффективны, если человек мало бывал при естественном свете, поэтому
+    осенью и зимой он рекомендует как можно дольше находиться на улице в светлое время.
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:22
+    quote: красные лампы не будут эффективны, если вы мало находились в условиях естественного освещения
+    relation: supports
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:22
+    quote: в светлое время суток находиться на улице максимально долго
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-schumann-urban-em
+  claim_en: Banchenko names the Schumann resonance, more exactly electromagnetic pollution in cities that distorts natural
+    radio emission, as a factor of night sleep, and says the brain synchronises with that radio emission and with signals
+    about light, temperature and gravity to tell day from night.
+  claim_ru: Банченко называет фактором ночного сна резонанс Шумана, точнее городское электромагнитное загрязнение, искажающее
+    естественное радиоизлучение, и говорит, что мозг синхронизируется по нему и по сигналам об освещённости, температуре и
+    гравитации, определяя день или ночь.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:30
+    quote: резонанс Шумана, а точнее – электромагнитное загрязнение в условиях города, вносящее искажение в естественное радиоизлучение
+    relation: supports
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:30
+    quote: По нему наш мозг синхронизируется
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-other-sleep-factors
+  claim_en: 'Banchenko lists further factors of sleep quality: internal biochemical rhythms and cycles, type and timing of
+    food, position of the bed, quality of mattress, pillow and bedding.'
+  claim_ru: 'Банченко называет и другие факторы качества сна: внутренние биохимические ритмы и циклы, тип и время питания,
+    расположение кровати, качество матраса, подушки и белья.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:30
+    quote: Также качество сна зависит от внутренних биохимических ритмов и циклов, типа питания и времени приема пищи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-spcn-report
+  claim_en: Banchenko says his team recently presented a report on rhythms of the human body and early diagnostics of diseases
+    at the international conference SPCN 2022 in St Petersburg.
+  claim_ru: Банченко говорит, что его команда недавно представила доклад о ритмах организма человека и ранней диагностике
+    заболеваний на международной конференции SPCN 2022 в Санкт-Петербурге.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mp-spcn-2022-report
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:31
+    quote: нашей командой на международной конференции SPCN 2022, прошедшей в Санкт-Петербурге, был представлен доклад о ритмах
+      человеческого организма и ранней диагностике заболеваний
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-rhythm-correction-predicts-disease
+  claim_en: Banchenko says the report states that tracking and correcting body rhythms allows not only to fix sleep but to
+    predict many diseases and even avoid them.
+  claim_ru: 'Банченко говорит, что в докладе сказано: отслеживание и коррекция ритмов организма позволяет не только наладить
+    сон, но и предсказать многие болезни и даже избежать их.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mp-spcn-2022-report
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:31
+    quote: отслеживание и коррекция ритмов человеческого организма позволяет не только наладить сон, но и предсказать появление
+      множества заболеваний и даже избежать их
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-donozology
+  claim_en: Banchenko says a new field of medicine concerned with this, donozology, has already appeared; the editor says
+    it hopes to discuss it in a later talk.
+  claim_ru: Банченко говорит, что уже появилось новое направление медицины, занимающееся этим, — донозология; редакция надеется
+    обсудить его в следующий раз.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:31
+    quote: Уже появилось новое направление медицины, которое занимается этим вопросом, – донозология.
+    relation: supports
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:35
+    quote: надеюсь, в следующий раз мы поговорим о донозологии подробнее
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges two statements by two different voices (the speaker's donozology statement at line 31 and the editor's
+      hope to discuss it later at line 35); the editor's line is not a finding about donozology and the attribution is split.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-rhythms-individual
+  claim_en: Banchenko says owl and lark patterns depend on each person's individual rhythms, which can change strongly with
+    age and with moving to another climate, and on genetics.
+  claim_ru: Банченко говорит, что «совы» и «жаворонки» зависят от индивидуальных ритмов человека, которые сильно меняются
+    с возрастом и переездом в другой климат, и от генетики.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:39
+    quote: Все зависит от индивидуальных ритмов каждого человека, которые, кстати, с возрастом могут меняться, и причем очень
+      сильно.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-earlier-sleep-better
+  claim_en: Banchenko says objective data show that the earlier a person falls asleep, the better.
+  claim_ru: 'Банченко говорит, что объективные данные показывают: чем раньше человек засыпает, тем лучше.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:39
+    quote: Но объективные данные показывают, что чем раньше человек засыпает – тем лучше.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-individual-sleep-conditions
+  claim_en: Banchenko says people need different conditions to fall asleep because of individual parameters of the nervous
+    system, its level of excitability, diet and daily routine.
+  claim_ru: Банченко говорит, что людям нужны разные условия для засыпания из-за индивидуальных параметров нервной системы,
+    уровня её возбудимости, питания и режима дня.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:47
+    quote: Это опять-таки зависит от индивидуальных параметров нервной системы, от уровня ее возбудимости, от питания, режима
+      дня.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-when-to-see-somnologist
+  claim_en: Banchenko says a person with chronic sleep trouble should first see a therapist; if no cause is found, somnologists
+    are first of all for people in high-responsibility jobs, and others should go if they could not fix their sleep cycles
+    themselves.
+  claim_ru: 'Банченко говорит: при хронических нарушениях сна сначала к терапевту; если причин нет, к сомнологам в первую
+    очередь людям с ответственной работой, остальным — если не удалось наладить циклы сна самостоятельно.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mp-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:55
+    quote: к сомнологам нужно обращаться людям, чья работа связана с повышенной ответственностью
+    relation: supports
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:55
+    quote: к сомнологу следует обратиться в том случае, если вы не смогли самостоятельно отладить циклы нормального сна
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-insomnia-definition
+  claim_en: The explainer block defines insomnia as a state in which a person has trouble falling asleep, with sleep length
+    or with sleep quality.
+  claim_ru: Пояснительный блок определяет бессонницу как состояние, когда человек испытывает трудности с засыпанием, длительностью
+    или качеством сна.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:59
+    quote: бессонница (или научным языком инсомния) – это состояние, когда человек испытывает трудности с засыпанием, продолжительностью
+      сна или его качеством
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-insomnia-types
+  claim_en: 'The explainer block says insomnia comes in three types: short-term (from stress, usually passes by itself), chronic
+    (weeks or months) and insomnia attached to another disease such as depression.'
+  claim_ru: 'Пояснительный блок делит бессонницу на три типа: кратковременная (от стресса, обычно проходит сама), хроническая
+    (недели или месяцы) и присоединённая к другому заболеванию, например депрессии.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:61
+    quote: 'Бессонницу можно разделить на три типа: *кратковременная*, *хроническая* и *присоединенная к другому заболеванию*.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-insomnia-hereditary
+  claim_en: The explainer block says insomnia can be hereditary and that studies have proven some genetic factors can affect
+    the ability to get good sleep.
+  claim_ru: Пояснительный блок говорит, что бессонница может быть наследственной и что исследования доказали влияние некоторых
+    генетических факторов на способность к качественному сну.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:65
+    quote: В ходе исследований было доказано, что некоторые генетические факторы могут влиять на способность к получению качественного
+      сна.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-insomnia-causes
+  claim_en: The explainer block lists main causes of insomnia (stress, depression, past injuries and illness, wrong sleep
+    schedule, alcohol and banned substances, some medicines) and harmful factors (light of electronic devices, loud music,
+    ultraviolet light, uncomfortable bed and pillow).
+  claim_ru: Пояснительный блок перечисляет основные причины бессонницы (стресс, депрессия, травмы и болезни, неправильный
+    график, алкоголь и запрещённые вещества, некоторые лекарства) и вредные факторы (свет электронных устройств, громкая музыка,
+    ультрафиолетовый свет, неудобные постель и подушка).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:67
+    quote: Среди основных причин бессонницы выделяют стресс, депрессию, перенесенные травмы и заболевания
+    relation: supports
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:67
+    quote: свет от электронных устройств, громкая музыка, ультрафиолетовый свет, неудобные постель и подушка
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-insomnia-symptom-of-disease
+  claim_en: The explainer block says insomnia is often a symptom of a chronic neurological or mental disease (stroke, dementia,
+    Parkinson's, Alzheimer's, depression, schizophrenia, bipolar states) and can also be affected by diabetes.
+  claim_ru: Пояснительный блок говорит, что бессонница часто симптом хронической неврологической или психической болезни (инсульт,
+    деменция, Паркинсон, Альцгеймер, депрессия, шизофрения, тревожно-маниакальное состояние), на сон влияет и диабет.
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:69
+    quote: жалобы на плохой сон характерны для пациентов с инсультом, деменцией, болезнью Паркинсона, Альцгеймера
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The text says 'тревожно-маниакальным состоянием' (anxious-manic state); the claim renders it as 'bipolar states',
+      which the text does not say.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-slow-sleep-short
+  claim_en: The explainer block says the main feature of insomnia is the absence of a restorative stage, a too-short phase
+    of slow sleep, and lists symptoms including waking more than half an hour early with under 6.5 hours of sleep.
+  claim_ru: Пояснительный блок говорит, что главная черта бессонницы — отсутствие восстановительной стадии, слишком короткая
+    фаза медленного сна, и перечисляет признаки, включая пробуждение более чем на полчаса раньше при сне менее 6,5 часа.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:73
+    quote: Главной чертой бессонницы является отсутствие восстановительной стадии
+    relation: supports
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:78
+    quote: к моменту пробуждения она не превышает 6,5 часа
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-insomnia-risk-groups
+  claim_en: 'The explainer block names risk groups for insomnia: people over 60, women in pregnancy or menopause, people with
+    nervous-system diseases, night-shift workers; also time-zone changes and emotional events.'
+  claim_ru: 'Пояснительный блок называет группы риска бессонницы: старше 60 лет, женщины при беременности или менопаузе, люди
+    с болезнями нервной системы, работающие в ночную смену; также смена часовых поясов и эмоциональные события.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:82
+    quote: старшее поколение (60+), женщин во время беременности или менопаузы, людей с заболеваниями нервной системы, а также
+      тех, кто работает в ночные смены
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-apnea
+  claim_en: The explainer block says ordinary snoring is not dangerous, but its complicated form, apnoea syndrome, interrupts
+    breathing in sleep, lowers sleep quality and in rare cases, if undiagnosed or untreated, can lead to death.
+  claim_ru: Пояснительный блок говорит, что обычный храп не опасен, а его осложнённая форма, синдром апноэ, прерывает дыхание
+    во сне, снижает качество сна и в редких случаях при отсутствии диагностики или лечения ведёт к смерти.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:88
+    quote: обычный храп не представляет никакой опасности для здоровья
+    relation: supports
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:90
+    quote: в редких случаях, особенно если синдром остается не диагностированным или нелеченым, даже к смерти
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-toilet-trick
+  claim_en: The explainer block advises getting up and going to the toilet, even if not needed, and lying down again, saying
+    this can trick the brain into believing the person got up out of need.
+  claim_ru: 'Пояснительный блок советует встать и сходить в туалет, даже если не хочется, и снова лечь: так можно обмануть
+    мозг, который поверит, что человек вставал по нужде.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:96
+    quote: Такие простые махинации могут помочь обмануть мозг
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-anapanasati-advice
+  claim_en: The explainer block advises, if sleep does not come in 15-20 minutes, to meditate by concentrating on breathing,
+    a practice widely used in yoga called anapanasati.
+  claim_ru: Пояснительный блок советует, если уснуть не удаётся 15-20 минут, медитировать, сосредоточившись на дыхании, —
+    практика широко используется в йоге и называется анапанасати.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-anapanasati
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:98
+    quote: этот приём широко применяется в йоге и называется анапанасати
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-get-up-routine
+  claim_en: The explainer block advises getting out of bed right after the alarm and not napping 30 minutes in the day to
+    make up for lost sleep, to train the body that it has only one time for sleep.
+  claim_ru: Пояснительный блок советует вставать сразу после будильника и не «полежать» 30 минут днём ради компенсации недосыпа,
+    чтобы приучить организм к одному времени сна — ночи.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:100
+    quote: Таким образом можно приучить организм к тому, что у него есть только одно время для сна – ночь.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-sleeping-pills-risk
+  claim_en: The explainer block says sleeping pills can be a temporary solution but taking them without a doctor can be dangerous
+    (dependence, overdose, worse relapse after stopping), and that behaviour change, sleep hygiene and giving up caffeine
+    are the safest and most accessible treatment.
+  claim_ru: Пояснительный блок говорит, что снотворные могут быть временным решением, но приём без врача опасен (зависимость,
+    передозировка, рецидив после отмены), а безопаснее и доступнее изменения поведения, гигиена сна и отказ от кофеина.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:104
+    quote: Среди негативных последствий неконтролируемого приёма выделяют зависимость или передозировку
+    relation: supports
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:108
+    quote: Самым безобидным, а самое главное доступным всем способом лечения бессонницы служат изменения в поведении и образе
+      жизни
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-see-therapist-first
+  claim_en: The explainer block says to see a district therapist first because the problem may lie in health, and only if
+    there is no evident cause to go to narrow specialists, somnologists.
+  claim_ru: Пояснительный блок говорит сначала идти к участковому терапевту, так как причина может быть в здоровье, и лишь
+    при отсутствии явных причин к узким специалистам — сомнологам.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:114
+    quote: если явных причин нарушений сна нет, то обращаться нужно к узконаправленным специалистам
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-child-insomnia
+  claim_en: The explainer block says children also suffer from insomnia and recommends limiting phones, tablets, computers
+    and TV for at least 2 hours before bed.
+  claim_ru: Пояснительный блок говорит, что бессонница бывает и у детей, и рекомендует ограничить телефоны, планшеты, компьютеры
+    и телевизор минимум за 2 часа до сна.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:118
+    quote: рекомендуется ограничить использование телефонов/планшетов/компьютеров и просмотр телевизора минимум за 2 часа
+      до отхода ко сну
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-sidebar-repeats-daylight
+  claim_en: The closing explainer paragraph repeats Banchenko's daylight claim in the third person (night-sleep quality depends
+    directly on daytime natural light, even in cloud) without his attribution and without the red and infrared signal after
+    sunset.
+  claim_ru: Заключительный пояснительный абзац повторяет утверждение Банченко о дневном свете без его атрибуции и без красного
+    и инфракрасного сигнала после заката.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mp-sleep-literature-implicit
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:122
+    quote: Качество ночного сна напрямую зависит от дневного естественного освещения и продолжительности нахождения под воздействием
+      этого освещения
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote only states the daylight claim in the explainer; that it repeats Banchenko's wording without attribution
+      is a comparison with line 13 that the evidence does not quote.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-mp-insomnia-uv-tension
+  claim_en: The piece says near-ultraviolet signal takes part in serotonin and melatonin synthesis (speaker, line 13) and
+    also lists ultraviolet light among factors that harm sleep (explainer, line 67); the text does not reconcile the two.
+  claim_ru: В материале ближний ультрафиолет участвует в синтезе серотонина и мелатонина (спикер, строка 13), а ультрафиолетовый
+    свет назван среди факторов, вредящих сну (пояснение, строка 67); текст их не согласует.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:13
+    quote: реагируют на ближний инфракрасный и ближний ультрафиолетовый спектр
+    relation: supports
+  - source: self
+    locator: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:67
+    quote: ультрафиолетовый свет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The inconsistency is inferred: near-ultraviolet as a retinal signal (line 13) and ultraviolet light as a harmful
+      factor (line 67) are not stated to contradict each other, and the quote at line 67 is a bare fragment.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303

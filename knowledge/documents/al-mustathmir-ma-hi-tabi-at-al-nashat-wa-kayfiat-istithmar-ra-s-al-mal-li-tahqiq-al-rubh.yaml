@@ -1,0 +1,69 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-
+  path: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh
+  title_en: 'Investor: What is the Nature of the Activity, How to Invest Capital to Make a Profit?'
+  title_ru: 'Инвестор: в чем суть деятельности, как вложить капитал, чтобы заработать?'
+  genre: explainer
+  topic: ria-novosti-prajm-1prime-ru
+  outlet: РИА Новости / ПРАЙМ (1prime.ru)
+  published: '2023-10-01'
+  url: https://1prime.ru/articles/20230731/841226220.html
+  byline_asrp: 'no'
+  asrp_role_en: 'ASRP appears through an expert quote: Denis Banchenko is introduced as investor and head of an international
+    research group at Advanced Scientific Research Projects and is quoted on investor roles, risks, learning and advice. No
+    ASRP product, study or patent is named.'
+  asrp_role_ru: 'ASRP присутствует через цитату эксперта: Денис Банченко представлен как инвестор и руководитель международной
+    исследовательской группы Advanced Scientific Research Projects; приведены его слова о роли инвестора, рисках, обучении
+    и советы. Ни продукт, ни исследование, ни патент ASRP не названы.'
+  author_en: Агентство «Прайм» (РИА Новости), as printed in the lead; no personal byline
+  series: null
+  thesis_en: A general explainer on who an investor is, the types of investors, instruments, risks and advice, built from
+    quotes of several experts; Denis Banchenko of ASRP is one of them, speaking on investor roles, risks, learning and four
+    rules of discipline and diversification.
+  thesis_ru: Общий разъясняющий материал о том, кто такой инвестор, какие бывают типы инвесторов, инструменты, риски и советы,
+    составленный из слов нескольких экспертов; Денис Банченко из ASRP — один из них, он говорит о роли инвестора, рисках,
+    обучении и четырёх правилах дисциплины и диверсификации.
+  rests_on:
+  - finding: f-primeinv-banchenko-introduced
+    relation: supports
+  - finding: f-primeinv-banchenko-investor-role
+    relation: supports
+  - finding: f-primeinv-banchenko-state-risks
+    relation: supports
+  - finding: f-primeinv-banchenko-four-rules
+    relation: supports
+  - finding: f-primeinv-banchenko-no-guarantee
+    relation: supports
+  - finding: f-primeinv-general-investor-definition
+    relation: supports
+  source_base_en: Almost entirely expert opinion quoted by the outlet. Only one figure carries a link (25 million private
+    investors, 1prime.ru). Banchenko's statements are general advice resting on his experience, with no data. The piece's
+    coverage of ASRP is limited to his introduction.
+  source_base_ru: Почти целиком мнения экспертов, процитированные изданием. Ссылку имеет только одна цифра (25 млн частных
+    инвесторов, 1prime.ru). Высказывания Банченко — общие советы на основе опыта, без данных. Об ASRP в материале сказано
+    только в представлении Банченко.
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat
+    relation: related
+    note_en: Same ASRP person writes on investment search; no textual link between the pieces.
+    note_ru: Тот же человек из ASRP пишет о поиске инвестиций; текстовой связи между материалами нет.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Is the introduction 'investor, head of an international research group at ASRP' a documented role? (title, for owner)
+  - Banchenko's remarks are given as generic investing advice; does the outlet have a fuller original interview?
+  open_questions_ru:
+  - Подтверждена ли представление «инвестор, руководитель международной исследовательской группы ASRP» как роль? (должность,
+    для владельца)
+  - Реплики Банченко — общие инвестиционные советы; есть ли у издания полное оригинальное интервью?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302

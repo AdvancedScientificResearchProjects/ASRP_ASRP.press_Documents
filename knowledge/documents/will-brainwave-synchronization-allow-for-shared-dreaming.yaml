@@ -1,0 +1,122 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-not-found-shared-dreaming-brainwave-sync
+  path: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming
+  title_en: Will synchronizing brain biorhythms allow for entering a shared dream?
+  title_ru: Синхронизация биоритмов мозга позволит попасть в общий сон?
+  genre: news
+  topic: not-found-self-hosted
+  outlet: not found (self-hosted only)
+  published: '2024-01-18'
+  url: null
+  byline_asrp: unknown
+  asrp_role_en: 'ASRP is the subject: the piece retells a preprint by a group led by Denis Banchenko and adds an editorial
+    caveat that the work is not peer reviewed; no ASRP person is quoted.'
+  asrp_role_ru: 'ASRP — предмет материала: он пересказывает препринт группы под руководством Дениса Банченко и добавляет оговорку
+    редакции, что работа не рецензировалась; цитат сотрудников ASRP нет.'
+  thesis_en: A group led by Banchenko proposes that joint waking activity can synchronise people's dreams and reports, by
+    its own account, more group-featuring dreams but no rise in lucid dreams; the piece itself notes the work is unreviewed
+    and the method unconfirmed.
+  thesis_ru: Группа под руководством Банченко предполагает, что совместная дневная активность может синхронизировать сны и
+    по собственным словам получила больше снов с участием группы, но без роста осознанных; сам материал отмечает, что работа
+    не рецензировалась, а метод не подтверждён.
+  rests_on:
+  - finding: f-sync-dream-banchenko-hypothesis
+    relation: hypothesis_source
+  - finding: f-sync-dream-joint-activity-hypothesis
+    relation: hypothesis_source
+  - finding: f-sync-dream-sync-real-says-authors
+    relation: supports
+  - finding: f-sync-dream-dreams-2-5x
+    relation: supports
+  - finding: f-sync-dream-lucid-not-increased
+    relation: qualifies
+  - finding: f-sync-dream-not-peer-reviewed
+    relation: qualifies
+  - finding: f-sync-dream-method-unconfirmed
+    relation: qualifies
+  source_base_en: The piece is a short news retelling. Its only named support is the group's own preprint on OSF (link printed,
+    not opened); the results are given as 'according to the authors' without sample size, baseline or method. The editor adds
+    the only critical statements (no peer review, unconfirmed method). The outlet is not identified, so authorship of the
+    piece is unknown.
+  source_base_ru: Материал — короткий новостной пересказ. Единственная названная опора — собственный препринт группы на OSF
+    (ссылка приведена, не открывалась); результаты даны «по словам авторов» без размера выборки, исходного уровня и метода.
+    Единственные критические утверждения добавляет редакция (нет рецензирования, метод не подтверждён). Издание не установлено,
+    автор материала неизвестен.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+    relation: related
+    note_en: Both present Banchenko's dream-synchronisation work; the other piece is an interview.
+    note_ru: Обе излагают работу Банченко по синхронизации снов; другая публикация — интервью.
+    evidence: thematic
+  - document: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation
+    relation: related
+    note_en: 'Same theme: dream synchronisation study by the Banchenko group.'
+    note_ru: 'Та же тема: исследование синхронизации снов группой Банченко.'
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-dream-sync-changes-dream-content
+    relation: explains
+    strength: direct
+    finding: f-sync-dream-dreams-2-5x
+    note_en: The piece retells the rise in dreams featuring group members (2.5 times); the hub records the 8-person pilot
+      with group-featuring dreams 21 to 55 and total dreams 164 to 202. The piece's 'seven people' minimum and the hub's 8
+      participants are not the same statement.
+    note_ru: 'Материал пересказывает рост числа снов с участием группы (в 2,5 раза); в хабе записан пилот из 8 человек: сны
+      о группе с 21 до 55, всего снов с 164 до 202. «Минимум семь человек» в материале и 8 участников в хабе — не одно и то
+      же утверждение.'
+  - target: research-hub:c-dream-sync-pilot-confounded-no-control
+    relation: qualifies
+    strength: thematic
+    finding: f-sync-dream-sync-real-says-authors
+    note_en: The piece says synchronisation is real by the authors' account; the hub records no control group and possible
+      diary-training effects.
+    note_ru: Материал говорит, что синхронизация реальна по словам авторов; в хабе записаны отсутствие контрольной группы
+      и возможный эффект тренировки дневника.
+  - target: research-hub:c-sync-pilot-measured-no-brain-signal
+    relation: qualifies
+    strength: thematic
+    finding: f-sync-dream-rhythm-coordination
+    note_en: The piece says brain-rhythm coordination may be behind synchronisation; the hub records that the pilot measured
+      no brain or physiological signal.
+    note_ru: Материал допускает координацию ритмов мозга; в хабе записано, что пилот не измерял сигналов мозга и физиологии.
+  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
+    relation: same_topic
+    strength: thematic
+    finding: f-sync-dream-banchenko-hypothesis
+    note_en: The 'biological medium, a kind of field' is a mechanism hypothesis; the hub records the proposed mechanism as
+      an untested hypothesis.
+    note_ru: «Биологическая среда, некое поле» — гипотеза о механизме; в хабе предложенный механизм записан как непроверенная
+      гипотеза.
+  - target: research-hub:c-dream-sync-lucid-not-raised
+    relation: explains
+    strength: direct
+    finding: f-sync-dream-lucid-not-increased
+    note_en: The piece retells that the number of lucid dreams did not increase; the hub records that in the pilot synchronisation
+      did not raise lucid dreaming (count fell from 62 to 48).
+    note_ru: Материал пересказывает, что число осознанных снов не выросло; в хабе записано, что в пилоте синхронизация не
+      подняла осознанность (счёт упал с 62 до 48).
+  links_other_hubs:
+  - target: 'preprint: OSF mgpxn'
+    relation: cites
+    note_en: The piece links the preprint on OSF.
+    note_ru: Материал ссылается на препринт на OSF.
+  open_questions_en:
+  - Which exact ASRP paper is the OSF preprint, and does it give the sample size and baseline behind '2.5 times'?
+  - Who wrote the piece and in which outlet was it published; meta.yaml says the original was not found.
+  - 'The piece says ''at least seven people''; the hub pilot had 8 participants: is the same study meant?'
+  open_questions_ru:
+  - Какая именно работа ASRP — препринт на OSF, и приведены ли в ней размер выборки и исходный уровень для «в 2,5 раза»?
+  - Кто автор материала и в каком издании он вышел; в meta.yaml сказано, что оригинал не найден.
+  - 'В материале «минимум семь человек», в пилоте хаба 8 участников: имеется ли в виду то же исследование?'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0503

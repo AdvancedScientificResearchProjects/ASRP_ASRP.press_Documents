@@ -1,0 +1,48 @@
+standard: asrp-knowledge/1.2
+corner: press
+type: content-hub
+counts:
+  documents: 23
+  findings: 483
+  sources: 138
+  sources_before_dedup: 144
+  sources_identified: 79
+  core: 152
+  runs: 15
+  record_status_proven: 243
+  record_status_stated: 171
+  record_status_open: 69
+  record_status_refuted: 0
+assembled:
+  at: '2026-12-09'
+  by: agent:2026-12-09:assemble
+  tool: run/assemble.py
+not_extracted:
+- path: press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region
+  reason: no text of record
+- path: press-mentions/chipping-postponed-moscow-metro-switches-to-facepay
+  reason: no text of record
+- path: press-mentions/havana-syndrome-or-the-dark-side-of-technology
+  reason: no text of record
+- path: press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused
+  reason: no text of record
+- path: press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming
+  reason: no text of record
+- path: press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church
+  reason: no text of record
+source_aliases:
+  al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them:
+    banchenko-denis: banchenko-denis-prime
+  economy-of-dreams-how-do-our-dreams-affect-the-global-markets:
+    ed-algorithm-paper: banchenko-algorithm-paper
+    ed-market-paper: banchenko-market-paper
+  halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat:
+    us-copyright-record: asrp-body-food-system-record
+  how-does-sleep-quality-affect-health:
+    pn-calcification-paper: banchenko-algorithm-paper
+  how-to-learn-lucid-dreaming:
+    ld-pravda-interview: ld-pravda-interview-ld-learn
+  what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams:
+    mot-nft-token: ldru-nft-token
+notes_en: null
+notes_ru: null

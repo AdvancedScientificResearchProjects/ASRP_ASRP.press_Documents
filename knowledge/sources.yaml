@@ -1,0 +1,4592 @@
+standard: asrp-knowledge/1.2
+corner: press
+sources:
+- id: ai-dream-literature-implicit
+  kind: unspecified
+  title: General statements about dream research and AI, with no named work
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:7
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:166
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Catch-all for "more researchers are turning to AI" and "humanity has studied dreams for centuries";
+    no work is named.
+  resolution_note_ru: Общий источник для «всё больше исследователей обращаются к ИИ» и «человечество изучает сны веками»;
+    работы не названы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+- id: aif-son-pro-ne-son
+  kind: media-article
+  title: Сон про не сон. Осознанные сновидения бывают реальнее действительности (aif.ru)
+  authors: []
+  year: null
+  venue: aif.ru
+  ids:
+    doi: null
+    url: https://aif.ru/health/life/son_pro_ne_son_osoznannye_snovideniya_byvayut_realnee_deystvitelnosti?from_inject=1
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:25
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: Title and URL printed as a link in the article; not opened.
+  resolution_note_ru: Заголовок и URL напечатаны ссылкой в статье; не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'page title: Сон про не сон. Осознанные сновидения бывают реальнее действительности | Аргументы и Факты'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: aksakov-media-btc-nft
+  kind: media-article
+  title: Media reports on Bank of Russia and Ministry of Finance position on mining and on a Government instruction (cited
+    as 'as media report')
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:47
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:49
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The text says 'as media report' and 'this was told by' Aksakov; no outlet or date is named.
+  resolution_note_ru: Текст говорит «как сообщают СМИ» и «об этом рассказал» Аксаков; издание и дата не названы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: anapanasati-yoga-tradition
+  kind: tradition
+  title: Anapanasati breathing meditation, named as a technique widely used in yoga
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:48
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The technique is named in the text; identified from background knowledge (a breath-awareness meditation
+    of Buddhist origin), not opened.
+  resolution_note_ru: Приём назван в тексте; опознан из общих знаний (медитация осознавания дыхания буддийского происхождения),
+    источник не открывался.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: probable'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: asrp-body-food-system-record
+  kind: own-publication
+  title: Body Food System (BFS), U.S. Copyright Office public record 30445851
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://publicrecords.copyright.gov/detailed-record/30445851
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:26
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The text links publicrecords.copyright.gov/detailed-record/30445851 as the BFS concept; not opened in
+    this run, so the record's content, claimant and date are unchecked.
+  resolution_note_ru: Текст ссылается на publicrecords.copyright.gov/detailed-record/30445851 как на концепцию BFS; в этом
+    прогоне не открывали, содержание записи, заявитель и дата не проверены.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'page title: U.S. Copyright Office Public Records System'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: author-courses-nutrition
+  kind: course
+  title: The author's own courses, in which the Mediterranean diet is used
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The text says the diet is 'очень сильно учитывается и используется при обучении на моих авторских курсах';
+    the courses are not named.
+  resolution_note_ru: Текст говорит, что система питания «очень сильно учитывается и используется при обучении на моих авторских
+    курсах»; курсы не названы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: banchenko-algorithm-paper
+  kind: asrp-study
+  title: Banchenko Algorithm (lucid-dream induction study, link to oatext.com JBN-8-134)
+  authors:
+  - Banchenko, D. (as named in the programme; authorship not stated in the article)
+  year: null
+  venue: null
+  ids:
+    doi: 10.15761/jbn.1000134
+    url: https://www.oatext.com/pdf/JBN-8-134.pdf
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:51
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:25
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The article names a study called 'Алгоритм Банченко' and links https://www.oatext.com/pdf/JBN-8-134.pdf.
+    The link is printed in the text; the PDF was not opened in this run, so the exact paper and its profession breakdown are
+    not confirmed.
+  resolution_note_ru: Статья называет исследование «Алгоритм Банченко» и даёт ссылку https://www.oatext.com/pdf/JBN-8-134.pdf.
+    Ссылка напечатана в тексте; PDF в этом прогоне не открывали, поэтому точная работа и разбивка по профессиям не подтверждены.
+  asrp_ref: banchenko-dream-research
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - http-get
+    note: null
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: banchenko-bfs-experience
+  kind: personal-experience
+  title: The narrator's own experience of seeking investment for the BFS concept (case one)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:20
+  attribution: none
+  resolution: resolved
+  resolution_note_en: The first-person account in case one is the only basis; the narrator is not named separately from the
+    two bylined authors.
+  resolution_note_ru: Единственная основа — рассказ от первого лица в первом кейсе; рассказчик отдельно от двух авторов подписи
+    не назван.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+- id: banchenko-denis
+  kind: interview
+  title: Denis Banchenko, quoted in the introduction and named as author of the piece
+  authors:
+  - Banchenko, Denis
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:3
+  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:5
+  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:74
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: The piece names him as the person the topic is worked through with and as 'author of the material';
+    the one block quote is attributed to him only by position.
+  resolution_note_ru: Текст называет его тем, с кем разбирается тема, и «автором материала»; единственная блок-цитата приписана
+    ему лишь положением в тексте.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: banchenko-denis-prime
+  kind: interview
+  title: Denis Banchenko, introduced as head of an international research group
+  authors:
+  - Banchenko, Denis
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:69
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:83
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:89
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:99
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:114
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Quoted or paraphrased as an expert ('according to Denis Banchenko'); the title is as printed, not checked.
+  resolution_note_ru: Цитируется или пересказывается как эксперт («по словам Дениса Банченко»); должность как напечатано,
+    не проверена.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: banchenko-lucid-dream-market-review
+  kind: report
+  title: Market review of goods and services for lucid dreaming by a research group led by Denis Banchenko (not titled in
+    the article)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:3
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The article says 'Большой обзор рынка провела группа исследователей под руководством Дениса Банченко'
+    and gives no title, year or link. Possibly related to the ASRP 'Banchenko Market (Lucid Dreams Market)' funding paper
+    cited in other pieces, but the article does not say so; not identified.
+  resolution_note_ru: Статья говорит «Большой обзор рынка провела группа исследователей под руководством Дениса Банченко»
+    без названия, года и ссылки. Возможно, связан с работой ASRP «Banchenko Market (Lucid Dreams Market)», упомянутой в других
+    материалах, но статья этого не говорит; не идентифицирован.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: banchenko-market-paper
+  kind: asrp-study
+  title: 'Funding for fundamental science research based on blockchain technologies: «Banchenko Market» (Lucid Dreams Market)'
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: 10.55186/2413046x_2023_8_8_414
+    url: https://www.researchgate.net/publication/378492156_FUNDING_FOR_FUNDAMENTAL_SCIENCE_RESEARCH_BASED_ON_BLOCKCHAIN_TECHNOLOGIES_BANCHENKO_MARKET_LUCID_DREAMS_AND_OTHER_TRNSCENDENTAL_STATES_OF_CONSCIOUSNESS_MARKET
+    archive: http://web.archive.org/web/20241220042356/https://osf.io/a26jp/
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:25
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:27
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:33
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:71
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:206
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:224
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: Title and OSF URL printed in the article; not opened. The corner mapping to the research hub is by theme
+    (Banchenko Market, dream-market claims).
+  resolution_note_ru: Название и адрес OSF напечатаны в статье; не открывалось. Связь с исследовательским хабом — по теме
+    (Banchenko Market, утверждения о рынке снов).
+  asrp_ref: banchenko-dream-research
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  identification:
+    by: script
+    via:
+    - crossref
+    - openalex
+    note: 'Moscow Economic Journal 2023; OSF link osf.io/a26jp did not open. | link dead (HTTP 0); Wayback copy: http://web.archive.org/web/20241220042356/https://osf.io/a26jp/'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: banchenko-speaker-btc-nft
+  kind: interview
+  title: Denis Banchenko as a speaker in the 'Return of BTC' piece
+  authors:
+  - Banchenko, D.
+  year: null
+  venue: Аргументы и факты (outlet not found)
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:9
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:21
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:23
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:25
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:29
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:41
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:43
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Expert named in the text; quoted directly, no work is cited.
+  resolution_note_ru: Эксперт назван в тексте; цитируется напрямую, работа не приводится.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: banchenko-speaker-keys-aif
+  kind: interview
+  title: Denis Banchenko as a speaker in the AiF-Samara piece
+  authors:
+  - Denis Banchenko
+  year: null
+  venue: Аргументы и факты — Самара
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:5
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:11
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:17
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:21
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:31
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:33
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:37
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Interviewee named in the text; speaks in the piece, is not cited.
+  resolution_note_ru: Интервьюируемый назван в тексте; говорит в материале, не цитируется.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: banchenko-speaker-polar-sleep
+  kind: interview
+  title: Denis Banchenko as a speaker in the SeverPost piece
+  authors:
+  - Banchenko, D.
+  year: null
+  venue: СеверПост
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:3
+  - press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:7
+  - press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:11
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Expert named in the text; quoted directly, no work is cited.
+  resolution_note_ru: Эксперт назван в тексте; цитируется напрямую, работа не приводится.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: banchenko-speaker-ppd-arg
+  kind: interview
+  title: Denis Banchenko as a speaker in the Argumenti Nedeli piece
+  authors:
+  - Banchenko, D.
+  year: null
+  venue: Аргументы недели
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Expert named in the text; quoted directly, no work is cited.
+  resolution_note_ru: Эксперт назван в тексте; цитируется напрямую, работа не приводится.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: bestchange-btc-nft
+  kind: web
+  title: BestChange.ru exchange-aggregator service (named)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://www.bestchange.ru/
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:25
+  attribution: named
+  resolution: probable
+  resolution_note_en: Service named by Banchenko, no link; identified by its domain, not opened.
+  resolution_note_ru: Сервис назван Банченко без ссылки; определён по домену, не открывался.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+  identification:
+    by: script
+    via:
+    - http-get
+    note: '| page title: ���������� ����������, ������ ����� �� �������� �������� ������� &mdash; BestChange.ru'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: binance-btc-nft
+  kind: web
+  title: Binance exchange (named)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://www.binance.com/
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:23
+  attribution: named
+  resolution: probable
+  resolution_note_en: Exchange named as an example; identified from background knowledge, not opened.
+  resolution_note_ru: Биржа названа как пример; определена из общих знаний, не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+  identification:
+    by: script
+    via:
+    - http-get
+    note: '| URL status 202 (bot-block or not found)'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: british-journal-banchenko-algorithm
+  kind: article
+  title: Unnamed article 'from a British journal' describing the Banchenko algorithm
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The speaker names no title, journal, authors or year; ASRP's Banchenko algorithm is a research-hub topic,
+    but this article is not identified from the piece.
+  resolution_note_ru: Говорящая не называет заглавие, журнал, авторов и год; алгоритм Банченко — тема исследовательского хаба,
+    но статья по тексту не определяется.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: btc-nft-experts-implicit
+  kind: unspecified
+  title: Unnamed experts and forecasts on cryptocurrency interest and bitcoin price
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:3
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:39
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Catch-all for 'experts note' and 'experts forecast' with no name or work.
+  resolution_note_ru: Общий источник для «эксперты отмечают» и «эксперты прогнозируют» без имени и работы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: bukach-irina
+  kind: interview
+  title: Irina Bukach, quoted as a physician-neurologist (block quote)
+  authors:
+  - Bukach, Irina
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: A person quoted in a block quote and introduced by the piece; the identity and title are as printed,
+    not checked.
+  resolution_note_ru: Человек, процитированный блоком и представленный текстом; личность и должность — как напечатано, не
+    проверены.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: calico-wikipedia
+  kind: web
+  title: 'Wikipedia: Calico (Google ageing-research lab), linked'
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://ru.wikipedia.org/wiki/Calico
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:37
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: A Wikipedia link printed on 'лаборатория Calico от Google'; the claim about no open publications is
+    the author's own.
+  resolution_note_ru: Ссылка на Википедию на словах «лаборатория Calico от Google»; утверждение об отсутствии открытых публикаций
+    — авторское.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'page title: Calico — Википедия'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: case-two-anonymous
+  kind: personal-experience
+  title: Anonymous startup story (case two), told in the third person
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:38
+  attribution: none
+  resolution: unresolved
+  resolution_note_en: The second case names no company or person and the piece does not say who observed it or whether it
+    concerns ASRP.
+  resolution_note_ru: Второй кейс не называет ни компанию, ни людей, и статья не говорит, кто наблюдал историю и относится
+    ли она к ASRP.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+- id: chernov-vladimir
+  kind: interview
+  title: Vladimir Chernov, introduced as an analyst of Freedom Finance Global
+  authors:
+  - Chernov, Vladimir
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:7
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Expert quoted by the agency; identity and title as printed.
+  resolution_note_ru: Эксперт, процитированный агентством; личность и должность как напечатано.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: dali-pushkin-anecdotes-keys-aif
+  kind: tradition
+  title: Biographical anecdotes about Salvador Dali (spoon over a basin) and Pushkin (paper and pen by the bed)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Well-known anecdotes told without a reference.
+  resolution_note_ru: Известные анекдоты, рассказанные без ссылки.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: denis-banchenko-speaker
+  kind: interview
+  title: Denis Banchenko, quoted as investor and head of an international research group (speaker in the piece)
+  authors:
+  - Banchenko, D.
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:97
+  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:107
+  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:175
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Named and quoted in the piece; the piece does not cite any work of his.
+  resolution_note_ru: Назван и процитирован в материале; материал не ссылается ни на одну его работу.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: dorokhov-speaker-keys-aif
+  kind: interview
+  title: Vladimir Dorokhov as a speaker in the AiF-Samara piece
+  authors:
+  - Vladimir Dorokhov
+  year: null
+  venue: Аргументы и факты — Самара
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:43
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:49
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Named expert with an introduced title; speaks in a boxed 'Special opinion'.
+  resolution_note_ru: Названный эксперт с указанным званием; говорит во врезке «Особое мнение».
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: dream-database
+  kind: dataset
+  title: '"Extensive database of dreams" on which the model is said to be trained'
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:45
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:172
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The article does not say what the database is, who collected it, its size or licence.
+  resolution_note_ru: Статья не говорит, что это за база, кто её собрал, каков размер и лицензия.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+- id: ed-army-collection-2019
+  kind: media-article
+  title: '''Super-soldier for wars of the future'', Armeyskiy Sbornik (Ministry of Defence journal), February 2019'
+  authors: []
+  year: 2019
+  venue: Армейский сборник
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Title, journal and month are given in line 111; no link or author. Not opened.
+  resolution_note_ru: Заглавие, журнал и месяц указаны в строке 111; ссылки и автора нет. Не открывалось.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: ed-banchenko
+  kind: interview
+  title: Denis Banchenko, interviewee in the Argumenty i Fakty Samara piece 'The Economy of Dreams'
+  authors:
+  - Banchenko, Denis
+  year: 2024
+  venue: Аргументы и факты — Самара
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:23
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:25
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:27
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:33
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:35
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:57
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:73
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:83
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:101
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:103
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:115
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: The person answers all questions (lines 9-115) and has a dossier at the end (lines 117-121); he is not
+    cited as a work.
+  resolution_note_ru: Человек отвечает на все вопросы (строки 9-115), в конце есть досье (строки 117-121); он не цитируется
+    как работа.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: ed-blokhin-concept
+  kind: other
+  title: Concept of Ilya Blokhin including the 'dream cube' for managing dreams
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Named in line 111; the Blokhin Dreaming Cell concept appears in the title of the linked synchronisation
+    paper, but the cube is not described or linked.
+  resolution_note_ru: Названа в строке 111; концепция Блохина (Dreaming Cell) есть в заглавии связанной работы по синхронизации,
+    но куб не описан и не связан ссылкой.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: ed-coauthor-work
+  kind: other
+  title: 'Work of co-authors named by the speaker: T. Burilova''s comparison of all lucid-dream methods, A. Budanova''s review
+    of induction methods and interview with a Swiss trainer, I. Sibir''s forecast of the breathing-technology market'
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:57
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:91
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:93
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Lines 51, 57, 91-93 describe these works through the speaker; none is cited with a title or link.
+  resolution_note_ru: Строки 51, 57, 91-93 описывают эти работы словами спикера; ни одна не приведена с заглавием или ссылкой.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: ed-dream-sync-paper
+  kind: asrp-study
+  title: Banchenko Mnemonic Dream Synchronization Method applied within Blokhin's Dreaming Cell concept (ResearchGate link
+    printed; the article also calls it 'Methodology of mnemonic dream synchronization by Banchenko')
+  authors: []
+  year: 2024
+  venue: null
+  ids:
+    doi: 10.33140/iimj.02.01.06
+    url: https://www.researchgate.net/publication/378492219_The_Application_of_the_Banchenko's_Mnemonic_Dream_Synchronization_Method_for_the_Joint_Synchronization_of_Dream_Elements_Including_Lucid_Dreams_within_the_Framework_of_Blokhin's_Dreaming_Cell_Concept_
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The link slug reads 'The Application of the Banchenko's Mnemonic Dream Synchronization Method for the
+    Joint Synchronization of Dream Elements Including Lucid Dreams within the Framework of Blokhin's Dreaming Cell Concept';
+    this matches the dream-synchronisation study in the research hub by title family, not opened.
+  resolution_note_ru: Адрес ссылки читается как «The Application of the Banchenko's Mnemonic Dream Synchronization Method
+    ... within the Framework of Blokhin's Dreaming Cell Concept»; по семейству названий это исследование синхронизации снов
+    в хабе, не открывалось.
+  asrp_ref: banchenko-dream-research
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - crossref
+    - openalex
+    note: IIMJ 2024 (ResearchGate 378492219 blocked, matched by title via Crossref).
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: ed-forthcoming-dream-content-study
+  kind: other
+  title: Forthcoming group study on the value of dream content, with raw data from Vadim Kazakov (announced, not yet out)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:89
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Announced in lines 87-89 as due 'in coming months'; no title, no link.
+  resolution_note_ru: Анонсировано в строках 87-89 как выходящее «в ближайшие месяцы»; заглавия и ссылки нет.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: ed-grivtsova-joint-work
+  kind: other
+  title: Joint work of the group with neuropsychologist Irina Grivtsova on stress correction and dream content (announced,
+    not yet out)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Line 43 says the joint work 'comes out soon'; no title or link. The hub has a Grivtsova alpha-correction
+    method study, but the article does not name it.
+  resolution_note_ru: Строка 43 говорит, что совместная работа «скоро выходит»; заглавия и ссылки нет. В хабе есть исследование
+    метода альфа-коррекции Гривцовой, но статья его не называет.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: ed-kaplan-meditation
+  kind: other
+  title: Research on meditative practices by 'professor Kaplan'
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:103
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Named once in line 103 with no first name, institution or work.
+  resolution_note_ru: Назван один раз в строке 103 без имени, организации и работы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: ed-literature-implicit
+  kind: unspecified
+  title: Unnamed 'scientists have noted', 'aromatherapists have noticed' and similar statements on lucid dreams, teas, herbs,
+    oils, nutrients and sleep devices
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:15
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:17
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:63
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:67
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:69
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:85
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Lines 13-17, 63-69, 85 state facts about lucid dreaming, its research history, herbs, oils, nutrients
+    and devices without naming a study.
+  resolution_note_ru: Строки 13-17, 63-69, 85 излагают факты об осознанных снах, истории их изучения, травах, маслах, нутриентах
+    и устройствах без названия исследований.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: ed-mit-harvard-montreal-essay
+  kind: article
+  title: Essay by sleep scientists of MIT, Harvard and the University of Montreal on marketers seeking to intrude into dreams,
+    with a TDI advertising test
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:39
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Described in line 39 by institutions only; no title, authors, journal or year. Not identified.
+  resolution_note_ru: Описано в строке 39 только по организациям; нет заглавия, авторов, журнала и года. Не определено.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: ed-padova-conference
+  kind: other
+  title: Conference of the group with colleagues of the University of Padova, team led by Patrizio Tressoldi
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:115
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Line 115 describes the call; no date, proceedings or paper.
+  resolution_note_ru: Строка 115 описывает встречу; даты, материалов и работы нет.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: edinburgh-scale-ppd-arg
+  kind: other
+  title: Edinburgh Postnatal Depression Scale (named by Titareva)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:40
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Scale named by the speaker without reference; identified from background knowledge as the Cox-Holden-Sagovsky
+    screening scale, not opened.
+  resolution_note_ru: Шкала названа говорящей без ссылки; определена из общих знаний как скрининговая шкала Кокса, Холдена
+    и Саговски, не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: probable'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: elasticsearch
+  kind: other
+  title: Elasticsearch storage and indexing service
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://www.elastic.co/elasticsearch
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:72
+  attribution: named
+  resolution: resolved
+  resolution_note_en: Product named in the article without a link; identified from background knowledge, not opened.
+  resolution_note_ru: Продукт назван в статье без ссылки; определён по общим знаниям, не открывалось.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  identification:
+    by: script
+    via:
+    - http-get
+    note: '| page title: Elasticsearch: The Official Distributed Search &amp; Analytics Engine | Elastic'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: finland-and-other-country-nutrition-studies
+  kind: unspecified
+  title: Unnamed studies 'in many countries such as Finland' on food quality and chronic disease
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:19
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: '''Согласно исследованиям, проведённым во многих странах, таких как, например, Финляндия'' with no title,
+    author or year.'
+  resolution_note_ru: «Согласно исследованиям, проведённым во многих странах, таких как, например, Финляндия» без названия,
+    автора и года.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: finland-diet-studies
+  kind: unspecified
+  title: Finnish regional diet-and-mortality intervention retold without a reference
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:22
+  attribution: implicit
+  resolution: probable
+  resolution_note_en: 'The text names no study. Identified from background knowledge, not opened: it resembles the North Karelia
+    project; not confirmed by the text.'
+  resolution_note_ru: 'Текст не называет исследование. Определено по общим знаниям, не открывалось: похоже на проект «Северная
+    Карелия»; текстом не подтверждено.'
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+- id: freud-royal-road-keys-aif
+  kind: book
+  title: Freud on dreams as the royal road to the unconscious (probably The Interpretation of Dreams, 1900)
+  authors:
+  - Freud, S.
+  year: 1900
+  venue: null
+  ids:
+    doi: null
+    url: https://openlibrary.org/works/OL1069300W
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:3
+  attribution: named
+  resolution: resolved
+  resolution_note_en: Freud is named, no work is given; identified from background knowledge, not opened.
+  resolution_note_ru: Фрейд назван, работа не указана; определено из общих знаний, источник не открывался.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+  identification:
+    by: script
+    via:
+    - openlibrary
+    note: Open Library work record (catalogue match by title/author; edition not identified)
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: hayflick-limit-wikipedia
+  kind: web
+  title: 'Wikipedia: Предел Хейфлика (linked)'
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://ru.wikipedia.org/wiki/Предел_Хейфлика
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: A Wikipedia link printed on 'предел Хейфлика'; used as a pointer, not opened.
+  resolution_note_ru: Ссылка на Википедию на словах «предел Хейфлика»; указатель, не открывали.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'page title: Предел Хейфлика — Википедия'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: insomnia-literature-implicit
+  kind: unspecified
+  title: Unnamed research and medical consensus on insomnia ('research has proven', sleep hygiene, risk groups)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:15
+  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:72
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Statements of fact are given without naming any study, guideline or author; only 'in the course of research
+    it was proven' (line 15) points to research at all.
+  resolution_note_ru: Утверждения даны без названия исследования, рекомендации или автора; на исследования указывает только
+    «в ходе исследований было доказано» (строка 15).
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: iqdrop-aberkane
+  kind: book
+  title: Idriss Aberkane, 'Свободу мозгу!' (Russian title as printed), quoted by Tsivin
+  authors:
+  - Aberkane, Idriss
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://openlibrary.org/works/OL22484586W
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:19
+  attribution: named
+  resolution: probable
+  resolution_note_en: Author and Russian title are printed; identified from background knowledge as Aberkane's 'Libérez votre
+    cerveau', not opened.
+  resolution_note_ru: Автор и русское название напечатаны; по фоновым знаниям это «Libérez votre cerveau» Аберкана, не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - openlibrary
+    note: Open Library work record (catalogue match by title/author; edition not identified); exact edition/translation named
+      in the article not verified
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: iqdrop-akhundov
+  kind: interview
+  title: Emil Akhundov, marketer, head of the project 'Фабрика лидеров мнений', quoted expert
+  authors:
+  - Akhundov, Emil
+  year: 2023
+  venue: Московская правда
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:9
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:11
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: The expert speaks in line 11.
+  resolution_note_ru: Эксперт говорит в строке 11.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: iqdrop-banchenko
+  kind: interview
+  title: Denis Banchenko, expert quoted in the Moskovskaya Pravda piece 'Why is the IQ level decreasing?'
+  authors:
+  - Banchenko, Denis
+  year: 2023
+  venue: Московская правда
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:21
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:25
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:27
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: The expert speaks in lines 23-27; he is not cited as a work.
+  resolution_note_ru: Эксперт говорит в строках 23-27; он не цитируется как работа.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: iqdrop-erlangen
+  kind: other
+  title: Result of researchers of the University of Erlangen on two weeks of idleness by the sea, as retold in the text
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:25
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:27
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Only the university and the result are named; no author, work or date.
+  resolution_note_ru: Назван только университет и результат; автор, работа и дата не указаны.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: iqdrop-goleman
+  kind: book
+  title: Daniel Goleman, 'Эмоциональный интеллект' (Russian title as printed), cited by Krupchatnikova
+  authors:
+  - Goleman, Daniel
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://openlibrary.org/works/OL1878267W
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:35
+  attribution: named
+  resolution: resolved
+  resolution_note_en: Author and Russian title are printed; identified from background knowledge as 'Emotional Intelligence',
+    not opened.
+  resolution_note_ru: Автор и русское название напечатаны; по фоновым знаниям это «Emotional Intelligence», не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - openlibrary
+    note: Open Library work record (catalogue match by title/author; edition not identified)
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: iqdrop-krupchatnikova
+  kind: interview
+  title: Galina Krupchatnikova, psychologist, quoted expert
+  authors:
+  - Krupchatnikova, Galina
+  year: 2023
+  venue: Московская правда
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:33
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:35
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: The expert speaks in line 35.
+  resolution_note_ru: Эксперт говорит в строке 35.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: iqdrop-literature-implicit
+  kind: unspecified
+  title: Unnamed 'scientists' and 'studies' on falling IQ, causes of the fall and the link between IQ, EQ and life success
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:3
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:7
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:35
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The editor, Akhundov, Banchenko and Krupchatnikova say 'scientists say' and 'researchers conducted studies'
+    without naming any work; one catch-all record.
+  resolution_note_ru: Редакция, Ахундов, Банченко и Крупчатникова говорят «ученые», «проводили исследования» без названия
+    работ; одна общая запись.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: iqdrop-lynn
+  kind: other
+  title: Richard Lynn's finding on IQ of Americans, Europeans and Australians, as retold in the text
+  authors:
+  - Lynn, Richard
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The British psychologist is named with a result (about 3 points lower by 2014 than in 1950); no title,
+    year of publication or venue is given.
+  resolution_note_ru: Британский психолог назван вместе с результатом (к 2014 году почти на 3 пункта ниже уровня 1950 года);
+    название, год публикации и издание не даны.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: iqdrop-medinsky-2013
+  kind: other
+  title: Statement of the Minister of Culture Vladimir Medinsky in 2013 that 35% of people do not read literature after school,
+    as retold by Mitrokhin
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:31
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Person, year and the 35% figure are given; no statement text or venue.
+  resolution_note_ru: Названы лицо, год и цифра 35%; текста высказывания и площадки нет.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: iqdrop-mitrokhin
+  kind: interview
+  title: Nikita Mitrokhin, head of the Russian Literary Centre, quoted expert
+  authors:
+  - Mitrokhin, Nikita
+  year: 2023
+  venue: Московская правда
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:29
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:31
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: The expert speaks in line 31.
+  resolution_note_ru: Эксперт говорит в строке 31.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: iqdrop-stanford
+  kind: other
+  title: Explanation of falling intelligence attributed to Stanford University
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Only the university is named; no author, work or date.
+  resolution_note_ru: Назван только университет; автор, работа и дата не указаны.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: iqdrop-tsivin
+  kind: interview
+  title: Konstantin Tsivin, business mentor, quoted expert
+  authors:
+  - Tsivin, Konstantin
+  year: 2023
+  venue: Московская правда
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:13
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:15
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:17
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:19
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: The expert speaks in lines 15 and 19.
+  resolution_note_ru: Эксперт говорит в строках 15 и 19.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: jacc-mediterranean-diet-study
+  kind: article
+  title: Study of the Mediterranean diet published in the Journal of the American College of Cardiology (title not given)
+  authors: []
+  year: null
+  venue: Journal of the American College of Cardiology
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The text says 'Официальное научное исследование ... опубликовано Journal of the American College of
+    Cardiolog' (sic); no title, authors or year.
+  resolution_note_ru: Текст говорит «Официальное научное исследование ... опубликовано Journal of the American College of
+    Cardiolog» (так в тексте); названия, авторов и года нет.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: keys-aif-literature-implicit
+  kind: unspecified
+  title: Unnamed data and practice referred to by speakers (post-traumatic therapy data, 'our research')
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:49
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Catch-all for statements that lean on unnamed data or research; no work is identified.
+  resolution_note_ru: Общий источник для утверждений, опирающихся на неназванные данные или исследования; конкретная работа
+    не определена.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: ld-banchenko
+  kind: interview
+  title: Denis Banchenko, interviewee, called psychokinetic and inventor in the text
+  authors:
+  - Banchenko, Denis
+  year: 2022
+  venue: Pravda.Ru (per text; external publication not found)
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Speaks in lines 25-26 and 44 as an interviewee; he is not cited as a work.
+  resolution_note_ru: Говорит в строках 25-26 и 44 как собеседник; как работа не цитируется.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: ld-blokhina
+  kind: interview
+  title: 'Tatiana Blokhina, interviewee: employee of the sleep and wakefulness neurobiology laboratory of the IHNA RAS (as
+    printed)'
+  authors:
+  - Blokhina, Tatiana
+  year: 2022
+  venue: Pravda.Ru (per text; external publication not found)
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Speaks in lines 21 and 32-40 as an interviewee; she is not cited as a work.
+  resolution_note_ru: Говорит в строках 21 и 32-40 как собеседница; как работа не цитируется.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: ld-literature-implicit
+  kind: unspecified
+  title: Unnamed current scientific research on the prefrontal cortex in lucid dreaming (catch-all)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:5
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Line 5 says "based on current scientific research" without naming any work.
+  resolution_note_ru: Строка 5 говорит «исходя из текущих научных исследований», не называя работ.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: ld-pravda-interview
+  kind: media-article
+  title: Pravda.Ru interview with T. Blokhina and D. Banchenko (named in the text as the place the interview was given)
+  authors: []
+  year: 2022
+  venue: Pravda.Ru
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Line 15 says the interview was given to Pravda.Ru; the metadata found no external publication with this
+    title, so the original is not identified.
+  resolution_note_ru: Строка 15 говорит, что интервью дано Pravda.Ru; по метаданным внешней публикации с таким названием не
+    найдено, поэтому оригинал не опознан.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0601x
+- id: ld-pravda-interview-ld-learn
+  kind: media-article
+  title: Pravda.Ru interview with T. Blokhina and D. Banchenko (named in the text as the place the interview was given)
+  authors: []
+  year: 2022
+  venue: Pravda.Ru
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Line 15 says the interview was given to Pravda.Ru; the metadata found no external publication with this
+    title, so the original is not identified.
+  resolution_note_ru: Строка 15 говорит, что интервью дано Pravda.Ru; по метаданным внешней публикации с таким названием не
+    найдено, поэтому оригинал не опознан.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0601x
+- id: ldru-banchenko
+  kind: interview
+  title: Denis Banchenko, explaining in the Argumenty i Fakty Samara news item how research money will be spent
+  authors:
+  - Banchenko, Denis
+  year: 2022
+  venue: Аргументы и факты — Самара
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:5
+  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:7
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Quoted indirectly ("as the enthusiast explained") and directly (one sentence in guillemets) in lines
+    7; he is not cited as a work.
+  resolution_note_ru: Цитируется косвенно («как пояснил энтузиаст») и прямо (одна фраза в кавычках) в строке 7; как работа
+    не цитируется.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: ldru-inception
+  kind: other
+  title: Inception (Hollywood film), named by the speaker as the reference for the technologies tested
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://en.wikipedia.org/wiki/Inception
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:7
+  attribution: named
+  resolution: resolved
+  resolution_note_en: Named as the Hollywood film "Начало"; identified from background knowledge, not opened.
+  resolution_note_ru: Назван голливудский фильм «Начало»; опознан по общим знаниям, не открывался.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+  identification:
+    by: script
+    via:
+    - wikipedia-opensearch
+    - http-get
+    note: null
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: ldru-keys-article
+  kind: media-article
+  title: Где хранятся ключи к подсознанию? (Аргументы и Факты — Самара, no. 46, 17 November 2021)
+  authors: []
+  year: 2021
+  venue: Аргументы и факты — Самара
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:3
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Title, issue and date are printed. The press item keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
+    of this corner is dated 2021-11-17 in the same outlet; its Russian heading is "Ключи к подсознанию", not the printed title,
+    so the match is probable, not confirmed.
+  resolution_note_ru: Название, номер и дата напечатаны. Публикация keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
+    этого уголка датирована 2021-11-17 в том же издании; её русский заголовок «Ключи к подсознанию», не напечатанное название,
+    поэтому совпадение вероятно, не подтверждено.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: probable'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: ldru-nft-token
+  kind: other
+  title: NFT token on Rarible tied to the start of the study (link printed in the article)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://rarible.com/token/0xB66a603f4cFe17e3D27B87a8BfCaD319856518B8:101218639272682299893091159055916965885060385762401266763356720533675754651652
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:9
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The article links a token page; the page was not opened, so what it shows is not checked. The article
+    writes the abbreviation as NTF.
+  resolution_note_ru: Статья даёт ссылку на страницу токена; страница не открывалась, что на ней, не проверено. В статье аббревиатура
+    написана как NTF.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'page title: 404 - Page Not Found | Rarible'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: monroe-institute-keys-aif
+  kind: other
+  title: Feedback methods of the Monroe institute, USA (as named by Polyakov)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Only the institute is named; no publication or method description is given.
+  resolution_note_ru: Назван только институт; публикация или описание методики не даны.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: moscow-economic-journal-2023-8
+  kind: other
+  title: Московский экономический журнал, 8-2023 (publication venue named in the piece)
+  authors: []
+  year: 2023
+  venue: Московский экономический журнал
+  ids:
+    doi: null
+    url: https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/
+    archive: http://web.archive.org/web/20231213154554/https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:15
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: The piece says it was published in August 2023 in the journal and links the issue page; this is the
+    venue, not a source for any claim.
+  resolution_note_ru: Материал говорит, что опубликован в августе 2023 в журнале, и ссылается на страницу выпуска; это место
+    публикации, а не источник утверждений.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'Printed URL returns 404. URL did not open (HTTP 404 ) | no public record found automatically; carried over from
+      input: probable | link dead (HTTP 404); Wayback copy: http://web.archive.org/web/20231213154554/https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mot-carroy
+  kind: book
+  title: Jacqueline Carroy's monograph 'Ночи мудрецов', as named in the text
+  authors:
+  - Carroy, Jacqueline
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The text names the French historian and the Russian title only; identified from background knowledge
+    as Carroy, 'Nuits savantes' (2012), not opened.
+  resolution_note_ru: Текст называет французского историка и русское название; по фоновым знаниям это Carroy, «Nuits savantes»
+    (2012), не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - crossref-search
+    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
+      accepted): Rêves de confins. Esquisses sur la vie onirique au temps du Covid-19 e (2021, Communications) doi:10.3917/commu.108.0227
+      sim=0.19; Carroy, André (2011, Benezit Dictionary of Artists) doi:10.1093/benz/9780199773787.article.b00032884 sim=0.27;
+      Jacqueline Carroy, Marc Renneville, Mourir d’amour. Autopsie d''un imag (2021, Lectures) doi:10.4000/lectures.57904
+      sim=0.41 | no public record found automatically; carried over from input: probable'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mot-devereux-book
+  kind: book
+  title: Paul Devereux, 'Шаманизм и тайные законы', as titled in the text
+  authors:
+  - Devereux, Paul
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://openlibrary.org/works/OL2036551W
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:27
+  attribution: named
+  resolution: probable
+  resolution_note_en: The text names the British researcher and the Russian title; identified from background knowledge as
+    Devereux, 'Shamanism and the Mystery Lines' (1993), not opened.
+  resolution_note_ru: Текст называет британского исследователя и русское название; по фоновым знаниям это Devereux, «Shamanism
+    and the Mystery Lines» (1993), не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - openlibrary
+    note: Open Library work record (catalogue match by title/author; edition not identified); exact edition/translation named
+      in the article not verified
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mot-doi-current-biology
+  kind: article
+  title: Work behind DOI 10.1016/j.cub.2021.01.026, linked on 'электронной аппаратурой' and on a sentence about equipment
+    recording lucid-dream onset
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: 10.1016/j.cub.2021.01.026
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The DOI is printed as a link twice in the text; the work was not opened and its title is unknown.
+  resolution_note_ru: DOI напечатан ссылкой в тексте дважды; работа не открывалась, название неизвестно.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - crossref
+    - openalex
+    note: '| publisher TDM licence only: no reuse licence found'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mot-doi-medication
+  kind: article
+  title: Work behind DOI 10.1371/journal.pone.0201246, linked on the word 'медикаментов' (drugs that induce lucid dreams)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: 10.1371/journal.pone.0201246
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The DOI is printed as a link in the text; the work was not opened and its title is unknown.
+  resolution_note_ru: DOI напечатан ссылкой в тексте; работа не открывалась, название неизвестно.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - crossref
+    - openalex
+    note: null
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mot-early-accounts
+  kind: other
+  title: Friedrich Nietzsche's and Jean Paul's accounts of lucid dreaming, as named in the text
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Two people are named as early speakers about lucid dreaming; no work or passage is given.
+  resolution_note_ru: Названы два человека, говоривших о ясных снах; ни работы, ни места в тексте нет.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mot-freud-1900
+  kind: book
+  title: Freud, S., Die Traumdeutung (Толкование сновидений), 1900
+  authors:
+  - Freud, Sigmund
+  year: 1900
+  venue: null
+  ids:
+    doi: null
+    url: https://openlibrary.org/works/OL1069300W
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: Author, title (German and Russian) and year are printed in the text.
+  resolution_note_ru: Автор, название (немецкое и русское) и год напечатаны в тексте.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - openlibrary
+    note: Open Library work record (catalogue match by title/author; edition not identified)
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mot-hervey-1867
+  kind: book
+  title: '''Сны и способы управления сновидениями'' (France, 1867), the first serious work on dreams, as titled in the text'
+  authors:
+  - Hervey de Saint-Denys
+  year: 1867
+  venue: null
+  ids:
+    doi: null
+    url: https://openlibrary.org/works/OL16610757W
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+  attribution: named
+  resolution: resolved
+  resolution_note_en: The text gives the Russian title and the year but not the author; identified from background knowledge
+    as Hervey de Saint-Denys, 'Les rêves et les moyens de les diriger' (1867), not opened.
+  resolution_note_ru: Текст даёт русское название и год, но не автора; по фоновым знаниям это Hervey de Saint-Denys, «Les
+    rêves et les moyens de les diriger» (1867), не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - openlibrary
+    note: Open Library work record (catalogue match by title/author; edition not identified)
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mot-laberge
+  kind: other
+  title: Stephen LaBerge's research and the lucid-dream induction devices made under his direction, as described in the text
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:3
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The physiologist is named with MILD/WILD and 'several versions of a device'; no work, product name or
+    document is given.
+  resolution_note_ru: Физиолог назван вместе с MILD/WILD и «несколькими версиями прибора»; ни работы, ни названия продукта,
+    ни документа нет.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mot-literature-implicit
+  kind: unspecified
+  title: Unnamed 'scientists', 'many researchers' and 'scientific articles' on lucid dreaming, out-of-body experience and
+    simultaneous lucid dreams
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:29
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The text says 'scientists say', 'many researchers noted' and 'a number of scientific articles describe'
+    without naming any work; one catch-all record.
+  resolution_note_ru: Текст говорит «ученые говорят», «многими исследователями отмечался», «в ряде научных статей описаны»
+    без названия работ; одна общая запись.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: mot-soc-ecol-page
+  kind: web
+  title: Web page linked as the 'project of the research institute on methods of immersion and living of lucid-dream experience'
+    (soc-ecol.ru, 'The method of dialogue with the sleeping subject in the state of lucid dream using respiratory movements')
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: http://soc-ecol.ru/the-method-of-dialogue-with-the-sleeping-subject-in-the-state-of-lucid-dream-using-respiratory-movements/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The URL is printed in the text; its slug reads 'the-method-of-dialogue-with-the-sleeping-subject-in-the-state-of-lucid-dream-using-respiratory-movements'.
+    The page was not opened.
+  resolution_note_ru: Адрес напечатан в тексте; в адресе написано «the-method-of-dialogue-with-the-sleeping-subject-in-the-state-of-lucid-dream-using-respiratory-movements».
+    Страница не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'page title: The method of dialogue with the sleeping subject in the state of lucid dream, using respiratory movements
+      &#8211; Socialno-ecologicheskie technologii'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mot-van-eeden-1913
+  kind: article
+  title: van Eeden, F., 'A Study of Dreams' (1913), 52 lucid dreams
+  authors:
+  - van Eeden, Frederik
+  year: 1913
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Author, title, year and the number of dreams analysed are printed in the text; the work is identified
+    as van Eeden's paper in the Proceedings of the Society for Psychical Research, from background knowledge, not opened.
+  resolution_note_ru: Автор, название, год и число проанализированных снов напечатаны в тексте; работа опознана как статья
+    ван Эдена в Proceedings of the Society for Psychical Research по фоновым знаниям, не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - crossref-search
+    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
+      accepted): Frederick Van Eeden, ‘A Study of Dreams’, Proceedings of the Society f (2021, Spiritualism, Mesmerism and
+      th) doi:10.4324/9781003112822-9 sim=0.44; Eeden, Nicolas van den (2011, Benezit Dictionary of Artists) doi:10.1093/benz/9780199773787.article.b00057615
+      sim=0.37; Eeden, Frederik (Willem) van (2003, Oxford Art Online) doi:10.1093/gao/9781884446054.article.t024984 sim=0.32
+      | no public record found automatically; carried over from input: resolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mp-anapanasati
+  kind: tradition
+  title: Anapanasati, breath-awareness meditation practice of yoga as the article names it
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:98
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Practice named in line 98; the article says it is widely used in yoga. Identified from background knowledge
+    (a Buddhist breath-awareness practice), not opened.
+  resolution_note_ru: Практика названа в строке 98; статья говорит, что она широко применяется в йоге. Определена по общим
+    знаниям (буддийская практика осознавания дыхания), не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: resolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mp-banchenko
+  kind: interview
+  title: Denis Banchenko, interviewee in the Moskovskaya Pravda piece 'Sleep in a Winter Night, or How to Beat Insomnia'
+  authors:
+  - Banchenko, Denis
+  year: 2022
+  venue: Московская правда
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:11
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:13
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:21
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:28
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:30
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:37
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:45
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:53
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: The person speaks in the piece (lines 11-55) and is credited as author of the material (line 126); he
+    is not cited as a work.
+  resolution_note_ru: Человек говорит в материале (строки 11-55) и указан как автор материала (строка 126); он не цитируется
+    как работа.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: mp-sber-eapteka-study
+  kind: report
+  title: Study by the service Sber EAPTEKA together with SberZdorovye on sales of sleeping pills and visits to somnologists
+    (November vs summer)
+  authors: []
+  year: null
+  venue: Sber EAPTEKA / SberZdorovye
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:3
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Named in line 3 with the three figures; no title, date, link or publisher page is given, so the exact
+    report is not identified.
+  resolution_note_ru: Названо в строке 3 с тремя цифрами; нет заглавия, даты и ссылки, точный отчёт не определён.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mp-sleep-literature-implicit
+  kind: unspecified
+  title: Unnamed 'latest scientific data', 'objective data' and 'studies have proven' statements, and unattributed explainer
+    text on insomnia
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:13
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:21
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:30
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:31
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:39
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:59
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:61
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:65
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:67
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:69
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:73
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:82
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:90
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:96
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:104
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:108
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:112
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:118
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:122
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The speaker's phrases 'latest scientific data' (line 13) and 'objective data' (line 39), and the explainer
+    block of lines 59-122 name no work. The explainer block has no stated author.
+  resolution_note_ru: Фразы спикера «последние научные данные» (строка 13) и «объективные данные» (строка 39) и пояснительный
+    блок строк 59-122 не называют ни одной работы. У пояснительного блока автор не указан.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: mp-spcn-2022-report
+  kind: report
+  title: Report of the Banchenko team on rhythms of the human body and early diagnostics of diseases, presented at the international
+    conference SPCN 2022, St Petersburg
+  authors: []
+  year: 2022
+  venue: SPCN 2022
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:31
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Named by the speaker in line 31 (conference, city, year, topic); the report itself, its authors and
+    its text are not cited or linked.
+  resolution_note_ru: Назван спикером в строке 31 (конференция, город, год, тема); сам доклад, авторы и текст не приведены
+    и не связаны ссылкой.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: mp-us-daylight-study
+  kind: article
+  title: American scientists' study that daytime light affects quality and duration of sleep
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:9
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The editor's question (line 9) says American scientists published such data; no authors, journal or
+    year are given.
+  resolution_note_ru: Вопрос редакции (строка 9) говорит, что американские учёные опубликовали такие данные; авторы, журнал
+    и год не названы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: neuroplasticity-literature-implicit
+  kind: unspecified
+  title: Unnamed neuroplasticity research ('research shows')
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:79
+  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The piece says 'research shows' and 'research in neuroplasticity confirms' without naming any work.
+  resolution_note_ru: Текст говорит «исследования показывают» и «исследования в области нейропластичности подтверждают», не
+    называя ни одной работы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: nrev-armeyskiy-vestnik-2019
+  kind: media-article
+  title: Article in the Russian Ministry of Defence edition 'Армейский Вестник' of 26 February 2019 about 'metacontact'
+  authors: []
+  year: 2019
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The text gives outlet, date and subject, not title or author. A Samara interview with the same speaker
+    names the 'Армейский сборник' (February 2019) article 'Суперсолдат для войн будущего'; whether it is the same article
+    is not established.
+  resolution_note_ru: Текст даёт издание, дату и тему, но не название и автора. В самарском интервью с тем же спикером названа
+    статья «Суперсолдат для войн будущего» в «Армейском сборнике» (февраль 2019); та же ли это статья, не установлено.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: nrev-atlantis-tradition
+  kind: tradition
+  title: Reports about an artefact from the time of Atlantis in Ancient Egypt, the 'reading machine of the Atlanteans' ('Crown
+    of Upper Egypt')
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The text says 'information has survived'; no source, text or tradition is named.
+  resolution_note_ru: Текст говорит «сохранились сведения»; источник, текст или предание не названы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: nrev-banchenko
+  kind: interview
+  title: Denis Banchenko, interviewee in the Argumenty i Fakty Samara piece 'Who will lead the neurorevolution?'
+  authors:
+  - Banchenko, Denis
+  year: 2021
+  venue: Аргументы и факты — Самара
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:10
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:20
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:40
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:42
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:44
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:68
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:70
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: The person answers all questions (lines 10-84) and has a dossier (line 88); he is not cited as a work.
+  resolution_note_ru: Человек отвечает на все вопросы (строки 10-84), в конце есть досье (строка 88); он не цитируется как
+    работа.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: nrev-bezrukov-talks
+  kind: oral-teaching
+  title: Public talks of Andrey Bezrukov (retired intelligence colonel, MGIMO associate professor, as titled in the text)
+  authors:
+  - Bezrukov, Andrey
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:68
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The speaker says Bezrukov 'repeatedly tells in his public talks'; no talk is named.
+  resolution_note_ru: Спикер говорит, что Безруков «неоднократно рассказывает на публичных выступлениях»; выступление не названо.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: nrev-kasperskaya
+  kind: other
+  title: Natalya Kasperskaya's conclusion that the real leader in microprocessors is the USA, as stated in the text
+  authors:
+  - Kasperskaya, Natalya
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:70
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The text names her and her conclusion; no statement, date or venue is given.
+  resolution_note_ru: Текст называет её и её вывод; высказывание, дата и площадка не указаны.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: nrev-kaznacheev-1981
+  kind: book
+  title: Kaznacheev, V.P. and Mikhailova, L.P., 'Сверхслабые излучения в межклеточных взаимодействиях' (1981)
+  authors:
+  - Kaznacheev, V.P.
+  - Mikhailova, L.P.
+  year: 1981
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Authors, title and year are printed in the text; identified from background knowledge as the Novosibirsk
+    book 'Ultraweak radiation in intercellular interactions', not opened.
+  resolution_note_ru: Авторы, название и год напечатаны в тексте; по фоновым знаниям это новосибирская книга «Сверхслабые
+    излучения в межклеточных взаимодействиях», не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - crossref-search
+    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
+      accepted): Distant intercellular electromagnetic interaction between two tissue c (1980, Bulletin of Experimental Biolo)
+      doi:10.1007/bf00834249 sim=0.14; Conditions for distant intercellular interaction during ultraviolet ra (1979, Bulletin
+      of Experimental Biolo) doi:10.1007/bf00806693 sim=0.16; Family principles of children rehabilitation with atopic dermatitis
+      (2007, Russian Journal of Allergy) doi:10.36691/rja77 sim=0.14 | no public record found automatically; carried over
+      from input: probable'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: nrev-klushantsev-mars
+  kind: video
+  title: Film 'Mars' (1968, Leningrad Studio) by Pavel Klushantsev
+  authors:
+  - Klushantsev, Pavel
+  year: 1968
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Title, year, studio and director are printed in the text; identified from background knowledge as the
+    Soviet popular-science film, not opened.
+  resolution_note_ru: Название, год, студия и режиссёр напечатаны в тексте; по фоновым знаниям это советский научно-популярный
+    фильм, не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: probable'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: nrev-krasnogorskaya-1984
+  kind: book
+  title: '''Электромагнитные поля в биосфере'', vol. 1 (1984), ed. N.V. Krasnogorskaya; the text also dates an earlier publication
+    to 1978'
+  authors:
+  - Krasnogorskaya, N.V. (ed.)
+  year: 1984
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Title, year, volume and editor are printed in the text; identified from background knowledge, not opened;
+    what the 1978 item is, is not stated.
+  resolution_note_ru: Название, год, том и редактор напечатаны в тексте; опознана по фоновым знаниям, не открывалась; что
+    за издание 1978 года, не сказано.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - crossref-search
+    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
+      accepted): Electromagnetic Fields in Biosphere: Benefit and Hazard (2018, Medical Radiology and radiatio) doi:10.12737/article_5b83c0638debb0.86408449
+      sim=0.14; Methodology for determining the catchment area fractal dimension (2021, HYDROMETEOROLOGY AND ECOLOGY. ) doi:10.33933/2074-2762-2021-62-52-74
+      sim=0.19; Электромагнитные векторные монохроматические дифракционные поля и поля (2023, Proceedings of NAS RA. Physics)
+      doi:10.54503/0002-3035-2023-58.3-347 sim=0.27 | no public record found automatically; carried over from input: probable'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: nrev-larson-2008
+  kind: article
+  title: William Larson's article published in 2008 on the site of the US Department of Energy Office of Scientific and Technical
+    Information about completed research on laser-propelled craft
+  authors:
+  - Larson, William
+  year: 2008
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The text gives the year, the office and the author's name, not a title or link; not identified.
+  resolution_note_ru: Текст даёт год, ведомство и имя автора, но не название и не ссылку; не опознана.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - crossref-search
+    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
+      accepted):  (2023, ) doi:10.46936/aps-184041/60011762 sim=0.00; Annual Energy Review 2007 (2008, ) doi:10.2172/1212314
+      sim=0.17; Gasbuggy Site Assessment and Risk Evaluation (2011, ) doi:10.2172/1023213 sim=0.24 | no public record found
+      automatically; carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: nrev-neuralink
+  kind: other
+  title: Neuralink (project of Elon Musk), as named in the text
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:44
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The project and its founder are named; no document is cited.
+  resolution_note_ru: Названы проект и его основатель; документ не указан.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: probable | no Wikipedia hit for ''Neuralink'''
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: nrev-noetic-monroe-darpa
+  kind: other
+  title: Research and contracts of the Institute of Noetic Sciences and the Monroe Institute with DARPA and the US Department
+    of Defense, as stated in the text
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The institutes and the contracting parties are named; no contract, date or document is given.
+  resolution_note_ru: Названы институты и стороны контрактов; контракт, дата и документ не указаны.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: nrev-perov-rabbit-experiments
+  kind: report
+  title: Rabbit experiments of 1965-1967 by a team led by Doctor of Technical Sciences V.P. Perov, as described in the text
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Only the years and the team leader are named; no publication is given.
+  resolution_note_ru: Названы только годы и руководитель коллектива; публикация не указана.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: nrev-poupyrev-soli
+  kind: other
+  title: Google 'Soli' micro-radars, attributed in the text to Ivan Poupyrev
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://en.wikipedia.org/wiki/Solidarity_(Polish_trade_union)
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+  attribution: named
+  resolution: probable
+  resolution_note_en: Product and person are named; identified from background knowledge as Google ATAP's Project Soli, not
+    opened.
+  resolution_note_ru: Названы продукт и человек; по фоновым знаниям это проект Soli Google ATAP, не открывалась.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  identification:
+    by: script
+    via:
+    - wikipedia-opensearch
+    - http-get
+    note: nearest Wikipedia hit 'Solidarity (Polish trade union)' for search 'Soli (radar)'; bundle/approximate mention; only
+      one page checked
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: nrev-soviet-biocomm-implicit
+  kind: unspecified
+  title: Unnamed Russian publications on biological communication systems and neurointerface research (first publication dated
+    1966 in the text)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The text asserts Russian priority and a 1966 first publication without naming the publication; one catch-all
+    record.
+  resolution_note_ru: Текст утверждает приоритет России и первую публикацию 1966 года, не называя её; одна общая запись.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: nrev-student-video
+  kind: video
+  title: A video found by a classmate at the Moscow Aviation Institute showing a pulsed gas-dynamic engine and a parabolic
+    mirror craft spun in a laser beam
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The speaker recalls the video from his student years; no title, author or date is given.
+  resolution_note_ru: Спикер вспоминает видео студенческих лет; название, автор и дата не названы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: nutrigenetics-wikipedia
+  kind: web
+  title: 'Wikipedia: Нутригенетика (linked as the name of the science)'
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://ru.wikipedia.org/wiki/Нутригенетика
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: A Wikipedia link printed in the text on the word 'нутригенетика'; used as a pointer, not opened.
+  resolution_note_ru: Ссылка на Википедию в тексте на слове «нутригенетика»; использована как указатель, не открывали.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'page title: Нутригенетика — Википедия'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: openai-chatgpt-3-5
+  kind: other
+  title: OpenAI language model ChatGPT-3.5 (written "ChatGPT3.5")
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:73
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Product named in the article without a link; identified from background knowledge, not opened.
+  resolution_note_ru: Продукт назван в статье без ссылки; определён по общим знаниям, не открывался.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: probable'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: opensea-rarible-btc-nft
+  kind: web
+  title: OpenSea and Rarible NFT platforms (named)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://opensea.io/
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:17
+  attribution: named
+  resolution: probable
+  resolution_note_en: Two platforms named in the text without links; identified from background knowledge, not opened.
+  resolution_note_ru: Две платформы названы в тексте без ссылок; определены из общих знаний, не открывались.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'OpenSea; Rarible (rarible.com) not separately checked. | page title: OpenSea, exchange everything — token trading
+      and NFT marketplace'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: pinecone
+  kind: other
+  title: Pinecone vector-search service
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://www.pinecone.io/
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:71
+  attribution: named
+  resolution: resolved
+  resolution_note_en: Product named in the article without a link; identified from background knowledge, not opened.
+  resolution_note_ru: Продукт назван в статье без ссылки; определён по общим знаниям, не открывался.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'Pinecone vector database. | page title: The trusted AI knowledge company | Pinecone'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: pn-banchenko
+  kind: interview
+  title: Denis Banchenko, expert quoted in the postnews.ru piece (also named as author of the material)
+  authors:
+  - Banchenko, Denis
+  year: 2024
+  venue: postnews.ru
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:17
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:22
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Quoted in guillemets and paraphrased throughout; line 39 also names him as author of the material, so
+    the quoted passages may be his own text put in third person (open question).
+  resolution_note_ru: Цитируется в кавычках и пересказывается по всему тексту; строка 39 называет его же автором материала,
+    поэтому цитаты могут быть его собственным текстом, переписанным в третьем лице (открытый вопрос).
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: pn-light-study
+  kind: own-publication
+  title: Unnamed studies by the speaker and colleagues noting the advantages of a tungsten-filament incandescent lamp
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Line 23 says he carried out studies with colleagues; no title, year or link.
+  resolution_note_ru: Строка 23 говорит, что он с коллегами проводил исследования; названия, года и ссылки нет.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: pn-literature-implicit
+  kind: unspecified
+  title: Unnamed studies, recommendations and American scientists (catch-all)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:21
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Statements such as "studies say" and "American scientists claim" name no work.
+  resolution_note_ru: Фразы вроде «исследования говорят» и «американские учёные утверждают» не называют работ.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: pn-pubmed-9690142
+  kind: article
+  title: Linked PubMed record 9690142, given as other studies confirming pineal calcification as a cause of sleep disorder
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: 10.14670/HH-13.851
+    url: https://pubmed.ncbi.nlm.nih.gov/9690142/
+    pmid: '9690142'
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The PubMed id is printed in the link given as other studies confirming the fact. The record was not
+    opened, so title and content are unknown.
+  resolution_note_ru: Номер PubMed напечатан в ссылке, данной как «другие исследования», подтверждающие факт. Запись не открывалась,
+    поэтому название и содержание неизвестны.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+  identification:
+    by: script
+    via:
+    - pubmed
+    - openalex
+    note: null
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: pn-rhinovirus-study
+  kind: article
+  title: Experiment with 153 volunteers aged 21-55 given rhinovirus nasal drops after sleep monitoring (unnamed)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+  attribution: implicit
+  resolution: probable
+  resolution_note_en: The article gives no author, title or link. The design (153 adults aged 21 to 55, rhinovirus drops,
+    2.9 times higher cold risk below 7 hours) matches a published study on sleep habits and susceptibility to the common cold;
+    identified from background knowledge, not opened.
+  resolution_note_ru: Автор, название и ссылка не названы. Описание (153 взрослых 21-55 лет, капли с риновирусом, риск простуды
+    в 2,9 раза выше при сне менее 7 часов) совпадает с опубликованным исследованием о привычках сна и восприимчивости к простуде;
+    опознано по общим знаниям, не открывалось.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: pn-team-study
+  kind: own-publication
+  title: Unnamed recent study 'by our team' on the effects of sleep deficit (memory, attention, reactions, stress, mood, diseases,
+    immunity)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Line 11 says "the study carried out not long ago by our team" without title, year or link. Not identified.
+  resolution_note_ru: Строка 11 говорит об «исследовании, проведённом не так давно нашей командой» без названия, года и ссылки.
+    Не опознано.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: polyakov-speaker-keys-aif
+  kind: interview
+  title: Aleksandr Polyakov as a speaker in the AiF-Samara piece
+  authors:
+  - Aleksandr Polyakov
+  year: null
+  venue: Аргументы и факты — Самара
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:55
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Named expert with an introduced title; speaks in a boxed 'Comment'.
+  resolution_note_ru: Названный эксперт с указанным званием; говорит во врезке «Комментарий».
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: popova-speaker-ppd-arg
+  kind: interview
+  title: Elena Popova (perinatal psychologist) as a speaker in the Argumenti Nedeli piece
+  authors:
+  - Elena Popova
+  year: null
+  venue: Аргументы недели
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:13
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Expert named in the text; quoted directly. Added by verifier run-press-0604v.
+  resolution_note_ru: Эксперт назван в тексте; цитируется напрямую. Добавлено верификатором run-press-0604v.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0604v
+- id: ppd-arg-literature-implicit
+  kind: unspecified
+  title: Unnamed statistics and research on postpartum depression
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:7
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Catch-all for 'various statistical data' and 'very little research' with no named work.
+  resolution_note_ru: Общий источник для «разных статистических данных» и «очень мало исследований» без названной работы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: pr-earlier-studies
+  kind: unspecified
+  title: Earlier research on the topic (by the same group), not named
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:9
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The piece says 'previous studies on this topic' were also not peer reviewed but names none; catch-all
+    record.
+  resolution_note_ru: Материал говорит, что «предыдущие исследования по этой теме» тоже не рецензировались, но ни одно не
+    называет; сводная запись.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0503
+- id: pr-preprint
+  kind: preprint
+  title: Preprint of the dream-synchronisation article by the group led by Denis Banchenko (OSF, January 2024; title not printed
+    in the piece)
+  authors:
+  - Banchenko, Denis
+  year: 2024
+  venue: OSF Preprints
+  ids:
+    doi: 10.31219/osf.io/mgpxn
+    url: https://osf.io/preprints/osf/mgpxn
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:3
+  - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:5
+  - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:7
+  - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:13
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The piece prints the OSF link and says the preprint appeared in January 2024; the page was not opened
+    and the title is not given, so the match with a specific ASRP paper is not verified. The piece names Banchenko only as
+    group leader.
+  resolution_note_ru: Статья приводит ссылку на OSF и говорит, что препринт вышел в январе 2024; страница не открывалась,
+    название не указано, поэтому совпадение с конкретной работой ASRP не проверено. Банченко назван только руководителем группы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0503
+  identification:
+    by: script
+    via:
+    - crossref
+    - openalex
+    note: OSF preprint of the dream-synchronisation article (published as IIMJ 10.33140/iimj.02.01.06).
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: prime-moex-25m-investors
+  kind: media-article
+  title: 1prime.ru news item 20230505/840541698 on private investors on the Moscow Exchange (linked from the word 'превысило')
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://1prime.ru/Financial_market/20230505/840541698.html
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:27
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: URL printed in the text; not opened in this run.
+  resolution_note_ru: URL напечатан в тексте; в этом прогоне не открывали.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'page title: Число частных инвесторов на Мосбирже выросло в апреле на 548 тысяч человек - 05.07.2024, ПРАЙМ'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: sala-aromatherapists
+  kind: tradition
+  title: Aromatherapists' claims about essential oils and dreams
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:7
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The text says 'Ароматерапевты утверждают' and 'Некоторые люди утверждают'; no practitioner, work or
+    study is named.
+  resolution_note_ru: Текст говорит «Ароматерапевты утверждают» и «Некоторые люди утверждают»; ни практик, ни работа, ни исследование
+    не названы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: sala-pharma-literature-implicit
+  kind: unspecified
+  title: Unnamed scientific observations on drugs and lucid-dream ability
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:5
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: '''учёные не раз отмечали'' and ''Существует гипотеза'' with no reference.'
+  resolution_note_ru: «учёные не раз отмечали» и «Существует гипотеза» без ссылки.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: semenova-speaker-ppd-arg
+  kind: interview
+  title: Elvira Semenova (obstetrician-gynaecologist) as a speaker in the Argumenti Nedeli piece
+  authors:
+  - Elvira Semenova
+  year: null
+  venue: Аргументы недели
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:9
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Expert named in the text; quoted directly. Added by verifier run-press-0604v.
+  resolution_note_ru: Эксперт назван в тексте; цитируется напрямую. Добавлено верификатором run-press-0604v.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0604v
+- id: steenblock-publications
+  kind: article
+  title: Publications of David Steenblock (Personalized Regenerative Medicine) on causes of neurodegenerative disorders
+  authors:
+  - Steenblock, D.
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The text says Steenblock 'в своих публикациях ... неоднократно рассказывал'; no title, year or venue.
+  resolution_note_ru: Текст говорит, что Стинблок «в своих публикациях ... неоднократно рассказывал»; названия, года и издания
+    нет.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - crossref-search
+    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
+      accepted): Charlotte Steenblock: How does stress impact stem cells of the hypotha (2024, Brain Medicine) doi:10.61373/bm024k.0049
+      sim=0.36; Philosophieren mit Filmen (2013, ) doi:10.24053/9783772054815 sim=0.21; Tradition (2017, Historisches Wörterbuch
+      der Ph) doi:10.24894/hwph.4321 sim=0.09 | no public record found automatically; carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: timoshkina-natalia
+  kind: interview
+  title: Natalia Timoshkina, introduced as an independent financial adviser
+  authors:
+  - Timoshkina, Natalia
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:25
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Expert quoted by the agency; identity and title as printed.
+  resolution_note_ru: Эксперт, процитированный агентством; личность и должность как напечатано.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: titareva-speaker-ppd-arg
+  kind: interview
+  title: Aleksandra Titareva (psychologist) as a speaker in the piece
+  authors:
+  - Titareva, A.
+  year: null
+  venue: Аргументы недели
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:40
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Expert named in the text; quoted directly.
+  resolution_note_ru: Эксперт назван в тексте; цитируется напрямую.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: tp-ai-article
+  kind: media-article
+  title: Как ИИ помогает изучать осознанные сновидения (earlier tproger article linked in the text)
+  authors: []
+  year: 2023
+  venue: Типичный программист (tproger.ru)
+  ids:
+    doi: null
+    url: https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:67
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The link printed in line 67 equals original_source_url of the press item how-does-artificial-intelligence-help-in-studying-lucid-dreams
+    (2023-06-16).
+  resolution_note_ru: Ссылка из строки 67 совпадает с original_source_url публикации how-does-artificial-intelligence-help-in-studying-lucid-dreams
+    (2023-06-16).
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'page title: Как нейросети помогают изучать осознанные сновидения'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: tp-blokhin-concept
+  kind: other
+  title: Blokhin Dream Network Concept (named in the study title)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:13
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Only the name in the study title is given; no author first name, publication or link.
+  resolution_note_ru: Дано только имя из названия исследования; ни имени автора, ни публикации, ни ссылки.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: tp-kapustin-model
+  kind: asrp-study
+  title: Kapustin Dream Match Search AI Model (named in the article as a computer model that identifies matches between dreams)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:61
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:109
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Named in the article and in the study title; no model description, code or link to the model itself
+    is given. Identified with the dream-matching model of the research corner by name only.
+  resolution_note_ru: Названа в статье и в названии исследования; описания модели, кода и ссылки на саму модель нет. С моделью
+    сопоставления снов из исследовательского уголка отождествлена только по имени.
+  asrp_ref: banchenko-dream-research
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: probable'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: tp-literature-implicit
+  kind: unspecified
+  title: Unnamed science on brain-rhythm synchronisation (catch-all)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:43
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The hypothesis leans on mechanisms of brain-rhythm synchronisation without naming any work.
+  resolution_note_ru: Гипотеза опирается на механизмы синхронизации ритмов мозга, не называя ни одной работы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: tp-meme-theory
+  kind: other
+  title: Theory of memes and tag-memes (named as the basis of the hypothesis)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://en.wikipedia.org/wiki/Meme
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:43
+  attribution: named
+  resolution: probable
+  resolution_note_en: The article names a meme theory and tag-memes without author, title or reference. The term tag-meme
+    was not identified.
+  resolution_note_ru: Статья называет теорию мемов и тег-мемов без автора, названия и ссылки. Термин тег-мем не удалось определить.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+  identification:
+    by: script
+    via:
+    - wikipedia-opensearch
+    - http-get
+    note: bundle/approximate mention; only one page checked
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: tp-osf-study
+  kind: asrp-study
+  title: Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including
+    Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search
+    AI Model (title and OSF link printed in the article)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: https://osf.io/bkfhx
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:13
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:43
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:85
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:91
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:103
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:109
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The article prints the full title and an OSF link. The link was not opened. The research corner banchenko-dream-research
+    covers a dream-synchronisation pilot paper; that this is the same paper is inferred from the title, not confirmed.
+  resolution_note_ru: Статья печатает полное название и ссылку OSF. Ссылка не открывалась. Исследовательский уголок banchenko-dream-research
+    описывает работу о пилоте синхронизации снов; что это та же работа, выведено из названия, не подтверждено.
+  asrp_ref: banchenko-dream-research
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'page title: OSF'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: tproger-sleep-literature-implicit
+  kind: unspecified
+  title: Unnamed 'research shows' statements about sleep, REM and creativity
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:75
+  - press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:117
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The article says 'Исследования показывают / свидетельствуют' about dream-time brain activity, creativity
+    and sub-conscious information without naming any study.
+  resolution_note_ru: Статья говорит «Исследования показывают / свидетельствуют» об активности мозга во сне, творчестве и
+    подсознательной информации, не называя ни одной работы.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: typescript-docs-implicit
+  kind: other
+  title: TypeScript language (static typing over JavaScript), described without a reference
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:99
+  attribution: implicit
+  resolution: probable
+  resolution_note_en: The definition leans on common knowledge of TypeScript; no document is cited.
+  resolution_note_ru: Определение опирается на общеизвестные сведения о TypeScript; документ не указан.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+- id: unesco-mediterranean-diet-2010
+  kind: other
+  title: UNESCO recognition of the Mediterranean diet, 2010
+  authors: []
+  year: 2010
+  venue: UNESCO
+  ids:
+    doi: null
+    url: https://ich.unesco.org/en/RL/mediterranean-diet-00884
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+  attribution: named
+  resolution: resolved
+  resolution_note_en: The text says UNESCO recognised the diet as national cultural heritage in 2010; the recognition is identified
+    from background knowledge (UNESCO heritage listing), not opened; the text's wording 'national' is not checked.
+  resolution_note_ru: Текст говорит, что ЮНЕСКО признала диету национальным культурным наследием в 2010 году; признание опознано
+    по общим знаниям (список наследия ЮНЕСКО), не открывали; формулировка «национальным» не проверена.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - http-get
+    note: 'UNESCO Representative List inscription 2013 (an earlier 2010 inscription of Spain/Greece/Italy/Morocco was extended
+      2013). | page title: Mediterranean diet - UNESCO Intangible Cultural Heritage'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: vejo-press-coverage
+  kind: media-article
+  title: Forbes and Business Insider coverage of the German-American project Vejo
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The text names Forbes and Business Insider as having written about Vejo; no title, date or link given.
+  resolution_note_ru: Текст называет Forbes и Business Insider как писавших о проекте Vejo; названия, даты и ссылки нет.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - none
+    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
+      carried over from input: unresolved'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml
+- id: vladimir-tolgsky-speaker
+  kind: interview
+  title: Vladimir Tolgsky, sole proprietor, quoted as an expert (speaker in the piece)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:29
+  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:31
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: Named and quoted in the piece.
+  resolution_note_ru: Назван и процитирован в материале.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: who-causes-of-death-statistics
+  kind: report
+  title: WHO figures on global deaths (56.9 million; ischaemic heart disease and stroke 15.2 million)
+  authors:
+  - World Health Organization
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The text says 'По данным Всемирной организации здравоохранения' and quotes figures; no report title
+    or year given. The figures match WHO's global causes-of-death estimates as remembered from background knowledge; identified
+    from background knowledge, not opened.
+  resolution_note_ru: Текст говорит «По данным Всемирной организации здравоохранения» и приводит цифры; название и год не
+    указаны. Цифры соответствуют оценкам ВОЗ о причинах смерти по памяти; идентифицировано из общих знаний, не открывали.
+  asrp_ref: null
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  identification:
+    by: script
+    via:
+    - crossref-search
+    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
+      accepted): World Health Organization (WHO) (2008, Encyclopedia of Global Health) doi:10.4135/9781412963855.n1236 sim=0.29;
+      Global Institutions – The World Health Organization (WHO)Global Instit (2011, Nursing Standard) doi:10.7748/ns2011.05.25.35.30.b1200
+      sim=0.27; From international to global health (2008, The World Health Organization ) doi:10.4324/9780203029732-13 sim=0.28
+      | no public record found automatically; carried over from input: probable'
+    checked: '2026-12-09'
+    record: run/resolved/b4-sources-2.yaml

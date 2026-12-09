@@ -1,0 +1,37 @@
+# Knowledge corner — press
+
+Machine-readable knowledge of this repository under the ASRP knowledge standard 1.2 (content hub; `rules/knowledge-standard.md` §13 in asrp.memory). It covers press pieces about ASRP or quoting its people (outside outlets), under `press-mentions/`. The texts stay the canon; this folder records what each text says, what it rests on and how it links to other texts and to ASRP research.
+
+## Contents
+
+| | |
+|---|---|
+| Document records (`documents/`) | 23 |
+| Findings (`findings/`) | 483 — core 152, raw 331 |
+| Record status | proven 243 · stated 171 · open 69 |
+| Basis | own-text 284 · study-text 199 |
+| Sources (`sources.yaml`) | 138 (from 144 before merging duplicates) — resolved 54 · probable 10 · unresolved 74 |
+| Runs (`runs/`) | extract 8 · semantic 7 |
+
+`manifest.yaml` holds the counts, the map of merged source ids (`source_aliases`) and documents not extracted.
+Check: `python3 tools/check_knowledge.py <this repo>` from asrp.memory (0 errors at assembly).
+
+## How it was made
+
+1. **Writers** (agents, one batch per group of documents) read each text and recorded findings with verbatim quotes and line locators, the sources each finding rests on, and one document record (thesis, source base, links).
+2. **Independent verifiers** (another agent run, never the writer) checked every finding against its quote with a default-reject rule: a finding passes only if the quote says it, as stated. Failed findings became `open` and `raw`; the strongest passed findings of a document were promoted to `core`.
+3. **Identification** runs matched cited works to public records (DOI, PMID, catalogues); unresolved sources carry no guessed identifier.
+4. **Assembly** (deterministic script): merged parts, merged duplicate sources, applied mechanical fixes (closed lists, evidence-level caps, `proven`→`stated` for retellings), wrote runs and the manifest, then a privacy sweep.
+
+## What `proven` means here
+
+Two axes. `record_status` says whether the **record** is right; `evidence_level` (E0–E4) says how strong the **claim** is. For `basis: own-text` (the document speaking in its own voice) `proven` means only: the document really says this, as confirmed by a verifier who is not the writer. It does not mean the claim is true: such findings stay at E0–E1, and teachings, opinions and hypotheses stay at E0. A retelling (`study-text`) is never `proven`.
+
+## Known limits
+
+- Sources used by core findings are mostly not appraised (checker warning K15): a content hub retells; appraisal of the named works belongs to the research corners.
+- `links_research` targets in other corners resolve only with `check_knowledge.py --corners` (warning K19 here).
+- `stated` means the record is checked but the claim rests on a retelling; `open` means the verifier rejected the record — it stays raw, is kept for audit and no document rests on it.
+- Personal data, funding, valuation and legal-entity content were removed in a privacy sweep (ids only in the assembly log, outside this repository). Patent records are applications, never granted patents.
+- Six press items have no text of record and are listed in `manifest.yaml` `not_extracted`.
+- Three `links_internal` point to a press item that has no document record yet (checker warning K18).

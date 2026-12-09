@@ -1,0 +1,71 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-return-of-btc-nft-and-crypto-second-wind-in-russia
+  path: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia
+  title_en: Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?
+  title_ru: Возвращение ВТС. У NFT и криптовалют в России откроется «второе» дыхание?
+  genre: interview
+  topic: not-found-self-hosted-only
+  outlet: Аргументы и факты (outlet not found; self-hosted copy only)
+  published: '2022-09-23'
+  url: ''
+  byline_asrp: unknown
+  asrp_role_en: 'Expert quotes: the ASRP founder, introduced as an inventor and software engineer without naming ASRP, answers
+    every question of the piece.'
+  asrp_role_ru: 'Цитаты эксперта: основатель ASRP, представленный как изобретатель и инженер-программист без упоминания ASRP,
+    отвечает на все вопросы материала.'
+  thesis_en: In a Q&A-style explainer, Denis Banchenko, introduced as an inventor and software engineer, describes NFTs as
+    quick registration of intellectual rights, cryptocurrency as an anonymous alternative to state money that is hard for
+    fiscal bodies to track, and advises beginners not to enter the unstable market but to invest in material goods such as
+    canned food.
+  thesis_ru: В пояснительном материале в формате вопросов и ответов Денис Банченко, представленный как изобретатель и инженер-программист,
+    описывает NFT как быстрый способ регистрации интеллектуальных прав, криптовалюту как анонимную альтернативу государственным
+    деньгам, которую трудно отследить фискальным органам, и советует новичкам не заходить на нестабильный рынок, а вкладываться
+    в материальное, например в консервы.
+  rests_on:
+  - finding: f-btc-nft-nft-definition
+    relation: supports
+  - finding: f-btc-nft-nft-works-when-mass-adopted
+    relation: hypothesis_source
+  - finding: f-btc-nft-owner-cannot-be-determined
+    relation: supports
+  - finding: f-btc-nft-invest-in-canned-food
+    relation: supports
+  source_base_en: One expert quoted at length, with a how-to section by the outlet and an 'AiF reference' with news about
+    mining regulation. Statements are the speaker's opinions without data; named services (OpenSea, Rarible, Binance, BestChange.ru)
+    are mentioned as examples. Experts' forecasts and statistics are unnamed.
+  source_base_ru: Один эксперт цитируется подробно; есть раздел-инструкция от издания и «Справка АиФ» с новостями о регулировании
+    майнинга. Высказывания — мнения говорящего без данных; названные сервисы (OpenSea, Rarible, Binance, BestChange.ru) упомянуты
+    как примеры. Прогнозы и статистика экспертов не названы.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/study-of-clear-dreams-in-russia
+    relation: related
+    note_en: That piece ties the release of an NFT token to the start of a lucid-dream experiment; same speaker.
+    note_ru: В том материале выпуск NFT-токена приурочен к старту эксперимента с осознанными снами; тот же говорящий.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'press: AiF Samara (the ''AiF reference'' block names AiF)'
+    relation: mentions
+    note_en: The text has an 'AiF reference' block, so the item is probably an AiF piece, but meta.yaml says the original
+      was not found.
+    note_ru: В тексте есть блок «Справка АиФ», так что материал, вероятно, из АиФ, но meta.yaml говорит, что оригинал не найден.
+  open_questions_en:
+  - 'The original publication was not found (meta: not found, self-hosted only); the date and outlet are unconfirmed.'
+  - Statements on legality of NFT ownership, tax visibility and investing are recorded as stated; they are for the owner.
+  - The article says 'since the start of the year' and a forecast for 2022; the date 2022-09-23 is consistent but unverified.
+  open_questions_ru:
+  - 'Оригинал публикации не найден (meta: not found, self-hosted only); дата и издание не подтверждены.'
+  - Высказывания о юридической силе NFT, видимости для налоговых органов и инвестициях записаны как заявленные; они для владельца.
+  - В тексте «с начала года» и прогноз на 2022 год; дата 2022-09-23 согласуется, но не проверена.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305

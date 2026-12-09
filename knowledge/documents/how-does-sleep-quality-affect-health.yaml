@@ -1,0 +1,109 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-postnews-sleep-quality-and-health
+  title_en: How Sleep Quality Affects Health
+  title_ru: Как качество сна влияет на здоровье
+  genre: explainer
+  topic: postnews-ru
+  outlet: postnews.ru
+  published: '2024-01-10'
+  url: https://postnews.ru/a/28162
+  byline_asrp: 'yes'
+  asrp_role_en: Denis Banchenko is the expert quoted throughout and is named as author of the material; his group and association
+    are introduced by name, and his team studies are cited as support.
+  asrp_role_ru: Денис Банченко — эксперт, цитируемый на всём протяжении, и назван автором материала; его группа и ассоциация
+    названы, его командные исследования приведены как опора.
+  thesis_en: Sleep deficit harms memory, mood, immunity and health in general, weekend catch-up does not fix it, and good
+    sleep depends on regular habits, daylight, a healthy pineal gland and a sleep-friendly routine; the expert supports this
+    with unnamed team studies.
+  thesis_ru: Недосып вредит памяти, настроению, иммунитету и здоровью в целом, воскресное досыпание его не исправляет, а хороший
+    сон зависит от режима, дневного света, здорового эпифиза и привычек; эксперт опирается на безымянные исследования своей
+    команды.
+  rests_on:
+  - finding: f-pn-sleep-team-deficit-cognition
+    relation: supports
+  - finding: f-pn-sleep-team-deficit-diseases
+    relation: supports
+  - finding: f-pn-sleep-team-immunity
+    relation: supports
+  - finding: f-pn-sleep-cold-study
+    relation: supports
+  - finding: f-pn-sleep-us-hypertension
+    relation: supports
+  - finding: f-pn-sleep-no-banking-sleep
+    relation: supports
+  - finding: f-pn-sleep-catch-up-cycle
+    relation: supports
+  - finding: f-pn-sleep-pineal-calcification
+    relation: supports
+  - finding: f-pn-sleep-hygiene-one
+    relation: supports
+  source_base_en: Expert interview-style explainer. Own team studies are cited but not named (sleep deficit, lamps, one linked
+    pineal paper). External support is an unnamed 153-volunteer rhinovirus experiment, unnamed American scientists and a PubMed
+    link. Hormone facts, hygiene advice and the stimulants warning carry no reference.
+  source_base_ru: Пояснение в формате интервью с экспертом. Собственные исследования команды названы, но не поименованы (дефицит
+    сна, лампы, одна ссылочная работа об эпифизе). Внешняя опора — безымянный эксперимент со 153 добровольцами и риновирусом,
+    безымянные американские учёные и ссылка PubMed. Факты о гормонах, правила гигиены и предупреждение о стимуляторах без
+    ссылок.
+  author_en: Денис Банченко
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
+    relation: repeats_idea
+    note_en: The tungsten-filament incandescent lamp and red-lamp passage reappears in that sleep and insomnia piece (its
+      line 21 of article.en.md); the pineal calcification passage does not.
+    note_ru: Абзац о лампе накаливания с вольфрамовой нитью и красных лампах повторяется в той заметке о сне и бессоннице
+      (строка 21 article.en.md); абзаца о кальцификации эпифиза там нет.
+    evidence: thematic
+  - document: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
+    relation: related
+    note_en: Another sleep and insomnia piece with the same expert.
+    note_ru: Другая публикация о сне и бессоннице с тем же экспертом.
+    evidence: thematic
+  - document: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby
+    relation: related
+    note_en: Another sleep advice piece with the same expert.
+    note_ru: Другая публикация-совет о сне с тем же экспертом.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-red-light-restores-pineal-melatonin
+    relation: same_topic
+    strength: thematic
+    finding: f-pn-sleep-red-lamps
+    note_en: The hub claim says evening red light restores pineal function and melatonin; here red lamps are advised against
+      lack of daylight and a tungsten lamp is praised, with no data.
+    note_ru: 'Утверждение хаба: вечерний красный свет восстанавливает работу эпифиза и мелатонин; здесь красные лампы советуют
+      при нехватке дневного света, хвалят лампу накаливания, данных нет.'
+  links_other_hubs:
+  - target: 'organization: association Sleep Research Projects (ASRP)'
+    relation: mentions
+    note_en: The association is named in line 7 as led by the expert.
+    note_ru: Ассоциация названа в строке 7 как возглавляемая экспертом.
+  open_questions_en:
+  - Which team study shows the effects of sleep deficit (line 11)? Design, sample and data are not given.
+  - Is the line 27 oatext.com paper an ASRP paper, and does it say the main cause of sleep disorder in healthy elderly people
+    is pineal calcification?
+  - What does PubMed 9690142 contain?
+  - Which experiment is the 153-volunteer rhinovirus study (line 13)?
+  - 'The piece says Banchenko is both quoted expert and author (line 39): are the quotes his own words?'
+  - 'Red lamps are advised but the tungsten incandescent lamp is praised: same lamp? Pineal production of dimethyltryptamine
+    (line 27) is stated without reference.'
+  open_questions_ru:
+  - Какое исследование команды показывает эффекты дефицита сна (строка 11)? Дизайн, выборка и данные не даны.
+  - Работа oatext.com из строки 27 — работа ASRP, и говорит ли она, что главная причина нарушения сна у здоровых пожилых —
+    кальцификация эпифиза?
+  - Что в записи PubMed 9690142?
+  - Какой эксперимент — исследование со 153 добровольцами и риновирусом (строка 13)?
+  - 'Банченко здесь и цитируемый эксперт, и автор (строка 39): цитаты — его собственные слова?'
+  - 'Советуют красные лампы, но хвалят лампу накаливания: это одна лампа? Выработка диметилтриптамина эпифизом (строка 27)
+    утверждается без ссылки.'
+  path: press-mentions/how-does-sleep-quality-affect-health
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501

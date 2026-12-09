@@ -1,0 +1,2169 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-ed-econ-intro-role
+  claim_en: The editor introduces Denis Banchenko as a Kazakh-Russian enthusiast scientist who has studied lucid dreams and
+    dreams for more than 25 years.
+  claim_ru: Редакция представляет Дениса Банченко как казахстанско-российского учёного-энтузиаста, более 25 лет изучающего
+    осознанные сновидения и сны.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:3
+    quote: Казахстанско-российский учёный-энтузиаст
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-group-description
+  claim_en: The editor describes the research group as an international independent scientific research group of researchers,
+    'Perspective Scientific Research Developments' (Advanced Scientific Research Projects).
+  claim_ru: Редакция описывает группу как международную независимую научно-исследовательскую группу «Перспективные Научно-Исследовательские
+    Разработки».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:3
+    quote: международной независимой научно-исследовательской группы «Перспективные Научно-Исследовательские Разработки»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-discovered-direction
+  claim_en: The editor says that, thanks to his research with the team, Banchenko and colleagues managed to discover and describe
+    a new direction in the world economy, the market of dreams and other transcendental states of consciousness, and that
+    the group is among the first to master this niche.
+  claim_ru: Редакция говорит, что благодаря изысканиям с командой Банченко с коллегами удалось открыть и описать новое направление
+    мировой экономики — «рынок сновидений и других трансцендентальных состояний сознания», и что группа среди первых осваивает
+    эту нишу.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:3
+    quote: ему с коллегами удалось открыть и описать новое направление в мировой экономике
+    relation: supports
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:5
+    quote: Участники научно-исследовательской группы в числе первых осваивают эту нишу.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-ban-reasons
+  claim_en: 'Asked why scientific study of lucid dreams was long under a tacit ban, Banchenko gives two reasons: no vision
+    of direct applied value, and conservatism of the scientific community, and says the situation is slowly changing.'
+  claim_ru: 'На вопрос, почему изучение осознанных снов было под негласным запретом, Банченко называет две причины: отсутствие
+    видения прикладной пользы и консерватизм научного сообщества, и говорит, что ситуация постепенно меняется.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
+    quote: Основная причина, как мне кажется, отсутствие видения прямого прикладного значения.
+    relation: supports
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
+    quote: Вторая причина кроется в консерватизме научного сообщества в данной области.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-sleep-in-protocols
+  claim_en: Banchenko says sleep has only now become an integral part of any treatment protocol, giving the example that in
+    leading clinics cancer patients are accompanied by a dietitian and a somnologist, and that therapy is highly effective
+    only after sleep, nutrition and microbiome are tuned.
+  claim_ru: 'Банченко говорит, что только сегодня сон стал неотъемлемой частью любого протокола лечения: в ведущих клиниках
+    онкобольных сопровождают диетолог и сомнолог; высокая эффективность терапии возможна лишь после наладки сна, питания и
+    микробиома.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-literature-implicit
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
+    quote: Только сегодня сон стал неотъемлемой частью любого протокола лечения.
+    relation: supports
+  - source: ed-literature-implicit
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
+    quote: Только после отладки этих двух составляющих, вместе с микробиомом, можно говорить о высокой эффективности какой-либо
+      терапии.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-publication-attempts
+  claim_en: Banchenko says the group tried to publish its concept in four countries, first in the United Kingdom, then in
+    Kazakhstan and Latin America, and that of all attempts only a Russian economic publication dared to cover the new direction.
+  claim_ru: 'Банченко говорит, что группа пыталась опубликовать концепцию в четырёх странах: сначала в Великобритании, затем
+    в Казахстане и Латинской Америке, и что из всех попыток только российское экономическое издание решилось осветить новое
+    направление.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
+    quote: Мы предприняли попытки опубликовать нашу концепцию в четырёх странах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-ld-definition
+  claim_en: Banchenko defines a lucid dream as a state in which a person knows they are asleep, can steer the plot to some
+    degree and can remember who they are, and says the brain works very intensely in paradoxical sleep, which EEG instruments
+    such as polysomnography register.
+  claim_ru: Банченко определяет осознанный сон как состояние, когда человек знает, что спит, может в той или иной мере управлять
+    сюжетом и вспомнить, кто он; мозг в парадоксальном сне работает очень интенсивно, это фиксируют ЭЭГ-приборы, например
+    полисомнография.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-literature-implicit
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
+    quote: состояние, при котором человек осознаёт, что он спит и может в той или иной мере управлять сюжетом сна
+    relation: supports
+  - source: ed-literature-implicit
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
+    quote: Это состояние фиксируется приборами ЭЭГ, например, с помощью полисомнографии.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-ld-research-history
+  claim_en: Banchenko says that until 1979 research by enthusiast scientists on lucid dreams was ignored by most scientific
+    journals, that the situation has changed and the number of publications is growing.
+  claim_ru: Банченко говорит, что до 1979 года исследования учёных-энтузиастов об осознанных снах игнорировались большинством
+    журналов, сейчас ситуация изменилась и число публикаций растёт.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-literature-implicit
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:15
+    quote: Интересно, что до 1979 года исследования учёных - энтузиастов, связанные с изучением ОС, игнорировались большинством
+      научных журналов.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-ld-research-geography
+  claim_en: Banchenko says the field is no longer esotericism; French researchers long led, then the USA, while Germany, Switzerland,
+    China, Japan and South Korea are catching up and Iran has joined.
+  claim_ru: Банченко говорит, что направление давно не относится к эзотерике; долго лидировали французские исследователи,
+    затем США, Германия, Швейцария, Китай, Япония и Южная Корея догоняют, подключился Иран.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-literature-implicit
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:17
+    quote: Французские исследователи долгое время сохраняли лидерство в данном вопросе.
+    relation: supports
+  - source: ed-literature-implicit
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:17
+    quote: Германия, Швейцария, Китай, Япония и Южная Корея пытаются наверстать отставание.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-ld-market-exists
+  claim_en: 'Banchenko says a new market of lucid dreams has actually formed, including goods and services for enthusiasts:
+    sleep goods, educational programmes, courses, trainings, videos, books and accompanying goods such as pillows and blankets.'
+  claim_ru: 'Банченко говорит, что фактически сформирован новый рынок осознанных снов: товары и услуги для энтузиастов — товары
+    для сна, образовательные программы, курсы, тренинги, ролики, книги и сопутствующие товары вроде подушек и одеял.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:23
+    quote: фактически сформирован новый рынок ОС
+    relation: supports
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:23
+    quote: подушки одеяла и так далее, без чего качественные ОС недоступны
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-market-paper
+  claim_en: Banchenko says the notion 'Lucid Dream Market', also 'Banchenko Market' after the author of this scientific economic
+    paradigm, appeared last year with the release of an economic paper of the same name published in August 2023 in the Moscow
+    Economic Journal.
+  claim_ru: Банченко говорит, что понятие «Рынок осознанных сновидений», он же «Рынок Банченко», появилось в прошлом году
+    с выходом одноимённой научной экономической статьи, опубликованной в августе 2023 года в «Московском экономическом журнале».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-market-paper
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:25
+    quote: в прошлом году с выходом [одноименной научной экономической статьи, опубликованной в августе 2023 года в «Московском
+      экономическом журнале».]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-discovery-by-chance
+  claim_en: 'Banchenko says the discovery happened by chance: funds were needed for research, the idea of financing via NFT
+    was suggested by co-author Lev Shishkin, an information-security and blockchain specialist, and the team formed the concept.'
+  claim_ru: 'Банченко говорит, что открытие произошло случайно: нужны были средства на исследования, об идее финансирования
+    через NFT рассказал соавтор Лев Шишкин, специалист по информационной безопасности и блокчейну, и команда сформировала
+    концепцию.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:27
+    quote: Открытие произошло случайно. Были нужны средства на научные исследования, и родилась концепция финансирования с
+      помощью NFT.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-paper-two-in-one
+  claim_en: Banchenko says the one paper published both a model of financing fundamental research by independent private investors
+    and the market of lucid dreams and other transcendental states of consciousness itself.
+  claim_ru: Банченко говорит, что в одной статье опубликованы и модель финансирования фундаментальных исследований независимыми
+    частными инвесторами, и сам рынок осознанных сновидений и других трансцендентальных состояний сознания.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-market-paper
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:27
+    quote: как модель финансирования фундаментальных научных исследований независимыми частными инвесторами, так и сам рынок
+      осознанных сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-market-scope
+  claim_en: 'Banchenko says the market covers everything for comfortable sleep: pillows, blankets, beds, sleep devices, pharma,
+    tea and products affecting sleep quality, because over 25 years he learned that ordinary sleep must be tuned before lucid
+    dreaming is practised.'
+  claim_ru: 'Банченко говорит, что рынок охватывает всё для комфортного сна: подушки, одеяла, кровати, устройства для сна,
+    фарму, чаи и продукты, влияющие на качество сна, потому что за 25 лет он понял: прежде чем практиковать ОС, надо отладить
+    обычный сон.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:33
+    quote: исходя из опыта, за 25 лет мы поняли, что прежде, чем практиковать ОС, надо отладить обычный сон
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-market-growth-claim
+  claim_en: Banchenko says the market grows exponentially and a new branch of economy is forming that influences world stock
+    markets.
+  claim_ru: Банченко говорит, что рынок растёт экспоненциально и складывается новое направление экономики, влияющее на мировые
+    фондовые рынки.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:33
+    quote: Рынок растёт экспоненциально. Складывается новое направление экономики, оказывающее влияние на мировые фондовые
+      рынки.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Type is wrong: ''The market grows exponentially'' is a present-tense assertion of current fact, not a prediction;
+      the quote gives no data and the record mistypes it.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-cocoa-stock-rise
+  claim_en: Banchenko says that the group's publications mention the effect of cocoa beans on sleep quality and lucid-dream
+    induction, and that after the economic paper came out the shares of one of the largest chocolate producers and cocoa importers
+    in Russia rose by almost 90%, as did world cocoa futures, which can be checked by dates.
+  claim_ru: Банченко говорит, что в публикациях группы упомянуто влияние какао-бобов на качество сна и индукцию ОС и что после
+    выхода экономической статьи акции одного из крупнейших производителей шоколада и импортёров какао в России выросли почти
+    на 90%, как и мировые фьючерсы на какао; это можно проверить по датам.
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-market-paper
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:35
+    quote: акции, одного из крупнейших производителей шоколада и импортёра какао в России выросли почти на 90%
+    relation: supports
+  - source: banchenko-market-paper
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:35
+    quote: Это можно легко проверить по датам, как и рост мировых фьючерсов на какао.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'yes'
+  falsifiable_by_en: Share-price and cocoa-futures series showing that the rise began before the August 2023 paper, or that
+    no producer's shares rose by about 90% after it.
+  falsifiable_by_ru: Ряды цен акций и фьючерсов на какао, показывающие, что рост начался до августовской статьи 2023 года
+    или что акции производителя не выросли примерно на 90% после неё.
+  alternatives_en:
+  - Cocoa prices and chocolate-producer shares rose for market reasons (supply shortage, currency, demand) unrelated to the
+    paper.
+  alternatives_ru:
+  - Цены на какао и акции производителя шоколада росли по рыночным причинам (дефицит предложения, курс, спрос), не связанным
+    со статьёй.
+  assumptions_en:
+  - The unnamed producer and the futures exist and the dates can be matched; sequence is read as a possible link, not proven
+    cause.
+  assumptions_ru:
+  - Неназванный производитель и фьючерсы существуют, даты можно сопоставить; последовательность читается как возможная связь,
+    а не доказанная причина.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-covid-analogy
+  claim_en: 'Banchenko compares the new sector to biotechnology: investors ignored it until COVID-19, the vaccine market jumped,
+    and he says the same will happen with lucid dreams.'
+  claim_ru: 'Банченко сравнивает новый сектор с биотехнологиями: инвесторы не замечали их до COVID-19, рынок вакцин подскочил,
+    и «с осознанными сновидениями всё то же самое».'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:37
+    quote: С осознанными сновидениями всё тоже самое.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-marketers-essay
+  claim_en: Banchenko says that, according to an essay by sleep scientists from MIT, Harvard and the University of Montreal,
+    marketers are already actively seeking a way to intrude into dreams.
+  claim_ru: Банченко говорит, что согласно эссе сомнологов из MIT, Гарварда и Монреальского университета, маркетологи уже
+    активно ищут способ вторжения в сновидения.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ed-mit-harvard-montreal-essay
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:39
+    quote: Согласно эссе, опубликованному учёными-сомнологами из Массачусетского технологического института (MIT), Гарварда
+      и Монреальского университета, маркетологи уже активно ищут способ вторжения в сновидения.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-tdi-advertising-test
+  claim_en: Banchenko says one American company tested TDI advertising on volunteers, showing a special clip before sleep,
+    and that the brand later reported that five of 18 participants dreamed of the advertised product.
+  claim_ru: Банченко говорит, что одна американская компания тестировала TDI-рекламу на добровольцах, показывая ролик перед
+    сном, и представители бренда сообщили, что пять из 18 испытуемых увидели во сне рекламируемый продукт.
+  type: observation
+  polarity: positive
+  scope_en: 18 volunteers, one company's test, reported by the brand
+  scope_ru: 18 добровольцев, тест одной компании, сообщено самим брендом
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ed-mit-harvard-montreal-essay
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:39
+    quote: пяти из 18 испытуемых приснился рекламируемый продукт
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-dream-intrusion-danger
+  claim_en: Banchenko says the main danger of dream-intrusion technology is that a person may remember nothing of the influence,
+    that attempts must be controlled, and that otherwise, as in the film Inception, any idea could be implanted or information
+    extracted unnoticed.
+  claim_ru: Банченко говорит, что главная опасность технологий вторжения в сны в том, что человек может ничего не помнить
+    о воздействии; попытки нужно контролировать, иначе, как в «Начале», можно внедрить любую идею или извлечь информацию незаметно.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:41
+    quote: Главная опасность применения таких технологий в том, что сам человек может ничего не помнить о воздействии.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-grivtsova-collab
+  claim_en: Banchenko says that cooperation with neuropsychologist Irina Grivtsova of Tomsk, head of MITs ChF STRATEGIYA,
+    who works on diagnostics and correction of stress, opened new prospects, and that stress was one of the main missing elements
+    the group sought in working with dreams.
+  claim_ru: Банченко говорит, что сотрудничество с нейропсихологом Ириной Гривцовой (Томск), руководителем МИЦ ЧФ «СТРАТЕГИЯ»,
+    занимающейся диагностикой и коррекцией стресса, открыло новые перспективы и что стресс оказался одним из главных недостающих
+    элементов работы со снами.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    quote: сотрудничество с нейропсихологом, руководителем МИЦ ЧФ «СТРАТЕГИЯ» **Ириной Гривцовой** (Томск), открыло для нас
+      совершенно новые перспективы
+    relation: supports
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    quote: Мы обнаружили, что это один из главных недостающих элементов работы со снами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-stress-changes-induction
+  claim_en: Banchenko says the quality of sleep and of lucid-dream induction differs completely between a person under stress
+    and one without it, which is why stress, as the number one problem of the modern world, matters now.
+  claim_ru: Банченко говорит, что качество сна и индукции ОС у человека в стрессе и без него совершенно различаются, поэтому
+    стресс как проблема номер один современного мира особенно актуален.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    quote: качество сна и индукции ОС человека, находящего в состоянии стресса, и без такового совершенно отличаются
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-dream-content-rebuilt
+  claim_en: Banchenko says the research showed a complete restructuring of dream content when working with stress, and that
+    the joint work with Grivtsova comes out soon.
+  claim_ru: Банченко говорит, что исследование показало полную перестройку содержания сновидений при работе со стрессом и
+    что совместная с Гривцовой работа скоро выходит.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ed-grivtsova-joint-work
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    quote: Исследование ярко показало полную перестройку содержания сновидений при работе со стрессом.
+    relation: supports
+  - source: ed-grivtsova-joint-work
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    quote: Скоро выходит наша совместная работа.
+    relation: supports
+  - source: ed-grivtsova-joint-work
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    quote: Ириной Гривцовой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-economy-new-reality
+  claim_en: Banchenko concludes that the economy of dreams is a new reality that has entered life and to which people will
+    have to adapt.
+  claim_ru: Банченко заключает, что экономика сновидений — новая реальность, вошедшая в жизнь, к которой придётся адаптироваться.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:45
+    quote: Экономика сновидений — это новая реальность, которая, так или иначе, вошла в нашу жизнь и нам придётся к ней адаптироваться.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-burilova-review
+  claim_en: Banchenko says co-author Tatiana Burilova, after working on his lucid-dream induction method (a linked paper),
+    studied perhaps all main recommendations in the world and carried out a comparative analysis of all methods and practices.
+  claim_ru: Банченко говорит, что соавтор Татьяна Бурилова после работы над его методикой индукции ОС (связанная статья) изучила
+    едва ли не все основные рекомендации мира и провела сравнительный анализ всех методов и практик.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-coauthor-work
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
+    quote: изучила, пожалуй, все основные рекомендации, какие только есть в мире
+    relation: supports
+  - source: ed-coauthor-work
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
+    quote: решила провести исследование и сравнительный анализ всех методов и практик
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-banchenko-algorithm-paper
+  claim_en: Banchenko links his lucid-dream induction method as a paper titled 'Research on methods of inducing lucid dreaming
+    in the framework of the Banchenko Algorithm'.
+  claim_ru: Банченко даёт ссылку на свою методику индукции ОС как на работу «Research on methods of inducing lucid dreaming
+    in the framework of the Banchenko Algorithm».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-algorithm-paper
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
+    quote: '[моей методикой индукции ОС](https://www.researchgate.net/publication/370913525_Research_on_methods_of_inducing_lucid_dreaming_in_the_framework_of_Ban-chenko_Algorithm)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote is only link text 'моей методикой индукции ОС' plus a URL; the paper title in the claim is reconstructed
+      from a URL slug (which also spells 'Ban-chenko'), so the quote does not state the claim.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-budanova-review
+  claim_en: Banchenko says co-author Anna Budanova studied scientific articles and all lucid-dream induction methods in them
+    with an effectiveness assessment, and personally interviewed a leading scientist who trains the Swiss Olympic team in
+    lucid dreaming.
+  claim_ru: Банченко говорит, что соавтор Анна Буданова изучила научные статьи и все изложенные в них методики индукции ОС
+    с оценкой эффективности и лично взяла интервью у одного из ведущих учёных, тренирующих в ОС олимпийскую сборную Швейцарии.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-coauthor-work
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:57
+    quote: лично взяла интервью у одного из ведущих учёных тренирующих в ОС, представляете, олимпийскую сборную Швейцарии
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-herbs-teas
+  claim_en: Banchenko says scientists have repeatedly noted the effect of pharmaceuticals, certain herbs and teas on sleep
+    quality, naming Tibetan pu-shong tea, common mugwort, galangal tea and the 'dream herb' from Mexico.
+  claim_ru: Банченко говорит, что учёные не раз отмечали влияние фармпрепаратов, трав и чаёв на качество сна, называя тибетский
+    чай пушонг, полынь обыкновенную, чай галангал и «траву сновидений» из Мексики.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-literature-implicit
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:63
+    quote: Учёные не раз отмечали влияние фармацевтических препаратов, а также определенных видов трав и чая на качества сна.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-cocoa-hypothesis-confirmed
+  claim_en: Banchenko says the group managed to obtain confirmation of its hypothesis that cocoa influences lucid-dream induction.
+  claim_ru: Банченко говорит, что группе удалось получить подтверждение своей гипотезы о влиянии какао на индукцию осознанных
+    сновидений.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:65
+    quote: Нам также удалось получить подтверждение нашей гипотезы о влиянии какао на индукцию осознанных сновидений.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled comparison showing that cocoa intake does not change the rate or quality of lucid-dream
+    induction compared with no cocoa.
+  falsifiable_by_ru: Контролируемое сравнение, показывающее, что приём какао не меняет частоту или качество индукции осознанных
+    сновидений по сравнению с отсутствием какао.
+  alternatives_en:
+  - Self-reported changes come from expectation, general diet or sleep hygiene, not from cocoa.
+  alternatives_ru:
+  - Сообщаемые изменения вызваны ожиданием, общим питанием или гигиеной сна, а не какао.
+  assumptions_en:
+  - The 'confirmation' refers to the group's own observation; its method and data are not shown in the piece.
+  assumptions_ru:
+  - «Подтверждение» относится к собственным наблюдениям группы; метод и данные в материале не показаны.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-essential-oils
+  claim_en: Banchenko says aromatherapists have noticed that certain essential oils help achieve brighter and more memorable
+    dreams.
+  claim_ru: 'Банченко говорит, что ароматерапевты заметили: некоторые эфирные масла помогают добиться более ярких и запоминающихся
+    снов.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-literature-implicit
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:67
+    quote: Ароматерапевтами замечено, что определенные эфирные масла помогают добиться более ярких и запоминающихся снов.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-nutrients-diet
+  claim_en: Banchenko says a diet should give the body vitamin B6, potassium, magnesium, choline and tryptophan, which improve
+    brain activity and regulate sleep and mood, and lists egg yolks (choline diet), bananas, milk, yoghurt, oatmeal, walnuts
+    or almonds as foods for lucid dreams.
+  claim_ru: Банченко говорит, что диета должна давать витамин B6, калий, магний, холин и триптофан, улучшающие работу мозга
+    и регулирующие сон и настроение, и называет яичные желтки (холиновая диета), бананы, молоко, йогурт, овсянку, грецкие
+    орехи или миндаль как пищу для осознанных снов.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-market-paper
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:69
+    quote: дать организму витамин В6, калий, магний, холин и триптофан, так как они улучшают мозговую активность и регулируют
+      сон и настроение
+    relation: supports
+  - source: banchenko-market-paper
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:71
+    quote: Яичные желтки (продукты с высоким содержанием холина, так называемая холиновая диета), бананы, молоко, йогурт,
+      овсянку
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-body-food-system
+  claim_en: Banchenko says the group has gone further and developed a nutrition system based on the human genetic code and
+    the genetic code of the human microbiome, the Body Food System, in which a diet is chosen individually from DNA tests
+    of the microbiome and the person for the most effective lucid-dream induction and sleep quality.
+  claim_ru: 'Банченко говорит, что группа пошла дальше и разработала систему питания по генетическому коду человека и его
+    микробиома — Body Food System: диета подбирается индивидуально по ДНК-тесту микробиома и человека для наиболее эффективной
+    индукции ОС и качества сна.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:73
+    quote: разработали систему питания по генетическому коду человека и генетическому коду микробиома человека, так называемая
+      Body Food System
+    relation: supports
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:73
+    quote: диета подбирается индивидуально, на базе ДНК теста микробиома и человека
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-market-boom-forecast
+  claim_en: Banchenko forecasts an incredible boom of the dream market because new methods of treating diseases without drugs,
+    through sleep correction and work with lucid dreams, are already appearing.
+  claim_ru: Банченко прогнозирует невероятный бум рынка сновидений, потому что уже появляются методики лечения без лекарств
+    через коррекцию сна и работу с ОС.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:83
+    quote: Будет невероятный бум, потому что уже сейчас появляются новые методики лечения заболеваний без лекарств через коррекцию
+      сна и работу с ОС.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Market-size data showing no boom of dream- and sleep-related goods and services in the coming years,
+    or no spread of drug-free treatments based on sleep correction and lucid dreaming.
+  falsifiable_by_ru: Данные о размере рынка, не показывающие бума товаров и услуг, связанных со сном и сновидениями, в ближайшие
+    годы, либо отсутствие распространения лечения без лекарств на основе коррекции сна и осознанных сновидений.
+  alternatives_en:
+  - Growth stays in sleep-comfort goods only and does not extend to dream content or lucid-dream services.
+  alternatives_ru:
+  - Рост ограничивается товарами для комфортного сна и не доходит до содержания снов или услуг по осознанным сновидениям.
+  assumptions_en:
+  - The speaker's 'new methods of treatment' exist and scale; no time frame or number is given.
+  assumptions_ru:
+  - «Новые методики лечения» существуют и масштабируются; срок и числа не названы.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-speech-reading-devices
+  claim_en: Banchenko says new gadgets are expected and that there are already devices able to read a person's speech during
+    sleep.
+  claim_ru: Банченко говорит, что ожидаются новые гаджеты и что уже есть устройства, способные считывать речь человека во
+    сне.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-literature-implicit
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:85
+    quote: уже есть устройства, способные считывать речь человека во сне
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-dreams-no-price-yet
+  claim_en: Banchenko says that so far dreams themselves cost nothing, that the group is working on this, and that a study
+    due in the coming months will overturn the idea of the value of dream content, helped by raw data from engineer Vadim
+    Kazakov.
+  claim_ru: Банченко говорит, что пока сами сны ничего не стоят, но группа над этим работает, а исследование, готовящееся
+    в ближайшие месяцы, перевернёт представление о ценности содержания снов; помогли сырые данные инженера Вадима Казакова.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ed-forthcoming-dream-content-study
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
+    quote: Пока что сами сны ничего не стоят, но мы работаем над этим.
+    relation: supports
+  - source: ed-forthcoming-dream-content-study
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
+    quote: предоставил нам обширные недостающие сырые данные для будущего исследования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges three separate statements (dreams currently cost nothing; a study due in coming months will overturn
+      the idea of dream value; engineer Vadim Kazakov supplied raw data) and the quotes do not cover the second.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-new-dream-books
+  claim_en: Banchenko expects that thanks to the group's work a new generation of dream books will appear with very high accuracy
+    and value.
+  claim_ru: Банченко ожидает, что благодаря работе группы появится новое поколение сонников с очень высокой точностью и ценностью.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-forthcoming-dream-content-study
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
+    quote: появится целое новое поколение сонников уже с очень высокой точностью и ценностью
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-team-over-year
+  claim_en: Banchenko says the team, with co-authors Olga Prokofieva, Elena Mutsalkhanova-Yushchenko, Irina Bukach and Igor
+    Sibir, worked on the forthcoming study for more than a year and obtained an additional extension of the dream market,
+    so that dreams and their content also gain value.
+  claim_ru: 'Банченко говорит, что команда с соавторами Ольгой Прокофьевой, Еленой Муцалхановой-Ющенко, Ириной Букач и Игорем
+    Сибирью работала над исследованием больше года и получила расширение рынка сновидений: ценность обретают и сами сны, их
+    содержание.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ed-forthcoming-dream-content-study
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:89
+    quote: работала над ней больше года, в итоге мы получили дополнительное расширение рынка сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-sibir-breathing
+  claim_en: Banchenko says Igor Sibir, a respiratory researcher, presented a forecast for the breathing-technology market
+    including its economic aspect and showed how it integrates into the dream-market concept; his research stresses the role
+    of breathing practices, including for lucid dreaming.
+  claim_ru: Банченко говорит, что исследователь респираторной науки Игорь Сибирь представил прогноз развития рынка дыхательных
+    технологий, включая экономический аспект, и показал, как он встраивается в концепцию рынка сновидений; его исследования
+    подчёркивают роль дыхательных практик, в том числе для осознанных снов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-coauthor-work
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:91
+    quote: представил прогноз развития рынка дыхательных технологий, включая их экономический аспект
+    relation: supports
+  - source: ed-coauthor-work
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:93
+    quote: включая способность к осознанным сновидениям
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-ai-challenge
+  claim_en: Banchenko says the biggest challenge to humanity is the introduction of AI, that people will have to compete with
+    machines, and that salvation lies in expanding intellectual and creative abilities and learning new skills fast.
+  claim_ru: Банченко говорит, что главный вызов человечеству — внедрение ИИ, придётся конкурировать с машинами, и спасение
+    в расширении интеллектуальных и творческих способностей и быстром освоении новых навыков.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:101
+    quote: Самый большой вызов человечеству — это перспективы внедрения ИИ.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-ld-direct-access
+  claim_en: Banchenko says lucid dreaming, like meditative practices studied by 'professor Kaplan', is direct access to the
+    neural network that forms personality, consciousness and the subconscious.
+  claim_ru: Банченко говорит, что осознанные сны, как и медитативные практики, которые изучает «профессор Каплан», — прямой
+    доступ к нейросети, формирующей личность, сознание и подсознание.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-kaplan-meditation
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:103
+    quote: это прямой доступ к нейросети, формирующей нашу личность, сознание и подсознание
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-new-professions
+  claim_en: Banchenko expects that soon specialists will appear such as a protection-and-security specialist for the subconscious
+    and a neuroengineer for reformatting personality and expanding functions of consciousness.
+  claim_ru: Банченко ожидает, что скоро появятся специалисты по защите и безопасности подсознания и нейроинженеры по переформатированию
+    личности и расширению функций сознания.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:103
+    quote: специалист по защите и безопасности подсознания, нейроинженер по переформатированию личности и расширению функций
+      сознания
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-sync-partial
+  claim_en: Banchenko says the group has learned to partially synchronise dreams, that a study 'Methodology of mnemonic dream
+    synchronisation by Banchenko' has come out, and that dream elements were united in a group of seven people.
+  claim_ru: Банченко говорит, что группа научилась частично синхронизировать сны, вышло исследование «Методика мнемонической
+    синхронизации сновидений Банченко» и удалось объединить элементы сновидений у группы из семи человек.
+  type: observation
+  polarity: positive
+  scope_en: group of seven people
+  scope_ru: группа из семи человек
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ed-dream-sync-paper
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
+    quote: Мы уже научились частично синхронизировать сны.
+    relation: supports
+  - source: ed-dream-sync-paper
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
+    quote: Нам удалось объединить элементы сновидений у группы из семи человек.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-ai-common-elements
+  claim_en: Banchenko says that with an AI model developed with technical director Mykhailo Kapustin the common elements in
+    the dreams of the whole group were identified.
+  claim_ru: Банченко говорит, что с помощью ИИ-модели, разработанной с техническим директором Mykhailo Kapustin, выявлены
+    общие элементы в снах всей группы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ed-dream-sync-paper
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
+    quote: При помощи ИИ, на базе модели, которую мы разработали совместно с нашим техническим директором
+    relation: supports
+  - source: ed-dream-sync-paper
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
+    quote: удалось выявить общие элементы в сновидениях у всей группы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-blokhin-cube-dual-use
+  claim_en: Banchenko says Ilya Blokhin's concept helped the joint study, and that Blokhin's 'dream cube' for managing dreams
+    may in his view grow into a dual-use technology, as may the group's synchronisation work.
+  claim_ru: Банченко говорит, что концепция Ильи Блохина помогла совместному исследованию и что «кубик сна» Блохина для управления
+    сновидениями, на его взгляд, может перерасти в технологию двойного назначения, как и работа группы по синхронизации.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-blokhin-concept
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+    quote: Кубик сна, который создал Илья для управления сновидениями, на мой взгляд, может в итоге перерасти в технологию
+      двойного назначения
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges two statements (Blokhin's concept helped the joint study; the dream cube and the synchronisation work
+      may become dual-use technology) and the quote supports only the second.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-army-collection-2019
+  claim_en: Banchenko says that five years ago the article 'Super-soldier for wars of the future' appeared in the Ministry
+    of Defence journal Armeyskiy Sbornik (February 2019), describing combat parapsychology methods by which the thoughts and
+    dreams of an enemy can be penetrated, including through dream synchronisation.
+  claim_ru: Банченко говорит, что пять лет назад в журнале Минобороны «Армейский сборник» (февраль 2019) вышла статья «Суперсолдат
+    для войн будущего» о методиках боевой парапсихологии, позволяющих проникать в мысли и сны противника, в том числе синхронизацией
+    сновидений.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ed-army-collection-2019
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+    quote: Пять лет назад вышла статья «Суперсолдат для войн будущего» в журнале Минобороны «Армейский сборник» (февраль,
+      2019).
+    relation: supports
+  - source: ed-army-collection-2019
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+    quote: Делается это в том числе и с помощью синхронизации сновидений
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-polygraph-analogy
+  claim_en: Banchenko says this reality is closer than it seems, comparing it to polygraphs, once legend in the USSR and now
+    used in Moscow airports to check passengers, and says the same will happen with the field of dreams.
+  claim_ru: Банченко говорит, что эта реальность ближе, чем кажется, сравнивает с полиграфами, о которых в СССР ходили легенды,
+    а теперь они работают в московских аэропортах, и говорит, что то же будет с областью сновидений.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
+    quote: А теперь полиграфы работают в московских аэропортах для проверки пассажиров.
+    relation: supports
+  - source: self
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:115
+    quote: Тоже самое будет и с областью сновидения.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303
+- id: f-ed-econ-padova-conference
+  claim_en: Banchenko says the group recently held a big conference with colleagues from the University of Padova, led by
+    Patrizio Tressoldi, and that they realised they had arrived almost simultaneously at the same discoveries and are looking
+    for ways to unite their studies.
+  claim_ru: Банченко говорит, что группа недавно провела большую конференцию с коллегами из университета Падуи под руководством
+    Patrizio Tressoldi и они поняли, что практически синхронно пришли к одним и тем же открытиям и ищут пути объединения исследований.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ed-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ed-padova-conference
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:115
+    quote: практически синхронно пришли к одним и тем же открытиям, и сейчас ищем пути объединения наших исследований
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0303

@@ -1,0 +1,1670 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-keys-aif-freud-royal-road
+  claim_en: The article opens by saying that Sigmund Freud called sleep the royal road into the subconscious.
+  claim_ru: Статья открывается словами о том, что Зигмунд Фрейд называл сон королевской дорогой в подсознание.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: freud-royal-road-keys-aif
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:3
+    quote: Зигмунд Фрейд называл сон королевской дорогой в подсознание.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-third-of-life
+  claim_en: The article states that people spend one third of their lives asleep.
+  claim_ru: Статья утверждает, что одну треть жизни люди проводят во сне.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:3
+    quote: Одну треть своей жизни мы проводим во сне.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-banchenko-intro
+  claim_en: The piece introduces Denis Banchenko as a mystic, psychokinetic and researcher of lucid dreams; the interview
+    is with him.
+  claim_ru: Материал представляет Дениса Банченко как мистика, психокинетика и исследователя осознанных сновидений; интервью
+    берётся у него.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:5
+    quote: Вместе с мистиком, психокинетиком и исследователем осознанных сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-lead-5d-unanswered
+  claim_en: The lead promises an answer on what is needed to enter a '5D dream' and how to change it, but no question or answer
+    in the interview covers the 5D dream.
+  claim_ru: Подводка обещает ответ на вопрос, что нужно, чтобы попасть в сон 5D и как его менять, но ни вопрос, ни ответ интервью
+    5D-сон не затрагивают.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:5
+    quote: Что нужно, чтобы попасть в сон 5D, и как самому его менять?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote (line 5) is the lead promise only; the claim that no question or answer covers the 5D dream is an absence
+      in the rest of the text, which the quote does not state.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-brain-more-active-asleep
+  claim_en: Banchenko says the brain works more actively during sleep than in wakefulness, and that daytime activity is lower
+    than in sleep.
+  claim_ru: Банченко говорит, что во время сна мозг работает активнее, чем при бодрствовании, а дневная активность ниже, чем
+    во сне.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:11
+    quote: Во время сна головной мозг работает более активно, чем во время бодрствования.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-may-change-body-settings
+  claim_en: Asked what a lucid dream is, Banchenko says it cannot be excluded that in this state a person will be able to
+    change the settings of the organism and stop a negative process.
+  claim_ru: На вопрос, что такое осознанный сон, Банченко отвечает, что не исключено, что в этом состоянии человек сможет
+    изменить настройки организма и остановить негативный процесс.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:11
+    quote: Не исключено, что в этом состоянии нам откроются новые возможности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-control-interface
+  claim_en: Banchenko says that in a lucid dream a person enters an unexplored world and begins to control it, getting a control
+    interface to the body and its autonomic processes.
+  claim_ru: Банченко говорит, что в осознанном сне человек попадает в неизведанный мир и начинает его контролировать, получая
+    интерфейс управления телом и автономными процессами.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: An experiment in which trained lucid dreamers try to change a measured bodily parameter or recover lost
+    memory during lucid dreams, against a control group, shows no change beyond chance.
+  falsifiable_by_ru: Эксперимент, в котором обученные люцидные сновидцы пытаются изменить измеряемый параметр организма или
+    вернуть утраченную память во время осознанного сна, при контрольной группе, не показывает изменений сверх случайных.
+  alternatives_en:
+  - Expectation and placebo effects on self-reported health.
+  - Ordinary sleep and recall effects unrelated to lucidity.
+  alternatives_ru:
+  - Эффекты ожидания и плацебо на самооценку здоровья.
+  - Обычные эффекты сна и запоминания, не связанные с осознанностью.
+  assumptions_en:
+  - A lucid dream gives voluntary access to autonomic processes.
+  - Lucidity can be verified in the sleeper.
+  assumptions_ru:
+  - Осознанный сон даёт произвольный доступ к автономным процессам.
+  - Осознанность сновидца можно проверить.
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
+    quote: получая интерфейс управления своим телом и автономными процессами в нём
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-health-rejuvenation-memory
+  claim_en: Banchenko says that in such a dream a person can influence their health, up to rejuvenation of the organism or
+    restoration of lost memory.
+  claim_ru: Банченко говорит, что в таком сне человек может повлиять на здоровье вплоть до омоложения организма или восстановления
+    утерянной памяти.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: An experiment in which trained lucid dreamers try to change a measured bodily parameter or recover lost
+    memory during lucid dreams, against a control group, shows no change beyond chance.
+  falsifiable_by_ru: Эксперимент, в котором обученные люцидные сновидцы пытаются изменить измеряемый параметр организма или
+    вернуть утраченную память во время осознанного сна, при контрольной группе, не показывает изменений сверх случайных.
+  alternatives_en:
+  - Expectation and placebo effects on self-reported health.
+  - Ordinary sleep and recall effects unrelated to lucidity.
+  alternatives_ru:
+  - Эффекты ожидания и плацебо на самооценку здоровья.
+  - Обычные эффекты сна и запоминания, не связанные с осознанностью.
+  assumptions_en:
+  - A lucid dream gives voluntary access to autonomic processes.
+  - Lucidity can be verified in the sleeper.
+  assumptions_ru:
+  - Осознанный сон даёт произвольный доступ к автономным процессам.
+  - Осознанность сновидца можно проверить.
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
+    quote: человек может повлиять на свое здоровье, вплоть до омоложения организма или восстановления утерянной памяти
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-learn-skills-in-ld
+  claim_en: Banchenko says that in a lucid dream one can learn new things, such as a foreign language or martial-arts skills.
+  claim_ru: Банченко говорит, что в осознанном сне можно осваивать новое, например иностранный язык или навыки боевых искусств.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A controlled study in which trained lucid dreamers rehearse a language or martial-arts skill in lucid
+    dreams and are tested against a control group shows no gain beyond waking practice alone.
+  falsifiable_by_ru: Контролируемое исследование, где обученные осознанные сновидцы отрабатывают язык или боевые навыки в
+    осознанных снах и сравниваются с контрольной группой, не показывает прироста сверх одной практики наяву.
+  alternatives_en:
+  - Gains come from waking practice and ordinary sleep consolidation, not from the lucid dream.
+  - Expectation effects on self-rated skill.
+  alternatives_ru:
+  - Прирост даёт практика наяву и обычная консолидация во сне, а не осознанный сон.
+  - Эффекты ожидания на самооценку навыка.
+  assumptions_en:
+  - A lucid dream allows deliberate rehearsal of a skill.
+  - Skill learned in a dream transfers to waking performance.
+  assumptions_ru:
+  - Осознанный сон позволяет сознательно отрабатывать навык.
+  - Навык, освоенный во сне, переносится на деятельность наяву.
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
+    quote: 'В осознанном сне можно освоить новое: выучить иностранный язык'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-biathletes
+  claim_en: Banchenko says that biathletes have already adopted a lucid-dreaming system for their training; no team, programme
+    or source is named.
+  claim_ru: Банченко говорит, что биатлонисты уже взяли на вооружение систему осознанных сновидений для тренировок; команда,
+    программа или источник не названы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
+    quote: Уже сейчас биатлонисты взяли на вооружение систему осознанных сновидений для своих тренировок.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-over-thousand-techniques
+  claim_en: Banchenko says that more than a thousand techniques exist for entering a lucid dream.
+  claim_ru: Банченко говорит, что существует более тысячи техник входа в осознанное сновидение.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:17
+    quote: Сейчас существует более тысячи техник, которые помогают попасть в осознанное сновидение.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-weak-conscious-subconscious-link
+  claim_en: Banchenko says that in most people the link between consciousness and the subconscious is weak, which is why entering
+    lucid dreams is hard for many.
+  claim_ru: Банченко говорит, что у большинства людей связь между сознанием и подсознанием слабая, поэтому многим трудно войти
+    в осознанный сон.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:17
+    quote: у большей части людей связь между сознанием и подсознанием слабая, поэтому многим сложно дается вход в это состояние
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-anyone-can-with-discipline
+  claim_en: Banchenko says that everyone has the ability for lucid dreams and, in his view, they are available to all given
+    persistence, desire and discipline, like learning music.
+  claim_ru: Банченко говорит, что способности к осознанным снам есть у каждого и, по его мнению, они доступны всем при настойчивости,
+    желании и дисциплине, как обучение музыке.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:17
+    quote: Осознанные сновидения, на мой взгляд, доступны всем при условии настойчивости, желания и дисциплины.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: that everyone has the
+      ability (a previous sentence) and the comparison with learning music (a later paragraph, line 19) are not in the quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-two-years-max
+  claim_en: From his personal experience Banchenko says the maximum time to master lucid dreaming is two years of continuous
+    attempts and discipline, because forming new neural connections takes time.
+  claim_ru: Из личного опыта Банченко говорит, что максимальный срок освоения осознанных снов — два года непрерывных попыток
+    и дисциплины, так как на формирование новых нейронных связей нужно время.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:21
+    quote: Максимальный срок - два года, когда человек при непрерывных попытках и дисциплине тренирует способность сознания
+      просыпаться в момент сна.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: "from my personal experience"
+      is in an earlier sentence and the reason (forming new neural connections takes time) is the next sentence (line 21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-related-aif-piece
+  claim_en: The article links a related AiF piece titled 'A dream about not-a-dream. Lucid dreams are sometimes more real
+    than reality'.
+  claim_ru: Статья даёт ссылку на связанный материал АиФ «Сон про не сон. Осознанные сновидения бывают реальнее действительности».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: aif-son-pro-ne-son
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:25
+    quote: Сон про не сон. Осознанные сновидения бывают реальнее действительности
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-not-enough-reliable-info
+  claim_en: Banchenko says people underrate lucid dreaming because there is not enough reliable information in open access.
+  claim_ru: Банченко говорит, что ценность осознанного сна недооценивают, потому что в открытом доступе недостаточно достоверной
+    информации.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:31
+    quote: Потому что в открытом доступе недостаточно достоверной информации на эту тему.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-no-large-research-russia
+  claim_en: Banchenko says that officially there is no large-scale fundamental research on dreams in Russia, unlike the USA,
+    and only isolated works are open.
+  claim_ru: Банченко говорит, что официально в России нет масштабных фундаментальных исследований снов, в отличие от США,
+    а в открытом доступе есть единичные работы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:33
+    quote: официально в России нет масштабных фундаментальных исследований в этой области, как скажем в США
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-military-use-unofficial
+  claim_en: Banchenko says that unofficial studies exist and are used for military purposes; no study or source is named.
+  claim_ru: Банченко говорит, что неофициальные исследования существуют и применяются в военных целях; исследование или источник
+    не названы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:33
+    quote: неофициально они есть и используются в военных целях
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-few-publications-except-kz
+  claim_en: Banchenko says that in a number of countries, including Russia and the CIS except Kazakhstan, such studies are
+    officially published extremely little and are not generally recognised.
+  claim_ru: Банченко говорит, что в ряде стран, включая Россию и СНГ, кроме Казахстана, такие исследования официально публикуются
+    крайне мало и не получают общего признания.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:33
+    quote: за исключением Казахстана, подобные исследования официально публикуются крайне мало
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-leaders-japan-us-europe
+  claim_en: Banchenko says Japanese, Americans and a number of European countries lead in the study of sleep and lucid dreams.
+  claim_ru: Банченко говорит, что в исследовании сна и осознанных сновидений лидируют японцы, американцы и ряд европейских
+    стран.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:33
+    quote: В исследовании сна и осознанных сновидений лидируют японцы, американцы и ряд европейских стран.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-all-dreams-prophetic
+  claim_en: 'Asked whether prophetic dreams exist and how to recognise them, Banchenko does not separate prophetic from ordinary
+    dreams: he says absolutely all dreams are prophetic and people simply lack algorithms to decode them.'
+  claim_ru: 'На вопрос, бывают ли вещие сны и как их узнать, Банченко не разделяет вещие и обычные: он говорит, что абсолютно
+    все сны вещие, а у людей просто нет алгоритмов их расшифровки.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A blinded analysis of thousands of dreams linked to dated events finds dream content no better than chance
+    at matching later events.
+  falsifiable_by_ru: Слепой анализ тысяч снов, привязанных к датированным событиям, показывает, что содержание снов совпадает
+    с последующими событиями не лучше случайного.
+  alternatives_en:
+  - Selective matching and confirmation bias after the fact.
+  - Dreams reflect the dreamer's waking concerns, which overlap with later events.
+  alternatives_ru:
+  - Избирательное сопоставление и подтверждающая предвзятость задним числом.
+  - Сны отражают заботы бодрствования, которые совпадают с последующими событиями.
+  assumptions_en:
+  - '''Prophetic'' means informative about future real events.'
+  - A decoding algorithm exists in principle.
+  assumptions_ru:
+  - «Вещий» означает содержащий информацию о будущих реальных событиях.
+  - Алгоритм расшифровки в принципе существует.
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:37
+    quote: Абсолютно все сны являются вещими, просто у людей нет алгоритмов и механизмов для того, чтобы их расшифровывать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-needs-thousands-dreams-computers
+  claim_en: Banchenko says the dream puzzle can be assembled only by processing and analysing thousands or tens of thousands
+    of dreams of different people, which needs very powerful computer systems.
+  claim_ru: Банченко говорит, что этот пазл можно собрать только обработкой и анализом тысяч или десятков тысяч снов разных
+    людей, для чего нужны очень мощные компьютерные системы.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-keys-aif
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:37
+    quote: Собрать этот пазл можно только при обработке и анализе тысяч или десяток тысяч снов у разных людей.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: the need for very powerful
+      computer systems is the next sentence (line 37), not in the quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-dorokhov-70-percent
+  claim_en: Dorokhov, introduced as a doctor of biology and head of a sleep neurobiology laboratory at the Institute of Higher
+    Nervous Activity and Neurophysiology of the Russian Academy of Sciences, says that 70% of young people have lucid dreams,
+    which disappear with age.
+  claim_ru: Дорохов, представленный как доктор биологических наук и заведующий лабораторией нейробиологии сна и бодрствования
+    ИВНДиНФ РАН, говорит, что у 70% молодых людей бывают осознанные сновидения, которые с возрастом исчезают.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    quote: У 70% молодых людей бывают осознанные сновидения, но с возрастом исчезают.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-dorokhov-psyche-stabilises
+  claim_en: Dorokhov offers as a probable reason for the disappearance of lucid dreams with age that the psyche becomes more
+    stable.
+  claim_ru: Дорохов предполагает, что осознанные сны с возрастом исчезают, вероятно, потому что психика становится более устойчивой.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A longitudinal study of the same people finds lucid dreams disappear independently of measured psychological
+    stability.
+  falsifiable_by_ru: Продольное исследование тех же людей показывает, что осознанные сны исчезают независимо от измеренной
+    психологической устойчивости.
+  alternatives_en:
+  - Changes in sleep architecture or dream recall with age.
+  - Loss of interest in the practice.
+  alternatives_ru:
+  - Возрастные изменения структуры сна или запоминания снов.
+  - Потеря интереса к практике.
+  assumptions_en:
+  - Lucid dreaming frequency can be measured across ages.
+  assumptions_ru:
+  - Частоту осознанных снов можно измерить в разных возрастах.
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    quote: Вероятно, потому, что психика становится более устойчивой.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-dorokhov-travel-unproven
+  claim_en: Dorokhov says that myths of travelling to interesting places in a lucid dream are not scientifically proven; he
+    gives reasons to study lucid dreams as interest and as a study of the brain in an altered state of consciousness.
+  claim_ru: Дорохов говорит, что мифы о путешествиях по интересным местам в осознанном сне научно не доказаны; изучать осознанные
+    сны, по его словам, стоит из интереса и как изучение мозга в изменённом состоянии сознания.
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-speaker-keys-aif
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    quote: Есть ряд мифов, что в состоянии такого сна можно путешествовать по разным интересным местам, но это научно не доказано.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: the reasons to study lucid
+      dreams (interest; brain in an altered state) are other sentences (line 45); the claim also types a statement about myths
+      as null-result.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-dorokhov-no-harm
+  claim_en: Dorokhov says the practice of lucid dreams brings no harm but one should not get carried away, and it must not
+    be practised at the expense of main sleep.
+  claim_ru: Дорохов говорит, что практика осознанных снов не приносит вреда, но увлекаться не стоит и нельзя практиковать
+    её в ущерб основному сну.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-speaker-keys-aif
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    quote: Практика осознанных сновидений не приносит вреда. Но увлекаться не стоит.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: that one should not get
+      carried away and must not practise at the expense of main sleep are separate statements (line 45) beyond the two quoted
+      sentences.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-dorokhov-dreams-not-for-remembering
+  claim_en: 'Dorokhov says dreams are not meant to be remembered: in sleep we solve our problems, and the brain, a very powerful
+    computer, computes variants of events and outputs images, a deep thinking process rather than mere physical recovery.'
+  claim_ru: 'Дорохов говорит, что сны не для запоминания: во сне мы решаем проблемы, мозг, очень мощный компьютер, обсчитывает
+    варианты событий и выдаёт образы; это глубинный мыслительный процесс, а не только физическое восстановление.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-speaker-keys-aif
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Sleep studies show that dream content has no role in problem solving or memory consolidation.
+  falsifiable_by_ru: Исследования сна показывают, что содержание снов не участвует в решении задач или консолидации памяти.
+  alternatives_en:
+  - Dream content as a by-product of random cortical activation.
+  alternatives_ru:
+  - Содержание снов как побочный продукт случайной активации коры.
+  assumptions_en:
+  - Problem solving in sleep is carried by neural computation reflected in dream images.
+  assumptions_ru:
+  - Решение задач во сне осуществляется нейронными вычислениями, отражёнными в образах снов.
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    quote: Наш мозг - очень мощный компьютер, он обсчитывает разные варианты событий и выдает во сне образы.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: dreams are not meant to
+      be remembered, problem solving in sleep and the deep thinking process are other sentences (line 45); the quote is only
+      the brain-as-computer sentence.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-dorokhov-dali-spoon
+  claim_en: Dorokhov tells that Salvador Dali held a spoon over a copper basin during a daytime nap, was woken when it fell
+    and transferred the visions to canvas.
+  claim_ru: Дорохов рассказывает, что Сальвадор Дали держал ложечку над медным тазом во время дневного сна, просыпался, когда
+    она падала, и переносил увиденное на полотна.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: dorokhov-speaker-keys-aif
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: dali-pushkin-anecdotes-keys-aif
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
+    quote: Сальвадор Дали, к примеру, держал в руке ложечку над медным тазом во время дневного сна
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-dorokhov-pushkin-notes
+  claim_en: Dorokhov tells that Pushkin put paper and a pen by his bed, wrote at night and in the morning was surprised who
+    had written it.
+  claim_ru: Дорохов рассказывает, что Пушкин клал на ночь возле кровати бумагу и перо, делал записи ночью, а утром удивлялся,
+    кто же это написал.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: dorokhov-speaker-keys-aif
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: dali-pushkin-anecdotes-keys-aif
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
+    quote: Так Александр Сергеевич Пушкин на ночь возле кровати клал бумагу и перо
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-dorokhov-lab-answers-questions
+  claim_en: Dorokhov says that lucid dreams differ from ordinary dreams in that the dreamer perceives outside information
+    objectively and, as 'our research' showed, can answer questions and solve certain tasks; no study is named.
+  claim_ru: Дорохов говорит, что осознанные сны отличаются от обычных тем, что сновидец объективно воспринимает информацию
+    извне и, как показали «наши исследования», может отвечать на вопросы и решать определённые задачи; исследование не названо.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: dorokhov-speaker-keys-aif
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: keys-aif-literature-implicit
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:49
+    quote: как показали наши исследования, отвечать на вопросы и решать определенные задачи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-polyakov-not-rare
+  claim_en: Polyakov, introduced as a psychotherapist and somnologist heading a sleep laboratory in St Petersburg, says lucid
+    dreams are in fact not rare.
+  claim_ru: Поляков, представленный как врач-психотерапевт, сомнолог, руководитель лаборатории сна в Санкт-Петербурге, говорит,
+    что осознанные сновидения на самом деле не редкость.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: polyakov-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+    quote: Осознанные сновидения на самом деле не редкость.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-polyakov-monroe-feedback
+  claim_en: 'Polyakov says feedback-based methods are practised in the USA at the Monroe institute: sleep is intervened in
+    and REM structure disrupted while patients are taught to cope with psychological trauma.'
+  claim_ru: 'Поляков говорит, что в США в институте Монро занимаются методиками обратной связи: вмешиваются в сон, разрушают
+    структуру быстрого сна, обучая пациентов справляться с психологическими травмами.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: polyakov-speaker-keys-aif
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: monroe-institute-keys-aif
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+    quote: Существуют методики, связанные с механизмами обратной связи, которыми занимаются в США в институте Монро.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: sleep intervention and
+      disruption of REM structure while teaching patients to cope with trauma is the next sentence (line 57).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-polyakov-ptsd-data
+  claim_en: Polyakov says there are data that this approach helps in post-traumatic disorder and that it is widely used in
+    the USA against nightmares in survivors of car crashes, war veterans and terror victims; no data are named.
+  claim_ru: Поляков говорит, что есть данные о пользе такого подхода при посттравматическом расстройстве и что он широко применяется
+    в США против кошмаров у переживших автокатастрофы, ветеранов, жертв терактов; данные не названы.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: polyakov-speaker-keys-aif
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: keys-aif-literature-implicit
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+    quote: Есть данные, что при посттравматическом расстройстве такой подход помогает.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: wide use in the USA against
+      nightmares in crash survivors, veterans and terror victims is the next sentence (line 57).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-polyakov-nature-not-studied
+  claim_en: Polyakov says that in his view the essence of this intervention in the nature of sleep has not yet been studied,
+    its outcome is unknown, insomnia may appear, some colleagues are wary, and the approach lies on the border between norm
+    and pathology.
+  claim_ru: Поляков говорит, что, на его взгляд, суть вмешательства в природу сна ещё не изучена, исход неизвестен, возможна
+    бессонница, часть коллег настороженна, подход на грани нормы и патологии.
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: polyakov-speaker-keys-aif
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+    quote: суть этого вмешательства в природу сна еще не изучена, и пока неизвестно, чем это может в итоге закончиться
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: insomnia risk, wary colleagues
+      and the border between norm and pathology are other sentences (line 57); only the first part is in the quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-polyakov-neurologists-oppose
+  claim_en: Polyakov says neurologists and psychiatrists categorically oppose using lucid ('lucid') dream methods in wide
+    practice.
+  claim_ru: Поляков говорит, что неврологи и психиатры категорически против применения методов осознанных («люцидных») сновидений
+    в широкой практике.
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: polyakov-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
+    quote: Неврологи и психиатры выступают категорически против применения методов осознанных или, как их называют врачи,
+      люцидных сновидений для широкой практики.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-polyakov-may-provoke-disorders
+  claim_en: Polyakov says that in people with an unstable psyche lucid-dream methods may provoke mental disorders.
+  claim_ru: Поляков говорит, что у людей с неустойчивой психикой методы осознанных снов могут спровоцировать психические расстройства.
+  type: causal
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: polyakov-speaker-keys-aif
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Systematic follow-up of people with unstable psychological state who practise lucid dreaming shows no
+    excess of mental disorders compared with matched non-practitioners.
+  falsifiable_by_ru: Систематическое наблюдение за людьми с неустойчивой психикой, практикующими осознанные сновидения, не
+    показывает избытка психических расстройств по сравнению с подобранными непрактикующими.
+  alternatives_en:
+  - Pre-existing disorder leads people to the practice rather than the practice causing disorder.
+  - Sleep loss from the practice, not lucidity itself, drives symptoms.
+  alternatives_ru:
+  - Уже существующее расстройство приводит к практике, а не наоборот.
+  - Недосып от практики, а не сама осознанность, вызывает симптомы.
+  assumptions_en:
+  - '''May provoke'' is a causal claim about a susceptible subgroup.'
+  assumptions_ru:
+  - «Могут спровоцировать» — причинное утверждение о восприимчивой подгруппе.
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
+    quote: у людей с неустойчивой психикой они могут спровоцировать психические расстройства
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-keys-aif-harm-speakers-disagree
+  claim_en: 'Two speakers in the same piece disagree on harm: Dorokhov says the practice of lucid dreams brings no harm, while
+    Polyakov says it may provoke mental disorders in people with an unstable psyche.'
+  claim_ru: 'Два участника одного материала расходятся в оценке вреда: Дорохов говорит, что практика осознанных снов не приносит
+    вреда, Поляков — что она может спровоцировать психические расстройства у людей с неустойчивой психикой.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    quote: Практика осознанных сновидений не приносит вреда.
+    relation: supports
+  - source: self
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
+    quote: у людей с неустойчивой психикой они могут спровоцировать психические расстройства
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305

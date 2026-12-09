@@ -1,0 +1,1337 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-mot-lead-project
+  claim_en: The lead says that in Russia a joint project of the IVNDiNF (Institute of Higher Nervous Activity and Neurophysiology
+    of the Russian Academy of Sciences) and the independent researcher Denis Banchenko is developing successfully.
+  claim_ru: Вводка говорит, что в России успешно развивается совместный проект ИВНДиНФ (Института высшей нервной деятельности
+    и нейрофизиологии РАН) и независимого исследователя Дениса Банченко.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:3
+    quote: сегодня успешно развивается совместный проект ИВНДиНФ (Института высшей нервной деятельности и нейрофизиологии
+      Российской Академии Наук) и независимого исследователя
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-lead-methods
+  claim_en: The lead says Banchenko has studied lucid dreaming for more than twenty years and developed several effective
+    induction methods that are used alongside the known MILD and WILD methods (named after Stephen LaBerge).
+  claim_ru: Вводка говорит, что Банченко более двадцати лет исследует осознанный сон и разработал несколько эффективных методик
+    погружения, применяющихся наравне с известными методами MILD и WILD (Stephen LaBerge).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:3
+    quote: уже более двадцати лет исследующего осознанный сон и разработавшего несколько эффективных методик погружения, применяющихся
+      наравне с известными методами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-institute-named-two-ways
+  claim_en: The same institute is named 'ИВНДиНФ' in the lead (line 3) and 'НИИ ВНДиН' in the body (line 17); the text does
+    not say whether these are one body.
+  claim_ru: Один и тот же институт назван «ИВНДиНФ» во вводке (строка 3) и «НИИ ВНДиН» в тексте (строка 17); текст не говорит,
+    одна ли это организация.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:3
+    quote: совместный проект ИВНДиНФ (Института высшей нервной деятельности и нейрофизиологии Российской Академии Наук)
+    relation: qualifies
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    quote: в рамках [***проекта НИИ ВНДиН по изучению методик погружения
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-analysts-puzzled
+  claim_en: The lead says financial analysts are puzzled by a new trend gaining strength in Europe and the United Kingdom
+    and reaching unprecedented scale in the United States (the trend is funding of lucid-dream research; no analyst, figure
+    or source is named).
+  claim_ru: Вводка говорит, что финансовые аналитики в недоумении перед новой тенденцией, набирающей силу в Европе и Великобритании
+    и достигающей невиданного размаха в США (тенденция — финансирование исследований осознанного сна; ни аналитик, ни цифры,
+    ни источник не названы).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:3
+    quote: Финансовые аналитики в недоумении перед новой тенденцией
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-influential-invest
+  claim_en: The author says influential people who hold assets able to influence the course of world history increasingly
+    become investors in scientific projects in the new field of lucid dreaming.
+  claim_ru: Автор говорит, что влиятельные люди, в чьих руках сосредоточены активы, способные влиять на ход мировой истории,
+    всё чаще становятся инвесторами научных проектов в новой области — осознанном сне.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:5
+    quote: Влиятельные люди, в руках которых сосредоточены активы, позволяющие влиять на ход мировой истории, все чаще становятся
+      инвесторами научных проектов и исследований в новой области
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-nietzsche-first
+  claim_en: The author says Friedrich Nietzsche was one of the first to speak of his own experience of lucid dreaming, followed
+    by Jean Paul, and that in the 19th century scientists became interested.
+  claim_ru: Автор говорит, что Фридрих Ницше одним из первых заговорил о своём опыте осознанного сна, вслед за ним и Жаном
+    Полем, а в XIX веке этим заинтересовались учёные.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mot-early-accounts
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+    quote: Одним из первых о своем опыте осознанного сна заговорил ***Фридрих Ницше***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says Nietzsche was followed by Jean Paul; the text says scientists took interest after Nietzsche and Jean
+      Paul (Jean Paul is named as a predecessor, not a successor), so the claim misstates the sequence.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-work-1867
+  claim_en: The author says the first serious work on the subject, titled 'Dreams and the ways of controlling dreams', appeared
+    in France in 1867.
+  claim_ru: Автор говорит, что первый серьёзный труд по теме под названием «Сны и способы управления сновидениями» вышел во
+    Франции в 1867 году.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mot-hervey-1867
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+    quote: Начиная с выхода в свет во ***Франции 1867 году*** первого серьезного труда под название ***«Сны и способы управления
+      сновидениями»***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-freud-legitimacy
+  claim_en: The author says Freud, thanks to his status as a neurologist respected in scientific circles, gave the subject
+    of dreams new legitimacy by publishing 'Die Traumdeutung' (Freud, Interpretation of Dreams, 1900).
+  claim_ru: Автор говорит, что Фрейд благодаря статусу невролога, уважаемого в научных кругах, придал теме снов новую легитимность,
+    опубликовав «Die Traumdeutung» (Фрейд З., Толкование сновидений, 1900).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mot-freud-1900
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+    quote: '***Фрейд***, благодаря своему статусу невролога, уважаемого в научных кругах, придал теме снов, для многих остающейся
+      на стыке мистики и науки, новую для нее легитимность'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-anonymous-editions
+  claim_en: The author says that, according to an analysis by the French historian Jacqueline Carroy (monograph 'Ночи мудрецов'),
+    the works that said a person can learn to sleep consciously were precisely those published anonymously.
+  claim_ru: Автор говорит, что по анализу французского историка Жаклин Карруа (монография «Ночи мудрецов») анонимно выпускались
+    именно те труды, где говорилось, что человек может научиться спать осознанно.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mot-carroy
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
+    quote: впервые было опубликовано анонимно
+    relation: supports
+  - source: mot-carroy
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
+    quote: показал, что анонимно выпускались именно те труды, где говорилось, что для человека возможно научится спать осознанно
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-forbidden-topic-aura
+  claim_en: The author says that in the twenty-first century an aura of a 'forbidden topic' still surrounds all information
+    about controlled sleep with clear consciousness.
+  claim_ru: Автор говорит, что в XXI веке ореол «запретной темы» по-прежнему сопровождает всю информацию о управляемом сне
+    в ясном сознании.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:13
+    quote: то мы увидим, что ореол ***«запретной темы»*** по-прежнему сопровождает всю информацию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-information-hard-to-reach
+  claim_en: The author says that, apart from journal articles, publications and broadcasts on lucid dreaming remain hard to
+    reach for the general public, and that an investment or finance specialist needs several foreign languages and persistence
+    to collect information on large studies.
+  claim_ru: Автор говорит, что, кроме научных статей, публикации и передачи об осознанном сне малодоступны широкой публике,
+    а специалисту по инвестициям нужны несколько иностранных языков и упорство, чтобы собрать сведения о крупных исследованиях.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:13
+    quote: публикации, исключая статьи в научных журналах, передачи, и прочая информация на эту тему остается малодоступной
+      для широкой публики
+    relation: supports
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:13
+    quote: Необходимо свободное знание нескольких иностранных языков, и значительное упорство
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-van-eeden-1913
+  claim_en: The author says Frederik van Eeden proposed the term 'lucid dream' in 1913 in the article 'A Study of Dreams',
+    which analysed 52 lucid dreams.
+  claim_ru: Автор говорит, что Фредерик ван Эден предложил термин «lucid dream» в 1913 году в статье «A Study of Dreams»,
+    где анализировались 52 осознанных сна.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mot-van-eeden-1913
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    quote: предложивший в ***1913 году***
+    relation: supports
+  - source: mot-van-eeden-1913
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    quote: посвященной анализу ***52 осознанных снов***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-harmless-drugs
+  claim_en: The author says that a century later lucid dreaming can be induced with harmless, non-addictive drugs, and links
+    a DOI (10.1371/journal.pone.0201246) to the word 'drugs'; the text names no drug, trial or result.
+  claim_ru: Автор говорит, что через столетие осознанный сон можно вызывать безвредными и не вызывающими зависимость медикаментами,
+    и ставит ссылку на DOI (10.1371/journal.pone.0201246) на слове «медикаментов»; ни препарат, ни испытание, ни результат
+    в тексте не названы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mot-doi-medication
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    quote: осознанный сон  будет возможно вызывать с помощью безвредных и не вызывающих зависимость
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-dreams-recorded-by-devices
+  claim_en: The author says that dreams are now recorded not by a scientist from the dreamer's words but by the newest electronic
+    equipment, and that today equipment records the moment a lucid dream begins, physiological changes and small motor activity
+    such as eye movement (linked DOI 10.1016/j.cub.2021.01.026).
+  claim_ru: Автор говорит, что сны теперь фиксирует не учёный со слов сновидца, а новейшая электронная аппаратура, и что сегодня
+    аппаратура фиксирует момент начала осознанного сна, физиологические изменения и малейшую моторную активность, например
+    движение глаз (ссылка на DOI 10.1016/j.cub.2021.01.026).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mot-doi-current-biology
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    quote: а сны будут фиксироваться не ученым со слов рассказчика-сновидца, а новейшей
+    relation: supports
+  - source: mot-doi-current-biology
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+    quote: Сегодня момент начала осознанного сна фиксирует аппаратура, так же как и изменения в физиологических параметрах
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-equipment-costly-alliance
+  claim_en: The author says modern instruments are extremely expensive, that not every laboratory can buy them without outside
+    support, and that this is where an alliance of science and the world of finance arises.
+  claim_ru: Автор говорит, что современные приборы чрезвычайно дороги, не каждая лаборатория без внешней поддержки может их
+    купить, и именно здесь возникает альянс науки и мира финансов.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    quote: далеко не каждая лаборатория без поддержки из вне может себе позволить приобрести оборудование
+    relation: supports
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    quote: И именно тут и возникает альянс науки и мира финансов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-institute-project-new-study
+  claim_en: The author says that within the institute's project on methods of immersion into and living of lucid-dream experience,
+    a new study of the methods developed and successfully applied by the author of the article is starting; the author thus
+    presents himself as the developer of the methods (the lead names Banchenko as that developer).
+  claim_ru: Автор говорит, что в рамках проекта института по изучению методик погружения и проживания опыта осознанного сна
+    стартует новое исследование методик, разработанных и успешно применяемых автором статьи; тем самым автор представляет
+    себя разработчиком методик (вводка называет таким разработчиком Банченко).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mot-soc-ecol-page
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    quote: стартует новое исследование разработанных и успешно применяемых
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim infers that the author of the article is Banchenko (from the lead and metadata) and presents the author as
+      developer; the quote only says a new study of methods developed by "the author of this article" is starting. Identity
+      is inferred, and the basis (a linked project page the text does not retell) does not match.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-laberge-device
+  claim_en: The author says that in the United States the physiologist Stephen LaBerge has since the 1980s actively studied
+    lucid dreaming and that under his direction several versions of a device were made and put on free sale which, as its
+    makers claim, helps to enter a lucid dream.
+  claim_ru: Автор говорит, что в США физиолог Stephen LaBerge с 1980-х годов активно исследует осознанный сон и что под его
+    руководством создано и выпущено в свободную продажу несколько версий прибора, который, как утверждают создатели, помогает
+    погрузиться в осознанный сон.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mot-laberge
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
+    quote: с восьмидесятых годов двадцатого века ученый физиолог Stephen LaBerge не только активно исследует феномен осознанного
+      сна
+    relation: supports
+  - source: mot-laberge
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
+    quote: уже несколько версий прибора, который, как утверждают его создатели, поможет погрузиться в осознанный сон
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-who-funds-devices-question
+  claim_en: The author asks, and does not answer, who the target audience of such devices is, whether sales cover production,
+    and who funds the production of these gadgets and why.
+  claim_ru: Автор спрашивает и не отвечает, кто целевая аудитория таких приборов, окупает ли их производство прибыль от продаж
+    и кем и почему финансируется производство этих гаджетов.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
+    quote: Кем и в силу каких причин финансируется производство этих необычных гаджетов?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-hidden-information
+  claim_en: The author concludes from the number of open questions that there is a part of the information that is inaccessible
+    and possibly carefully guarded from public curiosity; he gives no evidence.
+  claim_ru: Автор заключает из числа открытых вопросов, что есть часть информации, недоступная и, возможно, тщательно охраняемая
+    от любопытства публики; доказательств не приводит.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+    quote: есть некая часть информации, недоступная и, возможно, тщательно охраняемая от любопытства публики
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Documented evidence that the information is publicly available in accessible sources, or that no such
+    part exists, would show the claim wrong; the claim itself names no information, so it can hardly be tested.
+  falsifiable_by_ru: Документальное подтверждение, что информация общедоступна в обычных источниках или что такой части нет,
+    показало бы утверждение неверным; само утверждение не называет информацию, поэтому проверить его трудно.
+  alternatives_en:
+  - The scarcity of accessible information is explained by language barriers, paywalls and a young field rather than by deliberate
+    guarding.
+  alternatives_ru:
+  - Нехватка доступной информации объясняется языковыми барьерами, платным доступом и молодостью области, а не намеренной
+    охраной.
+  assumptions_en:
+  - The listed open questions are real and unanswered; absence of public answers implies guarding.
+  assumptions_ru:
+  - Перечисленные открытые вопросы реальны и без ответа; отсутствие публичных ответов означает охрану.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-brain-memory-reliability
+  claim_en: The author says that, thanks to the latest results of lucid-dream research, the long unquestioned reliability
+    of the human brain as the keeper of such information is becoming doubtful and vulnerable; the results are not named.
+  claim_ru: Автор говорит, что благодаря последним результатам исследований осознанного сна прежде неоспоримая надёжность
+    человеческого мозга как хранителя такой информации становится сомнительной и уязвимой; результаты не названы.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mot-literature-implicit
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+    quote: сегодня, благодаря последним результатам исследований осознанного сна неудержимо переходит в разряд сомнительных
+      и уязвимых
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-simultaneous-lucid-dream
+  claim_en: The author says scientists already say a simultaneous lucid dream of two or more people is possible, and that
+    digital technology will in theory allow the moment of 'docking' of two lucid dreams to be recorded without error; no study
+    is named.
+  claim_ru: Автор говорит, что учёные уже говорят о возможности одновременного осознанного сна двух и более людей и что цифровые
+    технологии в теории позволят безошибочно фиксировать момент «стыковки» двух осознанных снов; исследование не названо.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mot-literature-implicit
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+    quote: Ведь уже сегодня ученые говорят о том, что возможен одновременный осознанный сон двух и более людей
+    relation: supports
+  - source: mot-literature-implicit
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+    quote: Новейшие цифровые технологии в теории позволят безошибочно фиксировать тот момент, когда происходит
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges two statements: what scientists already say (retold, unnamed source) and the author''s own forecast
+      that digital technology will in theory record the docking; they differ in voice and basis.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-lucid-dream-old-phenomenon-question
+  claim_en: The author asks whether 'lucid dream' is a new name for a phenomenon long known in mystical practices and reflected
+    in ancient legends, and offers no answer.
+  claim_ru: Автор спрашивает, не является ли «осознанный сон» новым названием феномена, давно известного в мистических практиках
+    и отражённого в древних легендах, и ответа не даёт.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:25
+    quote: Осознанный сон, не является ли этот термин новым названием для феномена, давно известного в различных мистических
+      практиках?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-devereux-shamanism
+  claim_en: The author says the British researcher Paul Devereux, describing his own experience of entering another reality
+    in sleep, draws a parallel between lucid dreaming and the mystical practices of shamanism, and that this resulted in the
+    book 'Шаманизм и тайные законы'.
+  claim_ru: Автор говорит, что британский исследователь Пол Деверо, описывая свой опыт проникновения в иную реальность во
+    сне, проводит параллель между осознанным сном и мистическими практиками шаманизма, и итогом стала книга «Шаманизм и тайные
+    законы».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mot-devereux-book
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:27
+    quote: проводит параллель между осознанным сном и мистическими практиками шаманизма
+    relation: supports
+  - source: mot-devereux-book
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:27
+    quote: Шаманизм и тайные законы
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-lucid-dream-and-obe
+  claim_en: The author says many researchers noted that a lucid dream is often accompanied by a feeling of leaving one's own
+    body (out-of-body experience, OBE).
+  claim_ru: 'Автор говорит, что многие исследователи отмечали: осознанный сон нередко сопряжён с ощущением выхода из собственного
+    тела (OBE).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mot-literature-implicit
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:29
+    quote: нередко сопряжен с ощущением выхода из собственного тела
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-subjects-described-unseen-room
+  claim_en: The author says a number of scientific articles describe subjects who, after a lucid dream, described with surprising
+    accuracy how they left their body and found themselves in a neighbouring room where they had never been before the experiment;
+    no article is named.
+  claim_ru: Автор говорит, что в ряде научных статей описаны испытуемые, которые после осознанного сна с удивительной точностью
+    рассказывали, как вышли из тела и оказались в соседнем помещении, где до эксперимента не бывали; статьи не названы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mot-literature-implicit
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:29
+    quote: рассказывали с удивительной точностью о том, как например, выйдя из своего тела, они по своей воле оказывались
+      в соседнем помещении, где до эксперимента они никогда ранее не были
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-mot-more-than-awareness
+  claim_en: The author concludes that such data suggest that in a lucid dream something more than the simple understanding
+    that one is asleep is possible for a person.
+  claim_ru: Автор заключает, что такие данные позволяют предполагать, что в осознанном сне человеку возможно нечто большее,
+    чем простое понимание, что он спит.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mot-literature-implicit
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:29
+    quote: Такие данные дают возможность предполагать, что для человека возможно в состояние осознанного сна нечто большее,
+      чем простое понимание того, что он спит
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A systematic test with pre-registered targets in which subjects in lucid dreams cannot report unseen
+    rooms above chance would show the claim wrong; an inability to find the cited articles would too.
+  falsifiable_by_ru: Систематическая проверка с заранее заданными целями, где участники в осознанном сне не могут описать
+    невиданные комнаты лучше случайного, показала бы утверждение неверным; невозможность найти упомянутые статьи тоже.
+  alternatives_en:
+  - The reported accuracy may come from prior knowledge of the building, cueing or retrospective embellishment; the articles
+    are unnamed and may be anecdotal.
+  alternatives_ru:
+  - Точность могла прийти из предварительного знания здания, подсказок или приукрашивания задним числом; статьи не названы
+    и могут быть анекдотичными.
+  assumptions_en:
+  - The unnamed articles exist and report what the author says; reports of out-of-body perception reflect perception, not
+    memory or imagination.
+  assumptions_ru:
+  - Неназванные статьи существуют и сообщают то, что говорит автор; сообщения о выходе из тела отражают восприятие, а не память
+    или воображение.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502

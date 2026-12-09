@@ -1,0 +1,882 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-ld-learn-pfc-awakens
+  claim_en: The article says that, based on current scientific research, self-awareness in a dream arises because the prefrontal
+    cortex, whose activity is usually suppressed in sleep, wakes up.
+  claim_ru: В статье сказано, что, исходя из текущих научных исследований, осознание себя во сне возникает из-за пробуждения
+    префронтальной коры, активность которой в сне обычно подавлена.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ld-literature-implicit
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:5
+    quote: Исходя из текущих научных исследований
+    relation: supports
+  - source: ld-literature-implicit
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:5
+    quote: пробуждается префронтальная кора, активность которой обычно подавлена в состоянии сна
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Imaging or EEG studies showing lucid dreaming without renewed prefrontal activity, or prefrontal activity
+    in non-lucid dreams of the same size, would show it false.
+  falsifiable_by_ru: Исследования с визуализацией или ЭЭГ, показывающие осознанные сны без возобновления активности префронтальной
+    коры, или такую же активность в неосознанных снах, показали бы утверждение ложным.
+  alternatives_en:
+  - Other networks, not the prefrontal cortex alone, carry lucidity.
+  - Lucidity is a graded state, not one switch.
+  alternatives_ru:
+  - Осознанность обеспечивают другие сети, а не одна префронтальная кора.
+  - Осознанность — градуальное состояние, а не один переключатель.
+  assumptions_en:
+  - The unnamed current research exists and says this.
+  - The editor retells it correctly.
+  assumptions_ru:
+  - Безымянные современные исследования существуют и говорят это.
+  - Редакция передаёт их верно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-pfc-functions
+  claim_en: 'The article says the prefrontal cortex is responsible for higher mental activity: critical thinking, decision-making
+    and self-control.'
+  claim_ru: 'В статье сказано, что префронтальная кора отвечает за высшую психическую деятельность: критическое мышление,
+    принятие решений, самоконтроль.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:7
+    quote: Префронтальная кора отвечает за высшую психическую деятельность
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:9
+    quote: критическое мышление
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-pfc-insight
+  claim_en: The article explains that suppression of the prefrontal cortex is why nothing in a dream surprises us, and that
+    when parts of it wake up in sleep we may feel an insight that we are dreaming.
+  claim_ru: 'В статье объясняется, что из-за подавления префронтальной коры нас во сне ничто не удивляет, а когда её части
+    просыпаются, возможно ощущение инсайта: мы понимаем, что спим.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:13
+    quote: нас не удивляет ничего, что происходит во время сна
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:13
+    quote: мы можем испытать ощущение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-interview-intro
+  claim_en: The editor introduces the interview with Tatiana Blokhina, an employee of the sleep and wakefulness neurobiology
+    laboratory of the Institute of Higher Nervous Activity and Neurophysiology of the RAS, and Denis Banchenko, called a psychokinetic
+    and inventor, who are working on a joint fundamental scientific study of consciousness.
+  claim_ru: Редакция представляет интервью с Татьяной Блохиной, сотрудницей лаборатории нейробиологии сна и бодрствования
+    Института высшей нервной деятельности и нейрофизиологии РАН, и Денисом Банченко, названным психокинетиком и изобретателем;
+    они работают над совместным фундаментальным научным исследованием сознания.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+    quote: сотрудница лаборатории нейробиологии сна и бодрствования Института высшей нервной деятельности и нейрофизиологии
+      РАН Татьяна Блохина
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+    quote: психокинетик, изобретатель Денис Банченко
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+    quote: работают сейчас над совместным фундаментальным научным исследованием сознания
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-blokhina-levels
+  claim_en: 'Blokhina says lucid dreaming is an exciting and special experience and that usually several levels of awareness
+    and control are distinguished: the sleeper understands they are asleep, remembers waking life, can act on a prepared plan,
+    and can act at will and change the plot.'
+  claim_ru: 'Блохина говорит, что осознанные сны — волнующий и особый опыт, и обычно выделяют несколько уровней осознанности
+    и контроля: спящий понимает, что спит; помнит бодрствование; может действовать по плану; может действовать по желанию
+    и менять сюжет.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ld-blokhina
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:21
+    quote: Обычно выделяют несколько уровней осознанности и контроля
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:21
+    quote: спящий может совершать действия по своему желанию и менять сюжет сна
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-blokhina-dream-plan
+  claim_en: Blokhina says experienced dreamers usually make a special plan for a lucid dream with several actions, which helps
+    them carry it out and not wake up from strong emotions.
+  claim_ru: Блохина говорит, что опытные сновидцы обычно составляют план осознанного сна из нескольких действий, это помогает
+    выполнить задуманное и не проснуться от сильных эмоций.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ld-blokhina
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:21
+    quote: составляют специальный план на осознанный сон
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:21
+    quote: не проснуться от сильных эмоций
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-banchenko-definition
+  claim_en: Banchenko defines a lucid dream as one that arises when, during active work of the subconscious, the personal
+    consciousness wakes up, with memory and all brain areas available except the motor ones that control the limbs.
+  claim_ru: Банченко определяет осознанный сон как возникающий, когда во время активной работы подсознания просыпается сознание
+    личности, ему доступны память и все отделы, кроме моторных, управляющих конечностями.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ld-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:25
+    quote: Осознанный сон возникает и считается осознанным тогда, когда в момент активной работы подсознания просыпается сознание
+      личности
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:25
+    quote: все отделы, за исключением моторных, отвечающих за управление конечностями
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-banchenko-partial
+  claim_en: Banchenko says that in other cases it is a REM phase with partial awareness, where memory of oneself and one parameters
+    is unavailable and full self-identification fails.
+  claim_ru: Банченко говорит, что в остальных случаях это фаза быстрого сна с частичным осознанием, когда недоступна память
+    о себе и своих параметрах и полная самоидентификация невозможна.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ld-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:25
+    quote: В остальных случаях это фаза быстрого сна с частичным осознанием
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-banchenko-balcony
+  claim_en: Banchenko recounts that he once fell asleep on a balcony, woke and went about his business, found the flat empty
+    including his cat, and only after trying all possible methods managed to return and wake up for real.
+  claim_ru: Банченко рассказывает, что однажды заснул на балконе, проснулся и занялся делами, обнаружил пустую квартиру, включая
+    кота, и лишь перепробовав все методы смог вернуться и проснуться по-настоящему.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ld-banchenko
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:26
+    quote: однажды летним днём я заснул на балконе, проснулся и пошёл на кухню заниматься своими делами
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:26
+    quote: Только перепробовав все возможные методы, я смог вернуться и проснуться по-настоящему
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-banchenko-pinch
+  claim_en: Banchenko says some people test the paradoxical sleep phase by pinching themselves, but in such deep states this
+    does not work at all, because pinches, smells and sounds are all felt.
+  claim_ru: Банченко говорит, что некоторые проверяют фазу парадоксального сна щипками, но в таких глубоких состояниях это
+    совершенно не работает, ведь чувствуются и щипки, и запахи, и звуки.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ld-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:26
+    quote: Некоторые люди проверяют фазу парадоксального сна, щипая себя
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:26
+    quote: в таких глубоких состояниях это совершенно не работает
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-blokhina-diary
+  claim_en: Blokhina advises beginners to keep a dream diary, recording dreams, emotions, characters and places.
+  claim_ru: 'Блохина советует новичкам вести дневник снов: записывать сны, эмоции, персонажей, место действия.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ld-blokhina
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:33
+    quote: нужно завести дневник снов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: 'none - normative: the record would be wrong only if the article does not give this statement'
+  falsifiable_by_ru: 'нет - нормативное утверждение: запись была бы неверной, только если статья не содержит этого утверждения'
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-blokhina-reality-checks
+  claim_en: Blokhina advises doing reality checks through the day, asking whether this is a dream, tied to alarms, to looking
+    at a clock or to an object such as a ring or sticker.
+  claim_ru: Блохина советует делать в течение дня проверки реальности, спрашивая себя, не сон ли это, привязав их к будильникам,
+    взгляду на часы или предмету вроде кольца или стикера.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ld-blokhina
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:34
+    quote: делать проверки реальности в течение дня
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:34
+    quote: задавать себе вопрос — не сон ли это
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: 'none - normative: the record would be wrong only if the article does not give this statement'
+  falsifiable_by_ru: 'нет - нормативное утверждение: запись была бы неверной, только если статья не содержит этого утверждения'
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-blokhina-plan-check
+  claim_en: Blokhina advises making a clear dream plan with a reality check as the first item, such as trying to push a hand
+    through a wall or breathing with the nose pinched.
+  claim_ru: Блохина советует составить чёткий план сна, где первым пунктом стоит проверка реальности, например проткнуть рукой
+    стену или подышать с зажатым носом.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ld-blokhina
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:37
+    quote: проткнуть рукой стену, подышать с зажатым носом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-blokhina-suggestion
+  claim_en: 'Blokhina advises self-suggestion before sleep: repeat with confidence that you will have a lucid dream tonight
+    and repeat the plan.'
+  claim_ru: 'Блохина советует самовнушение перед сном: с уверенностью повторить, что сегодня увидите осознанный сон, и повторить
+    план.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ld-blokhina
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:38
+    quote: Перед сном повторите с уверенностью, что вы сможете сегодня увидеть осознанный сон
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-blokhina-alarm
+  claim_en: Blokhina advises setting an alarm about 4.5 hours after falling asleep, waking briefly, repeating the plan and
+    suggestion, then falling asleep while observing oneself.
+  claim_ru: Блохина советует поставить будильник примерно через 4,5 часа после засыпания, немного пробудиться, повторить план
+    и внушение и засыпать, наблюдая за состоянием.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ld-blokhina
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:38
+    quote: поставить будильник примерно через 4,5 часа после засыпания
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: 'none - normative: the record would be wrong only if the article does not give this statement'
+  falsifiable_by_ru: 'нет - нормативное утверждение: запись была бы неверной, только если статья не содержит этого утверждения'
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-blokhina-caution
+  claim_en: Blokhina cautions that interrupting sleep this way disrupts the normal picture of sleep, so it should not be done
+    often and is better on days when one can catch up on sleep.
+  claim_ru: Блохина предостерегает, что такие прерывания сна нарушают нормальную картину сна, поэтому делать их часто не стоит,
+    лучше в дни, когда потом можно выспаться.
+  type: teaching
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ld-blokhina
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:38
+    quote: вы фактически нарушаете нормальную картину сна
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:38
+    quote: не стоит практиковать такие прерывания сна часто
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: 'none - normative: the record would be wrong only if the article does not give this statement'
+  falsifiable_by_ru: 'нет - нормативное утверждение: запись была бы неверной, только если статья не содержит этого утверждения'
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-blokhina-persist
+  claim_en: Blokhina tells beginners not to give up if they have no lucid dream in the first days or weeks, to avoid forming
+    negative feedback.
+  claim_ru: Блохина говорит новичкам не сдаваться, если в первые дни или недели не получилось, чтобы не сформировать негативную
+    обратную связь.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ld-blokhina
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:39
+    quote: не сдавайтесь после первых попыток, чтобы не сформировать негативную обратную связь
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-blokhina-beginner-effect
+  claim_en: Blokhina says a beginner effect exists, where a lucid dream comes almost the first night, but it fades quickly
+    if the necessary practices are dropped.
+  claim_ru: 'Блохина говорит, что существует эффект новичка: осознанный сон получается почти в первую же ночь, но быстро исчезает,
+    если бросить необходимые практики.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ld-blokhina
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:40
+    quote: эффект новичка
+    relation: supports
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:40
+    quote: если бросить проводить все необходимые практики, то эффект быстро исчезнет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-ld-learn-banchenko-serious
+  claim_en: Banchenko says that, despite the laymen frivolous attitude, the field is more than serious and becomes dangerous
+    beyond a certain threshold; the piece ends there and gives no concrete advice or description of the danger.
+  claim_ru: Банченко говорит, что вопреки несерьёзному отношению обывателей область более чем серьёзная и после определённого
+    порога становится опасной; материал на этом заканчивается, конкретного совета и описания опасности нет.
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ld-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:44
+    quote: область эта более чем серьёзная, а после определённого порога становится и опасной
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'none - normative: the record would be wrong only if the article does not give this statement'
+  falsifiable_by_ru: 'нет - нормативное утверждение: запись была бы неверной, только если статья не содержит этого утверждения'
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501

@@ -1,0 +1,169 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-aif-samara-economy-of-dreams
+  title_en: The Economy of Dreams. How do our dreams influence global markets?
+  title_ru: Экономика сновидений. Как наши сны влияют на мировые рынки?
+  genre: interview
+  topic: aif-samara
+  outlet: Аргументы и факты — Самара
+  published: '2024-06-10'
+  url: https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki
+  byline_asrp: unknown
+  asrp_role_en: Denis Banchenko is the interviewee and subject of the piece; ASRP research (market paper, Banchenko Algorithm,
+    dream synchronisation with the Kapustin AI model, work with Grivtsova) and named co-authors are presented through his
+    answers.
+  asrp_role_ru: Денис Банченко — собеседник и герой материала; исследования ASRP (статья о рынке, алгоритм Банченко, синхронизация
+    снов с ИИ-моделью Капустина, работа с Гривцовой) и названные соавторы представлены через его ответы.
+  thesis_en: Banchenko says a new market of lucid dreams and sleep-related goods has formed, that he and his group described
+    it, that it already moves world markets and will boom, and that dream synchronisation, stress correction and individual
+    nutrition are next steps; the claims rest on the group's own papers and the speaker's statements.
+  thesis_ru: Банченко говорит, что сформировался новый рынок осознанных снов и товаров для сна, что он с группой его описал,
+    что рынок уже влияет на мировые рынки и ждёт бума, а синхронизация снов, коррекция стресса и индивидуальное питание —
+    следующие шаги; утверждения опираются на собственные работы группы и слова спикера.
+  rests_on:
+  - finding: f-ed-econ-market-paper
+    relation: supports
+  - finding: f-ed-econ-ld-market-exists
+    relation: supports
+  - finding: f-ed-econ-cocoa-stock-rise
+    relation: hypothesis_source
+  - finding: f-ed-econ-economy-new-reality
+    relation: supports
+  - finding: f-ed-econ-sync-partial
+    relation: supports
+  - finding: f-ed-econ-ai-common-elements
+    relation: supports
+  - finding: f-ed-econ-dream-content-rebuilt
+    relation: supports
+  - finding: f-ed-econ-cocoa-hypothesis-confirmed
+    relation: hypothesis_source
+  - finding: f-ed-econ-market-boom-forecast
+    relation: hypothesis_source
+  - finding: f-ed-econ-body-food-system
+    relation: supports
+  source_base_en: The piece is an interview; almost all content is the speaker's own statements. Named supports are ASRP's
+    own papers (market paper, Banchenko Algorithm, mnemonic dream synchronisation), linked on ResearchGate but not opened,
+    forthcoming joint studies not yet out, co-authors' work retold by the speaker, an unnamed MIT/Harvard/Montreal essay and
+    a 2019 Armeyskiy Sbornik article. Statements on cocoa shares, exponential market growth, investors and drug-free treatment
+    name no data. Facts on lucid dreaming, herbs, oils and nutrients carry no references.
+  source_base_ru: 'Материал — интервью; почти всё содержание — собственные слова спикера. Названные опоры: собственные работы
+    ASRP (статья о рынке, алгоритм Банченко, мнемоническая синхронизация снов), связанные на ResearchGate, но не открывавшиеся;
+    ещё не вышедшие совместные исследования; работы соавторов в пересказе спикера; безымянное эссе MIT/Гарвард/Монреаль и
+    статья «Армейского сборника» 2019 года. Утверждения об акциях какао, экспоненциальном росте рынка, инвесторах и лечении
+    без лекарств не называют данных. Факты об осознанных снах, травах, маслах и нутриентах без ссылок.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
+    relation: related
+    note_en: Mirror of the section on goods and services of the August 2023 Moscow Economic Journal paper that this piece
+      links; this piece does not name that item.
+    note_ru: Зеркало раздела о товарах и услугах статьи «Московского экономического журнала» за август 2023, на которую ссылается
+      этот материал; сам материал эту публикацию не называет.
+    evidence: thematic
+  - document: press-mentions/alimentation-based-on-genetic-code
+    relation: related
+    note_en: The Body Food System nutrition by genetic code appears there as its own press item.
+    note_ru: Питание по генетическому коду (Body Food System) отдельно описано в той публикации.
+    evidence: thematic
+  - document: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation
+    relation: related
+    note_en: Both retell the Banchenko mnemonic dream synchronisation study and the Kapustin AI model.
+    note_ru: Обе пересказывают исследование мнемонической синхронизации снов Банченко и ИИ-модель Капустина.
+    evidence: thematic
+  - document: press-mentions/study-of-clear-dreams-in-russia
+    relation: related
+    note_en: Another piece in the same outlet (Argumenty i Fakty Samara) on lucid dream research.
+    note_ru: Другая публикация в том же издании (Аргументы и факты — Самара) об исследованиях осознанных снов.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-dream-sync-changes-dream-content
+    relation: same_topic
+    strength: thematic
+    finding: f-ed-econ-sync-partial
+    note_en: Both concern the dream-synchronisation pilot; the quoted finding does not name the study and gives a group of
+      seven where the hub claim records an 8-person pilot with rises in dream counts.
+    note_ru: Оба о пилоте синхронизации снов; цитата не называет исследование и даёт группу из семи человек, тогда как утверждение
+      хаба фиксирует пилот из 8 человек с ростом числа снов.
+  - target: research-hub:c-dream-sync-pilot-confounded-no-control
+    relation: qualifies
+    strength: thematic
+    finding: f-ed-econ-sync-partial
+    note_en: The hub records no control group and possible diary-training effects; the article says 'learned to partially
+      synchronise dreams' without limits.
+    note_ru: В хабе записаны отсутствие контрольной группы и возможный эффект тренировки дневника; статья говорит «научились
+      частично синхронизировать сны» без оговорок.
+  - target: research-hub:c-ai-dream-matching-unpublished
+    relation: explains
+    strength: direct
+    finding: f-ed-econ-ai-common-elements
+    note_en: The article retells the AI model developed with Kapustin as finding common dream elements; the hub records that
+      code, data and hold-out check are unpublished.
+    note_ru: Статья пересказывает ИИ-модель, разработанную с Капустиным, как выявляющую общие элементы снов; в хабе записано,
+      что код, данные и проверка на отложенной выборке не опубликованы.
+  - target: research-hub:c-alpha-eeg-audio-normalises-stress
+    relation: same_topic
+    strength: thematic
+    finding: f-ed-econ-dream-content-rebuilt
+    note_en: The article names Grivtsova and stress work changing dream content, but not the EEG-audio method of the hub claim;
+      the joint work is described as forthcoming.
+    note_ru: Материал называет Гривцову и работу со стрессом, меняющую содержание снов, но не метод аудио по ЭЭГ из утверждения
+      хаба; совместная работа названа готовящейся.
+  - target: research-hub:c-stress-correction-prerequisite-for-lucid-dreaming
+    relation: same_topic
+    strength: thematic
+    finding: f-ed-econ-stress-changes-induction
+    note_en: Both say stress changes lucid-dream induction and must be handled first; the article gives no data.
+    note_ru: Обе говорят, что стресс меняет индукцию осознанных снов и им нужно заниматься первым; статья данных не приводит.
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: thematic
+    note_en: The article only links the Banchenko Algorithm paper and a co-author's comparison of methods; it does not repeat
+      the induction-success claim.
+    note_ru: Статья лишь даёт ссылку на работу об алгоритме Банченко и сравнение методов соавтором; утверждение об успешности
+      индукции не повторяет.
+  - target: research-hub:c-asrp-names-reused-for-different-things
+    relation: same_topic
+    strength: thematic
+    finding: f-ed-econ-market-paper
+    note_en: '''Banchenko Market'' here names a lucid-dream goods market and an NFT funding model in one paper; the hub notes
+      the same name is used for a consciousness-state marketplace elsewhere.'
+    note_ru: «Рынок Банченко» здесь называет рынок товаров для осознанных снов и модель NFT-финансирования в одной статье;
+      хаб отмечает, что то же имя используется для рынка состояний сознания в других местах.
+  links_other_hubs:
+  - target: 'product: Body Food System'
+    relation: mentions
+    note_en: Nutrition system by genetic code, named in line 73.
+    note_ru: Система питания по генетическому коду, названа в строке 73.
+  - target: 'media: Moscow Economic Journal paper on the Banchenko Market (August 2023)'
+    relation: cites
+    note_en: Linked on ResearchGate in line 25.
+    note_ru: Дана ссылка на ResearchGate в строке 25.
+  open_questions_en:
+  - Which Russian chocolate producer's shares and which cocoa futures are meant (line 35)? The statement implies, without
+    data, that the paper caused the rise; other explanations are not discussed.
+  - Does the August 2023 Moscow Economic Journal paper exist under that name and say what is retold (cocoa, nutrients)?
+  - The group size is seven here; the hub records an 8-person pilot. Which is correct?
+  - What are the MIT/Harvard/Montreal essay and the 'five of 18' TDI test (line 39)?
+  - What does 'confirmation of our hypothesis' about cocoa (line 65) rest on?
+  - The speaker's personal remark in line 111 about experience of a similar technique is not recorded (health of a named person).
+  open_questions_ru:
+  - Акции какого российского производителя шоколада и какие фьючерсы на какао имеются в виду (строка 35)? Утверждение подразумевает
+    без данных, что статья вызвала рост; другие объяснения не обсуждаются.
+  - Существует ли статья «Московского экономического журнала» за август 2023 под таким названием и говорит ли она то, что
+    пересказано (какао, нутриенты)?
+  - Здесь группа из семи человек; в хабе записан пилот из 8 человек. Что верно?
+  - Что за эссе MIT/Гарвард/Монреаль и тест TDI «пять из 18» (строка 39)?
+  - На чём основано «подтверждение нашей гипотезы» о какао (строка 65)?
+  - Личное замечание спикера в строке 111 об опыте применения похожей методики не записано (здоровье названного лица).
+  path: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+  origin: agent:2026-12-09:run-press-0303
+  as_of: '2026-12-09'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] privacy sweep 2026-12-09: 1 rests_on (removed content: personal data / funding / legal-entity).'

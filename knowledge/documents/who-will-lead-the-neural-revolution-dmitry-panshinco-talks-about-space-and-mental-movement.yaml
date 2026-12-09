@@ -1,0 +1,111 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-aif-samara-neural-revolution-banchenko-space-psychokinetics
+  title_en: Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinetics
+  title_ru: Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике
+  genre: interview
+  topic: argumenty-i-fakty-samara
+  outlet: Аргументы и факты — Самара
+  published: '2021-08-10'
+  url: https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike
+  byline_asrp: 'no'
+  asrp_role_en: 'Interviewee and subject: Denis Banchenko answers a regional newspaper correspondent as head of the European
+    representation of a robotics company; the dossier mentions that he headed a company with the name used elsewhere for the
+    ASRP research group. No ASRP study, product or patent is named.'
+  asrp_role_ru: 'Собеседник и герой: Денис Банченко отвечает корреспонденту региональной газеты как глава Европейского представительства
+    робототехнической компании; в досье сказано, что он руководил компанией с названием, которым в других материалах называют
+    исследовательскую группу ASRP. Ни исследование, ни продукт, ни патент ASRP не названы.'
+  thesis_en: Banchenko says that a real neurorevolution built on wireless two-way neurointerfaces will certainly happen and
+    will shift the balance of power between countries; that Russia holds primacy in the fundamental research on biological
+    communication and must not declare psychokinetic research a pseudoscience; and he adds claims about laser-propelled craft,
+    an Atlantean 'reading machine' and Mars.
+  thesis_ru: Банченко говорит, что настоящая нейрореволюция на беспроводных двусторонних нейроинтерфейсах безусловно произойдёт
+    и изменит баланс сил между странами; что у России первенство в фундаментальных исследованиях биологической связи и что
+    нельзя объявлять психокинетические исследования лженаукой; а также высказывает утверждения о лазерных аппаратах, «читающей
+    машине Атлантов» и Марсе.
+  rests_on:
+  - finding: f-nrev-neuralink-pale-shadow
+    relation: supports
+  - finding: f-nrev-russia-leads-bio-comm
+    relation: supports
+  - finding: f-nrev-telepathy-rabbits-1978-1984
+    relation: supports
+  - finding: f-nrev-metacontact-article-2019
+    relation: supports
+  - finding: f-nrev-psychokinesis-pseudoscience-danger
+    relation: supports
+  - finding: f-nrev-dismissal-means-catastrophe
+    relation: supports
+  - finding: f-nrev-atlantean-reading-machine
+    relation: supports
+  - finding: f-nrev-personal-use-claim
+    relation: supports
+  source_base_en: An interview; nearly all content is the speaker's own statements. Named supports are Soviet and Russian
+    books and experiments (Kaznacheev and Mikhailova 1981, Krasnogorskaya 1984, Perov 1965-1967), a 2019 Ministry of Defence
+    edition article, a 2008 US Department of Energy article, public talks of named persons, a film and a classmate's video;
+    none was opened. Claims on the Atlantean artefact, the film as a documentary, the Neuralink 'pale shadow' and the neurorevolution's
+    effect on power name no data. The speaker's personal experience of 'metacontact' is a bare statement.
+  source_base_ru: Интервью; почти всё содержание — собственные слова спикера. Названные опоры — советские и российские книги
+    и опыты (Казначеев и Михайлова 1981, Красногорская 1984, Перов 1965-1967), статья 2019 года в издании Минобороны, статья
+    2008 года Министерства энергетики США, публичные выступления названных лиц, фильм и видео однокурсника; ничего не открывалось.
+    Утверждения об артефакте Атлантов, о фильме как документальном, о «бледной тени» Neuralink и о влиянии нейрореволюции
+    на власть данных не называют. Личный опыт «метаконтакта» — голое утверждение.
+  author_en: Marina Kutsina (correspondent, per the metadata status note); interviewee Denis Banchenko
+  series: null
+  shielding_en: The speaker presents rejection of psychokinetic research as a danger and a catastrophe, which frames criticism
+    of the field as short-sightedness rather than as a test of its claims.
+  shielding_ru: Спикер подаёт отказ от психокинетических исследований как опасность и катастрофу, что превращает критику области
+    в недальновидность, а не проверку её утверждений.
+  links_internal:
+  - document: press-mentions/study-of-clear-dreams-in-russia
+    relation: related
+    note_en: Another piece in Argumenty i Fakty Samara involving the same speaker's research area.
+    note_ru: Другая публикация в «Аргументах и фактах — Самара» о сфере исследований того же спикера.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+    relation: same_topic
+    strength: thematic
+    finding: f-nrev-telepathy-rabbits-1978-1984
+    note_en: Telepathy-style experiments, 'metacontact' and the speaker's personal use are of the percipient and psi-style
+      kind that the hub classes as hypothesis generation only; the piece shows no data of its own.
+    note_ru: Телепатические опыты, «метаконтакт» и личный опыт спикера — того же перципиентного и пси-рода, который хаб относит
+      лишь к порождению гипотез; собственных данных публикация не показывает.
+  links_other_hubs:
+  - target: 'company: SMP Robotics Systems Corp'
+    relation: mentions
+    note_en: Named as the company whose European representation the speaker heads (lines 6 and 88).
+    note_ru: Названа компанией, Европейское представительство которой возглавляет спикер (строки 6 и 88).
+  - target: 'company: Перспективные научно-исследовательские разработки (St Petersburg)'
+    relation: mentions
+    note_en: Named in the dossier as headed by the speaker (line 88); the name matches the one given for the research group
+      in the Samara 'Economy of dreams' piece.
+    note_ru: Названа в досье как руководимая спикером (строка 88); название совпадает с названием исследовательской группы
+      в самарском материале «Экономика сновидений».
+  open_questions_en:
+  - The folder name and metadata titles name 'Dmitry Panshinco' while the text names Denis Banchenko; the slug is a metadata
+    mismatch to be resolved.
+  - Does the 2019 Ministry of Defence article named here ('Армейский Вестник', 26 February 2019) equal the 'Армейский сборник'
+    (February 2019) article named in the Samara 'Economy of dreams' piece?
+  - What did the 'metacontact' use the speaker mentions consist of? No detail is given (line 52).
+  - Is the Larson 2008 article real and does it describe completed laser-propulsion research as retold (line 32)?
+  - The speaker's titles and employment (head of a European representation, earlier posts) rest on the editors' dossier alone.
+  - Unit '25 Ватт/час' for brain power (line 42) is stated as printed; the intended quantity is not clear.
+  open_questions_ru:
+  - В имени папки и заголовках метаданных указан «Дмитрий Паншинко», в тексте — Денис Банченко; расхождение метаданных нужно
+    разрешить.
+  - Совпадает ли названная здесь статья 2019 года в издании Минобороны («Армейский Вестник», 26 февраля 2019) со статьёй «Армейского
+    сборника» (февраль 2019) из самарского материала «Экономика сновидений»?
+  - В чём состоял упомянутый спикером опыт использования «метаконтакта»? Подробностей нет (строка 52).
+  - Существует ли статья Ларсона 2008 года и описывает ли она завершённые исследования лазерной тяги так, как пересказано
+    (строка 32)?
+  - Должности и места работы спикера (глава европейского представительства, прежние посты) держатся только на досье редакции.
+  - Единица «25 Ватт/час» для мощности мозга (строка 42) дана как напечатано; что имелось в виду, неясно.
+  path: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502

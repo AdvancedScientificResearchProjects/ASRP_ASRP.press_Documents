@@ -1,0 +1,87 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0601v
+date: '2026-12-09'
+corner: press
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: press-mentions/4-future-technologies-that-will-change-the-world
+  sha256: null
+- path: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
+  sha256: null
+- path: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them
+  sha256: null
+- path: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin
+  sha256: null
+outputs:
+- path: knowledge/findings/4-future-technologies-that-will-change-the-world.yaml
+  sha256: null
+- path: knowledge/findings/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm.yaml
+  sha256: null
+- path: knowledge/findings/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them.yaml
+  sha256: null
+- path: knowledge/findings/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin.yaml
+  sha256: null
+counts:
+  findings_checked: 69
+  passed: 59
+  failed: 10
+  promoted_core: 23
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: press-mentions/4-future-technologies-that-will-change-the-world
+  findings_checked: 13
+  passed: 10
+  failed: 3
+  failed_ids:
+  - f-tproger-ai-everyday-and-future
+  - f-tproger-quantum-computing
+  - f-tproger-bukach-lifelong-plasticity
+  promoted_core: 4
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Four findings checked as core candidates were kept; two failed as merged statements and one Bukach statement
+    failed as a merger. The Banchenko link stays same_topic: the quote names the algorithm but says nothing about lucid-dream
+    induction.'
+- path: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
+  findings_checked: 26
+  passed: 24
+  failed: 2
+  failed_ids:
+  - f-insomnia-symptom-of-disease
+  - f-insomnia-uv-harmful-vs-uv-helpful
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Two failed: one merged statement and one inferred inconsistency (dropped from rests_on). The hub link stays same_topic
+    only: the piece names no ASRP study and speaks of daytime natural light, the hub claim of evening red light.'
+- path: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them
+  findings_checked: 13
+  passed: 10
+  failed: 3
+  failed_ids:
+  - f-prime-first-exchange-1585
+  - f-prime-nyse-1792-tokyo-1878
+  - f-prime-date-mismatch-meta
+  promoted_core: 5
+  sources_added: 0
+  links_removed: 0
+  notes_en: All five Banchenko findings pass as statements of the piece attributed to him; none shows expertise or data. Three
+    non-core findings failed (merged facts, metadata claim not in the quote). No research links.
+- path: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin
+  findings_checked: 17
+  passed: 15
+  failed: 2
+  failed_ids:
+  - f-tproger-programmers-see-logic-paths
+  - f-tproger-night-coding-disrupts-sleep
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Two merged findings failed. The workload explanation leans on the Banchenko study finding, so it became study-text
+    with that source. The EEG link was downgraded from qualifies to same_topic: the article does not speak of EEG or self-report,
+    so it neither qualifies nor is qualified by the hub claim directly.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

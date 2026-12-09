@@ -1,0 +1,83 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-mospravda-why-does-the-iq-level-decrease
+  title_en: Why is the IQ Level Decreasing?
+  title_ru: Почему снижается уровень IQ?
+  genre: news
+  topic: moskovskaya-pravda
+  outlet: Московская правда (mospravda.ru)
+  published: '2023-05-17'
+  url: https://mospravda.ru/2023/05/17/686367/
+  byline_asrp: 'no'
+  asrp_role_en: 'Expert quote: Denis Banchenko, introduced as ''writer, inventor and entrepreneur'', is one of five experts
+    and gives mental laziness as the main problem; no ASRP organisation, study, product or patent is named.'
+  asrp_role_ru: 'Цитата эксперта: Денис Банченко, представленный как «писатель, изобретатель и предприниматель», — один из
+    пяти экспертов и называет главной проблемой леность ума; ни организация ASRP, ни исследование, ни продукт, ни патент не
+    названы.'
+  thesis_en: The editors say the average IQ is falling and give five experts' differing explanations (information overload
+    and gadgets, schooling, mental laziness, less reading, and the greater importance of emotional intelligence); Banchenko
+    attributes it to mental laziness and the end of natural selection, citing Lynn, Stanford and Erlangen results.
+  thesis_ru: Редакция говорит, что средний IQ снижается, и приводит разные объяснения пяти экспертов (избыток информации и
+    гаджеты, школа, леность ума, меньше чтения, большая важность эмоционального интеллекта); Банченко объясняет это леностью
+    ума и прекращением естественного отбора, ссылаясь на результаты Линна, Стэнфорда и Эрлангена.
+  rests_on:
+  - finding: f-iqdrop-lead-falling-iq
+    relation: supports
+  - finding: f-iqdrop-banchenko-mental-laziness
+    relation: supports
+  - finding: f-iqdrop-banchenko-global-dumbing-down
+    relation: supports
+  - finding: f-iqdrop-banchenko-lynn-2014
+    relation: supports
+  - finding: f-iqdrop-banchenko-stanford-selection
+    relation: supports
+  - finding: f-iqdrop-banchenko-erlangen-holiday
+    relation: supports
+  - finding: f-iqdrop-banchenko-2110-forecast
+    relation: supports
+  - finding: f-iqdrop-akhundov-iq-numbers
+    relation: supports
+  source_base_en: A short news survey of expert opinions; nearly all content is speakers' statements. Named supports are Richard
+    Lynn, Stanford University, the University of Erlangen, Medinsky 2013, Aberkane's book and Goleman's book, all retold in
+    a sentence and none opened; the catch-all 'scientists say' stands behind the lead and several answers. The numbers on
+    IQ levels and the size of the Erlangen effect are given without a source.
+  source_base_ru: 'Короткий новостной обзор мнений экспертов; почти всё содержание — слова спикеров. Названные опоры: Ричард
+    Линн, Стэнфордский университет, Университет Эрлангена, Мединский 2013, книги Аберкана и Гоулмана, каждая пересказана одной
+    фразой и не открывалась; общее «учёные говорят» стоит за вводкой и несколькими ответами. Числа об уровнях IQ и размере
+    эффекта Эрлангена даны без источника.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
+    relation: related
+    note_en: Same speaker (Denis Banchenko) in another press piece; the topics differ.
+    note_ru: Тот же спикер (Денис Банченко) в другой публикации; темы разные.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - The editors, Akhundov and Banchenko give IQ figures of very different size and none names a dataset; which, if any, is
+    right?
+  - What are the Erlangen result (a 20-point fall in two weeks), the Stanford explanation and Lynn's 2014 result, and do they
+    say what is retold?
+  - Only the Banchenko statements and the lead are recorded in full; the other experts' remarks (Tsivin on the Aberkane quote,
+    Mitrokhin on reading and the Medinsky 2013 figure) are recorded as sources only, since they do not concern ASRP.
+  - How Banchenko's role 'writer, inventor and entrepreneur' relates to ASRP is not stated in the piece.
+  open_questions_ru:
+  - Редакция, Ахундов и Банченко дают числа IQ очень разного размера, и никто не называет набор данных; какое верно, если
+    какое-то верно?
+  - Что собой представляют результат Эрлангена (падение на 20 пунктов за две недели), объяснение Стэнфорда и результат Линна
+    2014 года и говорят ли они то, что пересказано?
+  - Полностью записаны только слова Банченко и вводка; остальные реплики экспертов (Цивин о цитате Аберкана, Митрохин о чтении
+    и цифре Мединского 2013 года) записаны лишь как источники, так как не касаются ASRP.
+  - Как роль Банченко «писатель, изобретатель и предприниматель» связана с ASRP, в материале не сказано.
+  path: press-mentions/why-does-the-intelligence-iq-level-decrease
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502

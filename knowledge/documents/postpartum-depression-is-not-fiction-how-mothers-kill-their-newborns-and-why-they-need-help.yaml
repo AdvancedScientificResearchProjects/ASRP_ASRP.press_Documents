@@ -1,0 +1,71 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-postpartum-depression-is-not-fiction-argumenti
+  path: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help
+  title_en: 'Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help'
+  title_ru: 'Послеродовая депрессия не выдумка: как матери убивают своих новорожденных детей и почему им нужна помощь'
+  genre: explainer
+  topic: argumenty-nedeli
+  outlet: Аргументы недели (argumenti.ru)
+  published: '2021-10-27'
+  url: https://argumenti.ru/opinion/2021/10/744387
+  byline_asrp: unknown
+  asrp_role_en: Expert quote on a health topic; the piece does not name ASRP and describes Banchenko as a researcher, psychokinetic
+    and author of self-development courses.
+  asrp_role_ru: Цитата эксперта по теме здоровья; материал не называет ASRP и описывает Банченко как исследователя, психокинетика
+    и автора курсов по саморазвитию.
+  thesis_en: The article argues that postpartum depression is a real, treatable illness and not an invention, with several
+    invited specialists; Denis Banchenko adds only that the disorder also occurs in fathers and that both parents need care
+    and early recognition.
+  thesis_ru: Статья доказывает, что послеродовая депрессия — реальная излечимая болезнь, а не выдумка, приводя мнения нескольких
+    специалистов; Денис Банченко добавляет лишь, что расстройство бывает и у отцов и что обоим родителям нужны забота и раннее
+    выявление.
+  rests_on:
+  - finding: f-ppd-arg-thesis-serious-illness
+    relation: supports
+  - finding: f-ppd-arg-prevalence-10-20
+    relation: supports
+  - finding: f-ppd-arg-suicide-risk-20x
+    relation: supports
+  - finding: f-ppd-arg-men-also-ppd
+    relation: supports
+  - finding: f-ppd-arg-women-more-often
+    relation: supports
+  - finding: f-ppd-arg-care-for-mother
+    relation: supports
+  - finding: f-ppd-arg-child-needs-resourceful-adult
+    relation: supports
+  - finding: f-ppd-arg-recognise-both-parents
+    relation: supports
+  - finding: f-ppd-arg-banchenko-intro
+    relation: qualifies
+  source_base_en: 'The piece is a multi-expert explainer: statistics are given as ''various data'' without names, one scale
+    is named, and most content is the invited experts'' statements. Banchenko''s part is a single quotation without a source;
+    it is a general opinion on a topic outside ASRP''s research.'
+  source_base_ru: 'Материал — разъяснение с мнениями нескольких экспертов: статистика даётся как «разные данные» без названий,
+    названа одна шкала, основное содержание — высказывания приглашённых экспертов. Часть Банченко — одна цитата без источника,
+    общее мнение по теме вне исследований ASRP.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - No byline is printed.
+  - The text does not say what Banchenko's remark rests on; the quote is general.
+  - The title wording about mothers killing newborns is not supported by a number in the text beyond the 1-in-1000 postpartum
+    psychosis figure, which was not recorded.
+  open_questions_ru:
+  - Подпись не напечатана.
+  - Текст не говорит, на чём основано замечание Банченко; цитата общая.
+  - Формулировка заголовка об убийстве матерями новорождённых не подкреплена в тексте числом, кроме данных о послеродовом
+    психозе 1 из 1000, которые не записаны.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
