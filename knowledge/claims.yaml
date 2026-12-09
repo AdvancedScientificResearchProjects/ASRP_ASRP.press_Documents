@@ -26,16 +26,24 @@ claims:
   notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2022-12 to 2024-01; direct quotes; wording stable,
     postnews softens ''depends directly'' to ''a link''. · basis: An implicit catch-all (''latest scientific data''); in one
     piece the editor names an American daylight study without a reference (f-mp-insomnia-us-daylight-study). · counter: none
-    in the corpus · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+    in the corpus · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes)
+    · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2022-12 — 2024-01; прямые цитаты; формулировка устойчива,
     postnews смягчает «прямо зависит» до «связи». · основание: Неявная ссылка («последние научные данные»); в одном материале
     редакция называет американское исследование дневного света без ссылки (f-mp-insomnia-us-daylight-study). · против: в корпусе
-    нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+    нет · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level:
+    E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Narrower wording that holds: three pieces state that night-sleep quality depends on daytime light; the two pieces
+      of 2022-12 and 2023-02 say it ''directly'' and ''even in cloudy weather'' (the same sentence), the 2024-01 piece only
+      says the data show a dependence of daytime light and night sleep, without ''directly'' or ''cloudy''. ''Nearly the same
+      words'' and ''cloudy'' do not hold for the third.'
+    notes_ru: 'Узкая формулировка: три материала утверждают зависимость ночного сна от дневного света; «напрямую» и «даже
+      в пасмурную погоду» говорят только материалы 2022-12 и 2023-02 (одна и та же фраза); в материале 2024-01 этого нет.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-retina-light-melatonin-chain
@@ -65,18 +73,21 @@ claims:
   notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2022-12 to 2023-04; direct quotes; the chain shortens
     over time. · basis: Implicit literature only (mp-sleep-literature-implicit, insomnia-literature-implicit) or the speaker''s
     own voice. · counter: Two pieces also list ultraviolet among factors that harm sleep; both records of that inconsistency
-    are open (rejected by the verifier), so it is not lifted here. · record_status: stated (writer''s record, not verified)
+    are open (rejected by the verifier), so it is not lifted here. · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
     · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2022-12 — 2023-04; прямые цитаты; цепочка со временем
     сокращается. · основание: Только неявная литература (mp-sleep-literature-implicit, insomnia-literature-implicit) или собственный
     голос спикера. · против: Два материала также относят ультрафиолет к вредящим сну факторам; обе записи этого противоречия
-    open (отклонены верификатором), поэтому сюда не подняты. · record_status: stated (запись автора, не проверена) · evidence_level:
-    E0 (наибольший уровень членов — E0)'
+    open (отклонены верификатором), поэтому сюда не подняты. · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
+    · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Quotes re-read in the three documents (2022-12, 2023-02 full chain; 2023-04 shortened to near-infrared alone);
+      no source named in any of them.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-red-lamps-for-sleep
@@ -103,27 +114,25 @@ claims:
     relation: qualifies
     note_en: 'Same speaker: not effective after little time in natural light'
     note_ru: 'Тот же спикер: неэффективны, если мало времени на естественном свете'
-  - finding: research-hub:c-red-light-restores-pineal-melatonin
-    relation: same
-    note_en: The research hub records this as a claim of ASRP papers; the press never names the paper.
-    note_ru: Хаб исследований фиксирует это как утверждение статей ASRP; пресса статью не называет.
-  - finding: research-hub:c-asrp-citations-misreport-sources
-    relation: qualifies
-    note_en: The research hub lists red light among sources overstated in ASRP papers.
-    note_ru: Хаб исследований относит красный свет к источникам, которые статьи ASRP завышают.
   notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2022-12 to 2024-01; direct; thematic link to research
     (no study named). · basis: The speaker''s own practice and authority; one personal account of team use; nothing cited.
-    · counter: f-mp-insomnia-red-lamps-limit (the same speaker limits the advice). · record_status: stated (writer''s record,
-    not verified) · evidence_level: E0 (highest member level is E0)'
+    · counter: f-mp-insomnia-red-lamps-limit (the same speaker limits the advice). · record_status: stated (semantic pass,
+    agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2022-12 — 2024-01; прямые цитаты; связь с исследованиями
     тематическая (исследование не названо). · основание: Собственная практика и авторитет спикера; один рассказ об использовании
     командой; ссылок нет. · против: f-mp-insomnia-red-lamps-limit (тот же спикер ограничивает совет). · record_status: stated
-    (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+    (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Press members hold (3 documents, 2022-12 to 2024-01; limit by the same speaker). Two research members removed:
+      the press never states that red light restores the pineal gland (research-hub:c-red-light-restores-pineal-melatonin),
+      and never cites ASRP papers, so research-hub:c-asrp-citations-misreport-sources has no tie to these pieces; the link
+      is topical only.'
+    notes_ru: 'Члены из прессы подтверждены (3 документа). Две связи с исследованиями убраны: пресса не утверждает восстановление
+      эпифиза и не цитирует статьи ASRP; связь только тематическая.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-incandescent-lamp-basis-shifts
@@ -143,16 +152,20 @@ claims:
     note_en: 2024-01-10, now 'studies by Banchenko and colleagues' (pn-light-study, unresolved)
     note_ru: 2024-01-10, теперь «исследования Банченко и коллег» (pn-light-study, не идентифицировано)
   notes_en: 'kind: basis-drift · documents: 2 · strength: 2 documents, 13 months apart; raw findings, record stated. · basis:
-    Moves from an unnamed literature claim to an unnamed own-team study. · counter: none · record_status: stated (writer''s
-    record, not verified) · evidence_level: E0 (highest member level is E1)'
+    Moves from an unnamed literature claim to an unnamed own-team study. · counter: none · record_status: stated (semantic
+    pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E1)'
   notes_ru: 'вид: basis-drift · документов: 2 · сила: 2 документа с разницей 13 месяцев; сырые находки, запись stated. · основание:
-    Переходит от неназванной литературы к неназванному исследованию своей команды. · против: нет · record_status: stated (запись
-    автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E1)'
+    Переходит от неназванной литературы к неназванному исследованию своей команды. · против: нет · record_status: stated (semantic
+    pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Both statements read in the documents: 2022-12 ''only tungsten-filament lamps have a smooth spectrum close to
+      sunlight'' (speaker, no source); 2024-01 ''in studies with colleagues they noted the advantages'' of the same lamp (no
+      study named). 13 months confirmed.'
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-sleep-drugs-warning-escalates
@@ -171,27 +184,32 @@ claims:
     relation: same
     note_en: 2022-12-21, explainer block
     note_ru: 2022-12-21, блок-справка
-  - finding: press:f-ldmarket-safety-disclaimer
-    relation: same
-    note_en: '2023-09-22: drugs and herbs only with a doctor'
-    note_ru: '2023-09-22: препараты и травы — только с врачом'
   - finding: press:f-polar-sleep-pharmacy-melatonin-cancer
     relation: qualifies
     note_en: '2023-04-27: the strongest health claim of the corpus, unsourced'
     note_ru: '2023-04-27: самое сильное утверждение о здоровье в корпусе, без источника'
   - finding: press:f-polar-sleep-pharmacy-melatonin-dangerous
     relation: qualifies
-  notes_en: 'kind: gap · documents: 4 · strength: 4 documents for the general warning; 1 document for the cancer statement.
+  notes_en: 'kind: gap · documents: 3 · strength: 3 documents for the general warning; 1 document for the cancer statement.
     · basis: No source anywhere; the cancer statement rests on the speaker''s authority only. · counter: none · record_status:
-    stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
-  notes_ru: 'вид: gap · документов: 4 · сила: 4 документа — общее предостережение; 1 документ — утверждение о раке. · основание:
-    Источника нет нигде; утверждение о раке опирается только на авторитет спикера. · против: нет · record_status: stated (запись
-    автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+    open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level: E0 (highest
+    member level is E0)'
+  notes_ru: 'вид: gap · документов: 3 · сила: 3 документа — общее предостережение; 1 документ — утверждение о раке. · основание:
+    Источника нет нигде; утверждение о раке опирается только на авторитет спикера. · против: нет · record_status: open (semantic
+    fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level: E0 (наибольший уровень членов
+    — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'The 2023-09 market digest member removed: its disclaimer concerns drugs and herbs of the dream market, not sleep
+      medication. Narrower wording that holds: two documents (the same insomnia explainer, 2022-12 and 2023-02) warn against
+      taking sleeping pills without a doctor; one 2023-04 news item says pharmacy melatonin is dangerous and may lead to cancer,
+      no study named. ''Drugs and herbs only with a doctor'' is not carried by the remaining findings.'
+    notes_ru: 'Член из дайджеста рынка снов убран: оговорка о препаратах и травах рынка снов, не о снотворных. Узкая формулировка:
+      два документа (один текст о бессоннице) предостерегают от снотворных без врача; одна новость 2023-04 — аптечный мелатонин
+      опасен, возможен рак; исследование не названо.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-insomnia-explainer-reused
@@ -226,17 +244,21 @@ claims:
     relation: same
   notes_en: 'kind: shared-text · documents: 2 · strength: 2 documents, 5 matched statement pairs; direct. · basis: No source
     in either; the records classify the same text as own-text (proven) in one document and study-text (stated) in the other.
-    · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is
-    E0)'
+    · counter: none · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member
+    level is E0)'
   notes_ru: 'вид: shared-text · документов: 2 · сила: 2 документа, 5 совпадающих пар утверждений; прямые цитаты. · основание:
     Источника нет ни в одном; записи классифицируют один и тот же текст как own-text (proven) в одном документе и study-text
-    (stated) в другом. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший
-    уровень членов — E0)'
+    (stated) в другом. · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
+    E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Five statement pairs re-read (three types, slow-wave phase, toilet trick, anapanasati, apnoea): wording identical
+      in both texts; the 2022-12 block is an unattributed editor block, the 2023-02 text is bylined to Banchenko. ''Risk groups''
+      appears as a heading in both texts but has no member pair.'
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-sleep-hygiene-then-doctor
@@ -266,16 +288,22 @@ claims:
     note_en: '2023-09-02: dark room, comfortable bed'
     note_ru: '2023-09-02: тёмная комната, удобная кровать'
   notes_en: 'kind: recurring-idea · documents: 4 · strength: 4 documents, 2022-12 to 2024-01; direct. · basis: Stated as teaching;
-    no guideline is named. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest
-    member level is E0)'
+    no guideline is named. · counter: none · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording
+    in verification.notes) · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: recurring-idea · документов: 4 · сила: 4 документа, 2022-12 — 2024-01; прямые цитаты. · основание: Подано
-    как наставление; рекомендация (гайдлайн) не названа. · против: нет · record_status: stated (запись автора, не проверена)
-    · evidence_level: E0 (наибольший уровень членов — E0)'
+    как наставление; рекомендация (гайдлайн) не названа. · против: нет · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+    narrower wording in verification.notes) · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Narrower wording that holds: hygiene advice (regular schedule, dark room, no caffeine or heavy food before bed)
+      recurs in 4 documents; the route ''general practitioner first, then specialists, a somnologist last'' appears only in
+      the one insomnia explainer printed twice (2022-12 and 2023-02), so it is one text, not a recurring idea; the 2023-09
+      tproger piece gives only dark room and comfortable bed.'
+    notes_ru: 'Узкая формулировка: гигиена сна повторяется в 4 документах; маршрут «терапевт, затем специалисты, сомнолог
+      последним» есть только в одном тексте о бессоннице, напечатанном дважды.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-sleep-as-health-lever
@@ -304,16 +332,20 @@ claims:
     note_en: 2022-12-21, attributed to the team's SPCN 2022 report
     note_ru: 2022-12-21, приписано докладу команды на SPCN 2022
   notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents; direct. · basis: Mostly own-team studies that are
-    not named, one retold outside experiment, and the author''s voice. · counter: none · record_status: stated (writer''s
-    record, not verified) · evidence_level: E1 (highest member level is E1)'
+    not named, one retold outside experiment, and the author''s voice. · counter: none · record_status: stated (semantic pass,
+    agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа; прямые цитаты. · основание: В основном неназванные исследования
-    своей команды, один пересказанный внешний эксперимент и голос автора. · против: нет · record_status: stated (запись автора,
-    не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+    своей команды, один пересказанный внешний эксперимент и голос автора. · против: нет · record_status: stated (semantic
+    pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Five findings in three documents read; deficit effects (unnamed team study, one retold cold-virus experiment),
+      cognition and creativity (author's voice), rhythm tracking predicting disease (2022-12 speaker, SPCN 2022 report) as
+      worded.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-own-team-studies-unnamed
@@ -344,21 +376,21 @@ claims:
     relation: same
     note_en: 'ed-grivtsova-joint-work: forthcoming, unresolved'
     note_ru: 'ed-grivtsova-joint-work: готовится, не идентифицирован'
-  - finding: research-hub:c-alpha-eeg-audio-normalises-stress
-    relation: qualifies
-    note_en: The research hub holds the Grivtsova EEG-audio claim; the press names the collaboration, not the method.
-    note_ru: Хаб исследований содержит утверждение Гривцовой об аудио по ЭЭГ; пресса называет сотрудничество, а не метод.
   notes_en: 'kind: gap · documents: 3 · strength: 3 documents (2022-12, 2024-01, 2024-06); direct. · basis: Self-reference
-    without a checkable record. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
+    without a checkable record. · counter: none · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
     E1 (highest member level is E1)'
   notes_ru: 'вид: gap · документов: 3 · сила: 3 документа (2022-12, 2024-01, 2024-06); прямые цитаты. · основание: Ссылка
-    на себя без проверяемой записи. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level:
+    на себя без проверяемой записи. · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
     E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Five press members hold (unnamed team study, lamp studies, SPCN 2022 report, cocoa confirmation without data,
+      forthcoming Grivtsova work); 3 documents. Research member removed: the press names the collaboration with Grivtsova
+      on stress diagnostics, not the EEG-audio method, so it does not qualify research-hub:c-alpha-eeg-audio-normalises-stress.'
+    notes_ru: 5 членов из прессы подтверждены; связь с c-alpha-eeg-audio-normalises-stress убрана (пресса не называет метод).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-lucid-dreaming-learnable-skill
@@ -395,15 +427,20 @@ claims:
     note_ru: 'Хаб исследований фиксирует заявку алгоритма об индукции: 18 добровольцев, 11 выбыли, только самоотчёт.'
   notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2021-11 to 2022-01; direct. · basis: Speakers''
     own teaching and experience; LaBerge named for MILD/WILD; no study of efficacy. · counter: f-ld-learn-blokhina-caution
-    · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2021-11 — 2022-01; прямые цитаты. · основание: Собственное
     наставление и опыт спикеров; LaBerge назван для MILD/WILD; исследования эффективности нет. · против: f-ld-learn-blokhina-caution
-    · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень членов —
+    E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Techniques and the RAS laboratory employee (Blokhina) confirmed in how-to-learn-lucid-dreaming; 'several effective
+      methods beside MILD and WILD' confirmed in the 2022-01 lead; no success rate in any piece; research qualifier acceptable
+      (the algorithm study reports 7 completers of 18).
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-lucid-dream-definitions-drift
@@ -430,16 +467,19 @@ claims:
     note_ru: '2021: добавляет «интерфейс управления» телом'
   notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2021-11 to 2024-06; direct. · basis: Speakers''
     own definitions; one unnamed ''current scientific research'' (PFC). · counter: none — differences of register, not contradictions
-    · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2021-11 — 2024-06; прямые цитаты. · основание: Собственные
     определения спикеров; одно неназванное «современное научное исследование» (префронтальная кора). · против: нет — различия
-    регистра, а не противоречия · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень
-    членов — E0)'
+    регистра, а не противоречия · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0
+    (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Four definitions re-read; three come from one 2022-01 document, one from 2024-06 (polysomnography); described as
+      registers that do not conflict, which holds on the quotes.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-lucid-dream-body-health-claims
@@ -470,15 +510,18 @@ claims:
     note_ru: 'Тот же материал 2021: приглашённый сомнолог предупреждает о психических расстройствах'
   notes_en: 'kind: gap · documents: 3 · strength: 3 documents, 2021-11 to 2024-06; direct. · basis: Speaker''s own voice;
     the 2022 opinion piece rests on unnamed ''data''. · counter: f-keys-aif-polyakov-may-provoke-disorders · record_status:
-    stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+    stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: gap · документов: 3 · сила: 3 документа, 2021-11 — 2024-06; прямые цитаты. · основание: Собственный голос
     спикера; мнение 2022 года опирается на неназванные «данные». · против: f-keys-aif-polyakov-may-provoke-disorders · record_status:
-    stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+    stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 2021 powers (control interface, rejuvenation, memory, languages) and the 2024 drug-free treatment forecast confirmed;
+      no source named; the 2022 opinion member is a hypothesis in the author's voice.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-lucid-dream-risk-stances
@@ -509,16 +552,21 @@ claims:
     note_ru: '2023-09-22'
   notes_en: 'kind: tension · documents: 3 · strength: 3 documents; direct. · basis: Experts'' opinions; no data on harm in
     any piece. · counter: f-keys-aif-dorokhov-no-harm is open (rejected), so the ''no harm'' side is carried only by the inconsistency
-    record. · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+    record. · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level
+    is E0)'
   notes_ru: 'вид: tension · документов: 3 · сила: 3 документа; прямые цитаты. · основание: Мнения экспертов; данных о вреде
     нет ни в одном материале. · против: f-keys-aif-dorokhov-no-harm — open (отклонена), поэтому сторона «вреда нет» представлена
-    только записью о противоречии. · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший
-    уровень членов — E0)'
+    только записью о противоречии. · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
+    E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Stances confirmed in three documents (two experts in one 2021 piece, 'dangerous beyond a threshold', a limit on
+      the waking technique, a market-digest warning about drugs and herbs). The 'no harm' side rests on the inconsistency
+      record; stated as in the claim.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-dreams-carry-hidden-information
@@ -542,25 +590,26 @@ claims:
     relation: same
     note_en: 2024-06-10; forthcoming study
     note_ru: 2024-06-10; готовящееся исследование
-  - finding: press:f-mot-hidden-information
-    relation: same
-    note_en: '2022-01-25: part of the information is guarded'
-    note_ru: '2022-01-25: часть информации охраняется'
   - finding: research-hub:c-dreams-forecast-events-unproven
     relation: qualifies
     note_en: The research hub records dream-based forecasting as unproven (tiny data, null regression).
     note_ru: Хаб исследований фиксирует прогнозирование по снам как недоказанное (крошечные данные, нулевая регрессия).
-  notes_en: 'kind: recurring-idea · documents: 4 · strength: 4 documents, 2021-11 to 2024-06; direct; thematic link to research.
+  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2021-11 to 2024-06; direct; thematic link to research.
     · basis: Speaker''s voice; an undescribed dream database; a forthcoming study. · counter: none in the corpus · record_status:
-    stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
-  notes_ru: 'вид: recurring-idea · документов: 4 · сила: 4 документа, 2021-11 — 2024-06; прямые цитаты; тематическая связь
+    stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2021-11 — 2024-06; прямые цитаты; тематическая связь
     с исследованиями. · основание: Голос спикера; неописанная база снов; готовящееся исследование. · против: в корпусе нет
-    · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень членов —
+    E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Member f-mot-hidden-information removed (it is about guarded information, a different idea, and belongs to c-field-hidden-or-military);
+      documents corrected 4 to 3. The 2021, 2023 and 2024 statements read as variants of 'dreams hold information that can
+      be decoded'; the 2021 statement predates the 2023 and 2024 ASRP forecasting papers (checked in the catalog).
+    notes_ru: Член f-mot-hidden-information убран (другая идея); документов 3.
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-field-hidden-or-military
@@ -581,23 +630,25 @@ claims:
     note_ru: '2022-01-25'
   - finding: press:f-mot-hidden-information
     relation: same
-  - finding: press:f-ed-econ-ban-reasons
-    relation: same
-    note_en: '2024-06-10: no applied value seen, conservatism of the scientific community'
-    note_ru: '2024-06-10: не видели прикладной ценности, консерватизм научного сообщества'
   - finding: press:f-keys-aif-no-large-research-russia
     relation: same
-  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2021-11 to 2024-06; direct. · basis: Speaker''s
-    and author''s own voice; nothing cited. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
-    E0 (highest member level is E0)'
-  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2021-11 — 2024-06; прямые цитаты. · основание: Собственный
-    голос спикера и автора; ссылок нет. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level:
-    E0 (наибольший уровень членов — E0)'
+  notes_en: 'kind: recurring-idea · documents: 2 · strength: 2 documents, 2021-11 to 2024-06; direct. · basis: Speaker''s
+    and author''s own voice; nothing cited. · counter: none · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+    narrower wording in verification.notes) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 2 · сила: 2 документа, 2021-11 — 2024-06; прямые цитаты. · основание: Собственный
+    голос спикера и автора; ссылок нет. · против: нет · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower
+    wording in verification.notes) · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Member f-ed-econ-ban-reasons removed: the 2024 speaker gives mundane reasons (no applied value, conservatism),
+      not secrecy. Narrower wording that holds: two documents (2021-11, 2022-01) present the field as unofficially military,
+      a ''forbidden topic'' aura, with part of the information guarded; no document named. The ''tacit ban'' clause is not
+      carried.'
+    notes_ru: 'Член f-ed-econ-ban-reasons убран (спикер называет бытовые причины, не секретность). Узкая формулировка: два
+      документа (2021-11, 2022-01) — неофициальное военное применение, «запретная тема», часть информации скрыта.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-mod-2019-article-two-names
@@ -619,16 +670,24 @@ claims:
     note_en: 2024-06-10, source ed-army-collection-2019
     note_ru: 2024-06-10, источник ed-army-collection-2019
   notes_en: 'kind: shared-source · documents: 2 · strength: 2 documents, ~3 years apart; same speaker; direct. · basis: A
-    named but unresolved media article; whether it is one work is not established. · counter: none · record_status: stated
-    (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+    named but unresolved media article; whether it is one work is not established. · counter: none · record_status: open (semantic
+    fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level: E1 (highest member level
+    is E1)'
   notes_ru: 'вид: shared-source · документов: 2 · сила: 2 документа с разницей ~3 года; один спикер; прямые цитаты. · основание:
-    Названная, но не идентифицированная статья; что это одна работа, не установлено. · против: нет · record_status: stated
-    (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+    Названная, но не идентифицированная статья; что это одна работа, не установлено. · против: нет · record_status: open (semantic
+    fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level: E1 (наибольший уровень членов
+    — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Narrower wording that holds: two interviews each cite a February 2019 Ministry of Defence journal article under
+      a different journal name, title and content (''Армейский Вестник'', 26 February, metacontact; ''Армейский сборник'',
+      ''Super-soldier for wars of the future''); whether it is one article is not established, so ''cite one article'' is
+      asserted.'
+    notes_ru: 'Узкая формулировка: два интервью цитируют статьи февраля 2019 в журнале Минобороны под разными названиями журнала
+      и статьи; одна ли это статья — не установлено.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-who-leads-the-field
@@ -652,16 +711,19 @@ claims:
     note_en: Different field (biological communication), so not a contradiction
     note_ru: Другая область (биологическая связь), поэтому не противоречие
   notes_en: 'kind: tension · documents: 3 · strength: 3 documents, one speaker; direct. · basis: Speaker''s statements; the
-    biological-communication primacy leans on unnamed Russian publications. · counter: none · record_status: stated (writer''s
-    record, not verified) · evidence_level: E0 (highest member level is E0)'
+    biological-communication primacy leans on unnamed Russian publications. · counter: none · record_status: stated (semantic
+    pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: tension · документов: 3 · сила: 3 документа, один спикер; прямые цитаты. · основание: Утверждения спикера;
     первенство в биологической связи опирается на неназванные российские публикации. · против: нет · record_status: stated
-    (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+    (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Four statements confirmed in three documents; different topics (dream research vs wireless neurointerfaces and
+      biological communication), one speaker; no contradiction.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-lucid-dream-history-canon
@@ -685,21 +747,25 @@ claims:
     relation: same
   - finding: press:f-mot-laberge-device
     relation: same
-  - finding: press:f-ed-econ-ld-research-history
-    relation: same
-    note_en: '2024-06-10: ignored by journals until 1979, no work named'
-    note_ru: '2024-06-10: журналы игнорировали до 1979, работа не названа'
-  notes_en: 'kind: shared-source · documents: 3 · strength: 3 documents; Freud is the only classic of the field named in two
-    documents. · basis: Named classics (book, article); one-sentence retellings. · counter: none · record_status: stated (writer''s
-    record, not verified) · evidence_level: E1 (highest member level is E1)'
-  notes_ru: 'вид: shared-source · документов: 3 · сила: 3 документа; Фрейд — единственный классик области, названный в двух
-    документах. · основание: Названные классики (книга, статья); пересказ в одну фразу. · против: нет · record_status: stated
-    (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+  notes_en: 'kind: shared-source · documents: 2 · strength: 2 documents; Freud is the only classic of the field named in two
+    documents. · basis: Named classics (book, article); one-sentence retellings. · counter: none · record_status: open (semantic
+    fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level: E1 (highest member level
+    is E1)'
+  notes_ru: 'вид: shared-source · документов: 2 · сила: 2 документа; Фрейд — единственный классик области, названный в двух
+    документах. · основание: Названные классики (книга, статья); пересказ в одну фразу. · против: нет · record_status: open
+    (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level: E1 (наибольший
+    уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Member f-ed-econ-ld-research-history removed: it names no classic. Narrower wording that holds: in two documents,
+      Freud is named in both (2021-11, 2022-01); Hervey de Saint-Denys 1867, van Eeden 1913 and LaBerge appear in one document
+      only (2022-01), each retold in one sentence; ''the history the corpus tells rests on a small canon'' generalises from
+      one piece.'
+    notes_ru: 'Член f-ed-econ-ld-research-history убран (не называет классиков). Узкая формулировка: Фрейд назван в двух документах;
+      труд 1867 года, ван Эден 1913 и ЛаБерж — только в одном (2022-01).'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-lucid-dream-market-exists
@@ -740,15 +806,19 @@ claims:
     note_ru: «Рынок Банченко» здесь называет и рынок товаров, и модель NFT-финансирования.
   notes_en: 'kind: presentation-over-time · documents: 2 · strength: 2 documents, 2023-09 and 2024-06; direct. · basis: ASRP''s
     own market paper and the speaker''s statements; no market figures in either piece. · counter: none · record_status: stated
-    (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+    (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: presentation-over-time · документов: 2 · сила: 2 документа, 2023-09 и 2024-06; прямые цитаты. · основание:
     Собственная статья ASRP о рынке и утверждения спикера; цифр рынка нет ни в одном материале. · против: нет · record_status:
-    stated (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+    stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 2023-09 digest (market exists; review by Banchenko's group) and 2024-06 interview ('Banchenko Market', paper of
+      August 2023, 'influences world stock markets', and NFT financing in the same paper) confirmed; both research qualifiers
+      hold on the document text; no market figures.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-cocoa-hypothesis-to-confirmed
@@ -772,16 +842,22 @@ claims:
     note_en: Retells the market paper and adds a market-move correlation
     note_ru: Пересказывает статью о рынке и добавляет корреляцию с движением рынка
   notes_en: 'kind: presentation-over-time · documents: 2 · strength: 2 documents, 9 months apart; direct. · basis: 2023: unnamed
-    literature; 2024: own voice and ASRP''s paper; no test, sample or price data shown. · counter: none · record_status: stated
-    (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+    literature; 2024: own voice and ASRP''s paper; no test, sample or price data shown. · counter: none · record_status: open
+    (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level: E0 (highest member
+    level is E0)'
   notes_ru: 'вид: presentation-over-time · документов: 2 · сила: 2 документа с разницей 9 месяцев; прямые цитаты. · основание:
     2023: неназванная литература; 2024: собственный голос и статья ASRP; ни проверки, ни выборки, ни ценовых данных. · против:
-    нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+    нет · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level:
+    E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Narrower wording that holds: 2023-09 ''a hypothesis exists'' that cocoa influences lucid-dream induction; 2024-06
+      ''we obtained confirmation'' with no data, and shares of a cocoa importer rose almost 90% after the paper; the rise
+      in world cocoa futures is mentioned without a figure, so the claim''s ''90% ... and in cocoa futures'' overstates.'
+    notes_ru: 'Узкая формулировка: ~90% относится к акциям импортёра; рост фьючерсов на какао назван без цифры.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-market-lists-shared-2023-2024
@@ -808,17 +884,24 @@ claims:
     note_ru: Опирается на статью ASRP о рынке
   notes_en: 'kind: shared-text · documents: 2 · strength: 2 documents; direct. The digest''s herb and diet records are open
     (rejected), so only the oils pair is matched there. · basis: Aromatherapists (tradition), unnamed scientists, ASRP''s
-    market paper. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member
-    level is E0)'
+    market paper. · counter: none · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes)
+    · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: shared-text · документов: 2 · сила: 2 документа; прямые цитаты. Записи обзора о травах и диете — open (отклонены),
     поэтому сопоставлена только пара о маслах. · основание: Ароматерапевты (традиция), неназванные учёные, статья ASRP о рынке.
-    · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов —
-    E0)'
+    · против: нет · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes)
+    · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Only the essential-oils pair is carried by findings in both documents (the digest''s herb and diet records are
+      open and rejected, so no digest finding exists for them); the digest text does contain the herb teas and the diet list,
+      but carried_by does not carry ''the same lists''. Narrower wording that holds: both documents say aromatherapists claim
+      certain essential oils bring brighter dreams; the 2024 interview adds herb teas and a diet tied to the market paper.
+      Unsupported members left in place as context.'
+    notes_ru: Только пара про эфирные масла подтверждена находками в обоих документах; травы и диета в дайджесте — отклонённые
+      записи.
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-bfs-purpose-drifts
@@ -851,17 +934,23 @@ claims:
     note_ru: Сам материал 2021 года говорит, что нутригенетика спорна
   notes_en: 'kind: presentation-over-time · documents: 3 · strength: 3 documents, 2021-10 to 2024-06; direct. · basis: A US
     Copyright Office record (a registration, not a patent) and the authors'' own account; no product, user or result. · counter:
-    f-geneticfood-nutrigenetics-disputed · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest
-    member level is E1)'
+    f-geneticfood-nutrigenetics-disputed · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording
+    in verification.notes) · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: presentation-over-time · документов: 3 · сила: 3 документа, 2021-10 — 2024-06; прямые цитаты. · основание:
     Запись Бюро авторского права США (регистрация, не патент) и собственный рассказ авторов; ни продукта, ни пользователей,
-    ни результатов. · против: f-geneticfood-nutrigenetics-disputed · record_status: stated (запись автора, не проверена) ·
-    evidence_level: E1 (наибольший уровень членов — E1)'
+    ни результатов. · против: f-geneticfood-nutrigenetics-disputed · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+    narrower wording in verification.notes) · evidence_level: E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Narrower wording that holds: 2021 concept food by genetic tests against disease risk; 2023 concept from genetic
+      code of person and microbiome; 2024 diet by DNA tests for lucid-dream induction. The claim''s ''(2023) born from an
+      observation about staff diet'' is in the document text (line 20) but its finding f-invest-fail-staff-diet is not a member,
+      so carried_by does not carry it.'
+    notes_ru: Узкая формулировка без «из наблюдения за питанием сотрудников» (находка f-invest-fail-staff-diet не входит в
+      члены).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-bfs-copyright-record-shared
@@ -878,16 +967,20 @@ claims:
     relation: same
   notes_en: 'kind: shared-source · documents: 2 · strength: 2 documents, 2021-10 and 2023-09; direct; the corpus''s only resolved
     ASRP-owned record besides the papers. · basis: asrp-body-food-system-record (own-publication, explicit, resolved). · counter:
-    none · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+    none · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is
+    E1)'
   notes_ru: 'вид: shared-source · документов: 2 · сила: 2 документа, 2021-10 и 2023-09; прямые цитаты; единственная идентифицированная
     собственная запись ASRP в корпусе помимо статей. · основание: asrp-body-food-system-record (own-publication, explicit,
-    resolved). · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E1 (наибольший уровень
-    членов — E1)'
+    resolved). · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший
+    уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Both documents print the same record URL publicrecords.copyright.gov/detailed-record/30445851; neither calls it
+      a patent; 'concept developed in 2018' (2021) and 'vision document registered in the Library of Congress' (2023) confirmed.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-finland-diet-story-unreferenced
@@ -909,15 +1002,18 @@ claims:
     note_ru: '2023-09-15'
   notes_en: 'kind: gap · documents: 2 · strength: 2 documents sharing an author; raw findings, record stated. · basis: Implicit
     (finland-and-other-country-nutrition-studies unresolved; finland-diet-studies probable). · counter: none · record_status:
-    stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+    stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: gap · документов: 2 · сила: 2 документа с общим автором; сырые находки, запись stated. · основание: Неявные
     (finland-and-other-country-nutrition-studies — не идентифицирован; finland-diet-studies — probable). · против: нет · record_status:
-    stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+    stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Both documents mention Finland (cross-country correlation studies; a regional diet intervention) with no study
+      named; two separate source records; Finland appears in no other document.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-dream-sync-retold-stronger
@@ -951,10 +1047,6 @@ claims:
     relation: explains
     note_en: The only figure retold (2.5 times)
     note_ru: Единственная пересказанная цифра (в 2,5 раза)
-  - finding: banchenko-dream-research:p-content-change
-    relation: same
-    note_en: 'Study premise: group-featuring dreams 21 to 55'
-    note_ru: 'Посылка исследования: сны с группой 21 → 55'
   - finding: banchenko-dream-research:p-pilot-small-uncontrolled
     relation: undermines
     note_en: '8 people, no control: causation not shown'
@@ -964,16 +1056,21 @@ claims:
   notes_en: 'kind: chain-stronger-than-study · documents: 3 · strength: 3 documents, 2023-09 to 2024-06; 2 direct links (news
     item), others thematic. · basis: ASRP''s own study (OSF record and preprint); retold by an ASRP author, by the PI in interview,
     and by an unidentified outlet. · counter: banchenko-dream-research:p-pilot-small-uncontrolled; research-hub:c-dream-sync-pilot-confounded-no-control
-    · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: chain-stronger-than-study · документов: 3 · сила: 3 документа, 2023-09 — 2024-06; 2 прямые связи (новость),
     остальные тематические. · основание: Собственное исследование ASRP (запись OSF и препринт); пересказано автором из ASRP,
     руководителем в интервью и неустановленным изданием. · против: banchenko-dream-research:p-pilot-small-uncontrolled; research-hub:c-dream-sync-pilot-confounded-no-control
-    · record_status: stated (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов —
+    E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Three documents confirmed (2023-09 ''confirmed, including lucid dreams, a discovery''; 2024-06 ''learned to partially
+      synchronise''; 2024-01 ''according to the authors''). Member banchenko-dream-research:p-content-change removed: its
+      relation ''same'' does not describe a claim about retellings. The undermines members stay (uncontrolled 8-person pilot).'
+    notes_ru: Член p-content-change убран (отношение same неверно); связи undermines оставлены.
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-dream-sync-lucid-result-diverges
@@ -996,15 +1093,18 @@ claims:
     relation: same
   notes_en: 'kind: tension · documents: 2 · strength: 2 documents, 4 months apart; one direct, one thematic link. · basis:
     ASRP study. · counter: banchenko-dream-research:p-lucid-not-raised cuts against the 2023 emphasis. · record_status: stated
-    (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+    (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: tension · документов: 2 · сила: 2 документа с разницей 4 месяца; одна прямая, одна тематическая связь. ·
     основание: Исследование ASRP. · против: banchenko-dream-research:p-lucid-not-raised противоречит акценту 2023 года. ·
-    record_status: stated (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+    record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 2023-09 'including lucid dreams' and 2024-01 'lucid dreams did not increase' confirmed; study figures 62 to 48
+      confirmed in the research findings; both statements can hold; 4 months apart.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-dream-sync-group-size-drift
@@ -1026,15 +1126,21 @@ claims:
     note_en: 8 participants
     note_ru: 8 участников
   notes_en: 'kind: chain-drift · documents: 2 · strength: 2 documents; thematic. · basis: ASRP study. · counter: banchenko-dream-research:f-p1-dream-sync-participants
-    · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+    · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level:
+    E1 (highest member level is E1)'
   notes_ru: 'вид: chain-drift · документов: 2 · сила: 2 документа; тематически. · основание: Исследование ASRP. · против:
-    banchenko-dream-research:f-p1-dream-sync-participants · record_status: stated (запись автора, не проверена) · evidence_level:
-    E1 (наибольший уровень членов — E1)'
+    banchenko-dream-research:f-p1-dream-sync-participants · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+    narrower wording in verification.notes) · evidence_level: E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Narrower wording that holds: the 2024-06 interview says dream elements were united in a group of seven, the study
+      reports 8 participants. The 2024-01 ''at least seven'' is a design assumption (6 ordinary sleepers, 1 lucid), not a
+      sample size, and does not conflict with 8.'
+    notes_ru: 'Узкая формулировка: расхождение только у интервью 2024-06 (семь против 8); «минимум семь» в новости — проектное
+      допущение.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-dream-ai-model-accuracy-claimed
@@ -1071,17 +1177,21 @@ claims:
     relation: undermines
   notes_en: 'kind: chain-stronger-than-study · documents: 3 · strength: 3 documents, 2023-06 to 2024-06; direct links in 2
     documents. · basis: ASRP''s own study and own model; named software products; no evaluation. · counter: research-hub:c-ai-dream-matching-unpublished;
-    research-hub:c-kapustin-matching-algorithm-unverifiable · record_status: stated (writer''s record, not verified) · evidence_level:
-    E1 (highest member level is E1)'
+    research-hub:c-kapustin-matching-algorithm-unverifiable · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
+    · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: chain-stronger-than-study · документов: 3 · сила: 3 документа, 2023-06 — 2024-06; прямые связи в 2 документах.
     · основание: Собственное исследование и модель ASRP; названные программные продукты; оценки нет. · против: research-hub:c-ai-dream-matching-unpublished;
-    research-hub:c-kapustin-matching-algorithm-unverifiable · record_status: stated (запись автора, не проверена) · evidence_level:
-    E1 (наибольший уровень членов — E1)'
+    research-hub:c-kapustin-matching-algorithm-unverifiable · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
+    · evidence_level: E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Three documents confirmed: ''unique'' and ''indispensable'' (2023-06), ''statistically significant increase in
+      accuracy'' and ''high accuracy'' (2023-09, no figure), common elements of the whole group''s dreams (2024-06). Research
+      members hold: code, data and hold-out unpublished.'
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-sync-mechanism-field-or-rhythm
@@ -1112,21 +1222,28 @@ claims:
     relation: same
     note_en: '2021-08-10'
     note_ru: '2021-08-10'
-  - finding: research-hub:c-em-schumann-mechanism-is-hypothesis
-    relation: same
   - finding: research-hub:c-sync-pilot-measured-no-brain-signal
     relation: qualifies
   notes_en: 'kind: basis · documents: 4 · strength: 4 documents, 2021-08 to 2024-01; thematic. · basis: Unnamed brain-rhythm
     science, meme theory (probable), the Blokhin concept, the speaker''s own voice. · counter: research-hub:c-sync-pilot-measured-no-brain-signal
-    · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
+    · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level:
+    E0 (highest member level is E0)'
   notes_ru: 'вид: basis · документов: 4 · сила: 4 документа, 2021-08 — 2024-01; тематически. · основание: Неназванная наука
     о ритмах мозга, теория мемов (probable), концепция Блохина, собственный голос спикера. · против: research-hub:c-sync-pilot-measured-no-brain-signal
-    · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+    · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level:
+    E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Member research-hub:c-em-schumann-mechanism-is-hypothesis removed: the 2022-12 press statement about the Schumann
+      resonance concerns day-night sleep, not dream synchronisation. Narrower wording that holds: the 2023-09 and 2024-01
+      pieces offer brain-rhythm coordination (with meme theory, a field or biological medium) as the mechanism of dream synchronisation;
+      the 2022-12 statement is about sleep, and the 2021 statement is about the brain as interface to consciousness, so ''the
+      mechanism offered for linking minds ... throughout'' does not hold across 4 documents.'
+    notes_ru: 'Член c-em-schumann-mechanism-is-hypothesis убран. Узкая формулировка: механизм синхронизации снов (ритмы мозга,
+      мемы, поле) — в материалах 2023-09 и 2024-01; заявления 2022 и 2021 о другом.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-sync-caveats-only-outside-asrp
@@ -1150,16 +1267,20 @@ claims:
   - finding: press:f-ed-econ-sync-partial
     relation: explains
   notes_en: 'kind: presentation · documents: 3 · strength: 3 documents; direct. · basis: Editorial caveat in one piece; none
-    elsewhere. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest member
-    level is E1)'
+    elsewhere. · counter: none · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest
+    member level is E1)'
   notes_ru: 'вид: presentation · документов: 3 · сила: 3 документа; прямые цитаты. · основание: Редакционная оговорка в одном
-    материале; в остальных нет. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E1 (наибольший
-    уровень членов — E1)'
+    материале; в остальных нет. · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
+    E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Only three documents retell the synchronisation study (word search of all 23 texts); only the 2024-01 news item
+      has the peer-review and no-confirmation caveats; no ASRP person quoted there; the CTO column has none. The 2024-06 interview
+      says 'partially', which is not a caveat about method or review.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-banchenko-algorithm-paper-cited-for-different-things
@@ -1199,17 +1320,21 @@ claims:
     relation: qualifies
   notes_en: 'kind: chain-stronger-than-study · documents: 4 · strength: 4 documents (5 with the unresolved ''British journal''
     quote), 2023-06 to 2024-01; 3 direct. · basis: ASRP''s own paper (banchenko-algorithm-paper, asrp_ref banchenko-dream-research).
-    · counter: research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18 · record_status: stated (writer''s record, not verified)
+    · counter: research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18 · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
     · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: chain-stronger-than-study · документов: 4 · сила: 4 документа (5 с неидентифицированной цитатой о «британском
     журнале»), 2023-06 — 2024-01; 3 прямые. · основание: Собственная статья ASRP (banchenko-algorithm-paper, asrp_ref banchenko-dream-research).
-    · против: research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18 · record_status: stated (запись автора, не проверена)
+    · против: research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18 · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
     · evidence_level: E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'sources.yaml: banchenko-algorithm-paper cited in 4 documents, the maximum in the corpus (next: 2); the pineal-calcification
+      link points to the same oatext URL (JBN-8-134). The research counter-members hold. The fourth cited document (2024-06)
+      has no member; the British-journal quote is a separate unresolved source.'
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-asrp-research-retold-by-asrp-voices
@@ -1240,16 +1365,19 @@ claims:
     note_en: Source pr-preprint has no asrp_ref
     note_ru: У источника pr-preprint нет asrp_ref
   notes_en: 'kind: presentation · documents: 6 · strength: 6 documents; counts computed from sources.yaml (asrp_ref) and findings.
-    · basis: Bylines and source records. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
-    E1 (highest member level is E1)'
+    · basis: Bylines and source records. · counter: none · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
+    · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: presentation · документов: 6 · сила: 6 документов; подсчёт по sources.yaml (asrp_ref) и находкам. · основание:
-    Подписи и записи источников. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E1
-    (наибольший уровень членов — E1)'
+    Подписи и записи источников. · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
+    E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Recounted from sources.yaml and findings: 5 documents have findings resting on ASRP study records; 3 bylined by
+      the CTO, 2 with Banchenko as author or speaker; the 2024-01 news item cites pr-preprint which has no asrp_ref.'
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-banchenko-titles-vary
@@ -1307,26 +1435,28 @@ claims:
     note_en: '2024-06-10'
     note_ru: '2024-06-10'
   notes_en: 'kind: presentation-over-time · documents: 11 · strength: 11 documents, 2021-08 to 2024-06; direct (editor''s
-    introductions). · basis: Editors'' introductions. · counter: none · record_status: stated (writer''s record, not verified)
+    introductions). · basis: Editors'' introductions. · counter: none · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
     · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: presentation-over-time · документов: 11 · сила: 11 документов, 2021-08 — 2024-06; прямые цитаты (представления
-    редакции). · основание: Представления редакции. · против: нет · record_status: stated (запись автора, не проверена) ·
-    evidence_level: E0 (наибольший уровень членов — E0)'
+    редакции). · основание: Представления редакции. · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
+    · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 11 documents confirmed one by one; the listed titles and years match the editors' introductions.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-asrp-named-from-2023
   claim_en: 'ASRP''s name enters the corpus mainly from 2023: the article text names ASRP (abbreviation or full name) in 2
     of the 9 documents dated 2021-2022 (as the company behind BFS, and as a St Petersburg company in a 2021 dossier), and
-    neither presents him as head of the ASRP research group, but in 11 of the 14 documents dated 2023-2024, where outlets
+    neither presents him as head of the ASRP research group, but in 10 of the 14 documents dated 2023-2024, where outlets
     introduce him as head of the research group Advanced Scientific Research Projects and ASRP''s CTO signs columns.'
   claim_ru: 'Название ASRP входит в корпус в основном с 2023 года: текст статьи называет ASRP (аббревиатурой или полным названием)
     в 2 из 9 документов 2021–2022 годов (как компания BFS и как петербургская компания в досье 2021 года), и ни один не представляет
-    его руководителем исследовательской группы ASRP, — но в 11 из 14 документов 2023–2024 годов, где издания представляют
+    его руководителем исследовательской группы ASRP, — но в 10 из 14 документов 2023–2024 годов, где издания представляют
     его руководителем исследовательской группы Advanced Scientific Research Projects, а CTO ASRP подписывает колонки.'
   members:
   - finding: press:f-ppd-arg-banchenko-intro
@@ -1358,19 +1488,25 @@ claims:
     note_en: 2023-09-03 CTO byline
     note_ru: 2023-09-03 подпись CTO
   notes_en: 'kind: presentation-over-time · documents: 7 · strength: Counts computed by searching the original-language article
-    text of each document for ASRP, Advanced Scientific, Перспективные научно or Sleep Research (2 of 9; 11 of 14). · basis:
+    text of each document for ASRP, Advanced Scientific, Перспективные научно or Sleep Research (2 of 9; 10 of 14). · basis:
     Article texts, editors'' introductions and bylines. · counter: f-nrev-intro-role: the 2021 dossier mentions a company
-    with the group''s Russian name. · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest
-    member level is E1)'
+    with the group''s Russian name. · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in
+    verification.notes) · evidence_level: E0 (highest member level is E1)'
   notes_ru: 'вид: presentation-over-time · документов: 7 · сила: Числа получены поиском в тексте статьи на языке оригинала
-    по ASRP, Advanced Scientific, «Перспективные научно» или Sleep Research (2 из 9; 11 из 14). · основание: Тексты статей,
+    по ASRP, Advanced Scientific, «Перспективные научно» или Sleep Research (2 из 9; 10 из 14). · основание: Тексты статей,
     представления редакции и подписи. · против: f-nrev-intro-role: в досье 2021 года упомянута компания с русским названием
-    группы. · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов — E1)'
+    группы. · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level:
+    E0 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Recount of the Russian article texts (ASRP, Advanced Scientific, Перспективные научно, Sleep Research): 2 of 9
+      documents of 2021-2022 (correct) but 10 of 14 of 2023-2024, not 11; counts corrected in the claim and notes. Narrower
+      wording that holds: ASRP is named in 10 of 14 documents of 2023-2024; the introduction ''head of the research group''
+      occurs in 4 of those 10, and the CTO signs 4, so ''where outlets introduce him as head ...'' does not describe all 10.'
+    notes_ru: 'Пересчёт: 10 из 14 за 2023-2024, не 11; числа исправлены. «Руководитель группы» — в 4 из 10.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-asrp-name-expanded-differently
@@ -1396,15 +1532,19 @@ claims:
     note_en: Spelling as printed
     note_ru: Написание как в тексте
   notes_en: 'kind: presentation · documents: 6 · strength: 6 documents; direct. · basis: Bylines and introductions. · counter:
-    none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
-  notes_ru: 'вид: presentation · документов: 6 · сила: 6 документов; прямые цитаты. · основание: Подписи и представления.
-    · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов —
+    none · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is
     E0)'
+  notes_ru: 'вид: presentation · документов: 6 · сила: 6 документов; прямые цитаты. · основание: Подписи и представления.
+    · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень
+    членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Three expansions confirmed in six documents (CTO bylines; 'Перспективные научно-исследовательские разработки' in
+      the 2024 pieces; misspelt 'Advaced Scientific Reserch Projects' in the 2023-08 agency piece).
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-banchenko-credited-as-author-of-interviews
@@ -1422,15 +1562,19 @@ claims:
   - finding: press:f-pn-sleep-byline
     relation: same
   notes_en: 'kind: presentation · documents: 3 · strength: 3 documents, 2022-12 to 2024-01; direct. · basis: Bylines. · counter:
-    none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E0)'
-  notes_ru: 'вид: presentation · документов: 3 · сила: 3 документа, 2022-12 — 2024-01; прямые цитаты. · основание: Подписи.
-    · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов —
+    none · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is
     E0)'
+  notes_ru: 'вид: presentation · документов: 3 · сила: 3 документа, 2022-12 — 2024-01; прямые цитаты. · основание: Подписи.
+    · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень
+    членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Byline lines read in the three documents (2022-12, 2023-02, 2024-01): ''Author of the material: Denis Banchenko'',
+      ''Translation and editing: Mykhailo Kapustin''.'
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-banchenko-expert-outside-asrp-research
@@ -1455,17 +1599,24 @@ claims:
     relation: same
   notes_en: 'kind: presentation · documents: 6 · strength: 6 documents (2021-08 to 2023-10); direct; topic classified from
     the document records'' thesis and asrp_role. · basis: Speaker''s opinion and general knowledge; in the IQ piece, named
-    works retold in a sentence. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
-    E0 (highest member level is E1)'
+    works retold in a sentence. · counter: none · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower
+    wording in verification.notes) · evidence_level: E0 (highest member level is E1)'
   notes_ru: 'вид: presentation · документов: 6 · сила: 6 документов (2021-08 — 2023-10); прямые цитаты; тема определена по
     thesis и asrp_role записей документов. · основание: Мнение спикера и общие знания; в материале об IQ — названные работы,
-    пересказанные одной фразой. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший
-    уровень членов — E1)'
+    пересказанные одной фразой. · против: нет · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower
+    wording in verification.notes) · evidence_level: E0 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'The 6 documents and the count 6 of 23 hold, but ''topics outside ASRP research'' does not: the NFT piece touches
+      the NFT financing model later named as the origin of ASRP''s market paper (c-nft-role-drifts), and the neurointerface
+      piece is on topics near ASRP.drift. Narrower wording that holds: in 6 of 23 documents Banchenko is quoted on investing,
+      trading, crypto, postpartum depression, IQ and neurointerfaces without any ASRP study, product or patent named, giving
+      advice or opinions without data.'
+    notes_ru: '6 документов верны, но «вне исследований ASRP» не держится (NFT, нейроинтерфейсы). Узкая формулировка: в 6
+      документах ни одно исследование, продукт или патент ASRP не названо.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-cto-column-in-programmer-outlet
@@ -1497,16 +1648,21 @@ claims:
   - finding: press:f-tproger-sleep-secret-of-genius
     relation: same
   notes_en: 'kind: presentation · documents: 4 · strength: 4 documents; direct. Dates are the archive''s; the live site shows
-    other dates for three (see hub.md). · basis: Bylines. · counter: none · record_status: stated (writer''s record, not verified)
-    · evidence_level: E0 (highest member level is E0)'
+    other dates for three (see hub.md). · basis: Bylines. · counter: none · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+    narrower wording in verification.notes) · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: presentation · документов: 4 · сила: 4 документа; прямые цитаты. Даты — из архива; на живом сайте у трёх
-    другие даты (см. hub.md). · основание: Подписи. · против: нет · record_status: stated (запись автора, не проверена) ·
-    evidence_level: E0 (наибольший уровень членов — E0)'
+    другие даты (см. hub.md). · основание: Подписи. · против: нет · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+    narrower wording in verification.notes) · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Narrower wording that holds: four 2023 tproger pieces are bylined ''Kapustin Mikhail, CTO representing ASRP''
+      (archive dates; the live site shows other dates for three). That ASRP has ''its own column'' (a standing rubric) is
+      not shown by any record; the claim also rests on dates the owner note says differ on the live site.'
+    notes_ru: 'Узкая формулировка: четыре материала tproger с подписью CTO; «собственная колонка» не подтверждена; датировки
+      архива расходятся с живым сайтом.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-ras-joint-experiment-announced-only
@@ -1541,16 +1697,20 @@ claims:
     note_ru: Институт назван двумя способами в одном материале
   notes_en: 'kind: presentation-over-time · documents: 3 · strength: 3 documents within 8 days; direct; absence later computed
     by search of findings for the institute''s names. · basis: Editor''s statements; no agreement document named. · counter:
-    none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is E1)'
+    none · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is
+    E1)'
   notes_ru: 'вид: presentation-over-time · документов: 3 · сила: 3 документа в пределах 8 дней; прямые цитаты; отсутствие
     позже установлено поиском названий института по находкам. · основание: Утверждения редакции; документ о договорённости
-    не назван. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень
-    членов — E1)'
+    не назван. · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший
+    уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Three pieces of 2022-01-18, -24 and -25 confirmed; searched the Russian texts of all 23 documents for the institute,
+      Dorokhov and Blokhina: no mention after 2022-01-25. NFT release timed to the start of the study is in the first piece.'
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-nft-role-drifts
@@ -1580,16 +1740,19 @@ claims:
   - finding: research-hub:c-asrp-names-reused-for-different-things
     relation: qualifies
   notes_en: 'kind: presentation-over-time · documents: 3 · strength: 3 documents, 2022-01 to 2024-06; direct. · basis: Editor''s
-    and speaker''s statements; one token link; ASRP''s market paper. · counter: none · record_status: stated (writer''s record,
-    not verified) · evidence_level: E1 (highest member level is E1)'
+    and speaker''s statements; one token link; ASRP''s market paper. · counter: none · record_status: stated (semantic pass,
+    agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: presentation-over-time · документов: 3 · сила: 3 документа, 2022-01 — 2024-06; прямые цитаты. · основание:
-    Утверждения редакции и спикера; одна ссылка на токен; статья ASRP о рынке. · против: нет · record_status: stated (запись
-    автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+    Утверждения редакции и спикера; одна ссылка на токен; статья ASRP о рынке. · против: нет · record_status: stated (semantic
+    pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Three documents confirmed; the research link holds because the 2024-06 interview says the one paper published both
+      the NFT financing model and the dream market.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-cautious-investing-advice
@@ -1609,16 +1772,19 @@ claims:
   - finding: press:f-btc-nft-invest-in-canned-food
     relation: same
   notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents; direct. · basis: Speaker''s experience; no data.
-    · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is
-    E0)'
+    · counter: none · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member
+    level is E0)'
   notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа; прямые цитаты. · основание: Опыт спикера; данных нет.
-    · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов —
-    E0)'
+    · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень
+    членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: Three documents confirmed (2023-08, 2023-10, 2022-09); in 2022-09 the speaker says the crypto market is unstable
+      and advises something material.
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-soviet-psi-tradition-as-basis
@@ -1647,19 +1813,21 @@ claims:
     relation: same
     note_en: 2024 interview
     note_ru: Интервью 2024
-  - finding: research-hub:c-percipient-and-psi-style-reports-unestablished
-    relation: qualifies
   notes_en: 'kind: basis · documents: 2 · strength: 2 documents, 2021-08 and 2024-06; direct; one speaker. · basis: Named
     books and articles (explicit or named, all unresolved) and personal experience. · counter: research-hub:c-percipient-and-psi-style-reports-unestablished
-    · record_status: stated (writer''s record, not verified) · evidence_level: E1 (highest member level is E1)'
+    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: basis · документов: 2 · сила: 2 документа, 2021-08 и 2024-06; прямые цитаты; один спикер. · основание: Названные
     книги и статьи (explicit или named, все не идентифицированы) и личный опыт. · против: research-hub:c-percipient-and-psi-style-reports-unestablished
-    · record_status: stated (запись автора, не проверена) · evidence_level: E1 (наибольший уровень членов — E1)'
+    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов —
+    E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Both documents cite the works named in the claim; one speaker. Research member removed: research-hub:c-percipient-and-psi-style-reports-unestablished
+      concerns ASRP''s ECP sessions, not the Soviet tradition; the tie was topical.'
+    notes_ru: Связь с c-percipient-and-psi-style-reports-unestablished убрана (тематическая).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-establishment-dismisses-the-field
@@ -1676,23 +1844,28 @@ claims:
     relation: same
   - finding: press:f-ed-econ-ban-reasons
     relation: same
-  - finding: press:f-keys-aif-not-enough-reliable-info
-    relation: same
   - finding: press:f-keys-aif-polyakov-neurologists-oppose
     relation: qualifies
     note_en: An invited expert reports neurologists and psychiatrists oppose wide use
     note_ru: Приглашённый эксперт сообщает, что неврологи и психиатры против широкого применения
-  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, one speaker; direct. · basis: Speaker''s opinion;
-    historical analogy. · counter: f-keys-aif-polyakov-neurologists-oppose · record_status: stated (writer''s record, not
-    verified) · evidence_level: E0 (highest member level is E0)'
-  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, один спикер; прямые цитаты. · основание: Мнение спикера;
-    историческая аналогия. · против: f-keys-aif-polyakov-neurologists-oppose · record_status: stated (запись автора, не проверена)
-    · evidence_level: E0 (наибольший уровень членов — E0)'
+  notes_en: 'kind: recurring-idea · documents: 2 · strength: 2 documents, one speaker; direct. · basis: Speaker''s opinion;
+    historical analogy. · counter: f-keys-aif-polyakov-neurologists-oppose · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+    narrower wording in verification.notes) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 2 · сила: 2 документа, один спикер; прямые цитаты. · основание: Мнение спикера;
+    историческая аналогия. · против: f-keys-aif-polyakov-neurologists-oppose · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+    narrower wording in verification.notes) · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Member f-keys-aif-not-enough-reliable-info removed: ''too little reliable information is open'' is not a statement
+      that the establishment dismisses the field. Narrower wording that holds: Banchenko says the Russian scientific community
+      tries to declare psychokinetic research pseudoscience (2021) and that conservatism of the scientific community kept
+      lucid-dream research under a tacit ban (2024); the 2024 speaker''s main reason is lack of applied value. Two documents
+      plus the Polyakov counter-record.'
+    notes_ru: 'Член f-keys-aif-not-enough-reliable-info убран. Узкая формулировка: два документа (псевдонаука для психокинеза,
+      2021; консерватизм науки для осознанных снов, 2024).'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-neurointerfaces-coming-revolution
@@ -1711,19 +1884,23 @@ claims:
     relation: same
   - finding: press:f-nrev-direct-to-brain-display
     relation: same
-  - finding: press:f-ed-econ-new-professions
-    relation: same
-  notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2021-08 to 2024-06; direct. · basis: Opinion and
-    prediction; Neuralink named. · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
-    E0 (highest member level is E1)'
-  notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2021-08 — 2024-06; прямые цитаты. · основание: Мнение
-    и прогноз; назван Neuralink. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0
-    (наибольший уровень членов — E1)'
+  notes_en: 'kind: recurring-idea · documents: 2 · strength: 2 documents, 2021-08 to 2024-06; direct. · basis: Opinion and
+    prediction; Neuralink named. · counter: none · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower
+    wording in verification.notes) · evidence_level: E0 (highest member level is E1)'
+  notes_ru: 'вид: recurring-idea · документов: 2 · сила: 2 документа, 2021-08 — 2024-06; прямые цитаты. · основание: Мнение
+    и прогноз; назван Neuralink. · против: нет · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower
+    wording in verification.notes) · evidence_level: E0 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Member f-ed-econ-new-professions removed: the 2024 passage about a neuroengineer for reformatting personality
+      concerns lucid dreams and the subconscious, not neurointerfaces. Narrower wording that holds: two registers in two documents
+      (neutral technology definition with a call for ethical adoption, 2023 CTO column; geopolitical revolution, Neuralink
+      ''a pale shadow'', 2021 interview); ''recurring'' across three is not carried.'
+    notes_ru: 'Член f-ed-econ-new-professions убран (о снах, не о нейроинтерфейсах). Узкая формулировка: два регистра в двух
+      документах.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-inception-promise-to-danger
@@ -1747,16 +1924,20 @@ claims:
     note_en: Retold from an MIT, Harvard and Montreal essay (unresolved)
     note_ru: Пересказ эссе MIT, Гарварда и Монреаля (не идентифицировано)
   notes_en: 'kind: presentation-over-time · documents: 2 · strength: 2 documents; direct. · basis: A film; an unresolved essay.
-    · counter: none · record_status: stated (writer''s record, not verified) · evidence_level: E0 (highest member level is
-    E1)'
+    · counter: none · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes)
+    · evidence_level: E0 (highest member level is E1)'
   notes_ru: 'вид: presentation-over-time · документов: 2 · сила: 2 документа; прямые цитаты. · основание: Фильм; неидентифицированное
-    эссе. · против: нет · record_status: stated (запись автора, не проверена) · evidence_level: E0 (наибольший уровень членов
-    — E1)'
+    эссе. · против: нет · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes)
+    · evidence_level: E0 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Narrower wording that holds: Inception is mentioned in 2022-01 as intrigue (''soon we will learn whether it is
+      realistic to realise its technologies'') and in 2024-06 as a model of danger (''any idea could be implanted''); calling
+      the 2022 statement a promise (''opposite valence'') is an interpretation of a teaser by the editor.'
+    notes_ru: 'Узкая формулировка: в 2022 — интрига, в 2024 — предупреждение; «обещание» — интерпретация.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-implicit-science-catch-all
@@ -1784,16 +1965,20 @@ claims:
   - finding: press:f-mot-more-than-awareness
     relation: same
   notes_en: 'kind: gap · documents: 8 · strength: Counts computed from findings and sources.yaml (attribution: implicit).
-    · basis: Implicit sources (27 records). · counter: none · record_status: stated (writer''s record, not verified) · evidence_level:
-    E0 (highest member level is E0)'
+    · basis: Implicit sources (27 records). · counter: none · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
+    · evidence_level: E0 (highest member level is E0)'
   notes_ru: 'вид: gap · документов: 8 · сила: Числа вычислены по находкам и sources.yaml (attribution: implicit). · основание:
-    Неявные источники (27 записей). · против: нет · record_status: stated (запись автора, не проверена) · evidence_level:
+    Неявные источники (27 записей). · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
     E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Recounted from sources.yaml and findings: 75 findings (all non-self evidence sources implicit) in 18 documents,
+      22 core; 27 implicit source records; implicit is the most common basis beyond own voice (any-implicit 78 vs any-named
+      71, any-explicit 56). Members are examples from 8 documents.'
+    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-named-works-retold-not-opened
@@ -1817,16 +2002,23 @@ claims:
   - finding: press:f-mot-van-eeden-1913
     relation: same
   notes_en: 'kind: basis · documents: 4 · strength: 4 documents for the members; source counts computed from sources.yaml.
-    · basis: Named or explicit but unresolved sources. · counter: none · record_status: stated (writer''s record, not verified)
-    · evidence_level: E1 (highest member level is E1)'
+    · basis: Named or explicit but unresolved sources. · counter: none · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+    narrower wording in verification.notes) · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: basis · документов: 4 · сила: 4 документа у членов; числа источников вычислены по sources.yaml. · основание:
-    Названные или явные, но не идентифицированные источники. · против: нет · record_status: stated (запись автора, не проверена)
-    · evidence_level: E1 (наибольший уровень членов — E1)'
+    Названные или явные, но не идентифицированные источники. · против: нет · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+    narrower wording in verification.notes) · evidence_level: E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Counts hold (138 sources, 74 unresolved, 54 resolved, 10 probable) and every listed work is an unresolved record,
+      but ''where pieces do name outside work, they retell it ... without a reference that was opened'' generalises: 64 of
+      138 sources are resolved or probable. Narrower wording that holds: the named works listed here (Lynn, Stanford, Erlangen,
+      WHO figures, a JACC study, Soviet books, van Eeden) are retold in one sentence and unresolved; 74 of 138 sources are
+      unresolved.'
+    notes_ru: 'Счета верны, но «везде, где названа внешняя работа» обобщает: 64 из 138 разрешены или вероятны. Узкая формулировка:
+      перечисленные работы пересказаны одной фразой и не разрешены.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-texts-contradict-themselves
@@ -1844,15 +2036,22 @@ claims:
   - finding: press:f-geneticfood-inconsistency-seven-three-four
     relation: same
   notes_en: 'kind: tension · documents: 3 · strength: 3 documents; internal-inconsistency records with proven status (five
-    more such records are open and not lifted). · basis: The texts themselves. · counter: none · record_status: stated (writer''s
-    record, not verified) · evidence_level: E0 (highest member level is E0)'
+    more such records are open and not lifted). · basis: The texts themselves. · counter: none · record_status: open (semantic
+    fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level: E0 (highest member level
+    is E0)'
   notes_ru: 'вид: tension · документов: 3 · сила: 3 документа; записи internal-inconsistency со статусом proven (ещё пять
-    таких записей — open и не подняты). · основание: Сами тексты. · против: нет · record_status: stated (запись автора, не
-    проверена) · evidence_level: E0 (наибольший уровень членов — E0)'
+    таких записей — open и не подняты). · основание: Сами тексты. · против: нет · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+    narrower wording in verification.notes) · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0702
+    verified_at: '2026-12-09'
+    notes: 'Narrower wording that holds: one text contradicts itself (2021 ''seven causes'', ''the top three'', four listed
+      that sum to 21.5 million, not 54% of 56.9 million). Two experts disagreeing in one piece is a difference of stance (c-lucid-dream-risk-stances
+      says so), and an institute named two ways is a naming variance the text does not call one body or two; neither is a
+      contradiction in the text.'
+    notes_ru: 'Узкая формулировка: самопротиворечит только один текст (семь причин, тройка лидеров, четыре названы); разногласие
+      экспертов — различие позиций, два названия института — вариант названия.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
