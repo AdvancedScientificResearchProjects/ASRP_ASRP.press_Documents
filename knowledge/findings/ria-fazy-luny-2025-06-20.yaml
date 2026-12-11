@@ -1,0 +1,1239 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-rfl-phases-def
+  claim_en: 'The piece defines lunar phases as visible changes in the Moon''s illumination seen from Earth, caused by the
+    Moon''s position relative to Earth and the Sun, and says the Moon passes eight phases each month: four main and as many
+    intermediate.'
+  claim_ru: 'Материал определяет фазы Луны как видимые изменения освещённости Луны с Земли, обусловленные её положением относительно
+    Земли и Солнца, и говорит, что за месяц Луна проходит восемь фаз: четыре основные и столько же промежуточных.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:18
+    quote: 'Каждый месяц Луна проходит восемь фаз: четыре основных и столько же промежуточных'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim also gives the definition (visible changes in illumination caused by the Moon's position); the quote
+      holds only the eight phases.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-synodic
+  claim_en: The piece says the lunar phase cycle, the synodic month, lasts on average 29.53 days, and the lunar calendar has
+    29 or 30 lunar days.
+  claim_ru: Материал говорит, что цикл лунных фаз, синодический месяц, длится в среднем 29,53 суток, а лунный календарь состоит
+    из 29 или 30 лунных суток.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:23
+    quote: синодического месяца продолжительностью в среднем 29,53 суток
+    relation: supports
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:54
+    quote: Лунный календарь состоит из 29 или 30 лунных суток
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-harvest
+  claim_en: The piece says the Moon's position and lunar-cycle phases can matter for harvesting, as many agronomists take
+    them into account when planning farm work.
+  claim_ru: Материал говорит, что положение Луны и фазы цикла могут быть важны для сбора урожая, так как многие агрономы учитывают
+    их при планировании работ.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:48
+    quote: могут быть важными для сбора урожая, так как многие агрономы учитывают эти факторы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-calendar-days
+  claim_en: The piece says a lunar calendar can be used to find favourable days for various activities and that the lunar
+    cycle helps plan significant periods of a person's life.
+  claim_ru: Материал говорит, что по лунному календарю можно определить благоприятные дни для разных занятий, а лунный цикл
+    помогает планировать значимые периоды жизни человека.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:55
+    quote: определить благоприятные дни для различных видов деятельности
+    relation: supports
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:55
+    quote: помогает в планировании значимых периодов жизни человека
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-pollinators
+  claim_en: The piece says night illumination regulates the activity of pollinating insects and that at full moon night migration
+    flights of butterflies are one and a half times more numerous than in quarter phases.
+  claim_ru: Материал говорит, что ночная освещённость регулирует активность насекомых-опылителей, а в полнолуние число ночных
+    миграционных полётов бабочек в полтора раза выше, чем в четвертные фазы.
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:65
+    quote: В полнолуние число ночных миграционных полетов бабочек вырастает в полтора раза по сравнению с четвертными фазами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that night illumination regulates insect activity; the quote holds only the butterfly flights, and
+      the sentence is not attributed.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-noaa-spawning
+  claim_en: The piece says a US NOAA laboratory records up to 80% of spawning events within plus or minus one and a half days
+    of new moons.
+  claim_ru: Материал говорит, что по данным лаборатории NOAA (США) до 80% нерестовых событий приходится на интервал плюс-минус
+    полторы суток от новолуний.
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfl-noaa
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:65
+    quote: фиксируются до 80 % нерестовых событий в интервале плюс-минус полутора суток от новолуний
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-p-elongation
+  claim_en: Petrov says every moment of the cycle is described by elongation, the angle between the directions to the Sun
+    and the Moon, from zero to 180 degrees and back, on which professional ephemerides are based.
+  claim_ru: Петров говорит, что каждое мгновение цикла описывается элонгацией — углом между направлениями на Солнце и Луну
+    от нуля до 180 градусов и обратно, на ней основаны профессиональные эфемериды.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: rfl-petrov
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:51
+    quote: Каждое мгновение этого цикла можно описать элонгацией — углом между направлениями на Солнце и Луну
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds the range 0 to 180 degrees and the basis of ephemerides; the quote ends after 'the angle between
+      the directions to the Sun and the Moon'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-p-instruments
+  claim_en: Petrov says scientific instruments record an influence of the phases on ocean and atmospheric circulation, on
+    the mass behaviour of marine organisms and, to a barely perceptible degree, on human chronorhythms.
+  claim_ru: Петров говорит, что научная аппаратура фиксирует влияние фаз на океаническую и атмосферную циркуляцию, массовое
+    поведение морских организмов и в едва уловимой степени на человеческие хроноритмы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: rfl-petrov
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:60
+    quote: научная аппаратура фиксирует влияние фаз на океаническую и атмосферную циркуляцию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim lists ocean and atmosphere, marine organisms and human chronorhythms; the quote holds only ocean and
+      atmospheric circulation.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-p-tides
+  claim_en: Petrov says that at new and full moon tidal forces add up, producing spring tides that can exceed the mean height
+    one and a half to two times; at quarters the forces partly cancel.
+  claim_ru: Петров говорит, что в новолуние и полнолуние приливообразующие силы складываются, возникают сизигийные приливы,
+    способные превышать среднюю высоту в полтора-два раза; в четверти силы частично компенсируются.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: rfl-petrov
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:63
+    quote: возникают сизигийные приливы
+    relation: supports
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:63
+    quote: способные превышать среднюю высоту в полтора-два раза
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim covers new and full moon, spring tides and the quarters; the quotes hold only 'syzygy tides arise' and
+      'can exceed the mean height 1.5 to 2 times'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-p-plants
+  claim_en: Petrov says agricultural testing found tomato biomass gain within statistical error across a lunar cycle, with
+    side shoots slightly more numerous in bright lunar nights, which is linked to a weak extra photoperiodic stimulus.
+  claim_ru: Петров говорит, что сельскохозяйственное тестирование показало изменение прироста биомассы томатов в пределах
+    статистической погрешности, а боковых побегов чуть больше в светлые лунные ночи, что связывают со слабым фотопериодическим
+    стимулом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: rfl-petrov
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfl-agri
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:68
+    quote: прирост биомассы томатов за цикл меняется в пределах статистической погрешности
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds the side shoots and the photoperiod explanation; the quote holds only the tomato biomass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-p-meta2021
+  claim_en: 'Petrov cites a 2021 meta-analysis by chronobiologists: in the three or four nights before full moon slow-wave
+    sleep shortens by 2.2% on average and falling asleep takes nine minutes longer, an effect that after controlling for street
+    lighting, seasons and age is ''bordering on significance''.'
+  claim_ru: 'Петров ссылается на мета-анализ хронобиологов 2021 года: за три-четыре ночи до полнолуния медленноволновая фаза
+    сна сокращается в среднем на 2,2%, засыпание удлиняется на девять минут, но после учёта освещения, сезонов и возраста
+    эффект «граничит со значимостью».'
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: rfl-petrov
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfl-meta2021
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:70
+    quote: медленноволновая фаза сна сокращается в среднем на 2,2 %, а время засыпания удлиняется на девять минут
+    relation: supports
+  - source: rfl-meta2021
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:70
+    quote: эффект становится граничащим со значимостью
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds the three to four nights before full moon and the controls for lighting, season and age; the quotes
+      hold the 2.2% and nine minutes and 'bordering on significance' only.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-p-nypd
+  claim_en: Petrov says New York police statistics over 15 years show no rise in offences at full moon once Fridays and holidays
+    are excluded.
+  claim_ru: Петров говорит, что по статистике полиции Нью-Йорка за 15 лет рост правонарушений в полнолуние не выявлен после
+    исключения пятниц и праздничных дней.
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: rfl-petrov
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfl-nypd
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:70
+    quote: по статистике полиции Нью-Йорка, за 15 лет также не выявлен рост правонарушений в полнолуние
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds 'once Fridays and holidays are excluded'; the quote ends at 'at full moon'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-p-conclusion
+  claim_en: Petrov concludes scientifically that the real effect of the Moon on humans is mediated by the light regime and
+    possibly social or cultural attitudes, not by a direct mythical 'lunar radiation'.
+  claim_ru: 'Петров делает научный вывод: реальное воздействие Луны на человека опосредовано световым режимом и, возможно,
+    социальными или культурными установками, а не непосредственным мифическим «лунным излучением».'
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: rfl-petrov
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfl-meta2021
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:70
+    quote: реальное воздействие Луны на человека опосредованно световым режимом
+    relation: supports
+  - source: rfl-nypd
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:70
+    quote: а не непосредственным мифическим "лунным излучением"
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds 'and possibly social or cultural attitudes'; the quotes hold the light-regime half and the 'not
+      mythical lunar radiation' half only.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-p-observe
+  claim_en: Petrov advises that the young crescent is best caught in the evening of the first day or the morning of the second
+    day after new moon, and that binoculars with a 40-50 mm objective show earthshine.
+  claim_ru: Петров советует ловить молодой серп вечером первого или утром второго дня после новолуния, а бинокль с объективом
+    40–50 мм позволит увидеть «земное сияние».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: rfl-petrov
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:78
+    quote: бинокль с диаметром объектива 40–50 миллиметров позволит дополнительно разглядеть
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim also gives the timing of the young crescent; the quote holds only the binoculars sentence.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-role
+  claim_en: The piece introduces Denis Banchenko as 'генеральный директор и учредитель компании Advanced Scientific Resaerch
+    Projects' (spelling as printed); line 73 spells ASRP out as 'Advanced Scientific Research Projects'.
+  claim_ru: Материал представляет Дениса Банченко как «генерального директора и учредителя компании Advanced Scientific Resaerch
+    Projects» (написание как напечатано); в строке 73 ASRP расшифрована как Advanced Scientific Research Projects.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:29
+    quote: генеральный директор и учредитель компании Advanced Scientific Resaerch Projects
+    relation: supports
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:73
+    quote: ASRP (Advanced Scientific Research Projects)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-rhythm
+  claim_en: Banchenko says the lunar phases are an astrophysical rhythm that synchronises millions of neural clocks inside
+    us.
+  claim_ru: Банченко говорит, что фазы Луны — астрофизический ритм, который синхронизирует миллионы нейронных часов внутри
+    нас.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: rfl-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:29
+    quote: Это астрофизический ритм, который синхронизирует миллионы нейронных часов внутри нас
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-sumer
+  claim_en: Banchenko says the four main phases, complemented by intermediate ones (eight in all), have been known since Sumerian
+    times.
+  claim_ru: Банченко говорит, что четыре основные фазы, дополняемые промежуточными (всего восемь), известны с шумерских времён.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: rfl-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:29
+    quote: известны с шумерских времен
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote 'known since Sumerian times' has no subject and does not hold the four main and four intermediate phases
+      of the claim.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-rhythm-tune
+  claim_en: Banchenko says the secret of the Moon is rhythm, and rhythm is something one can tune oneself to.
+  claim_ru: Банченко говорит, что секрет Луны — в ритме, а ритм — то, с чем можно настроиться.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: rfl-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:64
+    quote: Секрет Луны — в ритме. А ритм — это то, с чем можно настроиться
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-nature
+  claim_en: Banchenko says the Moon affects the behaviour of corals, sea worms, mosquitoes and owls, that at full moon melatonin-resistant
+    mechanisms are activated in some fish, and that in mammals anxiety and aggression increase.
+  claim_ru: Банченко говорит, что Луна влияет на поведение кораллов, морских червей, комаров и сов, в полнолуние у некоторых
+    рыб активируются мелатонин-резистентные механизмы, а у млекопитающих обостряются тревожность и агрессия.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: rfl-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:64
+    quote: В природе Луна влияет на поведение кораллов, морских червей, комаров и сов
+    relation: supports
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:64
+    quote: у млекопитающих — обостряется тревожность и агрессия
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim lists corals, worms, mosquitoes, owls, fish with melatonin-resistant mechanisms and mammals; the quotes
+      skip the fish sentence.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-swiss
+  claim_en: 'Banchenko cites a 2013 Swiss chronoeurobiology centre study: at full moon sleep shortens by about 20 minutes
+    on average, melatonin and delta-wave activity fall, and ''this is not esotericism, it is the electroencephalogram''.'
+  claim_ru: 'Банченко ссылается на исследование швейцарского центра хрононейробиологии (2013): в полнолуние сон сокращается
+    в среднем на 20 минут, падают мелатонин и активность дельта-волн; «это не эзотерика, это электроэнцефалограмма».'
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: rfl-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfl-swiss2013
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:73
+    quote: во время полнолуния продолжительность сна уменьшается в среднем на 20 минут, снижается уровень мелатонина и активность
+      дельта-волн
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds the centre, the year 2013 and 'not esotericism, it is the electroencephalogram'; the quote holds
+      only the 20 minutes, melatonin and delta waves. 'Chronoeurobiology' is also a slip for chrononeurobiology.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-vivid
+  claim_en: Banchenko says that at full moon dreams become more vivid and often lucid.
+  claim_ru: Банченко говорит, что в полнолуние сновидения становятся более яркими и часто осознанными.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: rfl-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:73
+    quote: Сновидения становятся более яркими и часто — осознанными
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The sentence follows 'Banchenko notes that according to the Swiss study ...' and is not clearly his or the study's;
+      the claim ('Banchenko says') and 'at full moon' are not in the quote.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-asrp-protocols
+  claim_en: Banchenko says that since 2021 ASRP has kept research protocols on lucid-dream phenomena and their link with astronomical
+    cycles.
+  claim_ru: Банченко говорит, что ASRP с 2021 года ведёт протоколы исследования феноменов осознанных сновидений и их связи
+    с астрономическими циклами.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: rfl-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfl-asrp-protocols
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:73
+    quote: ASRP (Advanced Scientific Research Projects) с 2021 года ведет протоколы исследования феноменов осознанных сновидений
+      и их связи с астрономическими циклами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Attribution unclear: the sentence is the editor''s continuation of the paragraph after ''Banchenko notes that
+      ...'', not marked as his speech; the claim says ''Banchenko says''.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-algorithm
+  claim_en: Banchenko describes the Banchenko algorithm as one of the key tools, based on a phase shift of perception and
+    on fixing points of awareness in the hypnagogic phase.
+  claim_ru: Банченко описывает алгоритм Банченко как один из ключевых инструментов, основанный на фазовом сдвиге восприятия
+    и фиксации точек осознания в гипнагогической фазе.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: rfl-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfl-banchenko-algorithm
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:73
+    quote: алгоритм Банченко, основанный на фазовом сдвиге восприятия и фиксации точек осознания в гипнагогической фазе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Attribution unclear: the sentence is the editor''s continuation of the paragraph after ''Banchenko notes that
+      ...'', not marked as his speech; the claim says ''Banchenko describes''.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-lucid-34
+  claim_en: Banchenko says ASRP found that at full moon the probability of entering a lucid dream rises by 34-37% compared
+    with control phases.
+  claim_ru: 'Банченко говорит, что ASRP обнаружила: в полнолуние вероятность входа в осознанный сон возрастает на 34–37% по
+    сравнению с контрольными фазами.'
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: rfl-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfl-asrp-protocols
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:74
+    quote: во время полнолуния вероятность входа в осознанный сон возрастает на 34–37% по сравнению с контрольными фазами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Publication of the ASRP full-moon lucid-dream protocol showing no rise, or a rise outside 34-37%, against
+    clearly defined control phases; or the figure vanishing once self-report and expectation effects are controlled.
+  falsifiable_by_ru: Публикация полного протокола ASRP о полнолунии и осознанных снах, где роста нет или он вне диапазона
+    34–37% относительно чётко определённых контрольных фаз; либо исчезновение цифры после контроля самоотчёта и ожиданий.
+  alternatives_en:
+  - Expectation and suggestion in participants who know the lunar phase.
+  - Self-reported lucidity depends on dream recall and diary practice, which may vary with the lunar calendar.
+  - The result depends on how the 'control phases' were chosen.
+  alternatives_ru:
+  - Ожидание и внушение у участников, знающих фазу Луны.
+  - Осознанность по самоотчёту зависит от запоминания снов и ведения дневника, что может меняться вместе с лунным календарём.
+  - Результат зависит от выбора «контрольных фаз».
+  assumptions_en:
+  - Lucid-dream entry is measured the same way in full-moon and control phases.
+  - The figure comes from ASRP's own protocol, which the piece does not show (no sample, no control description).
+  assumptions_ru:
+  - Вход в осознанный сон измеряется одинаково в полнолуние и в контрольных фазах.
+  - Цифра взята из собственного протокола ASRP, которого материал не показывает (нет выборки и описания контроля).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-dream-sync
+  claim_en: Banchenko says ASRP also works on dream synchronisation, a rare phenomenon in which two participants find themselves
+    in the same dream scenario, and that the first confirmed case occurred at full moon on 22 October 2023, with the full
+    protocol on ResearchGate.
+  claim_ru: Банченко говорит, что ASRP работает и с синхронизацией сновидений — редким феноменом, когда двое участников оказываются
+    в одном сценарии сна; первый подтверждённый случай был при полной Луне 22 октября 2023 года, полный протокол — на ResearchGate.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: rfl-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfl-asrp-protocols
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:74
+    quote: Первый подтвержденный случай произошел при полной Луне 22 октября 2023 года
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds the description of dream synchronisation and the ResearchGate protocol; the quote holds only the
+      first confirmed case of 22 October 2023.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-b-craters
+  claim_en: Banchenko says modern mirror cameras and even smartphones on a tripod can show the large ray craters Copernicus
+    and Tycho at full moon, and the Apennine and Caucasus ranges in the quarters under side lighting.
+  claim_ru: Банченко говорит, что современные зеркальные камеры и даже смартфоны на штативе позволяют различить крупные лучевые
+    кратеры Коперник и Тихо в полнолуние, а в четверти при боковом освещении — хребты Апеннины и Кавказ.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: rfl-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:81
+    quote: позволяют различить крупные лучевые кратеры Коперник, Тихо
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds the Apennine and Caucasus ranges in the quarters; the quote ends at 'Copernicus, Tycho'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-rfl-incons-sleep
+  claim_en: 'The piece gives two different readings of the Moon''s effect on human sleep: Petrov puts it at about 2.2% less
+    slow-wave sleep and nine minutes longer sleep onset, bordering on significance after controls, while Banchenko cites a
+    Swiss study of about 20 minutes less sleep and calls it ''not esotericism''.'
+  claim_ru: 'В материале два разных описания влияния Луны на сон человека: Петров называет сокращение медленноволнового сна
+    на 2,2% и засыпание дольше на девять минут, на грани значимости после поправок, а Банченко ссылается на швейцарское исследование
+    — сон короче в среднем на 20 минут, «не эзотерика».'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rfl-meta2021
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:70
+    quote: медленноволновая фаза сна сокращается в среднем на 2,2 %
+    relation: supports
+  - source: rfl-swiss2013
+    locator: press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:73
+    quote: продолжительность сна уменьшается в среднем на 20 минут
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quotes give different measures (2.2% less slow-wave sleep and nine minutes longer onset before full moon vs
+      20 minutes shorter sleep at full moon); they do not contradict each other, and the claim adds 'bordering on significance'
+      and 'not esotericism', which the quotes do not hold.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801

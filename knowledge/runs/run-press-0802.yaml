@@ -1,0 +1,288 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0802
+date: '2026-12-11'
+corner: press
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: press-mentions/mospravda-chatgpt-2023-02-08
+  sha256: null
+- path: press-mentions/ria-fazy-luny-2025-06-20
+  sha256: null
+- path: press-mentions/tproger-neurointerfaces-hr-2024-12-05
+  sha256: null
+- path: press-mentions/tproger-pet-projects-2024-03-25
+  sha256: null
+- path: press-mentions/tproger-vr-lucid-dreams-2024-12-09
+  sha256: null
+outputs:
+- path: knowledge/findings/mospravda-chatgpt-2023-02-08.yaml
+  sha256: null
+- path: knowledge/findings/ria-fazy-luny-2025-06-20.yaml
+  sha256: null
+- path: knowledge/findings/tproger-neurointerfaces-hr-2024-12-05.yaml
+  sha256: null
+- path: knowledge/findings/tproger-pet-projects-2024-03-25.yaml
+  sha256: null
+- path: knowledge/findings/tproger-vr-lucid-dreams-2024-12-09.yaml
+  sha256: null
+counts:
+  findings_checked: 134
+  passed: 53
+  failed: 81
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: press-mentions/mospravda-chatgpt-2023-02-08
+  findings_checked: 32
+  passed: 16
+  failed: 16
+  failed_ids:
+  - f-mpc-thesis
+  - f-mpc-rggu-restrict
+  - f-mpc-authority-law
+  - f-mpc-others-products
+  - f-mpc-berezin-teach
+  - f-mpc-akht-universities
+  - f-mpc-zhukov-no-scientist
+  - f-mpc-zagit-labour
+  - f-mpc-lat-psychologist
+  - f-mpc-lat-recognise
+  - f-mpc-karpuk-tool
+  - f-mpc-chatgpt-own-answer
+  - f-mpc-b-iceberg
+  - f-mpc-b-access-hyp
+  - f-mpc-b-mother-call
+  - f-mpc-b-smarter-opponent
+  promoted_core: 1
+  sources_added: 0
+  links_removed: 0
+  normalised_fields:
+  - E0 where a person is named but no document
+  - asrp_affiliated no where the source is a third party retold by an ASRP speaker
+  - record_status proven for passing own-text
+  - voice editor where the text is narration
+  - tier raw for open findings
+  - rests_on without failed findings
+  notes_en: '16 of 32 findings failed, almost all because the claim adds a clause, list item, reason or condition that the
+    quote does not contain (for example the bankruptcy clause for Akhtyamov, the GitHub list item for Banchenko); two fail
+    on attribution (Latypova''s psychologist sentence is narration, TASS is named at line 9 not line 7). Quotes were left
+    as written, so the writer must split or extend them. Normalised: own-text passes set proven, study-text kept stated; Musk
+    and OpenAI-developer retellings set asrp_affiliated no (the source is a third party, not ASRP); Musk finding E0 (a person
+    named, no document); Latypova psychologist finding voice editor. Core: one passing finding on which the thesis stands
+    (Zvagolskaya, effect depends on use); the thesis finding, the authority/law conclusion, Berezin and Banchenko''s iceberg
+    finding failed and left rests_on, so the document thesis now has a single supporting finding. Links: the two related links
+    hold (same journalist Alena Bodrienko and outlet as the insomnia interview; Banchenko again presented as a psychokinetic).
+    No research links. Patent item: f-mpc-karpuk-patent is a speaker''s unsourced statement about a patent, recorded as stated
+    E0, not as a fact.'
+  notes_ru: 'Не прошли 16 из 32 находок, почти всегда потому, что утверждение добавляет оговорку, пункт списка, причину или
+    условие, которых нет в цитате (например, о банкротстве у Ахтямова, пункт GitHub у Банченко); две не прошли по атрибуции
+    (фраза Латыповой о психологе — повествование журналиста, ТАСС назван в строке 9, а не 7). Цитаты оставлены как есть: автору
+    записи нужно разбить находки или расширить цитату. Нормализовано: own-text с проверкой — proven, study-text остаётся stated;
+    пересказы Маска и разработчиков OpenAI — asrp_affiliated no (источник сторонний); находка о Маске E0 (назван человек,
+    документа нет); у находки о психологе голос editor. Ядро: одна прошедшая находка, на которой стоит тезис (Звагольская,
+    эффект зависит от применения); тезисная находка, вывод о правовом поле, Березин и «верхушка айсберга» Банченко не прошли
+    и убраны из rests_on, поэтому у тезиса теперь одна опорная находка. Связи: обе связи related держатся (тот же журналист
+    Алёна Бодриенко и издание, что у интервью об инсомнии; Банченко снова как психокинетик). Исследовательских связей нет.
+    Патент: f-mpc-karpuk-patent — слова спикера о патенте без источника, записаны как stated E0, не как факт.'
+- path: press-mentions/ria-fazy-luny-2025-06-20
+  findings_checked: 27
+  passed: 8
+  failed: 19
+  failed_ids:
+  - f-rfl-phases-def
+  - f-rfl-pollinators
+  - f-rfl-p-elongation
+  - f-rfl-p-instruments
+  - f-rfl-p-tides
+  - f-rfl-p-plants
+  - f-rfl-p-meta2021
+  - f-rfl-p-nypd
+  - f-rfl-p-conclusion
+  - f-rfl-p-observe
+  - f-rfl-b-sumer
+  - f-rfl-b-nature
+  - f-rfl-b-swiss
+  - f-rfl-b-vivid
+  - f-rfl-b-asrp-protocols
+  - f-rfl-b-algorithm
+  - f-rfl-b-dream-sync
+  - f-rfl-b-craters
+  - f-rfl-incons-sleep
+  promoted_core: 1
+  sources_added: 0
+  links_removed: 0
+  normalised_fields:
+  - record_status proven for passing own-text
+  - tier raw for open findings
+  - rests_on without failed findings
+  notes_en: '19 of 27 findings failed: in most the claim adds details the quote lacks (controls and the 3-4 night window of
+    the 2021 meta-analysis, Fridays and holidays for the police data, the fish sentence, ''possibly social or cultural attitudes'');
+    three Banchenko findings at line 73 fail on attribution, because the sentences continue the editor''s paragraph after
+    ''Banchenko notes that ...'' and are not marked as his speech; the internal-inconsistency finding compares different measures
+    (slow-wave sleep share vs total sleep time) and is not a contradiction. Quotes were left as written. Normalised: own-text
+    passes set proven, study-text kept stated. Core: f-rfl-b-lucid-34 (the 34-37% figure) with falsifiability, alternatives
+    and assumptions; Petrov''s conclusion, the meta-analysis, the Swiss study and the inconsistency finding failed and left
+    rests_on, so the document now rests on one finding. Links: the three research links hold at their stated strength (same_topic,
+    qualifies thematic, same_topic); the related link to the lucid-dreaming article holds as thematic only. No link removed.'
+  notes_ru: 'Не прошли 19 из 27 находок: в большинстве утверждение добавляет детали, которых нет в цитате (контроль и окно
+    в 3–4 ночи у мета-анализа 2021 года, пятницы и праздники у полицейских данных, предложение о рыбах, «возможно, социальными
+    или культурными установками»); три находки Банченко из строки 73 не прошли по атрибуции: предложения продолжают абзац
+    редакции после «Банченко отмечает, что ...» и не помечены как его речь; находка internal-inconsistency сравнивает разные
+    меры (доля медленноволнового сна и общая длительность сна) и не является противоречием. Цитаты оставлены как есть. Нормализовано:
+    own-text с проверкой — proven, study-text остаётся stated. Ядро: f-rfl-b-lucid-34 (цифра 34–37%) с опровержимостью, альтернативами
+    и допущениями; вывод Петрова, мета-анализ, швейцарское исследование и находка о несоответствии не прошли и убраны из rests_on,
+    теперь документ опирается на одну находку. Связи: три исследовательские связи держатся на заявленной силе (same_topic,
+    qualifies thematic, same_topic); связь related с материалом об осознанных снах держится только тематически. Связей не
+    удалено.'
+- path: press-mentions/tproger-neurointerfaces-hr-2024-12-05
+  findings_checked: 24
+  passed: 10
+  failed: 14
+  failed_ids:
+  - f-tnh-bernadotte-bio
+  - f-tnh-banchenko-bio
+  - f-tnh-inspired-interview
+  - f-tnh-traditional-bad
+  - f-tnh-b-onboarding-cost
+  - f-tnh-b-beyond-adaptation
+  - f-tnh-birezka
+  - f-tnh-game-room
+  - f-tnh-data-volume
+  - f-tnh-database
+  - f-tnh-b-google-apple
+  - f-tnh-gms-paper
+  - f-tnh-integration-step
+  - f-tnh-first-movers
+  promoted_core: 3
+  sources_added: 0
+  links_removed: 0
+  normalised_fields:
+  - record_status proven for passing own-text
+  - tier raw for open findings
+  - rests_on without failed findings
+  notes_en: '14 of 24 findings failed: the claim adds a clause, reason or list item that the quote lacks (the ''game room''
+    sentence, the ''wish to avoid hiring errors'', ''a step towards harmonious teams''), or the quote is cut mid-sentence
+    (first-movers, Banchenko bio). The GMS-paper finding fails because the quotes hold only the title and the ''saves profiles''
+    half. Quotes were left as written. Normalised: own-text passes set proven, study-text kept stated. Core: the hypothesis
+    (synchronisation as basis of team harmony), the ''companies already use'' claim and Banchenko''s hiring scheme; the first
+    two are empirical and carry falsifiability, alternatives and assumptions. rests_on lost the failed database and GMS-paper
+    findings and the ''traditional methods are bad'' finding. Links: the disputed_by link to the hub claim that GMS is design-only
+    holds on the quoted sentence ''GMS allows saving candidate profiles'' even though the finding itself failed on its second
+    half; the explains link to the shared GMS/GFS whitepaper holds because quote 1 prints the title; the EEG same_topic link
+    is the weakest and holds. The related link to the earlier tproger piece holds (same outlet, same ASRP author). No link
+    removed.'
+  notes_ru: 'Не прошли 14 из 24 находок: утверждение добавляет оговорку, причину или пункт списка, которых нет в цитате (предложение
+    об «игровой комнате», «хотелось бы не ошибаться при найме», «шаг к гармоничным командам»), либо цитата оборвана на середине
+    предложения (первопроходцы, биография Банченко). Находка о работе про GMS не прошла: цитаты содержат только название и
+    половину «сохраняет профили». Цитаты оставлены как есть. Нормализовано: own-text с проверкой — proven, study-text остаётся
+    stated. Ядро: гипотеза (синхронизация как основа гармонии в команде), утверждение «компании уже используют» и схема найма
+    Банченко; первые два эмпирические и имеют опровержимость, альтернативы и допущения. Из rests_on убраны непрошедшие находки
+    о базе данных, о работе GMS и «традиционные методы плохи». Связи: связь disputed_by с утверждением хаба о том, что GMS
+    только проект, держится на цитате «GMS позволяет сохранять профили кандидатов», хотя сама находка не прошла по второй
+    половине; связь explains с общим белым документом GMS/GFS держится, так как в цитате 1 напечатано название; связь EEG
+    same_topic самая слабая и держится. Связь related с ранней статьёй tproger держится (то же издание, тот же автор из ASRP).
+    Связей не удалено.'
+- path: press-mentions/tproger-pet-projects-2024-03-25
+  findings_checked: 26
+  passed: 7
+  failed: 19
+  failed_ids:
+  - f-tpp-e-speed
+  - f-tpp-b-origin
+  - f-tpp-b-aims
+  - f-tpp-b-ras
+  - f-tpp-b-rem-scope
+  - f-tpp-b-media
+  - f-tpp-b-pineal-autopsy
+  - f-tpp-b-hypothesis-memes
+  - f-tpp-b-team-view
+  - f-tpp-b-three-tech
+  - f-tpp-b-roles-of-tech
+  - f-tpp-b-hyp1
+  - f-tpp-b-hyp2
+  - f-tpp-b-result1
+  - f-tpp-b-result2
+  - f-tpp-b-lesson
+  - f-tpp-pers-not-startup
+  - f-tpp-terek-three
+  - f-tpp-laz-useful
+  promoted_core: 1
+  sources_added: 0
+  links_removed: 0
+  normalised_fields:
+  - record_status proven for passing own-text
+  - voice editor for the introduction line
+  - tier raw for open findings
+  - rests_on without failed findings
+  notes_en: '19 of 26 findings failed, nearly all because the claim adds a clause the quote lacks (the comparison with random
+    coincidences in hypothesis 1, ''participants performed synchronous actions'' in result 1, the unexpected correlation in
+    result 2, the DApp/assistant list item, ''because the team did not think itself competent''); quotes were left as written,
+    so the writer must split or extend them. Normalised: own-text passes set proven, study-text (pineal gland) kept stated;
+    the introduction line of Banchenko is voice editor, not speaker. Core: only f-tpp-e-not-a-shot (the editor''s key takeaway)
+    passes among the findings the thesis rests on; the Banchenko origin, hypotheses, results and lesson findings failed and
+    left rests_on, so the document thesis, which is Banchenko''s contribution, has no passing support in rests_on. Links:
+    explains to c-dream-sync-changes-dream-content downgraded to same_topic (the piece''s study is matched to the hub pilot
+    only by theme, and its ''dreams synchronised'' result differs from the hub''s group-featuring-dream counts); explains
+    to the AI dream-matching claim holds (quote names the model finding); the two qualifies links hold as thematic; the four
+    internal links hold (titles printed at lines 38, 41, 63 and 89). No link removed.'
+  notes_ru: 'Не прошли 19 из 26 находок, почти всегда потому, что утверждение добавляет оговорку, которой нет в цитате (сравнение
+    со случайными совпадениями в гипотезе 1, «участники совершали синхронные действия» в результате 1, неожиданная корреляция
+    в результате 2, пункт про DApp и ассистента, «потому что команда считала себя недостаточно компетентной»); цитаты оставлены
+    как есть, автору записи нужно разбить находки или расширить цитату. Нормализовано: own-text с проверкой — proven, study-text
+    (эпифиз) остаётся stated; вводная строка о Банченко — голос editor, а не speaker. Ядро: из находок, на которых стоит тезис,
+    прошла только f-tpp-e-not-a-shot (вывод редакции); находки Банченко о происхождении, гипотезах, результатах и уроке не
+    прошли и убраны из rests_on, поэтому у тезиса документа, то есть вклада Банченко, нет прошедшей опоры в rests_on. Связи:
+    explains с c-dream-sync-changes-dream-content понижена до same_topic (исследование из материала сопоставлено с пилотом
+    хаба только по теме, а результат «сны синхронизировались» отличается от подсчётов снов о группе в хабе); explains к утверждению
+    об ИИ-подборе снов держится (цитата называет результат модели); две связи qualifies держатся как тематические; четыре
+    внутренние связи держатся (названия напечатаны в строках 38, 41, 63 и 89). Связей не удалено.'
+- path: press-mentions/tproger-vr-lucid-dreams-2024-12-09
+  findings_checked: 25
+  passed: 12
+  failed: 13
+  failed_ids:
+  - f-tvl-inspired
+  - f-tvl-thesis
+  - f-tvl-circuits
+  - f-tvl-began-phd
+  - f-tvl-finger-tapping
+  - f-tvl-athlete-surveys
+  - f-tvl-athlete-interviews
+  - f-tvl-injury-use
+  - f-tvl-incons-stable
+  - f-tvl-vr-recovery
+  - f-tvl-vr-limits
+  - f-tvl-compare
+  - f-tvl-mass-use
+  promoted_core: 3
+  sources_added: 0
+  links_removed: 0
+  normalised_fields:
+  - record_status proven for passing own-text
+  - tier raw for open findings
+  - rests_on without failed findings
+  notes_en: '13 of 25 findings failed, mostly because the claim adds a clause the quote lacks (the design of the finger-tapping
+    studies, ''consolidated in sleep'' in the circuits finding, the lists in the VR findings); the athlete-survey finding
+    ties the 20% to athletes while the quote says ''the surveyed population''; the inconsistency finding adds ''gradually''
+    and an interpretive ''without relating'' and the two statements are not shown to contradict. Quotes were left as written.
+    Normalised: own-text passes set proven, study-text kept stated. Core: Erlacher''s admission that no universal method exists,
+    the double-practice hypothesis (with falsifiability, alternatives and assumptions) and the Banchenko-algorithm statement;
+    the circuits, finger-tapping and VR-limits findings failed and left rests_on. Links: the explains link to the Banchenko-algorithm
+    hub claim holds (quote names the algorithm and ''first results''); the qualifies link to the no-EEG claim is thematic
+    only and holds as the weakest; the internal link to the AI-lucid-dreams article holds (title printed at line 28). No link
+    removed.'
+  notes_ru: 'Не прошли 13 из 25 находок, в основном потому, что утверждение добавляет оговорку, которой нет в цитате (дизайн
+    исследований с постукиванием пальцами, «закреплять навыки во сне» в находке о нейронных цепях, перечни в находках о VR);
+    находка об опросах спортсменов относит 20% к спортсменам, а в цитате «опрошенное население»; находка о несоответствии
+    добавляет «постепенно» и толкование «не связывая», и противоречие двух утверждений не показано. Цитаты оставлены как есть.
+    Нормализовано: own-text с проверкой — proven, study-text остаётся stated. Ядро: признание Эрлахера, что универсального
+    метода нет, гипотеза двойной практики (с опровержимостью, альтернативами и допущениями) и утверждение об алгоритме Банченко;
+    находки о нейронных цепях, постукивании пальцами и ограничениях VR не прошли и убраны из rests_on. Связи: связь explains
+    с утверждением хаба об алгоритме Банченко держится (цитата называет алгоритм и «первые результаты»); связь qualifies с
+    утверждением о ЭЭГ только тематическая и держится как самая слабая; внутренняя связь с материалом об ИИ и осознанных снах
+    держится (название напечатано в строке 28). Связей не удалено.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

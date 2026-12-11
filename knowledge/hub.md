@@ -1,6 +1,6 @@
 # Hub map — press corner / Карта хаба — уголок прессы
 
-What the 23 press pieces about ASRP or its speakers say as a body, what that rests on, and how it meets ASRP research.
+What the 28 press pieces about ASRP or its speakers say as a body, what that rests on, and how it meets ASRP research.
 The registry is `knowledge/claims.yaml` (48 hub claims, writer `agent:opus:run-press-0701`; verifier `agent:sonnet:run-press-0702`, 2026-12-09: 29 claims
 `stated` with semantic pass, 19 claims `open` with semantic fail — marked **[open]** below; the narrower wording that would
 hold is in each claim's `verification.notes`, and only the passing form should be quoted). Every number below is computed from `knowledge/` files on 2026-12-09; none is estimated.
@@ -10,14 +10,14 @@ The hub records what the corpus says and what it rests on; it does not judge whe
 
 | | |
 |---|---|
-| Documents with a record | 23 (6 more press items have no text of record, `manifest.yaml`) |
-| By year | 2021: 4 · 2022: 5 · 2023: 11 · 2024: 3 |
-| By genre | explainer 6 · interview 6 · opinion 5 · news 4 · practice-guide 1 · memoir 1 |
-| ASRP byline (`byline_asrp`) | yes 10 · unknown 8 · no 5 |
-| Most frequent outlets | tproger.ru 4 · AiF-Samara 4 · 1prime.ru 2 · mospravda.ru 2 · outlet not found, self-hosted copy only 5 (three phrasings in `outlet`) |
+| Documents with a record | 28 (6 more press items have no text of record, `manifest.yaml`) |
+| By year | 2021: 4 · 2022: 5 · 2023: 12 · 2024: 6 · 2025: 1 |
+| By genre | explainer 8 · opinion 7 · interview 6 · news 5 · practice-guide 1 · memoir 1 |
+| ASRP byline (`byline_asrp`) | yes 12 · unknown 9 · no 7 |
+| Most frequent outlets | tproger.ru 7 · AiF-Samara 4 · mospravda.ru 3 · 1prime.ru 2 · outlet not found, self-hosted copy only 5 (three phrasings in `outlet`) |
 | Findings | 483 (core 152) · own-text 284 · study-text 199 · voice: speaker 209, author 162, editor 112 |
 | Evidence levels of findings | E0 384 · E1 99 · none higher |
-| Hub claims | 48 (29 pass · 19 open) · E0 31 · E1 17 · 226 press member slots naming 185 distinct press findings from all 23 documents · 17 research member slots (15 distinct ids) in 10 claims |
+| Hub claims | 48 (29 pass · 19 open) · E0 31 · E1 17 · 226 press member slots naming 185 distinct press findings from 23 of 28 documents · 17 research member slots (15 distinct ids) in 10 claims |
 
 Claim kinds: recurring-idea 12 · presentation-over-time 8 · presentation 6 · gap 5 · tension 4 · shared-source 3 ·
 chain-stronger-than-study 3 · basis 3 · shared-text 2 · basis-drift 1 · chain-drift 1.

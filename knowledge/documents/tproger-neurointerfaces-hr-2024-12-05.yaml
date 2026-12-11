@@ -1,0 +1,95 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-tproger-neurointerfaces-in-hr
+  title_en: 'Neurointerfaces in HR: how technology is changing recruitment'
+  title_ru: 'Нейроинтерфейсы в HR: как технологии меняют подбор персонала'
+  genre: opinion
+  topic: tipichnyj-programmist-tproger-ru
+  outlet: Типичный программист (tproger.ru)
+  published: '2024-12-05'
+  byline_asrp: 'yes'
+  asrp_role_en: Written by ASRP's CTO (Mykhailo Kapustin) with a co-author, and built on an interview with Denis Banchenko
+    (ASRP head) and a REBIS/Neurosputnik CEO. It promotes an ASRP-linked idea of hiring by neurointerface-measured team synchronisation
+    and the GMS paper as its basis.
+  asrp_role_ru: Написан CTO ASRP (Mykhailo Kapustin) с соавтором и построен на интервью с Денисом Банченко (руководитель ASRP)
+    и гендиректором РЕБИС/Нейроспутник. Продвигает связанную с ASRP идею найма по синхронизации команды, измеренной нейроинтерфейсами,
+    и статью о GMS как основу.
+  thesis_en: Hiring could be made objective and cheaper by testing candidates' cognitive synchronisation with a team through
+    neurointerface games and storing the patterns in a database; the piece presents this as a coming practice and shows no
+    data.
+  thesis_ru: Найм можно сделать объективнее и дешевле, проверяя когнитивную синхронизацию кандидата с командой в играх с нейроинтерфейсами
+    и храня паттерны в базе данных; материал подаёт это как наступающую практику и не показывает данных.
+  rests_on:
+  - finding: f-tnh-sync-basis
+    relation: hypothesis_source
+  - finding: f-tnh-companies-use
+    relation: supports
+  - finding: f-tnh-b-scheme
+    relation: supports
+  source_base_en: An ASRP-written promotional explainer with two speakers. The main support is an interview the author names
+    but does not link, a third-party project (бИИрёзка) named without a source, and one ASRP/GMS paper named by title only.
+    No results, sample or evaluation of the method is shown; the onboarding cost figure is a speaker's statement.
+  source_base_ru: Написанный ASRP промо-материал с двумя спикерами. Основная опора — интервью, которое автор называет, но
+    не ссылается, сторонний проект (бИИрёзка) без источника и одна работа ASRP/GMS, названная только по заглавию. Результатов,
+    выборки и оценки метода нет; цифра затрат на онбординг — слова спикера.
+  author_en: Mykhailo Kapustin; Александра Карл Бернадотт
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation
+    relation: related
+    note_en: Same outlet (tproger), same ASRP author Kapustin, same Banchenko-driven programme.
+    note_ru: То же издание (tproger), тот же автор из ASRP Капустин, та же программа Банченко.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-gms-design-only-no-code
+    relation: disputed_by
+    strength: direct
+    finding: f-tnh-gms-paper
+    note_en: The piece says GMS 'allows' saving and integrating candidate profiles; the hub finds GMS is a design only, with
+      no code, API or dataset.
+    note_ru: Материал говорит, что GMS «позволяет» сохранять и встраивать профили кандидатов; хаб находит, что GMS — только
+      проект, без кода, API и данных.
+  - target: research-hub:c-gms-gfs-single-shared-whitepaper
+    relation: explains
+    strength: direct
+    finding: f-tnh-gms-paper
+    note_en: The piece names the GMS/GFS paper as its basis; identified by title, DOI not printed.
+    note_ru: Материал называет работу GMS/GFS своей основой; опознана по названию, DOI не напечатан.
+  - target: research-hub:c-eeg-states-of-consciousness-measurable
+    relation: same_topic
+    strength: thematic
+    note_en: Both concern EEG-type measurement and transfer of consciousness states.
+    note_ru: Обе о ЭЭГ-измерении и передаче состояний сознания.
+  links_other_hubs:
+  - target: 'media: interview ''У Вас – match!'' Будущее HR и синхронизация состояний'
+    relation: cites
+    note_en: Named as the inspiration (line 17).
+    note_ru: Названо как вдохновение (строка 17).
+  - target: 'product: бИИрёзка (OOO REBIS)'
+    relation: mentions
+    note_en: Third-party project presented as the working example.
+    note_ru: Проект сторонней компании как рабочий пример.
+  - target: 'study: Technological transformations, formation of GMS and GFS (ResearchGate)'
+    relation: cites
+    note_en: Line 72.
+    note_ru: Строка 72.
+  open_questions_en:
+  - Is there any measurement showing candidate-team synchronisation predicts fit? The piece shows none.
+  - Who builds and owns бИИрёзка, and what is ASRP's role in it?
+  - Which GMS paper is meant, and does it describe an implemented candidate database? The hub says GMS has no code.
+  - Date and outlet come from the folder name; no URL is stored.
+  open_questions_ru:
+  - Есть ли измерения, показывающие, что синхронизация кандидата с командой предсказывает соответствие? В материале их нет.
+  - Кто создаёт и владеет бИИрёзкой и какова роль ASRP?
+  - Какая работа о GMS имеется в виду и описывает ли она реализованную базу кандидатов? Хаб говорит, что кода GMS нет.
+  - Дата и издание взяты из имени папки; URL не сохранён.
+  path: press-mentions/tproger-neurointerfaces-hr-2024-12-05
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801

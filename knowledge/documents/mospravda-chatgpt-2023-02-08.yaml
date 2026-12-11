@@ -1,0 +1,69 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-mospravda-chatgpt-tool-or-threat
+  title_en: 'The ChatGPT neural network: a convenient tool or a threat to humanity?'
+  title_ru: Нейросеть ChatGPT – удобный инструмент или угроза для человечества?
+  genre: opinion
+  topic: moskovskaya-pravda
+  outlet: Московская правда
+  published: '2023-02-08'
+  byline_asrp: 'no'
+  asrp_role_en: Denis Banchenko, head of ASRP, is one of about a dozen quoted experts; his section (lines 55-65) warns about
+    AI capabilities and defends young people using it. ASRP is named once, by its full name.
+  asrp_role_ru: Денис Банченко, руководитель ASRP, — один из примерно десятка цитируемых экспертов; его раздел (строки 55-65)
+    предупреждает о возможностях ИИ и защищает его использование молодёжью. ASRP названа один раз, полным именем.
+  thesis_en: 'A regional-press survey of expert opinion on ChatGPT in education and work: the experts mostly say it is a tool
+    whose effect depends on use, with warnings about authorship, labour markets and abuse; no single view is reached.'
+  thesis_ru: 'Обзор мнений экспертов в региональной прессе о ChatGPT в образовании и работе: эксперты в основном считают его
+    инструментом, эффект которого зависит от применения, с предупреждениями об авторстве, рынке труда и злоупотреблениях;
+    единого взгляда нет.'
+  rests_on:
+  - finding: f-mpc-zvag-depends
+    relation: supports
+  source_base_en: A journalist's survey. Most weight is on quoted experts' opinions, which are unsupported (E0); the few figures
+    lean on named but unlinked outlets (Reuters, TASS, a Sixth Sense experiment). Banchenko's section adds a personal-experience
+    claim and a hypothesis about OpenAI's access that he marks as an assumption. ChatGPT's own answer is printed as a text,
+    not as evidence.
+  source_base_ru: Журналистский обзор. Основной вес — мнения цитируемых экспертов без опоры (E0); немногие цифры опираются
+    на названные, но не приведённые издания (Reuters, ТАСС, эксперимент Sixth Sense). Раздел Банченко добавляет утверждение
+    из личного опыта и гипотезу о доступе OpenAI, которую он сам называет предположением. Ответ самой ChatGPT напечатан как
+    текст, а не как доказательство.
+  author_en: Алёна Бодриенко
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
+    relation: related
+    note_en: Same journalist byline (Alena Bodrienko) and the same outlet; Banchenko is the expert in both.
+    note_ru: Тот же автор материала (Алёна Бодриенко) и то же издание; в обоих материалах эксперт — Банченко.
+    evidence: thematic
+  - document: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
+    relation: related
+    note_en: Banchenko is again introduced with a 'psychokinetic' title and talks about neural technology.
+    note_ru: Банченко снова представлен как «психокинетик» и говорит о нейротехнологиях.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'product: ChatGPT (OpenAI)'
+    relation: mentions
+    note_en: The subject of the piece; ASRP sells nothing here.
+    note_ru: Предмет материала; ASRP здесь ничего не продвигает.
+  open_questions_en:
+  - Which patent does Karpuk mean (number, office, application or grant)? Not stated.
+  - Banchenko's supposition about OpenAI's access to GitHub, messengers and quantum computing has no evidence in the piece
+    and contradicts the developers' assurance he cites himself.
+  - The date and outlet come from the folder name; no URL is stored.
+  open_questions_ru:
+  - Какой патент имеет в виду Карпук (номер, ведомство, заявка или выданный)? Не сказано.
+  - Предположение Банченко о доступе OpenAI к GitHub, мессенджерам и квантовым вычислениям не подкреплено в материале и противоречит
+    заверению разработчиков, которое он сам приводит.
+  - Дата и издание взяты из имени папки; URL не сохранён.
+  path: press-mentions/mospravda-chatgpt-2023-02-08
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801

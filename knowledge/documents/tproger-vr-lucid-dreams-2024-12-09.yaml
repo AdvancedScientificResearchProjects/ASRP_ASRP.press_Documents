@@ -1,0 +1,86 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-tproger-vr-and-lucid-dreams-olympic-training
+  title_en: 'Lucid dreams and VR: Swiss Olympic team training in sleep'
+  title_ru: 'Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне'
+  genre: explainer
+  topic: tipichnyj-programmist-tproger-ru
+  outlet: Типичный программист (tproger.ru)
+  published: '2024-12-09'
+  byline_asrp: 'yes'
+  asrp_role_en: Written by ASRP's CTO Mykhailo Kapustin, drawing on an ASRP.media interview with Prof. Erlacher. ASRP appears
+    through the author's byline, the interview outlet and the Banchenko algorithm, presented as a stable induction method.
+  asrp_role_ru: Написан CTO ASRP Mykhailo Kapustin на основе интервью проф. Эрлахера для ASRP.media. ASRP присутствует через
+    подпись автора, издание интервью и алгоритм Банченко, поданный как стабильный метод индукции.
+  thesis_en: Lucid dreams can serve athletes' training but are hard to induce reliably, so VR is a stable, accessible stand-in,
+    and the two together could give a double-practice effect.
+  thesis_ru: Осознанные сны могут служить тренировкам спортсменов, но их трудно вызывать надёжно, поэтому VR — стабильная
+    и доступная замена, а вместе они могли бы дать эффект двойной практики.
+  rests_on:
+  - finding: f-tvl-no-universal-method
+    relation: qualifies
+  - finding: f-tvl-synergy
+    relation: hypothesis_source
+  - finding: f-tvl-algorithm
+    relation: supports
+  source_base_en: 'Mostly one interview with Erlacher, retold and quoted: his studies (finger-tapping motor learning, athlete
+    questionnaires and interviews) are described without titles. The strongest sentence, that research ''proved'' neural circuits
+    are shared with real training, is the author''s and is not in the quoted interview text. The Banchenko algorithm is named
+    without a source. VR sections are uncited general statements.'
+  source_base_ru: 'В основном одно интервью с Эрлахером, пересказанное и процитированное: его исследования (моторное обучение
+    при постукивании пальцами, анкеты и интервью спортсменов) описаны без названий. Самая сильная фраза — исследования «доказали»
+    общие с реальной тренировкой нейронные цепи — принадлежит автору и в приведённом тексте интервью её нет. Алгоритм Банченко
+    назван без источника. Разделы о VR — общие утверждения без ссылок.'
+  author_en: Mykhailo Kapustin
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams
+    relation: related
+    note_en: The piece links 'Как ИИ помогает изучать осознанные сновидения' as a related read; same outlet and author.
+    note_ru: Материал даёт ссылку «Как ИИ помогает изучать осознанные сновидения» как «по теме»; то же издание и автор.
+    evidence: article.ru.md:28
+  - document: press-mentions/how-to-learn-lucid-dreaming
+    relation: related
+    note_en: Another press piece on lucid dreaming with ASRP involvement.
+    note_ru: Другой материал прессы об осознанных снах с участием ASRP.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: explains
+    strength: direct
+    finding: f-tvl-algorithm
+    note_en: The piece calls the Banchenko algorithm a stable induction method with promising first results; the hub records
+      an 18-volunteer report (11 dropped out, 7 completed) judged by self-report.
+    note_ru: Материал называет алгоритм Банченко стабильным методом с многообещающими первыми результатами; хаб фиксирует
+      отчёт по 18 добровольцам (11 выбыли, 7 завершили) с оценкой по самоотчёту.
+  - target: research-hub:c-lucid-dreams-judged-without-eeg
+    relation: qualifies
+    strength: thematic
+    note_en: The piece gives no confirmation method for the algorithm's results; the hub says ASRP lucid dreams are self-reported.
+    note_ru: Материал не называет метода подтверждения результатов алгоритма; хаб говорит, что осознанные сны ASRP определяются
+      по самоотчёту.
+  links_other_hubs:
+  - target: 'media: interview with Prof. Erlacher for ASRP.media'
+    relation: cites
+    note_en: Named as the inspiration (line 5).
+    note_ru: Названо как вдохновение (строка 5).
+  open_questions_en:
+  - Where in the Erlacher interview is the claim that lucid dreams activate neural circuits like real training? The quoted
+    interview text speaks of behavioural results for simple movements.
+  - Which study stands behind the Banchenko algorithm's 'first results', and what is its sample and check?
+  - Date and outlet come from the folder name; no URL is stored.
+  open_questions_ru:
+  - Где в интервью Эрлахера утверждение, что осознанные сны активируют те же нейронные цепи, что реальная тренировка? В приведённом
+    тексте интервью речь о поведенческих результатах для простых движений.
+  - Какое исследование стоит за «первыми результатами» алгоритма Банченко, какова выборка и проверка?
+  - Дата и издание взяты из имени папки; URL не сохранён.
+  path: press-mentions/tproger-vr-lucid-dreams-2024-12-09
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801

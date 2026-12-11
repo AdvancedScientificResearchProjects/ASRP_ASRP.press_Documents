@@ -1,0 +1,113 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-tproger-pet-projects-that-will-shoot
+  title_en: 'Pet projects that will shoot in 2025: ideas and advice'
+  title_ru: 'Пет-проекты, которые выстрелят в 2025 году: идеи и советы'
+  genre: news
+  topic: tipichnyj-programmist-tproger-ru
+  outlet: Типичный программист (tproger.ru)
+  published: '2024-03-25'
+  byline_asrp: 'no'
+  asrp_role_en: A multi-expert round-up of developers' advice in which Denis Banchenko (ASRP) gives the longest answer, telling
+    how ASRP began as a pet project, naming three ASRP technologies and reporting that the first dream-synchronisation hypothesis
+    was confirmed and the AI model showed a statistically significant accuracy increase.
+  asrp_role_ru: 'Подборка советов разработчиков, где самый длинный ответ даёт Денис Банченко (ASRP): рассказывает, как ASRP
+    начинался с пет-проекта, называет три технологии ASRP и сообщает, что первая гипотеза о синхронизации снов подтвердилась,
+    а ИИ-модель показала статистически значимый рост точности.'
+  thesis_en: A tproger expert round-up on which pet projects are worth building; Banchenko's contribution presents ASRP's
+    dream-synchronisation research as a pet project that grew into science, with claimed positive results given without numbers.
+  thesis_ru: Подборка экспертов tproger о том, какие пет-проекты стоит делать; вклад Банченко подаёт исследование синхронизации
+    снов ASRP как пет-проект, выросший в науку, с заявленными положительными результатами без цифр.
+  rests_on:
+  - finding: f-tpp-e-not-a-shot
+    relation: supports
+  source_base_en: The editor's takeaways and the other experts' advice are opinion and teaching with no sources. Banchenko's
+    section rests on ASRP's own research, named only by technology (Mnemonic method, Dreaming Cell, Kapustin model) with no
+    title, link or numbers; the pineal-gland claim rests on one unnamed study and contains a wording slip ('фальсифицированный'
+    for calcified). Three press pieces about ASRP's insomnia work are listed by title.
+  source_base_ru: Выводы редакции и советы других экспертов — мнения и рекомендации без источников. Раздел Банченко опирается
+    на собственные исследования ASRP, названные только технологиями (Mnemonic method, Dreaming Cell, модель Капустина), без
+    названия, ссылки и цифр; утверждение об эпифизе опирается на одно безымянное исследование и содержит оговорку («фальсифицированный»
+    вместо кальцифицированного). Три публикации прессы о работе ASRP с бессонницей перечислены по названиям.
+  author_en: null
+  series: null
+  shielding_en: Banchenko says the hypotheses were 'too revolutionary even for the boldest innovators in science' (line 34),
+    which explains why they met doubt without any test being described.
+  shielding_ru: Банченко говорит, что гипотезы были «слишком революционными даже для самых смелых новаторов от науки» (строка
+    34), что объясняет сомнения без описания какой-либо проверки.
+  links_internal:
+  - document: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation
+    relation: repeats_idea
+    note_en: Banchenko's section retells the pet-project-to-science story of that earlier piece, which the page names as a
+      related read (line 63).
+    note_ru: Раздел Банченко пересказывает историю «от пет-проекта к науке» из той более ранней статьи, которую страница называет
+      «по теме» (строка 63).
+    evidence: article.ru.md:63
+  - document: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams
+    relation: related
+    note_en: The page links 'Как ИИ помогает изучать осознанные сновидения' as a related read (line 89).
+    note_ru: Страница даёт ссылку «Как ИИ помогает изучать осознанные сновидения» как «по теме» (строка 89).
+    evidence: article.ru.md:89
+  - document: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
+    relation: cites
+    note_en: Banchenko lists this piece ('Сон в зимнюю ночь, или Как победить инсомнию') among media coverage of the research.
+    note_ru: Банченко приводит этот материал («Сон в зимнюю ночь, или Как победить инсомнию») среди публикаций об исследовании.
+    evidence: article.ru.md:38
+  - document: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby
+    relation: cites
+    note_en: Banchenko lists the SeverPost piece 'Эксперт рассказал, что поможет уснуть в полярный день'.
+    note_ru: Банченко приводит материал «СеверПост» «Эксперт рассказал, что поможет уснуть в полярный день».
+    evidence: article.ru.md:41
+  links_research:
+  - target: research-hub:c-ai-dream-matching-unpublished
+    relation: explains
+    strength: direct
+    finding: f-tpp-b-result2
+    note_en: The piece retells that the AI model finds matches between dreams with significant accuracy; the hub notes the
+      model's code, data and hold-out check are unpublished.
+    note_ru: Материал пересказывает, что ИИ-модель находит совпадения между снами со значимой точностью; хаб отмечает, что
+      код, данные и проверка модели не опубликованы.
+  - target: research-hub:c-dream-sync-changes-dream-content
+    relation: same_topic
+    strength: thematic
+    note_en: Both concern dream synchronisation; the piece retells a 'confirmed' first hypothesis, the hub records an 8-person
+      pilot. That the piece means that pilot is inferred by theme, so the link is only same_topic.
+    note_ru: Обе о синхронизации снов; материал пересказывает «подтверждённую» первую гипотезу, хаб фиксирует пилот на 8 человек.
+      Что материал имеет в виду этот пилот, выведено по теме, поэтому связь только same_topic.
+  - target: research-hub:c-dream-sync-pilot-confounded-no-control
+    relation: qualifies
+    strength: thematic
+    note_en: The hub says the pilot has no control group, so 'confirmed' cannot show causation; the piece gives no design.
+    note_ru: Хаб говорит, что у пилота нет контрольной группы, поэтому «подтвердилась» не показывает причинности; материал
+      дизайна не даёт.
+  - target: research-hub:c-dreams-forecast-events-unproven
+    relation: qualifies
+    strength: thematic
+    note_en: The piece calls prediction the main point of the project and claims a correlation with real-world events; the
+      hub says forecasting from dreams is unproven.
+    note_ru: Материал называет предсказание главным в проекте и заявляет корреляцию с событиями реального мира; хаб говорит,
+      что прогнозирование по снам не доказано.
+  links_other_hubs:
+  - target: 'media: Argumenty i Fakty piece ''Бессонница не приговор. Что делать, если не получается заснуть?'''
+    relation: cites
+    note_en: Listed by Banchenko (line 39); no matching press-corner document.
+    note_ru: Приведён Банченко (строка 39); подходящего документа в уголке прессы нет.
+  open_questions_en:
+  - What are the sample, design and numbers behind 'the first hypothesis was confirmed' and the 'statistically significant
+    increase in accuracy'?
+  - Which study stands behind the pineal-gland claim, and is 'фальсифицированный' a slip for calcified?
+  - The piece is the same ASRP story as an earlier tproger piece by the ASRP CTO; is Banchenko's section a rewrite of it?
+  - Date and outlet come from the folder name; the page itself speaks of both 2024 and 2025. No URL is stored.
+  open_questions_ru:
+  - Какие выборка, дизайн и цифры стоят за «первая гипотеза подтвердилась» и «статистически значимое увеличение точности»?
+  - Какое исследование стоит за утверждением об эпифизе и является ли «фальсифицированный» опиской вместо кальцифицированного?
+  - Это та же история ASRP, что в более ранней статье CTO ASRP на tproger; не является ли раздел Банченко её переработкой?
+  - Дата и издание взяты из имени папки; сама страница говорит и о 2024, и о 2025 годе. URL не сохранён.
+  path: press-mentions/tproger-pet-projects-2024-03-25
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801

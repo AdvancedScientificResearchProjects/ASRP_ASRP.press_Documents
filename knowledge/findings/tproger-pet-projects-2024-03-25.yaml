@@ -1,0 +1,1207 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-tpp-e-title-years
+  claim_en: 'The piece names two different years for its subject: the title and lead say pet projects that will ''shoot''
+    in 2025, while the next paragraph says projects that could shoot in 2024.'
+  claim_ru: 'Материал называет два разных года: в заголовке и вводной — пет-проекты, которые выстрелят в 2025 году, в следующем
+    абзаце — в 2024 году.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:1
+    quote: Пет-проекты, которые выстрелят в 2025 году
+    relation: supports
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:5
+    quote: какие пет-проекты могут выстрелить в 2024 году
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-e-not-a-shot
+  claim_en: The key takeaways say pet projects are not a goal to 'shoot' but a tool for building skills and getting to know
+    new technologies outside work routine.
+  claim_ru: 'Ключевые выводы: пет-проекты — не цель для «выстрела», а инструмент прокачки навыков и знакомства с новыми технологиями
+    вне рабочей рутины.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:9
+    quote: Пет-проекты — не цель для «выстрела», а инструмент прокачки навыков
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-e-directions
+  claim_en: The key takeaways name the most promising directions as AI tools for personalisation (health, calls, project management),
+    AR/VR applications and decentralised DApps.
+  claim_ru: Ключевые выводы называют самыми перспективными направлениями ИИ-инструменты персонализации (здоровье, созвоны,
+    управление проектами), AR/VR-приложения и децентрализованные DApps.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:11
+    quote: 'Самые перспективные направления: ИИ-инструменты для персонализации (здоровье, созвоны, управление проектами),
+      AR/VR-приложения и децентрализованные DApps'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-e-ideas-pains
+  claim_en: The key takeaways advise looking for ideas in real pains, in talks with friends, colleagues and neighbours.
+  claim_ru: Ключевые выводы советуют искать идеи в реальных болях — в разговорах с друзьями, коллегами, соседями.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:13
+    quote: Идею для пет-проекта ищите в реальных болях
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-e-speed
+  claim_en: The key takeaways say development speed is critical for motivation, and Telegram or VK chatbots give a quick start
+    and a result that can be shown at once.
+  claim_ru: 'Ключевые выводы: скорость разработки критична для мотивации, чат-боты для Telegram/VK дают быстрый старт и результат,
+    который можно сразу показать.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:17
+    quote: Скорость разработки критична для мотивации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that Telegram or VK chatbots give a quick start; the quote holds only 'speed of development is critical
+      for motivation'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-role
+  claim_en: The piece introduces Denis Banchenko as 'CEO независимой научно-исследовательской группы, холдинга и ассоциации
+    ASRP (Advanced Scientific Research Projects & Association of Sleep Research Projects)'.
+  claim_ru: Материал представляет Дениса Банченко как «CEO независимой научно-исследовательской группы, холдинга и ассоциации
+    ASRP (Advanced Scientific Research Projects & Association of Sleep Research Projects)».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:25
+    quote: CEO независимой научно-исследовательской группы, холдинга и ассоциации ASRP (Advanced Scientific Research Projects
+      & Association of Sleep Research Projects)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-origin
+  claim_en: 'Banchenko says ASRP''s story began as a pet project resting on the idea that, statistically, on a large sample
+    of people there is an effect: so-called prophetic dreams, shared dreams (people meeting others in a dream) and lucid dreams.'
+  claim_ru: 'Банченко говорит, что история ASRP началась с пет-проекта, идея которого в том, что статистически, на большой
+    выборке людей, есть эффект: так называемые вещие сны, совместные сны (люди встречают других людей во сне) и осознанные
+    сновидения.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:27
+    quote: на большой выборке людей, такой интересный эффект
+    relation: supports
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:27
+    quote: так называемые вещие сны, совместные сны
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says the story began as a pet project and lists lucid dreams; quote 1 holds only 'large sample of people,
+      such an interesting effect', quote 2 ends at 'prophetic dreams, shared dreams'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-aims
+  claim_en: Banchenko says the group decided to study sleep and its 'predictive power' (which he calls the main point of the
+    project), the possibility of synchronising dreams between different people, and lucid dreams as a tool of influence on
+    body systems.
+  claim_ru: Банченко говорит, что группа решила исследовать сон и его «предсказательную силу» (по его словам, главное в проекте),
+    возможность синхронизации сновидений между людьми и осознанные сновидения как инструмент влияния на системы организма.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:32
+    quote: Мы решили исследовать сон, его "Предсказательную силы" (это пожалуй основное в проекте)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds synchronising dreams and lucid dreams as a tool of influence; the quote holds only the decision
+      to study sleep and its predictive power.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-too-revolutionary
+  claim_en: Banchenko says the hypotheses put forward were too revolutionary even for the boldest innovators in science.
+  claim_ru: Банченко говорит, что выдвинутые гипотезы были слишком революционными даже для самых смелых новаторов от науки.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:34
+    quote: Выдвигаемые гипотезы были слишком революционными, даже для самых смелых новаторов от науки
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-ras
+  claim_en: Banchenko says the research began jointly with the Russian Academy of Sciences, specifically the Institute of
+    Higher Nervous Activity and Neurophysiology of the RAS in Moscow, because the team did not think itself competent enough.
+  claim_ru: Банченко говорит, что исследование начиналось совместно с Российской академией наук, а именно с Институтом высшей
+    нервной деятельности и нейрофизиологии РАН в Москве, поскольку команда не считала себя достаточно компетентной.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:44
+    quote: Исследование начиналось совместно с Российской Академией Наук (РАН), конкретно с Институтом Высшей Нервной Деятельности
+      и Нейрофизиологии РАН г. Москва
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds 'because the team did not think itself competent enough'; that is at line 36, not in the quote.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-rem-scope
+  claim_en: Banchenko says the group studied paradoxical (REM) sleep and, to reach it, had to study all dream phases and anomalies,
+    including sleep disorders and insomnia.
+  claim_ru: Банченко говорит, что группа исследовала парадоксальный сон и, чтобы до него добраться, изучила все фазы и аномалии
+    сна, включая расстройства сна и бессонницу.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:36
+    quote: Конкретно Мы исследовали парадоксальный сон
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds studying all phases and anomalies including insomnia; the quote holds only 'we studied paradoxical
+      sleep'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-media
+  claim_en: Banchenko says a number of media publications about the research appeared and lists three, among them 'Сон в зимнюю
+    ночь, или Как победить инсомнию', an Argumenty i Fakty piece on insomnia and a SeverPost Murmansk piece on sleeping in
+    polar day.
+  claim_ru: Банченко говорит, что вышел ряд публикаций СМИ об исследовании, и приводит три, среди них «Сон в зимнюю ночь,
+    или Как победить инсомнию», материал «Аргументов и фактов» о бессоннице и материал «СеверПост Мурманск» о сне в полярный
+    день.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tpp-media-winter-night
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:38
+    quote: Сон в зимнюю ночь, или Как победить инсомнию
+    relation: supports
+  - source: tpp-media-aif-insomnia
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:39
+    quote: Аргументы и Факты - Бессонница не приговор. Что делать, если не получается заснуть?
+    relation: supports
+  - source: tpp-media-severpost
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:41
+    quote: СеверПост Мурманск — Эксперт рассказал, что поможет уснуть в полярный день
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says 'a number of media publications appeared' (line 36); the quotes are only the three titles.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-pineal
+  claim_en: Banchenko says the surprising discovery was that the main cause of sleep disturbance in relatively healthy elderly
+    people is calcification of the pineal gland.
+  claim_ru: Банченко говорит, что удивительным открытием стало то, что основная причина нарушений сна у относительно здоровых
+    пожилых людей — кальцификация эпифиза.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tpp-lit-implicit
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:46
+    quote: основной причиной нарушения сна у относительно здоровых пожилых людей является кальсификация эпифиза
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-pineal-autopsy
+  claim_en: Banchenko says one study showed that nearly all elderly people had a calcified (printed as 'фальсифицированный')
+    pineal gland at autopsy, and that the gland produces endogenous melatonin and endogenous DMT, which he says is responsible
+    for the brightness of dreams.
+  claim_ru: 'Банченко говорит, что одно исследование показало: практически у всех пожилых людей после вскрытия найден кальцифицированный
+    (в тексте «фальсифицированный») эпифиз, который вырабатывает эндогенный мелатонин и эндогенный ДМТ, отвечающий, по его
+    словам, за яркость снов.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tpp-lit-implicit
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:48
+    quote: практически у всех пожилых людей после вскрытия был обнаружен фальсифицированный эпифиз
+    relation: supports
+  - source: tpp-lit-implicit
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:48
+    quote: выработку эндогенного ДМТ- который отвечает за яркость наших снов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that the gland produces endogenous melatonin; the quotes hold only the autopsy finding and the DMT
+      clause. The 'calcified' reading of the printed word is an interpretation.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-hypothesis-memes
+  claim_en: Banchenko says the team supposed that the theory of memes and tag-memes combined with brain-rhythm synchronisation
+    mechanisms can lead to synchronisation of dreams among participants, including lucid dreams, and that information obtained
+    inside synchronised dreams may have 'predictive power'.
+  claim_ru: 'Банченко говорит, что команда предположила: теория мемов и тег-мемов в сочетании с механизмами синхронизации
+    ритмов мозга может привести к синхронизации сновидений участников, включая осознанные, а информация из синхронизированных
+    снов может иметь «предсказательную силу».'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:50
+    quote: использование теории мемов и тег-мемов в сочетании с механизмами синхронизации ритмов мозга может привести к синхронизации
+      сновидений у участников
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that information in synchronised dreams may have predictive power; the quote ends at 'including
+      lucid dreams'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-team-view
+  claim_en: Banchenko says most of his team saw the tested ideas as an amateur interest, but he hoped to develop them into
+    serious scientific research, and his hopes were justified.
+  claim_ru: Банченко говорит, что для большинства его коллектива проверяемые идеи казались любительским интересом, но он надеялся
+    развить их до серьёзного исследования, и надежды оправдались.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:54
+    quote: Для большинства людей из нашего коллектива идеи тестируемые нами, казались всем любительским интересом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that he hoped to develop the ideas into serious research and that the hopes were justified; the
+      quote holds only the team's view of an amateur interest.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-three-tech
+  claim_en: 'Banchenko says that at the start the group used three main technologies: ''Banchenko''s Mnemonic Dream Synchronization
+    Method'', ''Blokhin''s Dreaming Cell Concept'' and ''Kapustin''s AI Dream Matching Model''.'
+  claim_ru: 'Банченко говорит, что в начале группа использовала три основные технологии: «Banchenko''s Mnemonic Dream Synchronization
+    Method», «Blokhin''s Dreaming Cell Concept» и «Kapustin''s AI Dream Matching Model».'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tpp-mnemonic
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
+    quote: Banchenko's Mnemonic Dream Synchronization Method
+    relation: supports
+  - source: tpp-dreaming-cell
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
+    quote: Blokhin's Dreaming Cell Concept
+    relation: supports
+  - source: tpp-kapustin-model
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
+    quote: Kapustin's AI Dream Matching Model
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quotes are the three technology names only; 'at the start the group used three main technologies' is not in
+      them.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-roles-of-tech
+  claim_en: Banchenko says the first two technologies are used to 'tune' the dream, and the last to search for matches between
+    dreams with artificial intelligence; all are still being modernised.
+  claim_ru: Банченко говорит, что с помощью первых двух технологий «настраивают» сновидение, а с помощью последней ищут соответствия
+    между снами на основе ИИ; все продолжают модернизировать.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tpp-kapustin-model
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
+    quote: с помощью первых двух мы настраиваем сновиденье, а с помощью последней занимаемся поиском соответствий между снами
+      на основе искусственного интеллекта
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that all are still being modernised; the quote starts at 'with the first two we tune the dream'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-hyp1
+  claim_en: Banchenko says the first hypothesis was that dream synchronisation through shared synchronous actions and neural
+    processes would give a higher degree of identity in the content of individual dreams than random coincidences without
+    synchronisation.
+  claim_ru: 'Банченко говорит, что первая гипотеза: синхронизация сновидений через общие синхронные действия и нейропроцессы
+    даст более высокую степень идентичности содержания индивидуальных снов по сравнению со случайными совпадениями без синхронизации.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tpp-sync-study
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:66
+    quote: синхронизация сновидений через общие синхронные действия и нейропроцессы приведет к более высокой степени идентичности
+      в контенте индивидуальных сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds the comparison with random coincidences without synchronisation; the quote ends at 'identity in
+      the content of individual dreams'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-hyp2
+  claim_en: Banchenko says the second hypothesis was that synchronised dreams would show more interlinked themes, symbols
+    and experiences between participants than chance patterns, forming a kind of collective unconscious that correlates with
+    objects, people, situations and events of the waking real world.
+  claim_ru: 'Банченко говорит, что вторая гипотеза: синхронизированные сны покажут больше взаимосвязанных тем, символов и
+    переживаний между участниками, чем случайные паттерны, образуя подобие коллективного бессознательного, коррелирующего
+    с объектами, людьми, ситуациями и событиями реального мира.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tpp-sync-study
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:68
+    quote: сон с синхронизированным содержанием будет демонстрировать более высокое количество взаимосвязанных тем, символов
+      и переживаний между участниками
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds comparison with chance patterns and the collective unconscious correlating with real-world events;
+      the quote ends at 'participants'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-result1
+  claim_en: 'Banchenko says that in the study participants performed synchronous actions and their dreams were analysed daily,
+    and the first hypothesis was confirmed: dreams really synchronised between participants, including cases of lucid dreams.
+    No sample, numbers or test are given.'
+  claim_ru: 'Банченко говорит, что в исследовании участники совершали синхронные действия, их сны ежедневно анализировались,
+    и первая гипотеза подтвердилась: сны действительно синхронизировались между участниками, включая осознанные. Выборка,
+    цифры и тест не приведены.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tpp-sync-study
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:72
+    quote: Первая гипотеза подтвердилась – сон действительно синхронизировался между участниками, включая случаи осознанных
+      сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that participants performed synchronous actions and dreams were analysed daily; the quote holds
+      only the confirmation sentence.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-result2
+  claim_en: Banchenko says that when a computer model was applied to the synchronised dreams it showed a statistically significant
+    increase in accuracy, meaning AI can recognise matches between dreams that the team could not detect any other way, and
+    a correlation was found where none was expected. No figures are given.
+  claim_ru: Банченко говорит, что при применении компьютерной модели к синхронизированным снам она показала статистически
+    значимое увеличение точности, то есть ИИ распознаёт совпадения между снами, которые команда не могла обнаружить иначе,
+    и корреляция нашлась там, где её не ожидали. Цифры не приведены.
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tpp-kapustin-model
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
+    quote: она продемонстрировала статистически значимое увеличение точности
+    relation: supports
+  - source: tpp-sync-study
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
+    quote: искусственный интеллект способен распознавать совпадения между снами с высокой точностью
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds 'matches that the team could not detect any other way' and the unexpected correlation; the quotes
+      hold only the significant accuracy increase and AI recognising matches.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-b-lesson
+  claim_en: 'Banchenko concludes that the story shows the importance of pet projects and start-ups for programmers and other
+    IT specialists: small ideas can grow into scientific research and innovations, and programmers with scientific curiosity
+    can become true discoverers.'
+  claim_ru: 'Банченко заключает, что эта история показывает важность пет-проектов и стартапов для программистов и других ИТ-специалистов:
+    маленькие идеи могут вырасти в научные исследования и инновации, а программисты с научной любознательностью могут стать
+    настоящими первооткрывателями.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: tpp-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
+    quote: они могут перерасти в научные исследования и привести к инновациям, которые меняют наше представление о мире
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds the importance of pet projects and that programmers can become discoverers; the quote holds only
+      'they can grow into scientific research'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-pers-not-startup
+  claim_en: 'Persionov says that ''shooting'' is not the goal of pet projects, they are not start-ups: a pet project helps
+    a developer learn technologies there is no time for at the main job.'
+  claim_ru: 'Персионов говорит, что «выстрелить» — не цель пет-проектов, это не стартапы: пет-проект помогает освоить технологии,
+    с которыми не успеваешь знакомиться на основной работе.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: tpp-persionov
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:82
+    quote: выстреливать — не цель пет-проектов, это не стартапы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that a pet project helps learn technologies there is no time for at work; the quote holds only the
+      first sentence.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-terek-three
+  claim_en: 'Terekhin names three currently relevant pet-project directions: AI for personalised healthcare, an AI assistant
+    for calls, and DApps (blockchain projects).'
+  claim_ru: 'Терехин называет три актуальных направления пет-проектов: ИИ для персонализированного здравоохранения, ИИ-ассистент
+    для созвонов и DApps (блокчейн-проекты).'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: tpp-terekhin
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:125
+    quote: AI для персонализированного здравоохранения
+    relation: supports
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:127
+    quote: DApps (блокчейн-проекты)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim names three directions; the quotes hold healthcare AI and DApps, not the AI assistant for calls.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-tpp-laz-useful
+  claim_en: 'Lazarev says a pet project should be relevant and useful: if you will not use the application yourself, there
+    is little point and little motivation to write it.'
+  claim_ru: 'Лазарев говорит, что пет-проект должен быть актуальным и приносить пользу: если приложением не будете пользоваться
+    даже вы сами, смысла и мотивации писать его мало.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: tpp-lazarev
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:133
+    quote: Если приложением, которое вы написали, не будете пользоваться даже вы сами, то смысла от него не очень много
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds 'relevant and useful' and the lack of motivation; the quote holds only 'if you do not use it yourself
+      there is little point'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801

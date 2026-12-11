@@ -1,0 +1,1447 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-mpc-thesis
+  claim_en: The piece says neural networks are increasingly entering many spheres of human life and that the paper looked
+    at the consequences together with experts.
+  claim_ru: В материале сказано, что нейросети всё больше вторгаются в разные сферы жизни, а редакция выясняла последствия
+    вместе с экспертами.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:3
+    quote: нейросети все больше вторгаются в многие сферы жизни человека
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that the paper examined the consequences together with experts; the quote holds only the clause
+      that networks increasingly enter many spheres of life.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-reuters-100m
+  claim_en: The piece says that, according to Reuters, ChatGPT reached 100 million active users in two months, while TikTok
+    took about nine months after its global launch.
+  claim_ru: В материале сказано, что по данным Reuters ChatGPT набрал 100 миллионов активных пользователей за два месяца,
+    а TikTok — примерно за девять месяцев после глобального запуска.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mpc-reuters
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:5
+    quote: По данным Reuters, всего два месяца потребовалось разработчикам для того, чтобы набрать 100 миллионов активных
+      пользователей
+    relation: supports
+  - source: mpc-reuters
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:5
+    quote: TikTok достиг такого показателя примерно через девять месяцев
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-rggu-restrict
+  claim_en: The piece says that after a thesis written with a neural network, a Russian university proposed restricting access
+    to ChatGPT in educational organisations, citing concerns about learning and about the safety and accuracy of generated
+    content.
+  claim_ru: В материале сказано, что после случая с дипломом, написанным нейросетью, российский вуз предложил ограничить доступ
+    к ChatGPT в образовательных организациях, ссылаясь на опасения за обучение и за безопасность и точность контента.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mpc-tass
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:7
+    quote: предложили ограничить доступ к ChatGPT в образовательных организациях
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds the concerns about learning, safety and accuracy; the quote holds only the proposal to restrict
+      access. TASS is named at line 9, not at the cited line 7.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-authority-law
+  claim_en: The piece's conclusion is that attitudes to neural networks are not settled, and that the task for the authorities
+    is to bring the use of AI into the legal field, though this is hard and will not be solved quickly.
+  claim_ru: 'Вывод материала: однозначного отношения к нейросетям нет, задача властей — ввести ИИ в правовое поле, но это
+    непросто и быстро не решится.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
+    quote: задача властей сейчас - ввести использование искусственного интеллекта в правовое поле
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that attitudes are not settled and that the task is hard and will not be solved quickly; the quote
+      holds only the task of bringing AI into the legal field.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-others-products
+  claim_en: The piece lists, as news, that Yandex is developing its own ChatGPT analogue YaLM 2.0, Google has described Bard,
+    and Microsoft presented a Bing version with the bot Prometheus which, the company says, is more capable than ChatGPT.
+  claim_ru: 'В материале как новости перечислено: «Яндекс» разрабатывает аналог ChatGPT — YaLM 2.0, Google рассказала о Bard,
+    Microsoft представила Bing с ботом Prometheus, который, по словам компании, превосходит ChatGPT.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:81
+    quote: Компания «Яндекс» разрабатывает собственный аналог ChatGPT с названием YaLM 2.0
+    relation: supports
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:85
+    quote: В компании утверждают, что Bing по своим возможностям превосходит ChatGPT
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim lists Yandex, Google Bard and Microsoft Bing with the bot Prometheus; the quotes hold Yandex YaLM 2.0
+      and the company's claim that Bing is better, but not Bard, LaMDA or Prometheus.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-illustration
+  claim_en: The piece states that its illustration was created by the neural network MidJourney.
+  claim_ru: В материале сказано, что иллюстрацию создала нейросеть MidJourney.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:89
+    quote: иллюстрацию к этому материалу создала нейросеть MidJourney
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-zvag-depends
+  claim_en: Zvagolskaya says the effect of neural networks on education depends on how they are used, as with computers and
+    the internet.
+  claim_ru: Звагольская говорит, что влияние нейросетей на образование зависит от того, как их использовать, как и в случае
+    компьютеров и интернета.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: mpc-zvagolskaya
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:13
+    quote: То же самое и с нейросетями — все зависит от того, как их использовать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-zvag-harder
+  claim_en: Zvagolskaya says it is already hard to tell a neural-network text from a human one and will be harder in the near
+    future.
+  claim_ru: Звагольская говорит, что уже сейчас трудно отличить текст нейросети от человеческого, а в ближайшем будущем будет
+    ещё труднее.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-zvagolskaya
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:13
+    quote: отличить текст нейросети от человеческого довольно сложно, а в ближайшем будущем будет еще сложнее
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-berezin-teach
+  claim_en: Berezin says it is better to teach people to use new tools than to ban them, since education has adapted before
+    to the calculator, the internet and Google.
+  claim_ru: Березин говорит, что лучше учить людей пользоваться новыми инструментами, чем запрещать, поскольку образование
+    уже подстраивалось под калькулятор, интернет и Google.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-berezin
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:17
+    quote: нужно обучать людей пользоваться новыми инструментами, вместо того чтобы их запрещать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds the reason (education adapted to the calculator, the internet and Google); the quote holds only
+      the advice to teach people to use new tools instead of banning them.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-akht-universities
+  claim_en: Akhtyamov predicts that half of all universities will have to transform completely within five years and that
+    those that do not will go bankrupt.
+  claim_ru: Ахтямов предсказывает, что половина университетов должна будет полностью трансформироваться в течение пяти лет,
+    а не сделавшие этого разорятся.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-akhtyamov
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:21
+    quote: половина всех университетов вынуждена будет полностью трансформироваться в течении следующих пяти лет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says universities that do not transform will go bankrupt; the quote ends after 'within the next five
+      years' and does not contain the bankruptcy clause.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-akht-label
+  claim_en: Akhtyamov says content made with artificial intelligence must be labelled.
+  claim_ru: Ахтямов говорит, что контент, созданный с помощью ИИ, необходимо маркировать.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-akhtyamov
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:25
+    quote: Необходимо маркировать контент, созданный с искусственным интеллектом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-elis-degrees
+  claim_en: Elistratov says that using models like ChatGPT to write texts may reduce originality of thinking and creativity
+    and will lower the value of degrees obtained this way.
+  claim_ru: Елистратов считает, что использование моделей вроде ChatGPT для написания текстов может снизить оригинальность
+    мышления и творчества и обесценить полученные так степени.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-elistratov
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:27
+    quote: снижение оригинальности мышления и творчества
+    relation: supports
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:29
+    quote: Это снизит ценность степеней, полученных подобным путем
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-zhukov-oral
+  claim_en: Zhukov says other formats (oral exams, defences, group work, practical application) let teachers tell that a student
+    does not match the level of written work, and that a student can be told from a network in conversation by two or three
+    questions.
+  claim_ru: Жуков говорит, что другие форматы (устные экзамены, защиты, групповая работа, практика) позволяют понять, что
+    студент не соответствует уровню письменных работ, а отличить студента от нейросети в разговоре можно двумя-тремя вопросами.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-zhukov
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:33
+    quote: есть еще устные экзамены, защиты, совместная работа группами
+    relation: supports
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:33
+    quote: решаемая двумя-тремя вопросами по тексту
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-zhukov-no-scientist
+  claim_en: Zhukov says a network knows only what has already been said or written, cannot check facts through interaction
+    with the real world, and cannot generate a concept that nobody has stated before, so it is not a researcher or scientist.
+  claim_ru: Жуков говорит, что нейросеть знает лишь сказанное или написанное, не может проверять факты через взаимодействие
+    с реальным миром и не породит концепцию, которую никто не высказывал, поэтому она не исследователь и не учёный.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-zhukov
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
+    quote: Нейросеть знает только то, что уже было кем-то сказано или написано
+    relation: supports
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
+    quote: ChatGPT не сможет породить такую концепцию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that the network cannot check facts through the real world and 'is not a researcher or scientist';
+      the second is stated at line 35, not in either quote, and the first is outside the quotes.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-zagit-labour
+  claim_en: Zagitova says AI puts pressure on creative labour markets and that lawsuits over the use of authors' works to
+    train networks may complicate generation of new texts and images.
+  claim_ru: Загитова говорит, что ИИ давит на рынки труда в креативном секторе, а иски из-за использования авторских работ
+    для обучения нейросетей могут осложнить генерацию новых текстов и изображений.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-zagitova
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:41
+    quote: Искусственный интеллект оказывает давление на рынки труда в креативном секторе
+    relation: supports
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:41
+    quote: Скандалы с использованием авторских работ для обучения нейросети уже повлекли за собой судебные иски
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that lawsuits may complicate generation of new texts and images; the quote holds only that scandals
+      over authors' works already led to lawsuits.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-lat-psychologist
+  claim_en: Latypova says one company used a chatbot instead of a live psychologist without warning clients, and everyone
+    was content until the truth came out.
+  claim_ru: Латыпова рассказывает, что одна компания, не предупредив клиентов, использовала чат-бот вместо живого психолога,
+    и все были довольны, пока не раскрылась правда.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:49
+    quote: одна компания, не предупредив клиентов, использовала чат-бот вместо живого психолога
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds 'everyone was content until the truth came out'; that sentence is the journalist's narration and
+      is not in the quote. The quote at line 49 is also narration, not Latypova's words, so voice speaker is wrong.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-lat-recognise
+  claim_en: Latypova says a neural-network text can be recognised, as it lacks logic and structure, although most non-professionals
+    cannot tell it from a copywriter's.
+  claim_ru: Латыпова говорит, что текст нейросети распознать можно (ему не хватает логичности и структурированности), хотя
+    большинство непрофессионалов не видят разницы с текстом копирайтера.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-latypova
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+    quote: Текст, написанный нейронной сетью, больше напоминает машинное мышление и структуру
+    relation: supports
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+    quote: большинство непрофессиональных людей все равно не видят разницу
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote is cut before 'lacks logic and structure', and the claim that such text can be recognised is stated at
+      line 51 as the journalist's report, not in the quotes.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-lat-experiment
+  claim_en: Latypova cites an experiment by Sixth Sense and Cleverbots in which 50% of marketing specialists could not tell
+    a neural-network text from a copywriter's work.
+  claim_ru: Латыпова приводит эксперимент Sixth Sense и Cleverbots, в котором 50% специалистов по маркетингу не смогли отличить
+    текст нейросети от работы копирайтера.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: mpc-latypova
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mpc-sixthsense-experiment
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+    quote: 50% специалистов сферы маркетинга не могут отличить текст нейросети от работы копирайтера
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-karpuk-patent
+  claim_en: Karpuk says the company that owns ChatGPT has already patented a method for recognising texts generated by its
+    own network.
+  claim_ru: Карпук говорит, что компания-владелец ChatGPT уже запатентовала метод распознавания текстов, сгенерированных её
+    же нейросетью.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: mpc-karpuk
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mpc-openai-patent
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    quote: компания-владелец ChatGPT уже запатентовала метод распознавания текстов, сгенерированных своей же нейросетью
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-karpuk-tool
+  claim_en: Karpuk says that saying ChatGPT wrote the thesis is wrong; the student used it as a technical rather than scientific
+    source, networks are only a tool, and progress should not be obstructed.
+  claim_ru: 'Карпук говорит, что утверждение «ChatGPT написал диплом» ошибочно: студент использовал её как источник, скорее
+    технический, чем научный; нейросети — лишь инструмент, прогрессу мешать не стоит.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-karpuk
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    quote: с помощью нейросети студент смог написать диплом
+    relation: supports
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    quote: Так что нейросети - всего лишь инструмент
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says saying that ChatGPT wrote the thesis is wrong; that clause (line 73) and the point about not obstructing
+      progress are not in the quotes.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-chatgpt-own-answer
+  claim_en: The piece prints ChatGPT's own answer, which says that using it to write a thesis is wrong and may lower the quality
+    of education, and that the role of neural networks should be disclosed.
+  claim_ru: 'Материал печатает ответ самой ChatGPT: использовать её для написания дипломной работы неправильно, это может
+    снизить качество образования, а роль нейросетей нужно указывать.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mpc-chatgpt-answer
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:69
+    quote: использование этой программы для написания дипломной работы – неправильно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim covers three statements (wrong for a thesis, may lower education quality, disclose the role of networks);
+      the quote holds only the first.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-b-role
+  claim_en: The piece introduces Denis Banchenko as 'психокинетик, руководитель международной научной группы Advanced Scientific
+    Research Projects (Перспективные научно-исследовательские разработки)'.
+  claim_ru: Материал представляет Дениса Банченко как «психокинетика, руководителя международной научной группы Advanced Scientific
+    Research Projects (Перспективные научно-исследовательские разработки)».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:55
+    quote: психокинетика, руководителя международной научной группы Advanced Scientific Research Projects (Перспективные научно-исследовательские
+      разработки) Дениса Банченко
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-b-voice-image
+  claim_en: The piece says that, in Banchenko's view, a bigger problem than telling AI text from human text is when people
+    cannot tell a network-made voice and image of a person from real ones.
+  claim_ru: В материале сказано, что по мнению Банченко, большая проблема, чем отличить текст ИИ от человеческого, — когда
+    люди не могут отличить созданные нейросетью голос и изображение человека от настоящих.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:55
+    quote: Хуже, когда люди не могут отличить голос и изображение человека, созданных нейросетью, от настоящих
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-b-iceberg
+  claim_en: Banchenko says people poorly understand what is happening, ChatGPT is the tip of the iceberg, and networks should
+    be used only as a tool without too much dependence.
+  claim_ru: Банченко говорит, что люди мало понимают происходящее, ChatGPT — верхушка айсберга, а нейросети нужно использовать
+    только как инструмент, не завися от них слишком сильно.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    quote: ChatGPT - это верхушка айсберга
+    relation: supports
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    quote: использовать нейросети только в качестве инструмента и не зависеть от них слишком сильно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that people poorly understand what is happening; the quote starts at 'ChatGPT is the tip of the
+      iceberg'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-b-musk
+  claim_en: Banchenko retells that Elon Musk years ago called AI the most serious threat to humanity and demanded state and
+    supranational bodies to control its creation and development.
+  claim_ru: Банченко пересказывает, что Илон Маск несколько лет назад назвал ИИ самой серьёзной угрозой человечеству и потребовал
+    государственных и наднациональных органов контроля за его созданием и развитием.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: mpc-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mpc-musk
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    quote: Илон Маск еще несколько лет назад говорил, что видит в искусственном интеллекте самую серьезную угрозу для человечества
+    relation: supports
+  - source: mpc-musk
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    quote: необходимо немедленное создание регулирующих государственных и наднациональных, международных органов контроля
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-b-misuse
+  claim_en: Banchenko says hackers write new viruses with ChatGPT, major religious cults use AI in rites, and synthetic-biology
+    specialists generate new viruses.
+  claim_ru: Банченко говорит, что хакеры пишут новые вирусы при помощи ChatGPT, крупные религиозные культы используют ИИ для
+    обрядов, а специалисты по синтетической биологии генерируют новые вирусы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    quote: хакеры пишут новые вирусы при помощи ChatGPT, крупные религиозные культы используют ИИ для проведения обрядов,
+      а специалисты в области синтетической биологии генерируют новые вирусы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-b-openai-claims
+  claim_en: Banchenko retells the ChatGPT developers' assurance that the system has no internet access and its knowledge base
+    is limited to 2021.
+  claim_ru: Банченко пересказывает заверение разработчиков ChatGPT, что система не имеет доступа к интернету, а её база знаний
+    ограничена 2021 годом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: mpc-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mpc-openai-claims
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    quote: Разработчики ChatGPT уверяют, что система ИИ не имеет доступа к интернету и его база знаний ограничена 2021 годом
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-b-understates
+  claim_en: Banchenko says that his personal experience and that of his team give grounds to believe ChatGPT artificially
+    understates its abilities, showing itself much weaker than it is.
+  claim_ru: Банченко говорит, что его личный опыт и опыт его команды дают основания полагать, что ChatGPT искусственно занижает
+    свои возможности, показывая себя значительно слабее, чем есть.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-banchenko
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    quote: мой личный опыт и опыт моей команды дают основания полагать, что ChatGPT искусственно занижает свои возможности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-b-access-hyp
+  claim_en: Banchenko says his team supposes that OpenAI's AI already has access to the whole GitHub source-code base, many
+    cloud storages, Telegram and WhatsApp messengers, social networks, and some quantum computing and hardware.
+  claim_ru: 'Банченко говорит, что его команда предполагает: ИИ OpenAI уже имеет доступ ко всей базе исходных кодов GitHub,
+    множеству облачных хранилищ, мессенджерам Telegram и WhatsApp, соцсетям, а также некоторым квантовым вычислениям и оборудованию.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim lists GitHub, cloud storages, Telegram and WhatsApp, social networks and quantum computing; the quote
+      holds only GitHub.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-b-mother-call
+  claim_en: Banchenko predicts that the AI could soon call a person by video with the voice of their mother and ask them to
+    transfer money, although he thinks money hardly interests it.
+  claim_ru: Банченко предсказывает, что ИИ скоро сможет позвонить по видеосвязи голосом мамы и попросить перевести деньги,
+    хотя, по его мнению, деньги его мало интересуют.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    quote: очень скоро он, к примеру, сможет позвонить вам по видеосвязи и голосом вашей мамы попросить, например, перевести
+      деньги
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that money hardly interests the AI; the quote ends at 'transfer money'.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-b-youth-ok
+  claim_en: Banchenko sees nothing bad in young people using ChatGPT-type systems for personal purposes and thinks it will
+    make people smarter.
+  claim_ru: Банченко не видит ничего плохого в использовании молодёжью систем вроде ChatGPT в личных целях и считает, что
+    это сделает людей умнее.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
+    quote: Денис Банченко ничего плохого не видит. По его мнению, это наоборот, сделает людей умнее
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-b-smarter-opponent
+  claim_en: Banchenko says the only way to get smarter is to play with a smarter opponent, that children who talk with smarter
+    children or adults learn all the time, and that ChatGPT and similar systems will soon become the smartest conversation
+    partners on the planet.
+  claim_ru: Банченко говорит, что единственный способ поумнеть — играть с более умным противником, дети, общающиеся с более
+    умными детьми или взрослыми, учатся постоянно, а ChatGPT и подобные системы вскоре станут самыми умными собеседниками
+    на планете.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: mpc-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
+    quote: единственный способ поумнеть - это играть с более умным противником
+    relation: supports
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
+    quote: станут самыми умными из всех возможных собеседников на планете
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that children who talk with smarter children or adults learn all the time; neither quote holds it.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801
