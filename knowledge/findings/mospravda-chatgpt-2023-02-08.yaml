@@ -1445,3 +1445,1994 @@ findings:
   as_of: '2026-12-11'
   checked: '2026-12-11'
   origin: agent:2026-12-11:run-press-0801
+- id: f-mpc-thesis-r1
+  claim_en: The piece says neural networks are increasingly entering many spheres of human life.
+  claim_ru: Материал говорит, что нейросети всё больше вторгаются во многие сферы жизни человека.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:3
+    quote: нейросети все больше вторгаются в многие сферы жизни человека
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-thesis
+- id: f-mpc-thesis-r2
+  claim_en: The piece says Moskovskaya Pravda looked into how this will affect the future together with experts.
+  claim_ru: Материал говорит, что «Московская правда» выясняла вместе с экспертами, как это отразится на нашем будущем.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:3
+    quote: Как это отразится на нашем будущем, «Московская правда» выясняла вместе с экспертами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-thesis
+- id: f-mpc-rggu-restrict-r1
+  claim_en: The piece says that after the scandal over a thesis written by a neural network, the Russian State University
+    for the Humanities proposed restricting access to ChatGPT in educational organisations.
+  claim_ru: Материал говорит, что после скандала с дипломной работой, написанной нейросетью, в РГГУ предложили ограничить
+    доступ к ChatGPT в образовательных организациях.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:7
+    quote: После скандала с дипломной работой, написанной нейросетью, в Российском государственном гуманитарном университете
+      (РГГУ) предложили ограничить доступ к ChatGPT в образовательных организациях
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-rggu-restrict
+- id: f-mpc-rggu-restrict-r2
+  claim_en: The piece says the university voiced concern about the negative effect on learning and about the safety and accuracy
+    of the content the system generates.
+  claim_ru: Материал говорит, что университет выразил опасения по поводу негативного воздействия на обучение, а также по поводу
+    безопасности и точности генерируемого системой контента.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:7
+    quote: выразив опасения «по поводу негативного воздействия на обучение», а также «по поводу безопасности и точности генерируемого
+      системой контента»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-rggu-restrict
+- id: f-mpc-authority-law-r1
+  claim_en: The piece concludes that an unambiguous attitude to neural networks has not yet formed.
+  claim_ru: Материал заключает, что однозначное отношение к нейросетям ещё не сформировано.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
+    quote: однозначное отношение к нейросетям еще не сформировано
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-authority-law
+- id: f-mpc-authority-law-r2
+  claim_en: The piece says that the task of the authorities now is to bring the use of artificial intelligence into the legal
+    field so that new technologies bring only benefit.
+  claim_ru: Материал говорит, что задача властей сейчас — ввести использование искусственного интеллекта в правовое поле,
+    чтобы новые технологии приносили только пользу.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
+    quote: задача властей сейчас - ввести использование искусственного интеллекта в правовое поле, чтобы новые технологии
+      приносили только пользу
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-authority-law
+- id: f-mpc-authority-law-r3
+  claim_en: The piece admits that this task is not easy and is unlikely to be solved quickly.
+  claim_ru: Материал признаёт, что эта задача не из лёгких и решить её быстро вряд ли удастся.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
+    quote: задача эта не из легких, и решить ее быстро вряд ли удастся
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-authority-law
+- id: f-mpc-others-yandex-r1
+  claim_en: The piece reports that Yandex is developing its own analogue of ChatGPT called YaLM 2.0.
+  claim_ru: Материал сообщает, что «Яндекс» разрабатывает собственный аналог ChatGPT под названием YaLM 2.0.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:81
+    quote: Компания «Яндекс» разрабатывает собственный аналог ChatGPT с названием YaLM 2.0
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-others-products
+- id: f-mpc-others-google-r1
+  claim_en: The piece reports that Google has described Bard, an analogue of ChatGPT built on the LaMDA language model.
+  claim_ru: Материал сообщает, что Google рассказала о Bard — аналоге ChatGPT, созданном на базе языковой модели LaMDA.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:83
+    quote: Google тоже рассказала о своем аналоге ChatGPT — сервисе Bard, созданном на базе языковой модели LaMDA
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-others-products
+- id: f-mpc-others-bing-r1
+  claim_en: The piece reports that Microsoft presented a new AI-based version of the Bing search engine with a bot called
+    Prometheus that accepts queries in 100 languages.
+  claim_ru: Материал сообщает, что Microsoft представила новую версию поисковика Bing на основе искусственного интеллекта
+    с ботом Prometheus, принимающим запросы на 100 языках.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:85
+    quote: в Microsoft буквально на днях презентовали новую версию поисковика Bing на основе искусственного интеллекта с ботом
+      Prometheus, который принимает запросы на 100 языках
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-others-products
+- id: f-mpc-others-bing-r2
+  claim_en: The piece says the company claims that Bing exceeds ChatGPT in its capabilities.
+  claim_ru: Материал говорит, что в компании утверждают, что Bing по своим возможностям превосходит ChatGPT.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:85
+    quote: В компании утверждают, что Bing по своим возможностям превосходит ChatGPT
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-others-products
+- id: f-mpc-berezin-teach-r1
+  claim_en: Berezin says one should rather teach people to use new tools instead of banning them.
+  claim_ru: Березин говорит, что скорее нужно обучать людей пользоваться новыми инструментами, вместо того чтобы их запрещать.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:17
+    quote: скорее, нужно обучать людей пользоваться новыми инструментами, вместо того чтобы их запрещать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-berezin-teach
+- id: f-mpc-berezin-teach-r2
+  claim_en: Berezin says that most likely everything will simply adjust to the new realities, as it did with the calculator
+    and everything else.
+  claim_ru: Березин говорит, что, скорее всего, всё просто подстроится под новые реалии, как было с калькулятором и со всем
+    остальным.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:17
+    quote: скорее всего, все просто подстроится под новые реалии, как было с калькулятором и со всем остальным
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-berezin-teach
+- id: f-mpc-akht-universities-r1
+  claim_en: Akhtyamov says half of all universities will have to transform completely within the next five years.
+  claim_ru: Ахтямов считает, что половина всех университетов будет вынуждена полностью трансформироваться в течение следующих
+    пяти лет.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:21
+    quote: половина всех университетов вынуждена будет полностью трансформироваться в течении следующих пяти лет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-akht-universities
+- id: f-mpc-akht-universities-r2
+  claim_en: Akhtyamov says that universities that do not transform will simply go bankrupt.
+  claim_ru: Ахтямов считает, что университеты, которые не трансформируются, просто разорятся.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:21
+    quote: а те, кто этого не сделают, просто разорятся
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-akht-universities
+- id: f-mpc-zhukov-r1
+  claim_en: Zhukov says a neural network knows only what has already been said or written by someone.
+  claim_ru: Жуков говорит, что нейросеть знает только то, что уже было кем-то сказано или написано.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
+    quote: Нейросеть знает только то, что уже было кем-то сказано или написано
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-zhukov-no-scientist
+- id: f-mpc-zhukov-r2
+  claim_en: Zhukov says artificial intelligence cannot yet find out or check facts through interaction with the real world.
+  claim_ru: Жуков говорит, что искусственный интеллект пока не может выяснять или проверять факты через взаимодействие с реальным
+    миром.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
+    quote: Искусственный интеллект пока не может выяснять или проверять факты через взаимодействие с реальным миром
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-zhukov-no-scientist
+- id: f-mpc-zhukov-r3
+  claim_en: Zhukov says ChatGPT will not be able to generate a new scientific concept, because such a concept has not been
+    stated by anyone before.
+  claim_ru: Жуков говорит, что ChatGPT не сможет породить новую научную концепцию, поскольку она не была никем высказана ранее.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
+    quote: ChatGPT не сможет породить такую концепцию, поскольку она не была никем высказана ранее
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-zhukov-no-scientist
+- id: f-mpc-zhukov-r4
+  claim_en: The piece says, citing Zhukov, that a huge body of 'knowledge' and the ability to tell correct facts from marginal
+    opinions statistically does not make a neural network a researcher, still less a scientist.
+  claim_ru: Материал говорит со ссылкой на Жукова, что огромный массив «знаний» и умение статистически отличать правильные
+    факты от маргинальных мнений не делает из нейросети исследователя и тем более ученого.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:35
+    quote: огромный массив «знаний» и умение статистически отличать правильные факты от маргинальных мнений не делает из нейросети
+      исследователя и тем более ученого, отмечает Александр Жуков
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-zhukov-no-scientist
+- id: f-mpc-zagit-r1
+  claim_en: Zagitova says artificial intelligence puts pressure on labour markets in the creative sector.
+  claim_ru: Загитова говорит, что искусственный интеллект оказывает давление на рынки труда в креативном секторе.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:41
+    quote: Искусственный интеллект оказывает давление на рынки труда в креативном секторе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-zagit-labour
+- id: f-mpc-zagit-r2
+  claim_en: Zagitova says scandals over the use of authors' works to train neural networks have already led to lawsuits.
+  claim_ru: Загитова говорит, что скандалы с использованием авторских работ для обучения нейросети уже повлекли за собой судебные
+    иски.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:41
+    quote: Скандалы с использованием авторских работ для обучения нейросети уже повлекли за собой судебные иски
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-zagit-labour
+- id: f-mpc-zagit-r3
+  claim_en: Zagitova says that, because of such lawsuits, in future it may become harder for networks to generate new text
+    or graphic creatives, since owners of AI services may be held liable for plagiarism.
+  claim_ru: Загитова говорит, что из-за таких исков в будущем нейросетям может стать сложнее генерировать новые текстовые
+    или графические креативы, так как владельцев сервисов с ИИ могут привлекать к ответственности за плагиат.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:41
+    quote: Скандалы с использованием авторских работ для обучения нейросети уже повлекли за собой судебные иски. И в будущем
+      это может осложнить процесс генерации нейросетями новых текстовых или графических креативов, потому что владельцев сервисов
+      с ИИ могут привлекать к ответственности за плагиат
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-zagit-labour
+- id: f-mpc-lat-psy-r1
+  claim_en: The piece reports, as told by Latypova, that one company used a chatbot instead of a live psychologist without
+    warning its clients.
+  claim_ru: Материал сообщает со слов Латыповой, что одна компания, не предупредив клиентов, использовала чат-бот вместо живого
+    психолога.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:49
+    quote: как рассказала старший инженер по работе с данными компании «Лаборатория Касперского» Альфия Латыпова, одна компания,
+      не предупредив клиентов, использовала чат-бот вместо живого психолога
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-lat-psychologist
+- id: f-mpc-lat-psy-r2
+  claim_en: The journalist writes that everyone was content with the chatbot psychologist until the truth came out.
+  claim_ru: Журналист пишет, что все были довольны чат-ботом вместо психолога, пока не раскрылась правда.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:49
+    quote: И все были довольны, пока не раскрылась правда
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-lat-psychologist
+- id: f-mpc-lat-rec-r1
+  claim_en: The piece says that, in the expert's opinion, a text written by a neural network can quite possibly be recognised.
+  claim_ru: Материал говорит, что, по мнению эксперта, текст, написанный нейросетью, вполне возможно распознать.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:51
+    quote: по мнению эксперта, распознать его вполне возможно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-lat-recognise
+- id: f-mpc-lat-rec-r2
+  claim_en: Latypova says a text written by a neural network resembles machine thinking and structure and lacks logic and
+    structure.
+  claim_ru: Латыпова говорит, что текст, написанный нейронной сетью, больше напоминает машинное мышление и структуру, ему
+    не хватает логичности и структурированности.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+    quote: Текст, написанный нейронной сетью, больше напоминает машинное мышление и структуру, ему не хватает логичности и
+      структурированности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-lat-recognise
+- id: f-mpc-lat-rec-r3
+  claim_en: Latypova says most non-professionals still see no difference between a text written by a copywriter and one written
+    by a neural network.
+  claim_ru: Латыпова говорит, что большинство непрофессиональных людей всё равно не видят разницы между текстом копирайтера
+    и нейронной сети.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+    quote: большинство непрофессиональных людей все равно не видят разницу между текстом, написанным копирайтером и нейронной
+      сетью
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-lat-recognise
+- id: f-mpc-karpuk-r1
+  claim_en: The piece says, citing the expert, that saying ChatGPT wrote the thesis for the student is wrong because it simply
+    could not do it.
+  claim_ru: 'Материал говорит со ссылкой на эксперта, что утверждать, будто ChatGPT написал диплом за студента, ошибочно:
+    нейросеть просто не сможет этого сделать.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:73
+    quote: говорить о том, что ChatGPT написал диплом за студента - ошибочно, она просто не сможет это сделать, уверен эксперт
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-karpuk-tool
+- id: f-mpc-karpuk-r2
+  claim_en: Karpuk says it would be more correct to say that the student wrote the thesis with the help of a neural network,
+    using it as a source more technical than scientific.
+  claim_ru: Карпук говорит, что правильнее сказать, что студент написал диплом с помощью нейросети, воспользовавшись ею как
+    источником не столько научным, сколько техническим.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    quote: сказать, что с помощью нейросети студент смог написать диплом, формируя запросы, получая ответы, комбинируя их
+      в осмысленный текст, то есть воспользовался ей как источником, не столько научным, сколько техническим – будет куда
+      правильнее
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-karpuk-tool
+- id: f-mpc-karpuk-r3
+  claim_en: Karpuk says a neural network, like all robots, was conceived to simplify routine operations and no more.
+  claim_ru: Карпук говорит, что нейросеть, как и все роботы, задумывалась, чтобы упростить рутинные операции, и не более.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    quote: Нейросеть, как и все роботы, задумывалась, чтобы упростить рутинные операции, и не более
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-karpuk-tool
+- id: f-mpc-karpuk-r4
+  claim_en: Karpuk says progress should not be obstructed, as it is the inevitability of our time.
+  claim_ru: Карпук говорит, что не стоит мешать прогрессу, это неизбежность нашего времени.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    quote: не стоит мешать прогрессу, это неизбежность нашего времени
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-karpuk-tool
+- id: f-mpc-own-answer-r1
+  claim_en: The piece prints ChatGPT's answer, which says that using the program to write a thesis is wrong.
+  claim_ru: Материал приводит ответ ChatGPT, в котором сказано, что использование программы для написания дипломной работы
+    неправильно.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mpc-chatgpt-answer
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:69
+    quote: использование этой программы для написания дипломной работы – неправильно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-chatgpt-own-answer
+- id: f-mpc-own-answer-r2
+  claim_en: The piece prints ChatGPT's answer, which says that such use may lower the quality of education because a person
+    gets a result without real understanding of the subject.
+  claim_ru: Материал приводит ответ ChatGPT, в котором сказано, что такое использование может снизить качество образования,
+    поскольку человек получает результат без реального понимания предмета.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mpc-chatgpt-answer
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:69
+    quote: такое использование может снизить качество образования, поскольку человек получает результат без реального понимания
+      предмета
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-chatgpt-own-answer
+- id: f-mpc-own-answer-r3
+  claim_en: The piece prints ChatGPT's answer, which says that when networks are used for study and scientific work it is
+    important to ensure the honesty of such work by noting the role of neural networks in creating it.
+  claim_ru: Материал приводит ответ ChatGPT, в котором сказано, что при использовании нейросетей для учебных и научных работ
+    важно обеспечить честность таких работ, отмечая роль нейронных сетей в их создании.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mpc-chatgpt-answer
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:71
+    quote: при использовании нейросетей для учебных и научных работ, важно обеспечить честность таких работ, отмечая роль
+      нейронных сетей в их создании
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-chatgpt-own-answer
+- id: f-mpc-iceberg-r1
+  claim_en: Banchenko says people poorly understand what is happening now.
+  claim_ru: Банченко говорит, что люди мало понимают, что сейчас происходит.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    quote: люди мало понимают, что сейчас происходит
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-iceberg
+- id: f-mpc-iceberg-r2
+  claim_en: Banchenko says ChatGPT is the tip of the iceberg.
+  claim_ru: Банченко говорит, что ChatGPT — это верхушка айсберга.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    quote: ChatGPT - это верхушка айсберга
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-iceberg
+- id: f-mpc-iceberg-r3
+  claim_en: Banchenko says it is very important to use neural networks only as a tool and not to depend on them too much.
+  claim_ru: Банченко говорит, что очень важно использовать нейросети только в качестве инструмента и не зависеть от них слишком
+    сильно.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    quote: Очень важно использовать нейросети только в качестве инструмента и не зависеть от них слишком сильно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-iceberg
+- id: f-mpc-access-r1
+  claim_en: Banchenko says his team supposes that OpenAI's AI already has access to the whole GitHub source-code base.
+  claim_ru: 'Банченко говорит, что его команда предполагает: ИИ OpenAI уже имеет доступ ко всей базе исходных кодов GitHub.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-access-hyp
+- id: f-mpc-access-r2
+  claim_en: Banchenko says his team supposes that OpenAI's AI already has access to many cloud data-storage systems.
+  claim_ru: 'Банченко говорит, что его команда предполагает: ИИ OpenAI уже имеет доступ ко множеству облачных систем хранения
+    данных.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub, множеству облачных
+      систем хранения данных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-access-hyp
+- id: f-mpc-access-r3
+  claim_en: Banchenko says his team supposes that OpenAI's AI already has access to the Telegram and WhatsApp messengers.
+  claim_ru: 'Банченко говорит, что его команда предполагает: ИИ OpenAI уже имеет доступ к мессенджерам Telegram и WhatsApp.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub, множеству облачных
+      систем хранения данных, мессенджерам Telegram и WhatsApp
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-access-hyp
+- id: f-mpc-access-r4
+  claim_en: Banchenko says his team supposes that OpenAI's AI already has access to social networks.
+  claim_ru: 'Банченко говорит, что его команда предполагает: ИИ OpenAI уже имеет доступ к социальным сетям.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub, множеству облачных
+      систем хранения данных, мессенджерам Telegram и WhatsApp, социальным сетям
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-access-hyp
+- id: f-mpc-access-r5
+  claim_en: Banchenko says his team supposes that OpenAI's AI already has access to some quantum computing and the corresponding
+    hardware.
+  claim_ru: 'Банченко говорит, что его команда предполагает: ИИ OpenAI уже имеет доступ к некоторым квантовым вычислениям
+    и соответствующему оборудованию.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub, множеству облачных
+      систем хранения данных, мессенджерам Telegram и WhatsApp, социальным сетям, а также некоторым квантовым вычислениям
+      и соответствующему оборудованию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-access-hyp
+- id: f-mpc-mother-r1
+  claim_en: Banchenko says that very soon the AI could, for example, call a person by video link and, in the voice of their
+    mother, ask them to transfer money.
+  claim_ru: Банченко говорит, что очень скоро ИИ, например, сможет позвонить по видеосвязи и голосом матери попросить перевести
+    деньги.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    quote: очень скоро он, к примеру, сможет позвонить вам по видеосвязи и голосом вашей мамы попросить, например, перевести
+      деньги
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-mother-call
+- id: f-mpc-mother-r2
+  claim_en: Banchenko says he thinks money hardly interests the AI.
+  claim_ru: Банченко говорит, что, по его мнению, деньги ИИ мало интересуют.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    quote: хотя думаю деньги его мало интересуют
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-mother-call
+- id: f-mpc-smarter-r1
+  claim_en: Banchenko says the only way to get smarter is to play with a smarter opponent.
+  claim_ru: Банченко говорит, что единственный способ поумнеть — играть с более умным противником.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
+    quote: единственный способ поумнеть - это играть с более умным противником
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-smarter-opponent
+- id: f-mpc-smarter-r2
+  claim_en: Banchenko says children who talk with smarter children or adults in an open, relaxed atmosphere learn whether
+    they want to or not, and all the time.
+  claim_ru: Банченко говорит, что дети, которые общаются с более умными детьми или взрослыми в открытой и непринуждённой атмосфере,
+    учатся, хочешь не хочешь, причём всё время.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
+    quote: Дети, которые общаются с более умными детьми или взрослыми в открытой и непринужденной атмосфере, хочешь не хочешь
+      - учатся, причем все время
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-smarter-opponent
+- id: f-mpc-smarter-r3
+  claim_en: Banchenko says ChatGPT and similar systems will soon become the smartest of all possible conversation partners
+    on the planet.
+  claim_ru: Банченко говорит, что ChatGPT и подобные системы вскоре станут самыми умными из всех возможных собеседников на
+    планете.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
+    quote: ChatGPT и подобные системы вскоре станут самыми умными из всех возможных собеседников на планете
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-mpc-b-smarter-opponent

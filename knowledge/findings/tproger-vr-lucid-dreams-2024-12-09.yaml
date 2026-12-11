@@ -1134,3 +1134,1423 @@ findings:
   as_of: '2026-12-11'
   checked: '2026-12-11'
   origin: agent:2026-12-11:run-press-0801
+- id: f-tvl-inspired-r1
+  claim_en: The author says the article is inspired by the professor's interview for ASRP.media.
+  claim_ru: Автор говорит, что статья вдохновлена интервью профессора для ASRP.media.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tvl-interview
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:5
+    quote: Эта статья вдохновлена интервью профессора для ASRP.media
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-inspired
+- id: f-tvl-inspired-r2
+  claim_en: The author gives the title of that interview as 'Тренировки спортсменов во сне, индукция осознанных сновидений,
+    VR и новые исследования'.
+  claim_ru: Автор называет это интервью «Тренировки спортсменов во сне, индукция осознанных сновидений, VR и новые исследования».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tvl-interview
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:5
+    quote: интервью профессора для ASRP.media под названием «Тренировки спортсменов во сне, индукция осознанных сновидений,
+      VR и новые исследования»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-inspired
+- id: f-tvl-thesis-r1
+  claim_en: The author says Erlacher's research shows that lucid dreams open unique possibilities for training, letting athletes
+    improve their skills right in sleep.
+  claim_ru: 'Автор говорит, что исследования Эрлахера показывают: осознанные сны открывают уникальные возможности для тренировок,
+    позволяя спортсменам улучшать навыки прямо во сне.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tvl-interview
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:3
+    quote: Его исследования показывают, что осознанные сны открывают уникальные возможности для тренировок, позволяя спортсменам
+      улучшать свои навыки прямо во сне
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-thesis
+- id: f-tvl-thesis-r2
+  claim_en: The author says VR becomes a powerful tool that can compensate for the inconsistency of lucid dreams by providing
+    a stable and accessible alternative for modelling training scenarios.
+  claim_ru: Автор говорит, что VR становится мощным инструментом, который может компенсировать непостоянство осознанных сновидений,
+    предоставляя стабильную и доступную альтернативу для моделирования тренировочных сценариев.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tvl-interview
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:3
+    quote: А VR, в свою очередь, становится мощным инструментом, который может компенсировать непостоянство осознанных сновидений,
+      предоставляя стабильную и доступную альтернативу для моделирования тренировочных сценариев
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-thesis
+- id: f-tvl-circuits-r1
+  claim_en: The author says Erlacher's research proved that lucid dreams activate neural circuits similar to those involved
+    in real training.
+  claim_ru: 'Автор говорит, что исследования Эрлахера доказали: осознанные сны активируют нейронные цепи, аналогичные задействованным
+    при реальных тренировках.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tvl-erlacher-research
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:13
+    quote: Его исследования доказали, что ОС активируют нейронные цепи, аналогичные тем, которые задействованы при реальных
+      тренировках
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-circuits
+- id: f-tvl-circuits-r2
+  claim_en: The author says that this activation of similar neural circuits allows skills to be effectively consolidated in
+    sleep.
+  claim_ru: Автор говорит, что такая активация аналогичных нейронных цепей позволяет эффективно закреплять навыки во сне.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tvl-erlacher-research
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:13
+    quote: ОС активируют нейронные цепи, аналогичные тем, которые задействованы при реальных тренировках, что позволяет эффективно
+      закреплять навыки во сне
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-circuits
+- id: f-tvl-phd-r1
+  claim_en: Erlacher says this research began with his doctoral thesis.
+  claim_ru: Эрлахер говорит, что это исследование началось с его докторской диссертации.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:19
+    quote: Это исследование началось еще с моей докторской диссертации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-began-phd
+- id: f-tvl-phd-r2
+  claim_en: Erlacher says that when he defended his doctoral thesis he became interested in whether the lucid-dream state
+    could be used to learn motor skills.
+  claim_ru: Эрлахер говорит, что когда он защищал докторскую диссертацию, ему стало интересно, можно ли использовать состояние
+    осознанного сновидения для обучения моторике.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:19
+    quote: Когда я защищал докторскую диссертацию, мне стало интересно, можно ли использовать состояние осознанного сновидения
+      для обучения моторике
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-began-phd
+- id: f-tvl-finger-r1
+  claim_en: Erlacher says the studies looked for dreamers who practise lucid dreaming, gave them a task to perform and practise
+    in a dream, and then checked whether practice in the dream affects results in the waking state.
+  claim_ru: Эрлахер говорит, что в исследованиях искали сновидцев, практикующих осознанные сны, давали им задание, которое
+    нужно выполнить и потренировать во сне, а затем проверяли, влияет ли практика во сне на результаты в бодрствовании.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tvl-erlacher-research
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:19
+    quote: мы должны были провести исследования, в которых мы искали сновидцев, практикующих ОС, и давали им задание, которое
+      они должны были выполнить и потренировать во сне, а затем проверить, влияет ли практика во сне на результаты в состоянии
+      бодрствования
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-finger-tapping
+- id: f-tvl-finger-r2
+  claim_en: Erlacher says the studies showed that for simple movements such as finger tapping one can really use the lucid-dream
+    state to improve the effectiveness of motor learning.
+  claim_ru: 'Эрлахер говорит, что исследования показали: для простых движений, таких как постукивание пальцами, действительно
+    можно использовать состояние осознанного сновидения для повышения эффективности моторного обучения.'
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tvl-erlacher-research
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:19
+    quote: мы провели несколько исследований на эту тему и смогли показать, что для простых движений, таких как постукивание
+      пальцами, вы действительно можете использовать состояние осознанного сновидения для повышения эффективности моторного
+      обучения
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-finger-tapping
+- id: f-tvl-surveys-r1
+  claim_en: Erlacher says the team checked with questionnaire studies whether athletes have lucid dreams and, if so, how often.
+  claim_ru: Эрлахер говорит, что команда с помощью анкетных исследований проверяла у спортсменов, снятся ли им осознанные
+    сны и как часто.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tvl-erlacher-research
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:19
+    quote: мы проверили у спортсменов с помощью анкетных исследований, снятся ли им осознанные сны, и если да, то как часто
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-athlete-surveys
+- id: f-tvl-surveys-r2
+  claim_en: Erlacher says an interesting result was that at least 20% of the population the team surveyed often have lucid
+    dreams.
+  claim_ru: Эрлахер говорит, что интересным результатом было то, что по крайней мере 20% опрошенного командой населения часто
+    видят осознанные сновидения.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tvl-erlacher-research
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:19
+    quote: Также были получены интересные результаты, что по крайней мере 20% опрошенного нами населения часто видят осознанные
+      сновидения
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-athlete-surveys
+- id: f-tvl-surveys-r3
+  claim_en: Erlacher says that, of those who often have lucid dreams, he thinks 20% also used them to achieve sporting results.
+  claim_ru: Эрлахер говорит, что из тех, кто часто видит осознанные сны, по его мнению, 20% также использовали их для достижения
+    спортивных результатов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tvl-erlacher-research
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:19
+    quote: И из них, я думаю, 20% также использовали их для достижения спортивных результатов
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-athlete-surveys
+- id: f-tvl-interviews-r1
+  claim_en: Erlacher says the team conducted several interviews with athletes who claimed they very often use their lucid
+    dreams for training.
+  claim_ru: Эрлахер говорит, что команда провела несколько интервью со спортсменами, которые утверждали, что очень часто используют
+    свои осознанные сны для тренировок.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tvl-erlacher-research
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:19
+    quote: мы провели несколько интервью со спортсменами, которые утверждали, что очень часто используют свои осознанные сны
+      для тренировок
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-athlete-interviews
+- id: f-tvl-interviews-r2
+  claim_en: Erlacher says the interviews gave several good qualitative results showing that people really use the lucid-dream
+    state for motor activity in sport, for various kinds of anxiety, for training or for something else.
+  claim_ru: 'Эрлахер говорит, что интервью дали несколько хороших качественных результатов: люди действительно используют
+    состояние осознанных сновидений для двигательной активности в спорте, при различных видах тревоги, для тренировки или
+    чего-либо ещё.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tvl-erlacher-research
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:19
+    quote: И в этих интервью мы также получили несколько хороших результатов, показывающих с качественной стороны, что люди
+      действительно используют состояние осознанных сновидений для двигательной активности в спорте, при различных видах тревоги,
+      для тренировки или чего-либо еще
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-athlete-interviews
+- id: f-tvl-injury-r1
+  claim_en: The author says the professor notes that lucid dreams are especially useful for athletes who are recovering from
+    injuries or cannot train in the traditional way.
+  claim_ru: 'Автор говорит, что профессор отмечает: осознанные сны особенно полезны для спортсменов, которые восстанавливаются
+    после травм или не могут тренироваться традиционным способом.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tvl-interview
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:23
+    quote: осознанные сны особенно полезны для спортсменов, которые восстанавливаются после травм или не могут тренироваться
+      традиционным способом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-injury-use
+- id: f-tvl-injury-r2
+  claim_en: 'The author says that, in the professor''s words, it is like mental rehearsal: in sleep athletes not only continue
+    training but hone their skills without extra load on the body.'
+  claim_ru: 'Автор говорит, что, по словам профессора, это как ментальная репетиция: во сне спортсмены не только продолжают
+    тренировки, но и оттачивают навыки без лишней нагрузки на тело.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tvl-interview
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:23
+    quote: 'По его словам, это как ментальная репетиция: во сне спортсмены не только продолжают тренировки, но и оттачивают
+      свои навыки без лишней нагрузки на тело'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-injury-use
+- id: f-tvl-stable-r1
+  claim_en: The piece says Erlacher admits that at present there is no universal method that would guarantee success for everyone
+    in reaching lucid dreams.
+  claim_ru: 'Материал говорит, что Эрлахер признаёт: в настоящее время не существует универсального метода, который гарантировал
+    бы успех всем в достижении осознанных сновидений.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tvl-interview
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:31
+    quote: Как признаёт Эрлахер, в настоящее время не существует универсального метода, который бы гарантировал успех для
+      всех
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-incons-stable
+- id: f-tvl-stable-r2
+  claim_en: The piece says that the Banchenko Algorithm already exists and is a stable method of inducing lucid dreams.
+  claim_ru: Материал говорит, что Алгоритм Банченко уже существует и является стабильным методом индукции осознанных сновидений.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tvl-banchenko-algorithm
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:39
+    quote: уже существует Алгоритм Банченко — стабильный метод индукции осознанных сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-incons-stable
+- id: f-tvl-stable-r3
+  claim_en: The piece says that the Banchenko Algorithm is still at the stage of implementation and that its first results
+    show significant potential for mass use.
+  claim_ru: Материал говорит, что Алгоритм Банченко пока находится в стадии внедрения, а первые результаты демонстрируют значительный
+    потенциал для массового использования.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tvl-banchenko-algorithm
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:39
+    quote: Хотя он пока находится в стадии внедрения, первые результаты демонстрируют значительный потенциал для массового
+      использования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-incons-stable
+- id: f-tvl-stable-r4
+  claim_en: The piece says that this indicates the problem of reliably inducing lucid dreams is gradually being solved.
+  claim_ru: Материал говорит, что это указывает на постепенное решение проблемы стабильного вызова осознанных сновидений.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tvl-banchenko-algorithm
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:39
+    quote: Это говорит о том, что проблема стабильного вызова осознанных сновидений постепенно решается
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-incons-stable
+- id: f-tvl-vr-recovery-r1
+  claim_en: 'The author says VR is useful in the recovery period of athletes after injuries: the technology minimises load
+    on the body while keeping brain activity and supporting the memory of movements.'
+  claim_ru: 'Автор говорит, что VR полезен в период восстановления спортсменов после травм: технология минимизирует нагрузку
+    на тело, сохраняя активность мозга и поддерживая память о движениях.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:49
+    quote: VR также полезен в период восстановления спортсменов после травм. Технология позволяет минимизировать нагрузку
+      на тело, одновременно сохраняя активность мозга и поддерживая память о движениях
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-vr-recovery
+- id: f-tvl-vr-recovery-r2
+  claim_en: The author says the technology is actively used to work with athletes' emotional state, helping them cope with
+    stress or recover after hard competitions.
+  claim_ru: Автор говорит, что технология активно применяется для работы с эмоциональным состоянием спортсменов, помогая справляться
+    со стрессом или восстанавливаться после сложных состязаний.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:49
+    quote: технология активно применяется для работы с эмоциональным состоянием спортсменов, помогая справляться со стрессом
+      или восстанавливаться после сложных состязаний
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-vr-recovery
+- id: f-tvl-vr-limits-r1
+  claim_en: The author says the high cost of VR equipment makes it available only to professional clubs.
+  claim_ru: Автор говорит, что высокая стоимость VR-оборудования делает его доступным лишь для профессиональных клубов.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:57
+    quote: Высокая стоимость оборудования делает их доступными лишь для профессиональных клубов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-vr-limits
+- id: f-tvl-vr-limits-r2
+  claim_en: The author says dizziness and eye fatigue can limit the length of VR sessions.
+  claim_ru: Автор говорит, что головокружение и усталость глаз могут ограничивать длительность VR-сессий.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:57
+    quote: головокружение и усталость глаз могут ограничивать длительность сессий
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-vr-limits
+- id: f-tvl-vr-limits-r3
+  claim_en: The author says technical difficulties such as response delays and a lack of realistic sports simulations also
+    need to be solved.
+  claim_ru: Автор говорит, что технические сложности, такие как задержки в отклике и недостаток реалистичных спортивных симуляций,
+    также требуют решения.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:59
+    quote: Технические сложности, такие как задержки в отклике и недостаток реалистичных спортивных симуляций, также требуют
+      решения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-vr-limits
+- id: f-tvl-vr-limits-r4
+  claim_en: The author says many VR applications are oriented to general fitness rather than to the professional needs of
+    athletes.
+  claim_ru: Автор говорит, что многие VR-приложения ориентированы на общий фитнес, а не на профессиональные потребности спортсменов.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:59
+    quote: Многие VR-приложения ориентированы на общий фитнес, а не на профессиональные потребности спортсменов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-vr-limits
+- id: f-tvl-compare-r1
+  claim_en: 'The author says lucid dreams offer unlimited possibilities: in a dream one can train skills without technical
+    limits and completely free of charge.'
+  claim_ru: 'Автор говорит, что осознанные сны предлагают безграничные возможности: во сне можно тренировать навыки без технических
+    ограничений и совершенно бесплатно.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:65
+    quote: 'ОС предлагает безграничные возможности: во сне можно тренировать навыки без технических ограничений и совершенно
+      бесплатно'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-compare
+- id: f-tvl-compare-r2
+  claim_en: The author says that reaching a lucid dream requires time and discipline.
+  claim_ru: Автор говорит, что достижение осознанного сна требует времени и дисциплины.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:65
+    quote: Однако их достижение требует времени и дисциплины
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-compare
+- id: f-tvl-compare-r3
+  claim_en: The author says VR provides quick access to training with a high degree of realism.
+  claim_ru: Автор говорит, что VR обеспечивает быстрый доступ к тренировкам с высокой степенью реализма.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:67
+    quote: VR обеспечивает быстрый доступ к тренировкам с высокой степенью реализма
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-compare
+- id: f-tvl-compare-r4
+  claim_en: The author says VR remains costly, requires physical equipment and has limitations such as fatigue and dependence
+    on the quality of the simulation.
+  claim_ru: Автор говорит, что VR остаётся дорогостоящим, требует физического оборудования и имеет ограничения, такие как
+    утомляемость и зависимость от качества симуляции.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:67
+    quote: эта технология остаётся дорогостоящей, требует физического оборудования и имеет свои ограничения, такие как утомляемость
+      и зависимость от качества симуляции
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-compare
+- id: f-tvl-mass-r1
+  claim_en: The author predicts that athletes, artists, programmers and even surgeons will be able to get the most out of
+    these innovations.
+  claim_ru: Автор предсказывает, что спортсмены, художники, программисты и даже хирурги смогут извлекать максимум из этих
+    инноваций.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:80
+    quote: Спортсмены, художники, программисты и даже хирурги смогут извлекать максимум из этих инноваций
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-mass-use
+- id: f-tvl-mass-r2
+  claim_en: The author predicts that this will turn scientific experiments into mass and accessible solutions.
+  claim_ru: Автор предсказывает, что это превратит научные эксперименты в массовые и доступные решения.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:80
+    quote: что превратит научные эксперименты в массовые и доступные решения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tvl-mass-use

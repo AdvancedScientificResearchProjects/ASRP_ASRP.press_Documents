@@ -3,15 +3,15 @@ corner: press
 type: content-hub
 counts:
   documents: 28
-  findings: 617
+  findings: 806
   sources: 184
   sources_before_dedup: 190
   sources_identified: 79
   core: 161
-  runs: 17
-  record_status_proven: 284
-  record_status_stated: 183
-  record_status_open: 150
+  runs: 19
+  record_status_proven: 411
+  record_status_stated: 243
+  record_status_open: 152
   record_status_refuted: 0
 assembled:
   at: '2026-12-09'

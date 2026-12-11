@@ -43,6 +43,10 @@ documents:
   notes_en: Strict semantic pass. Four findings failed (split attribution, mistranslated term, uncited comparison, inferred
     inconsistency). Six core findings promoted; falsifiability, alternatives and assumptions filled for three causal/mechanism
     ones. All four internal links and both research links hold (checked in the target texts and the catalog).
+  notes_ru: Строгий семантический проход. Четыре находки не прошли (расщеплённая атрибуция, неверно переведённый термин, непроцитированное
+    сравнение, выведенное несоответствие). Шесть находок повышены до ядра; опровержимость, альтернативы и допущения заполнены
+    для трёх причинных/механистических. Все четыре внутренние связи и обе связи с исследованиями держатся (проверены в целевых
+    текстах и каталоге).
 - path: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
   findings_checked: 49
   passed: 45
@@ -61,6 +65,12 @@ documents:
     cites downgraded to related; two research links explains/direct downgraded to same_topic; one finding reference dropped
     because its finding failed. Note: f-ed-econ-nutrients-diet is a teaching at E1 (standard K21 expects E0); evidence_level
     not changed.'
+  notes_ru: 'Строгий семантический проход. Четыре находки не прошли (неверное утверждение в настоящем времени, название, восстановленное
+    из URL, два слитых утверждения). Десять находок повышены до ядра, опровержимость заполнена для трёх. Находка о доле какао
+    переведена в study-text, так как опирается на рыночную статью; настоящее имя частного лица убрано из одного утверждения.
+    Связи: одна внутренняя cites понижена до related; две связи с исследованиями explains/direct понижены до same_topic; одна
+    ссылка на находку убрана, потому что находка не прошла. Примечание: f-ed-econ-nutrients-diet — teaching на E1 (стандарт
+    K21 ожидает E0); evidence_level не менялся.'
 - path: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat
   findings_checked: 20
   passed: 19
@@ -72,4 +82,7 @@ documents:
   links_removed: 0
   notes_en: Strict semantic pass; one finding failed as a merge of three statements. Links to two related articles checked
     (both name the BFS nutrition-by-genetic-code system). No research-catalog link applies.
+  notes_ru: Строгий семантический проход; одна находка не прошла как слияние трёх утверждений. Связи с двумя родственными
+    статьями проверены (обе называют систему BFS питания по генетическому коду). Подходящей связи с каталогом исследований
+    нет.
 notes: Strict default-reject semantic verifier; not the writer of the records.

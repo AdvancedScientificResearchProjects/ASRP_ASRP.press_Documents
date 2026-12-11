@@ -40,6 +40,11 @@ documents:
     attribution confirmed in context (lines 97, 107, 140, 163, 175, 179). Own-text passes set to proven. The investor definition
     was added to rests_on because the thesis is the general explainer. The internal link to the failed-investment-search piece
     holds as related (same ASRP person, investment theme). No research links in the catalog fit.
+  notes_ru: Одиннадцать находок проверены по article.ru.md (пояснительный материал 1prime.ru, зеркало на русском); все проходят,
+    атрибуция выступающих подтверждена в контексте (строки 97, 107, 140, 163, 175, 179). Проходы own-text отмечены proven.
+    Определение инвестора добавлено в rests_on, потому что тезис — общий пояснительный. Внутренняя связь с материалом о неудачном
+    поиске инвестиций держится как related (тот же человек из ASRP, тема инвестиций). Связей с исследованиями в каталоге,
+    которые подходили бы, нет.
 - path: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
   findings_checked: 15
   passed: 10
@@ -58,6 +63,11 @@ documents:
     to the market statement, the common-items list, the review credit, the aromatherapists'' claim, the entertainment layer
     and the safety caveat. No research links; the catalog entries on dream markets concern the ASRP exchange, not this goods-and-services
     overview.'
+  notes_ru: 'Пятнадцать находок проверены по article.ru.md. Пять не прошли: абзацы о лекарствах, травах, нутриентах и еде
+    связаны с обзором Банченко только по умозаключению, потому что текст нигде не говорит, что эти абзацы пересказывают его.
+    Ядро ограничено утверждением о рынке, списком общих предметов, указанием на обзор, утверждением ароматерапевтов, развлекательным
+    слоем и предостережением о безопасности. Связей с исследованиями нет; записи каталога о рынках сновидений касаются биржи
+    ASRP, а не этого обзора товаров и услуг.'
 - path: press-mentions/alimentation-based-on-genetic-code
   findings_checked: 25
   passed: 23
@@ -74,4 +84,10 @@ documents:
     claim, BFS, the nutrigenetics caveat, the Hayflick limit, the ageing-business claim and the ecosystem need; causal and
     prediction core findings got falsifiability, alternatives and assumptions. Links checked: economy-of-dreams does describe
     BFS (line 73). No research links in the catalog fit.'
+  notes_ru: 'Двадцать пять находок проверены по article.ru.md. Две не прошли: выведенное несоответствие «половина смертей»
+    требует арифметики, которой в тексте нет, а находка о подписи сливает подпись с непроцитированной заметкой о происхождении.
+    Проходы own-text отмечены proven (документ сам это говорит). Ядро охватывает цифры ВОЗ, утверждение о питании и сердце,
+    средиземноморское утверждение, BFS, оговорку о нутригенетике, предел Хейфлика, утверждение о бизнесе на старении и потребность
+    экосистемы; причинные и прогностические находки ядра получили опровержимость, альтернативы и допущения. Связи проверены:
+    economy-of-dreams действительно описывает BFS (строка 73). Подходящих связей с исследованиями в каталоге нет.'
 notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -163,6 +163,28 @@ sources:
     note: 'page title: U.S. Copyright Office Public Records System'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: official public record page (U.S. Copyright Office) linked as ASRP''s Body Food System concept.
+      Identified (resolution: resolved) by script (http-get); only the page title was checked (''page title: U.S. Copyright
+      Office Public Records System''); not opened here, so the content was not read. Retraction status: not recorded. ASRP-affiliated;
+      not independent of ASRP. Level E1 records only that a document with this link or identifier is named; its quality is
+      not judged.'
+    notes_ru: 'Вид источника: страница официального публичного реестра (Бюро авторских прав США), данная ссылкой как концепция
+      Body Food System ASRP. Идентифицирован (resolution: resolved) скриптом (http-get); проверено только название страницы
+      (''page title: U.S. Copyright Office Public Records System''); здесь не открывался, содержание не читалось. Статус отзыва:
+      не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень E1 фиксирует лишь, что назван документ с этой ссылкой
+      или идентификатором; качество не оценивалось.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: author-courses-nutrition
   kind: course
   title: The author's own courses, in which the Mediterranean diet is used
@@ -369,6 +391,24 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: report or review named in the text. Not assessable — not identified. Nothing is known beyond
+      the article''s mention. Retraction status: not recorded. ASRP-affiliated; not independent of ASRP. Level E0: nothing
+      identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: отчёт или обзор, названный в тексте. Оценить нельзя — не идентифицирован. Сверх упоминания в
+      статье ничего не известно. Статус отзыва: не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень E0: идентифицированного
+      материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: banchenko-market-paper
   kind: asrp-study
   title: 'Funding for fundamental science research based on blockchain technologies: «Banchenko Market» (Lucid Dreams Market)'
@@ -636,6 +676,24 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: journal or similar article named in the text. Not assessable — not identified. Nothing is known
+      beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
+      identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: статья (журнальная или подобная), названная в тексте. Оценить нельзя — не идентифицирован. Сверх
+      упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: btc-nft-experts-implicit
   kind: unspecified
   title: Unnamed experts and forecasts on cryptocurrency interest and bitcoin price
@@ -902,6 +960,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0304
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: dataset named in the text. Not assessable — not identified. Nothing is known beyond the article''s
+      mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing identified shows data;
+      nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: набор данных, названный в тексте. Оценить нельзя — не идентифицирован. Сверх упоминания в статье
+      ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень E0: идентифицированного
+      материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: ed-army-collection-2019
   kind: media-article
   title: '''Super-soldier for wars of the future'', Armeyskiy Sbornik (Ministry of Defence journal), February 2019'
@@ -1167,6 +1243,24 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: work, result or project named in the text. Not assessable — not identified. Nothing is known
+      beyond the article''s mention. Retraction status: not recorded. ASRP-affiliated; not independent of ASRP. Level E0:
+      nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: работа, результат или проект, названные в тексте. Оценить нельзя — не идентифицирован. Сверх
+      упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: ed-kaplan-meditation
   kind: other
   title: Research on meditative practices by 'professor Kaplan'
@@ -1498,6 +1592,26 @@ sources:
     note: 'page title: Предел Хейфлика — Википедия'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: encyclopedia page (Wikipedia) linked in the text. Identified (resolution: resolved) by script
+      (http-get); only the page title was checked (''page title: Предел Хейфлика — Википедия''); not opened here, so the content
+      was not read. Retraction status: not recorded. Independence from ASRP: not recorded. Level E1 records only that a document
+      with this link or identifier is named; its quality is not judged.'
+    notes_ru: 'Вид источника: страница энциклопедии (Википедия), данная ссылкой в тексте. Идентифицирован (resolution: resolved)
+      скриптом (http-get); проверено только название страницы (''page title: Предел Хейфлика — Википедия''); здесь не открывался,
+      содержание не читалось. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень E1 фиксирует
+      лишь, что назван документ с этой ссылкой или идентификатором; качество не оценивалось.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: insomnia-literature-implicit
   kind: unspecified
   title: Unnamed research and medical consensus on insomnia ('research has proven', sleep hygiene, risk groups)
@@ -1527,6 +1641,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0301
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
+      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: iqdrop-aberkane
   kind: book
   title: Idriss Aberkane, 'Свободу мозгу!' (Russian title as printed), quoted by Tsivin
@@ -1656,6 +1788,24 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: work, result or project named in the text. Not assessable — not identified. Nothing is known
+      beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
+      identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: работа, результат или проект, названные в тексте. Оценить нельзя — не идентифицирован. Сверх
+      упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: iqdrop-goleman
   kind: book
   title: Daniel Goleman, 'Эмоциональный интеллект' (Russian title as printed), cited by Krupchatnikova
@@ -1750,6 +1900,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0502
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
+      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: iqdrop-lynn
   kind: other
   title: Richard Lynn's finding on IQ of Americans, Europeans and Australians, as retold in the text
@@ -1787,6 +1955,24 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: work, result or project named in the text. Not assessable — not identified. Nothing is known
+      beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
+      identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: работа, результат или проект, названные в тексте. Оценить нельзя — не идентифицирован. Сверх
+      упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: iqdrop-medinsky-2013
   kind: other
   title: Statement of the Minister of Culture Vladimir Medinsky in 2013 that 35% of people do not read literature after school,
@@ -1884,6 +2070,24 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: work, result or project named in the text. Not assessable — not identified. Nothing is known
+      beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
+      identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: работа, результат или проект, названные в тексте. Оценить нельзя — не идентифицирован. Сверх
+      упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: iqdrop-tsivin
   kind: interview
   title: Konstantin Tsivin, business mentor, quoted expert
@@ -1950,6 +2154,24 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: journal or similar article named in the text. Not assessable — not identified. Nothing is known
+      beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
+      identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: статья (журнальная или подобная), названная в тексте. Оценить нельзя — не идентифицирован. Сверх
+      упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: keys-aif-literature-implicit
   kind: unspecified
   title: Unnamed data and practice referred to by speakers (post-traumatic therapy data, 'our research')
@@ -2059,6 +2281,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0501
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
+      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: ld-pravda-interview
   kind: media-article
   title: Pravda.Ru interview with T. Blokhina and D. Banchenko (named in the text as the place the interview was given)
@@ -2217,6 +2457,24 @@ sources:
       carried over from input: probable'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: news or magazine item named in the text. Not assessable — not identified. Nothing is known
+      beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
+      identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: новостной или журнальный материал, названный в тексте. Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: ldru-nft-token
   kind: other
   title: NFT token on Rarible tied to the start of the study (link printed in the article)
@@ -2253,6 +2511,28 @@ sources:
     note: 'page title: 404 - Page Not Found | Rarible'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: NFT token page on a marketplace (Rarible), linked in the text and tied to an ASRP study. Identified
+      (resolution: resolved) by script (http-get); only the page title was checked (''page title: 404 - Page Not Found | Rarible'');
+      not opened here, so the content was not read. The title returned reads ''404 - Page Not Found'', so the token page may
+      no longer be available. Retraction status: not recorded. ASRP-affiliated; not independent of ASRP. Level E1 records
+      only that a document with this link or identifier is named; its quality is not judged.'
+    notes_ru: 'Вид источника: страница NFT-токена на торговой площадке (Rarible), данная ссылкой в тексте и связанная с исследованием
+      ASRP. Идентифицирован (resolution: resolved) скриптом (http-get); проверено только название страницы (''page title:
+      404 - Page Not Found | Rarible''); здесь не открывался, содержание не читалось. Возвращённое название — ''404 - Page
+      Not Found'', поэтому страница токена, возможно, больше недоступна. Статус отзыва: не зафиксирован. Связан с ASRP; не
+      независим от ASRP. Уровень E1 фиксирует лишь, что назван документ с этой ссылкой или идентификатором; качество не оценивалось.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: monroe-institute-keys-aif
   kind: other
   title: Feedback methods of the Monroe institute, USA (as named by Polyakov)
@@ -2642,6 +2922,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0502
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
+      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: mot-soc-ecol-page
   kind: web
   title: Web page linked as the 'project of the research institute on methods of immersion and living of lucid-dream experience'
@@ -2874,6 +3172,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0303
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
+      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: mp-spcn-2022-report
   kind: report
   title: Report of the Banchenko team on rhythms of the human body and early diagnostics of diseases, presented at the international
@@ -3456,6 +3772,24 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: news or magazine item named in the text. Not assessable — not identified. Nothing is known
+      beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
+      identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: новостной или журнальный материал, названный в тексте. Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: nrev-atlantis-tradition
   kind: tradition
   title: Reports about an artefact from the time of Atlantis in Ancient Egypt, the 'reading machine of the Atlanteans' ('Crown
@@ -3483,6 +3817,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0502
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: oral or esoteric tradition or claims of practitioners, not a document. Not assessable — not
+      identified. Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP:
+      not recorded. Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: устная или эзотерическая традиция либо утверждения практиков, а не документ. Оценить нельзя
+      — не идентифицирован. Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от
+      ASRP: не зафиксирована. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: nrev-banchenko
   kind: interview
   title: Denis Banchenko, interviewee in the Argumenty i Fakty Samara piece 'Who will lead the neurorevolution?'
@@ -3714,6 +4066,24 @@ sources:
       doi:10.54503/0002-3035-2023-58.3-347 sim=0.27 | no public record found automatically; carried over from input: probable'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: book (collected volume) with title, year and editor printed in the text. Not assessable — not
+      identified. Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP:
+      not recorded. Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: книга (сборник) с названием, годом и редактором, напечатанными в тексте. Оценить нельзя — не
+      идентифицирован. Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP:
+      не зафиксирована. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: nrev-larson-2008
   kind: article
   title: William Larson's article published in 2008 on the site of the US Department of Energy Office of Scientific and Technical
@@ -3787,6 +4157,24 @@ sources:
       carried over from input: probable | no Wikipedia hit for ''Neuralink'''
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: work, result or project named in the text. Not assessable — not identified. Nothing is known
+      beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
+      identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: работа, результат или проект, названные в тексте. Оценить нельзя — не идентифицирован. Сверх
+      упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: nrev-noetic-monroe-darpa
   kind: other
   title: Research and contracts of the Institute of Noetic Sciences and the Monroe Institute with DARPA and the US Department
@@ -3920,6 +4308,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0502
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
+      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: nrev-student-video
   kind: video
   title: A video found by a classmate at the Moscow Aviation Institute showing a pulsed gas-dynamic engine and a parabolic
@@ -3980,6 +4386,26 @@ sources:
     note: 'page title: Нутригенетика — Википедия'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: encyclopedia page (Wikipedia) linked in the text. Identified (resolution: resolved) by script
+      (http-get); only the page title was checked (''page title: Нутригенетика — Википедия''); not opened here, so the content
+      was not read. Retraction status: not recorded. Independence from ASRP: not recorded. Level E1 records only that a document
+      with this link or identifier is named; its quality is not judged.'
+    notes_ru: 'Вид источника: страница энциклопедии (Википедия), данная ссылкой в тексте. Идентифицирован (resolution: resolved)
+      скриптом (http-get); проверено только название страницы (''page title: Нутригенетика — Википедия''); здесь не открывался,
+      содержание не читалось. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень E1 фиксирует
+      лишь, что назван документ с этой ссылкой или идентификатором; качество не оценивалось.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: openai-chatgpt-3-5
   kind: other
   title: OpenAI language model ChatGPT-3.5 (written "ChatGPT3.5")
@@ -4170,6 +4596,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0501
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
+      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: pn-pubmed-9690142
   kind: article
   title: Linked PubMed record 9690142, given as other studies confirming pineal calcification as a cause of sleep disorder
@@ -4237,6 +4681,26 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0501
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: journal or similar article named in the text. Identified only as probable (from background
+      knowledge recorded in the source note, no link or identifier printed); not opened, the match to the exact work is unconfirmed.
+      Retraction status: not recorded. Independence from ASRP: independent of ASRP (as recorded). Level E1 records only that
+      a work of this description is named; its quality is not judged.'
+    notes_ru: 'Вид источника: статья (журнальная или подобная), названная в тексте. Опознан лишь как вероятный (по общим знаниям,
+      записанным в примечании к источнику; ссылка или идентификатор не напечатаны); не открывался, точное соответствие работе
+      не подтверждено. Статус отзыва: не зафиксирован. Независимость от ASRP: независим от ASRP (по записи). Уровень E1 фиксирует
+      лишь, что назван материал такого описания; качество не оценивалось.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: pn-team-study
   kind: own-publication
   title: Unnamed recent study 'by our team' on the effects of sleep deficit (memory, attention, reactions, stress, mood, diseases,
@@ -4265,6 +4729,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0501
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: ASRP''s own unnamed recent study (''by our team''). Not assessable — not identified. Nothing
+      is known beyond the article''s mention. Retraction status: not recorded. ASRP-affiliated; not independent of ASRP. Level
+      E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: собственное безымянное недавнее исследование ASRP («нашей командой»). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: polyakov-speaker-keys-aif
   kind: interview
   title: Aleksandr Polyakov as a speaker in the AiF-Samara piece
@@ -4348,6 +4830,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0305
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: independent
+      of ASRP (as recorded). Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: независим от ASRP
+      (по записи). Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: pr-earlier-studies
   kind: unspecified
   title: Earlier research on the topic (by the same group), not named
@@ -4376,6 +4876,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0503
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. ASRP-affiliated; not independent of
+      ASRP. Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: pr-preprint
   kind: preprint
   title: Preprint of the dream-synchronisation article by the group led by Denis Banchenko (OSF, January 2024; title not printed
@@ -4418,6 +4936,28 @@ sources:
     note: OSF preprint of the dream-synchronisation article (published as IIMJ 10.33140/iimj.02.01.06).
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: preprint (OSF) of an ASRP dream-synchronisation article. Identified by script (crossref, openalex);
+      the record keeps a DOI and link. Not opened for this appraisal, so the content was not read; the match with a specific
+      ASRP paper is not verified by the article, which prints no title. Retraction status: recorded as not retracted. ASRP-affiliated;
+      not independent of ASRP. Peer review: recorded as none (a preprint); the record notes it was later published as a journal
+      article. Level E1 records only that a document with this link or identifier is named; its quality is not judged.'
+    notes_ru: 'Вид источника: препринт (OSF) статьи ASRP о синхронизации сновидений. Опознан скриптом (crossref, openalex);
+      в записи есть DOI и ссылка. Для этой оценки не открывался, содержание не читалось. Соответствие конкретной работе ASRP
+      статьёй не подтверждено: название в ней не напечатано. Статус отзыва: в записи отмечено «не отозван». Связан с ASRP;
+      не независим от ASRP. Рецензирование: в записи «нет» (препринт); в записи отмечено, что позднее опубликован как журнальная
+      статья. Уровень E1 фиксирует лишь, что назван документ с этой ссылкой или идентификатором; качество не оценивалось.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: prime-moex-25m-investors
   kind: media-article
   title: 1prime.ru news item 20230505/840541698 on private investors on the Moscow Exchange (linked from the word 'превысило')
@@ -4506,6 +5046,24 @@ sources:
   as_of: '2026-12-11'
   checked: '2026-12-11'
   origin: agent:2026-12-11:run-press-0801
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: ASRP''s own research protocols, said to be on ResearchGate. Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. ASRP-affiliated; not independent of
+      ASRP. Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: собственные исследовательские протоколы ASRP, по словам автора размещённые на ResearchGate.
+      Оценить нельзя — не идентифицирован. Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Связан
+      с ASRP; не независим от ASRP. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: rfl-banchenko
   kind: interview
   title: Denis Banchenko, speaker in the piece (general director and founder of the company Advanced Scientific Resaerch Projects
@@ -4744,6 +5302,24 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: oral or esoteric tradition or claims of practitioners, not a document. Not assessable — not
+      identified. Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP:
+      not recorded. Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: устная или эзотерическая традиция либо утверждения практиков, а не документ. Оценить нельзя
+      — не идентифицирован. Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от
+      ASRP: не зафиксирована. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: sala-pharma-literature-implicit
   kind: unspecified
   title: Unnamed scientific observations on drugs and lucid-dream ability
@@ -5030,6 +5606,24 @@ sources:
   as_of: '2026-12-11'
   checked: '2026-12-11'
   origin: agent:2026-12-11:run-press-0801
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: interview named as the article''s inspiration. Not assessable — not identified. Nothing is
+      known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0:
+      nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: интервью, названное источником вдохновения статьи. Оценить нельзя — не идентифицирован. Сверх
+      упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: tp-ai-article
   kind: media-article
   title: Как ИИ помогает изучать осознанные сновидения (earlier tproger article linked in the text)
@@ -5162,6 +5756,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0501
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
+      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: tp-meme-theory
   kind: other
   title: Theory of memes and tag-memes (named as the basis of the hypothesis)
@@ -5197,6 +5809,26 @@ sources:
     note: bundle/approximate mention; only one page checked
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: theory named in the text without author or title (matched only to a general encyclopedia page).
+      Identified only as probable (by script: wikipedia-opensearch, http-get; ''bundle/approximate mention; only one page
+      checked''); not opened, the match to the exact work is unconfirmed. Retraction status: not recorded. Independence from
+      ASRP: not recorded. Level E1 records only that a work of this description is named; its quality is not judged.'
+    notes_ru: 'Вид источника: теория, названная в тексте без автора и названия (сопоставлена лишь с общей страницей энциклопедии).
+      Опознан лишь как вероятный (скриптом: wikipedia-opensearch, http-get; ''bundle/approximate mention; only one page checked'');
+      не открывался, точное соответствие работе не подтверждено. Статус отзыва: не зафиксирован. Независимость от ASRP: не
+      зафиксирована. Уровень E1 фиксирует лишь, что назван материал такого описания; качество не оценивалось.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: tp-osf-study
   kind: asrp-study
   title: Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including
@@ -5623,6 +6255,24 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0302
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
+      Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
+      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
+      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: tvl-banchenko-algorithm
   kind: asrp-study
   title: The 'Banchenko algorithm' of lucid-dream induction, as named in the piece
@@ -5742,6 +6392,26 @@ sources:
   as_of: '2026-12-11'
   checked: '2026-12-11'
   origin: agent:2026-12-11:run-press-0801
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: ASRP.media interview with a professor, named as the article''s inspiration. Identified only
+      as probable: the article prints the interview title but no link or identifier; not opened, and whether a published item
+      matches is unconfirmed. Retraction status: not recorded. ASRP-affiliated; not independent of ASRP. Level E1 records
+      only that a work of this description is named; its quality is not judged.'
+    notes_ru: 'Вид источника: интервью ASRP.media с профессором, названное источником вдохновения статьи. Опознан лишь как
+      вероятный: статья печатает название интервью, но не ссылку и не идентификатор; не открывался, соответствие опубликованному
+      материалу не подтверждено. Статус отзыва: не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень E1 фиксирует
+      лишь, что назван материал такого описания; качество не оценивалось.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'
 - id: typescript-docs-implicit
   kind: other
   title: TypeScript language (static typing over JavaScript), described without a reference
@@ -5906,3 +6576,21 @@ sources:
       | no public record found automatically; carried over from input: probable'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Kind of source: report or review named in the text. Not assessable — not identified. Nothing is known beyond
+      the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing identified
+      shows data; nothing is guessed about its quality.'
+    notes_ru: 'Вид источника: отчёт или обзор, названный в тексте. Оценить нельзя — не идентифицирован. Сверх упоминания в
+      статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень E0: идентифицированного
+      материала с данными нет; о качестве ничего не угадывается.'
+    appraised_by: agent:sonnet:run-press-0901
+    appraised_at: '2026-12-11'

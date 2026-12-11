@@ -1107,3 +1107,1302 @@ findings:
   as_of: '2026-12-11'
   checked: '2026-12-11'
   origin: agent:2026-12-11:run-press-0801
+- id: f-tnh-bernadotte-bio-r1
+  claim_en: The dossier says Bernadotte actively develops the field of mathematical modelling of brain signals and the creation
+    of neurointerfaces for intelligent systems.
+  claim_ru: Досье говорит, что Бернадотт активно развивает область математического моделирования сигналов мозга и создания
+    нейроинтерфейсов для интеллектуальных систем.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:21
+    quote: Александра активно развивает область математического моделирования сигналов мозга и создания нейроинтерфейсов для
+      интеллектуальных систем
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-bernadotte-bio
+- id: f-tnh-bernadotte-bio-r2
+  claim_en: The dossier says that under Bernadotte's leadership technologies for controlling robotic devices, diagnostics,
+    rehabilitation and cognitive training were developed.
+  claim_ru: Досье говорит, что под руководством Бернадотт были разработаны технологии управления роботизированными устройствами,
+    диагностики, реабилитации и когнитивной тренировки.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:21
+    quote: Под её руководством были разработаны технологии управления роботизированными устройствами, диагностики, реабилитации
+      и когнитивной тренировки
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-bernadotte-bio
+- id: f-tnh-banchenko-bio-r1
+  claim_en: The dossier calls Denis Banchenko the founder and head of the independent international research group ASRP and
+    a researcher in metapsychology and neurophysiology.
+  claim_ru: Досье называет Дениса Банченко основателем и руководителем независимой международной научно-исследовательской
+    группы ASRP и исследователем в области метапсихологии и нейрофизиологии.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:25
+    quote: Основатель и руководитель независимой международной научно-исследовательской группы ASRP, исследователь в области
+      метапсихологии и нейрофизиологии
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-banchenko-bio
+- id: f-tnh-banchenko-bio-r2
+  claim_en: The dossier says Banchenko studies transcendent and metacognitive states of consciousness and their effect on
+    human behaviour.
+  claim_ru: Досье говорит, что Банченко изучает трансцендентные и метакогнитивные состояния сознания и их влияние на поведение
+    человека.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:25
+    quote: Он изучает трансцендентные и метакогнитивные состояния сознания и их влияние на поведение человека
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-banchenko-bio
+- id: f-tnh-inspired-r1
+  claim_en: The author says the article was inspired by the interview 'У Вас – match!' Будущее HR и синхронизация состояний
+    with two key scientists.
+  claim_ru: Автор говорит, что статья вдохновлена интервью «У Вас – match!» Будущее HR и синхронизация состояний с двумя ключевыми
+    учёными.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tnh-interview
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:17
+    quote: Вдохновением для этой статьи стало интервью “У Вас – match!” Будущее HR и синхронизация состояний с двумя ключевыми
+      учёными
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-inspired-interview
+- id: f-tnh-inspired-r2
+  claim_en: The author says the two scientists told how cognitive synchronisation, the ability of the brains of team members
+    to work in agreement, becomes the basis of harmonious interaction and effective work.
+  claim_ru: Автор говорит, что два учёных рассказали, как когнитивная синхронизация — способность мозга участников команды
+    работать в согласии — становится основой гармоничного взаимодействия и эффективной работы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tnh-interview
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:17
+    quote: Они рассказали, как когнитивная синхронизация — способность мозга участников команды работать в согласии — становится
+      основой для гармоничного взаимодействия и эффективной работы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-inspired-interview
+- id: f-tnh-traditional-r1
+  claim_en: 'The author says traditional approaches to hiring, analysis of CVs, interviews and references, often fail to show
+    the main thing: how a person will fit into the team.'
+  claim_ru: 'Автор говорит, что традиционные подходы к подбору персонала — анализ резюме, собеседования и рекомендации — часто
+    не позволяют увидеть главное: как человек впишется в коллектив.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:29
+    quote: 'Традиционные подходы к подбору персонала — анализ резюме, собеседования и рекомендации — часто не позволяют увидеть
+      главное: как человек впишется в коллектив'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-traditional-bad
+- id: f-tnh-traditional-r2
+  claim_en: The author says these methods are subject to subjectivity and do not make it possible to predict team dynamics
+    in advance.
+  claim_ru: Автор говорит, что эти методы подвержены субъективности и не дают возможности заранее предсказать командную динамику.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:29
+    quote: Эти методы подвержены субъективности и не дают возможности заранее предсказать командную динамику
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-traditional-bad
+- id: f-tnh-onboarding-r1
+  claim_en: Bernadotte says hiring mistakes lead to onboarding costs that can reach up to 2 million roubles per employee.
+  claim_ru: Бернадотт говорит, что ошибки найма приводят к затратам на онбординг, которые могут составлять до 2 миллионов
+    рублей на одного сотрудника.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:34
+    quote: Это приводит к затратам на онбординг, которые могут составлять до 2 миллионов рублей на одного сотрудника
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-b-onboarding-cost
+- id: f-tnh-onboarding-r2
+  claim_en: Bernadotte says she would like to find something that would let companies avoid making a hiring mistake or make
+    far fewer mistakes.
+  claim_ru: Бернадотт говорит, что хотелось бы найти что-то, что позволило бы не ошибиться при найме или ошибаться гораздо
+    меньше.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:34
+    quote: хотелось бы найти что-то такое, что позволило нам не ошибиться или ошибиться гораздо меньше
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-b-onboarding-cost
+- id: f-tnh-beyond-r1
+  claim_en: Bernadotte says she would like to overcome the reaction of social adaptation and move to a level of absence of
+    social adaptation, a level where a person stops controlling themselves so much.
+  claim_ru: Бернадотт говорит, что хотелось бы преодолеть реакцию социальной адаптации и перейти на уровень отсутствия социальной
+    адаптации, когда человек перестаёт себя так сильно контролировать.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:34
+    quote: И хотелось бы, чтобы мы преодолели реакцию социальной адаптации и перешли на уровень отсутствия социальной адаптации,
+      на уровень, когда человек перестает себя так сильно контролировать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-b-beyond-adaptation
+- id: f-tnh-beyond-r2
+  claim_en: Bernadotte says that moving to this level is good not only for the team the person joins but also for the person.
+  claim_ru: Бернадотт говорит, что переход на этот уровень хорош не только для коллектива, куда встраивается человек, но и
+    для самого человека.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:34
+    quote: переходя на этот уровень, мы на самом деле делаем хорошо не только самому коллективу, куда человек встраивается,
+      но и самому человеку
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-b-beyond-adaptation
+- id: f-tnh-birezka-r1
+  claim_en: The author says the project 'бИИрёзка' (a project of the company OOO REBIS) uses neurointerfaces to analyse the
+    brain signals of candidates in order to assess their cognitive compatibility with a team.
+  claim_ru: Автор говорит, что проект «бИИрёзка» (проект компании ООО РЕБИС) использует нейроинтерфейсы для анализа мозговых
+    сигналов кандидатов, чтобы оценить их когнитивную совместимость с командой.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tnh-birezka
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:46
+    quote: проект "бИИрёзка" (проект компании ООО РЕБИС) использует нейроинтерфейсы для анализа мозговых сигналов кандидатов,
+      чтобы оценить их когнитивную совместимость с командой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-birezka
+- id: f-tnh-birezka-r2
+  claim_en: The author says that instead of a standard interview participants take game tests during which their reactions
+    to tasks, jokes and stressful situations are recorded.
+  claim_ru: Автор говорит, что вместо стандартного собеседования участники проходят игровые тесты, во время которых фиксируются
+    их реакции на задачи, шутки и стрессовые ситуации.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tnh-birezka
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:46
+    quote: Вместо стандартного собеседования участники проходят игровые тесты, во время которых фиксируются их реакции на
+      задачи, шутки и стрессовые ситуации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-birezka
+- id: f-tnh-game-room-r1
+  claim_en: The author says that, in simple words, the interview is held not in an office but in a game room.
+  claim_ru: Автор говорит, что, простыми словами, собеседование проводится не в офисе, а в игровой комнате.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:56
+    quote: вы проводите собеседование не в офисе, а в игровой комнате
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-game-room
+- id: f-tnh-game-room-r2
+  claim_en: The author says the candidate and team members put on neurointerfaces and take part in a joint game.
+  claim_ru: Автор говорит, что кандидат и члены команды надевают нейроинтерфейсы и участвуют в совместной игре.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:56
+    quote: Кандидат и члены команды надевают нейроинтерфейсы и участвуют в совместной игре
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-game-room
+- id: f-tnh-data-volume-r1
+  claim_en: The author says the use of neurointerfaces in hiring makes it possible to collect a huge volume of data on the
+    cognitive activity and reactions of candidates.
+  claim_ru: Автор говорит, что использование нейроинтерфейсов в найме позволяет собрать огромный объём данных о когнитивной
+    активности и реакциях кандидатов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:58
+    quote: Использование нейроинтерфейсов в найме позволяет собрать огромный объём данных о когнитивной активности и реакциях
+      кандидатов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-data-volume
+- id: f-tnh-data-volume-r2
+  claim_en: The author says these data help make instant decisions and open possibilities for long-term analysis and prediction
+    of behaviour.
+  claim_ru: Автор говорит, что эти данные помогают принимать моментальные решения и открывают возможности для долгосрочного
+    анализа и прогнозирования поведения.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:58
+    quote: Эти данные не только помогают принять моментальные решения, но и открывают возможности для долгосрочного анализа
+      и прогнозирования поведения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-data-volume
+- id: f-tnh-database-r1
+  claim_en: The author describes a database that stores candidate profiles and the cognitive patterns of teams, which lets
+    companies automate selection.
+  claim_ru: Автор описывает базу данных, хранящую профили кандидатов и когнитивные паттерны команд, которая позволяет компаниям
+    автоматизировать подбор.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:66
+    quote: База данных хранящая профили кандидатов и когнитивные паттерны команд. Это позволяет компаниям автоматизировать
+      подбор
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-database
+- id: f-tnh-database-r2
+  claim_en: The author says data collected once can be used to analyse compatibility with other teams without the need for
+    repeat testing.
+  claim_ru: Автор говорит, что данные, собранные однажды, могут использоваться для анализа совместимости с другими коллективами
+    без необходимости повторного тестирования.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:66
+    quote: данные, собранные однажды, могут использоваться для анализа совместимости с другими коллективами без необходимости
+      повторного тестирования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-database
+- id: f-tnh-google-r1
+  claim_en: Banchenko says that in future, with a large database, for example under a contract with Google, which has several
+    teams and many candidates, a candidate could be matched automatically, without being invited to play with the team again.
+  claim_ru: Банченко говорит, что в будущем, когда будет большая база данных, например в случае контракта с Google, у которого
+    несколько команд и множество кандидатов, кандидата можно будет сопоставить автоматически, не приглашая его снова играть
+    с коллективом.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
+    quote: В будущем, когда у нас уже есть большая база данных, например, в случае контракта с Google, у которого есть несколько
+      команд и множество кандидатов, поступает заявка. И мы можем автоматически, без необходимости приглашать соискателя снова
+      играть с коллективом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-b-google-apple
+- id: f-tnh-google-r2
+  claim_en: Banchenko says AI or a neural network could match the candidate's rhythms with those in the database.
+  claim_ru: Банченко говорит, что искусственный интеллект или нейросеть смогут сопоставить ритмы кандидата с имеющимися в
+    базе данных.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
+    quote: сопоставить его ритмы с имеющимися в базе данных с помощью искусственного интеллекта или нейросети
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-b-google-apple
+- id: f-tnh-google-r3
+  claim_en: Banchenko says it could then be determined that a candidate who did not suit Google would fit perfectly into,
+    for example, Apple or Starlink.
+  claim_ru: Банченко говорит, что тогда можно будет определить, что кандидат, не подошедший Google, идеально впишется, например,
+    в Apple или Starlink.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
+    quote: Тогда мы можем определить, что, хотя этот кандидат не подошел Google, он идеально впишется, например, в Apple или
+      Starlink
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-b-google-apple
+- id: f-tnh-gms-paper-r1
+  claim_en: The author says a ResearchGate study titled 'Technological transformations, formation of GMS (Global Mental System)
+    and GFS (Global Forecasting System)' already exists.
+  claim_ru: Автор говорит, что уже есть исследование на ResearchGate под названием «Technological transformations, formation
+    of GMS (Global Mental System) and GFS (Global Forecasting System)».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tnh-gms-gfs
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:72
+    quote: Сегодня уже есть исследование ResearchGate под названием "Technological transformations, formation of GMS (Global
+      Mental System) and GFS (Global Forecasting System)"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-gms-paper
+- id: f-tnh-gms-paper-r2
+  claim_en: The author says this study describes a concept of storing and working with cognitive data.
+  claim_ru: Автор говорит, что это исследование описывает концепцию хранения и работы с когнитивными данными.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tnh-gms-gfs
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:72
+    quote: Сегодня уже есть исследование ResearchGate под названием "Technological transformations, formation of GMS (Global
+      Mental System) and GFS (Global Forecasting System)", описывающее концепцию хранения и работы с когнитивными данными
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-gms-paper
+- id: f-tnh-gms-paper-r3
+  claim_en: The author says the Global Mental System (GMS) makes it possible not only to save candidate profiles and their
+    reactions but also to integrate them into larger processes of analysis and selection.
+  claim_ru: Автор говорит, что Global Mental System (GMS) позволяет не только сохранять профили кандидатов и их реакции, но
+    и интегрировать их в более крупные процессы анализа и подбора.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tnh-gms-gfs
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:72
+    quote: Global Mental System (GMS) позволяет не только сохранять профили кандидатов и их реакции, но и интегрировать их
+      в более крупные процессы анализа и подбора
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-gms-paper
+- id: f-tnh-integration-r1
+  claim_en: The author concludes that integrating neural networks and neurointerfaces into hiring is a step towards harmonious
+    and productive teams.
+  claim_ru: Автор заключает, что интеграция нейросетей и нейроинтерфейсов в подбор персонала — шаг к созданию гармоничных
+    и продуктивных команд.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:76
+    quote: Интеграция нейросетей и нейроинтерфейсов в процессы подбора персонала — это больше, чем просто технологическое
+      новшество. Это шаг к созданию гармоничных и продуктивных команд
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-integration-step
+- id: f-tnh-integration-r2
+  claim_en: The author says that databases of cognitive patterns similar to the Global Mental System open the door to automation
+    of hiring and to predicting the success of teams.
+  claim_ru: Автор говорит, что создание баз данных когнитивных паттернов, подобных Global Mental System, открывает двери к
+    автоматизации найма и прогнозированию успеха коллективов.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tnh-gms-gfs
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:81
+    quote: Создание баз данных когнитивных паттернов, подобных Global Mental System, открывает двери к автоматизации найма
+      и прогнозированию успеха коллективов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-integration-step
+- id: f-tnh-first-movers-r1
+  claim_en: The author says that companies that are the first to integrate such approaches will gain a competitive advantage.
+  claim_ru: Автор говорит, что компании, которые первыми интегрируют такие подходы, получат конкурентное преимущество.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:83
+    quote: компании, которые первыми интегрируют такие подходы, получат не только конкурентное преимущество
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-first-movers
+- id: f-tnh-first-movers-r2
+  claim_en: The author says that such companies will also lay the foundation for new standards of interaction in teams.
+  claim_ru: Автор говорит, что такие компании также заложат основу для новых стандартов взаимодействия в командах.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:83
+    quote: получат не только конкурентное преимущество, но и заложат основу для новых стандартов взаимодействия в командах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0901
+  supersedes: f-tnh-first-movers
