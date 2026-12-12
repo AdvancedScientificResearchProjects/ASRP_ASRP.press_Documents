@@ -45,6 +45,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-literature-implicit:
+      not-checkable - No work identified.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -203,8 +205,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: Claim merges two separate statements (unnamed studies on IQ vs life success, and Goleman proving that high EQ predicts
-      success) into one finding with two sources; split needed, not reworded here.
+    notes: 'Claim merges two separate statements (unnamed studies on IQ vs life success, and Goleman proving that high EQ
+      predicts success) into one finding with two sources; split needed, not reworded here. [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-literature-implicit: not-checkable
+      - No work identified.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -348,6 +352,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-literature-implicit:
+      not-checkable - No work identified.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -397,6 +403,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-lynn:
+      not-checkable - Work not opened; identification unconfirmed; numbers unchecked.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -452,6 +460,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-lynn:
+      not-checkable - Attached to this source by the corner but not shown to come from Lynn; unchecked.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -515,10 +525,85 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-stanford:
+      partly - Only if the Crabtree essays are the intended work (unconfirmed). Then: the abstract says abilities are being
+      lost through accumulating mutations; relaxed selection is part of the mechanism per the press release, but the essay
+      is speculative opinion and the claim is stated more flatly as an ... See f-cc-iqdrop-banchenko-stanford-selection. |
+      source iqdrop-stanford: not-checkable - The press release read does not say people are fed or content; the full text
+      was not opened, so absence is not established.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0502
+- id: f-cc-iqdrop-banchenko-stanford-selection
+  claim_en: 'Source check (partly; the work is not confirmed): if the ''Stanford'' source is G. R. Crabtree''s essay ''Our
+    fragile intellect'' (Trends in Genetics, 2013; probable only), its abstract says humans are losing intellectual abilities
+    through accumulating mutations; weaker selection is named only in a press release, and the essay is a speculative opinion
+    piece, not a finding of the university.'
+  claim_ru: 'Проверка источника (частично; работа не подтверждена): если источник «Стэнфорда» — эссе Дж. Р. Крэбтри «Our fragile
+    intellect» (Trends in Genetics, 2013; лишь вероятно), его аннотация говорит о потере интеллектуальных способностей из-за
+    накопления мутаций; ослабление отбора названо только в пресс-релизе, а эссе — умозрительное мнение, а не вывод университета.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (abstract only); checks finding f-iqdrop-banchenko-stanford-selection against iqdrop-stanford.
+    Locator in the source: Part II abstract, Crossref/Europe PMC PMID 23153597; mechanism wording (weakened selection) from
+    ScienceDaily press release 2012-11-12 (secondary, not the paper).'
+  scope_ru: 'Источник открыт 2026-12-11 (только аннотация); вывод f-iqdrop-banchenko-stanford-selection сверен с iqdrop-stanford.
+    Место в источнике: Part II abstract, Crossref/Europe PMC PMID 23153597; mechanism wording (weakened selection) from ScienceDaily
+    press release 2012-11-12 (secondary, not the paper).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+    quote: В Стэндфордском университете причину снижения интеллекта видят в том, что перестал работать дарвиновский закон
+      естественного отбора.
+    relation: supports
+  - source: iqdrop-stanford
+    locator: Part II abstract, Crossref/Europe PMC PMID 23153597; mechanism wording (weakened selection) from ScienceDaily
+      press release 2012-11-12 (secondary, not the paper)
+    quote: Analysis of human mutation rates and the number of genes required for human intellectual and emotional fitness
+      indicates that we are almost certainly losing these abilities.
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-28.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: 'Banchenko says that Stanford University sees the cause of falling intelligence in the Darwinian law
+      of natural selection ceasing to work: people no longer fight for survival, are fed and content, and scientific and technical
+      progress has freed most of humanity from straining the brain to obtain food, clothing and shelter.'
+    repo_statement_ru: 'Банченко говорит, что в Стэнфордском университете причину снижения интеллекта видят в том, что перестал
+      работать дарвиновский закон естественного отбора: людям не нужно бороться за выживание, они сыты и довольны, а научно-технический
+      прогресс избавил большую часть человечества от необходимости напрягать мозг ради еды, одежды и укрытия.'
+    external_value: Analysis of human mutation rates and the number of genes required for human intellectual and emotional
+      fitness indicates that we are almost certainly losing these abilities.
+    result: unconfirmed
+    ratio: null
 - id: f-iqdrop-banchenko-erlangen-holiday
   claim_en: Banchenko says he agrees with German scientists who link the fall in IQ to people resting too much, and quotes
     results of researchers of the University of Erlangen that only two weeks spent lazily by the sea can lower IQ by 20 points
@@ -578,6 +663,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-erlangen:
+      not-checkable - No primary study found; searches suggest the numbers and the atrophy mechanism are not documented in
+      a peer-reviewed source. Not a verdict of contradiction.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'

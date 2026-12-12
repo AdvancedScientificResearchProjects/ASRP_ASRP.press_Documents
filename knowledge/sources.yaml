@@ -154,7 +154,7 @@ sources:
     прогоне не открывали, содержание записи, заявитель и дата не проверены.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0302
   identification:
     by: script
@@ -177,14 +177,22 @@ sources:
       Identified (resolution: resolved) by script (http-get); only the page title was checked (''page title: U.S. Copyright
       Office Public Records System''); not opened here, so the content was not read. Retraction status: not recorded. ASRP-affiliated;
       not independent of ASRP. Level E1 records only that a document with this link or identifier is named; its quality is
-      not judged.'
+      not judged. [run-press-1001] Opening attempted 2026-12-11: metadata only; 3 attribution(s) checked, none could be compared
+      with a source text.'
     notes_ru: 'Вид источника: страница официального публичного реестра (Бюро авторских прав США), данная ссылкой как концепция
       Body Food System ASRP. Идентифицирован (resolution: resolved) скриптом (http-get); проверено только название страницы
       (''page title: U.S. Copyright Office Public Records System''); здесь не открывался, содержание не читалось. Статус отзыва:
       не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень E1 фиксирует лишь, что назван документ с этой ссылкой
-      или идентификатором; качество не оценивалось.'
-    appraised_by: agent:sonnet:run-press-0901
+      или идентификатором; качество не оценивалось. [run-press-1001] Попытка открыть 2026-12-11: только метаданные; проверено
+      атрибуций: 3, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - metadata only. Opened: https://publicrecords.copyright.gov/detailed-record/30445851;
+    https://web.archive.org/cdx/search/cdx?url=publicrecords.copyright.gov/detailed-record/30445851. Attribution checks passed
+    by the verifier: 3 (not-checkable 3).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — только метаданные. Открыто: https://publicrecords.copyright.gov/detailed-record/30445851;
+    https://web.archive.org/cdx/search/cdx?url=publicrecords.copyright.gov/detailed-record/30445851. Проверок атрибуции, принятых
+    проверяющим: 3 (проверить нельзя 3).'
 - id: author-courses-nutrition
   kind: course
   title: The author's own courses, in which the Mediterranean diet is used
@@ -381,7 +389,7 @@ sources:
     материалах, но статья этого не говорит; не идентифицирован.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0302
   identification:
     by: script
@@ -403,12 +411,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: report or review named in the text. Not assessable — not identified. Nothing is known beyond
       the article''s mention. Retraction status: not recorded. ASRP-affiliated; not independent of ASRP. Level E0: nothing
-      identified shows data; nothing is guessed about its quality.'
+      identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11: not found;
+      6 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: отчёт или обзор, названный в тексте. Оценить нельзя — не идентифицирован. Сверх упоминания в
       статье ничего не известно. Статус отзыва: не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень E0: идентифицированного
-      материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка открыть 2026-12-11: не найдено;
+      проверено атрибуций: 6, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 6 (not-checkable 6).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 6 (проверить нельзя 6).'
 - id: banchenko-market-paper
   kind: asrp-study
   title: 'Funding for fundamental science research based on blockchain technologies: «Banchenko Market» (Lucid Dreams Market)'
@@ -666,7 +680,7 @@ sources:
     но статья по тексту не определяется.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0301
   identification:
     by: script
@@ -688,12 +702,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: journal or similar article named in the text. Not assessable — not identified. Nothing is known
       beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
-      identified shows data; nothing is guessed about its quality.'
+      identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11: not found;
+      1 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: статья (журнальная или подобная), названная в тексте. Оценить нельзя — не идентифицирован. Сверх
       упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
-      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка открыть
+      2026-12-11: не найдено; проверено атрибуций: 1, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 1 (проверить нельзя 1).'
 - id: btc-nft-experts-implicit
   kind: unspecified
   title: Unnamed experts and forecasts on cryptocurrency interest and bitcoin price
@@ -958,7 +978,7 @@ sources:
   resolution_note_ru: Статья не говорит, что это за база, кто её собрал, каков размер и лицензия.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0304
   appraisal:
     basis: metadata
@@ -972,12 +992,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: dataset named in the text. Not assessable — not identified. Nothing is known beyond the article''s
       mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing identified shows data;
-      nothing is guessed about its quality.'
+      nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11: not found; 1 attribution(s) checked,
+      none could be compared with a source text.'
     notes_ru: 'Вид источника: набор данных, названный в тексте. Оценить нельзя — не идентифицирован. Сверх упоминания в статье
       ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень E0: идентифицированного
-      материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка открыть 2026-12-11: не найдено;
+      проверено атрибуций: 1, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 1 (проверить нельзя 1).'
 - id: ed-army-collection-2019
   kind: media-article
   title: '''Super-soldier for wars of the future'', Armeyskiy Sbornik (Ministry of Defence journal), February 2019'
@@ -1233,7 +1259,7 @@ sources:
     метода альфа-коррекции Гривцовой, но статья его не называет.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0303
   identification:
     by: script
@@ -1255,12 +1281,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: work, result or project named in the text. Not assessable — not identified. Nothing is known
       beyond the article''s mention. Retraction status: not recorded. ASRP-affiliated; not independent of ASRP. Level E0:
-      nothing identified shows data; nothing is guessed about its quality.'
+      nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 1 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: работа, результат или проект, названные в тексте. Оценить нельзя — не идентифицирован. Сверх
       упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень
-      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка открыть
+      2026-12-11: не найдено; проверено атрибуций: 1, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 1 (проверить нельзя 1).'
 - id: ed-kaplan-meditation
   kind: other
   title: Research on meditative practices by 'professor Kaplan'
@@ -1583,7 +1615,7 @@ sources:
   resolution_note_ru: Ссылка на Википедию на словах «предел Хейфлика»; указатель, не открывали.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0302
   identification:
     by: script
@@ -1593,7 +1625,7 @@ sources:
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
   appraisal:
-    basis: metadata
+    basis: abstract
     design: n/a
     n: null
     control: n/a
@@ -1601,17 +1633,25 @@ sources:
     preregistered: n/a
     coi: unknown
     level: E1
-    citation_fidelity: not-checked
-    notes_en: 'Kind of source: encyclopedia page (Wikipedia) linked in the text. Identified (resolution: resolved) by script
-      (http-get); only the page title was checked (''page title: Предел Хейфлика — Википедия''); not opened here, so the content
-      was not read. Retraction status: not recorded. Independence from ASRP: not recorded. Level E1 records only that a document
-      with this link or identifier is named; its quality is not judged.'
-    notes_ru: 'Вид источника: страница энциклопедии (Википедия), данная ссылкой в тексте. Идентифицирован (resolution: resolved)
-      скриптом (http-get); проверено только название страницы (''page title: Предел Хейфлика — Википедия''); здесь не открывался,
-      содержание не читалось. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень E1 фиксирует
-      лишь, что назван документ с этой ссылкой или идентификатором; качество не оценивалось.'
-    appraised_by: agent:sonnet:run-press-0901
+    citation_fidelity: overstated
+    notes_en: The linked encyclopedia page was used only to locate the underlying work, Hayflick and Moorhead 1961 (Exp Cell
+      Res 25:585-621, PMID 13905658), a laboratory study of cultured human fetal cells; its Summary and part of the text (a
+      7-page archived copy) were read. It shows a limit on cell division in culture, nothing on telomeres, muscle contractions
+      or immortality of the organism; the article overstates it. No retraction notice in Crossref. The page itself is not
+      evidence.
+    notes_ru: Страница энциклопедии по ссылке использована только для поиска исходной работы — Хейфлик и Мурхед, 1961 (Exp
+      Cell Res 25:585-621, PMID 13905658), лабораторного исследования культуры клеток плода человека; прочитаны её Summary
+      и часть текста (архивная копия, 7 страниц). Работа показывает предел деления клеток в культуре и ничего не говорит о
+      теломерах, мышечных сокращениях и бессмертии организма; статья её преувеличивает. Отзыва в Crossref нет. Сама страница
+      доказательством не является.
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - full text. Opened: https://ru.wikipedia.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D0%B4%D0%B5%D0%BB_%D0%A5%D0%B5%D0%B9%D1%84%D0%BB%D0%B8%D0%BA%D0%B0&action=raw;
+    https://api.crossref.org/works/10.1016/0014-4827(61)90192-6; https://eutils.ncbi.nlm.nih.gov; http://web.archive.org/web/20120518072356/http://www.cogforlife.org/Hayflick1961ExpCell.pdf.
+    Attribution checks passed by the verifier: 1 (partly 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — полный текст. Открыто: https://ru.wikipedia.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D0%B4%D0%B5%D0%BB_%D0%A5%D0%B5%D0%B9%D1%84%D0%BB%D0%B8%D0%BA%D0%B0&action=raw;
+    https://api.crossref.org/works/10.1016/0014-4827(61)90192-6; https://eutils.ncbi.nlm.nih.gov; http://web.archive.org/web/20120518072356/http://www.cogforlife.org/Hayflick1961ExpCell.pdf.
+    Проверок атрибуции, принятых проверяющим: 1 (частично 1).'
 - id: insomnia-literature-implicit
   kind: unspecified
   title: Unnamed research and medical consensus on insomnia ('research has proven', sleep hygiene, risk groups)
@@ -1639,7 +1679,7 @@ sources:
     «в ходе исследований было доказано» (строка 15).
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0301
   appraisal:
     basis: metadata
@@ -1653,12 +1693,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
-      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 3 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
-      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка
+      открыть 2026-12-11: не найдено; проверено атрибуций: 3, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 3 (not-checkable 3).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 3 (проверить нельзя 3).'
 - id: iqdrop-aberkane
   kind: book
   title: Idriss Aberkane, 'Свободу мозгу!' (Russian title as printed), quoted by Tsivin
@@ -1778,7 +1824,7 @@ sources:
   resolution_note_ru: Назван только университет и результат; автор, работа и дата не указаны.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0502
   identification:
     by: script
@@ -1800,12 +1846,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: work, result or project named in the text. Not assessable — not identified. Nothing is known
       beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
-      identified shows data; nothing is guessed about its quality.'
+      identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11: not found;
+      1 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: работа, результат или проект, названные в тексте. Оценить нельзя — не идентифицирован. Сверх
       упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
-      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка открыть
+      2026-12-11: не найдено; проверено атрибуций: 1, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Also: 1 search(es) without an
+    opened page. Attribution checks passed by the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Также: поисков без открытой
+    страницы — 1. Проверок атрибуции, принятых проверяющим: 1 (проверить нельзя 1).'
 - id: iqdrop-goleman
   kind: book
   title: Daniel Goleman, 'Эмоциональный интеллект' (Russian title as printed), cited by Krupchatnikova
@@ -1898,7 +1950,7 @@ sources:
     работ; одна общая запись.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0502
   appraisal:
     basis: metadata
@@ -1912,12 +1964,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
-      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 3 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
-      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка
+      открыть 2026-12-11: не найдено; проверено атрибуций: 3, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 3 (not-checkable 3).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 3 (проверить нельзя 3).'
 - id: iqdrop-lynn
   kind: other
   title: Richard Lynn's finding on IQ of Americans, Europeans and Australians, as retold in the text
@@ -1945,7 +2003,7 @@ sources:
     название, год публикации и издание не даны.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0502
   identification:
     by: script
@@ -1967,12 +2025,20 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: work, result or project named in the text. Not assessable — not identified. Nothing is known
       beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
-      identified shows data; nothing is guessed about its quality.'
+      identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11: metadata
+      only; 2 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: работа, результат или проект, названные в тексте. Оценить нельзя — не идентифицирован. Сверх
       упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
-      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка открыть
+      2026-12-11: только метаданные; проверено атрибуций: 2, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - metadata only. Opened: https://api.crossref.org/works?query.bibliographic=Lynn+Harvey+decline+of+the+world''s+IQ;
+    https://api.crossref.org/works/10.1016/j.intell.2007.03.004. Attribution checks passed by the verifier: 2 (not-checkable
+    2).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — только метаданные. Открыто: https://api.crossref.org/works?query.bibliographic=Lynn+Harvey+decline+of+the+world''s+IQ;
+    https://api.crossref.org/works/10.1016/j.intell.2007.03.004. Проверок атрибуции, принятых проверяющим: 2 (проверить нельзя
+    2).'
 - id: iqdrop-medinsky-2013
   kind: other
   title: Statement of the Minister of Culture Vladimir Medinsky in 2013 that 35% of people do not read literature after school,
@@ -2055,12 +2121,16 @@ sources:
   cited_in:
   - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
   attribution: named
-  resolution: unresolved
-  resolution_note_en: Only the university is named; no author, work or date.
-  resolution_note_ru: Назван только университет; автор, работа и дата не указаны.
+  resolution: probable
+  resolution_note_en: 'Only the university is named. Probable match, not confirmed by the article: G. R. Crabtree, ''Our fragile
+    intellect'', Parts I and II, Trends in Genetics 2013 (PMIDs 23153596, 23153597); the identifier is kept out of `ids` until
+    the match is confirmed.'
+  resolution_note_ru: 'Назван только университет. Вероятное совпадение, статьёй не подтверждено: Дж. Р. Крэбтри, «Our fragile
+    intellect», части I и II, Trends in Genetics 2013 (PMID 23153596, 23153597); идентификатор не внесён в `ids`, пока совпадение
+    не подтверждено.'
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0502
   identification:
     by: script
@@ -2071,23 +2141,33 @@ sources:
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
   appraisal:
-    basis: metadata
-    design: n/a
+    basis: abstract
+    design: expert-opinion
     n: null
     control: n/a
     blinding: n/a
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: 'Kind of source: work, result or project named in the text. Not assessable — not identified. Nothing is known
-      beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
-      identified shows data; nothing is guessed about its quality.'
-    notes_ru: 'Вид источника: работа, результат или проект, названные в тексте. Оценить нельзя — не идентифицирован. Сверх
-      упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
-      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+    citation_fidelity: overstated
+    notes_en: 'Abstract of the probable work only (Crabtree, ''Our fragile intellect'', Part II, Europe PMC) and a press release;
+      the full text is paywalled and the match is not confirmed. If it is the work, it is a speculative opinion essay on mutation
+      load, and the article presents it as a university finding (overstated). Rebuttals exist (Kalinka et al.) but were not
+      opened. Level E0: an opinion essay, and the identification is unconfirmed.'
+    notes_ru: 'Прочитаны лишь аннотация вероятной работы (Крэбтри, «Our fragile intellect», часть II, Europe PMC) и пресс-релиз;
+      полный текст платный, совпадение не подтверждено. Если это та работа, то это умозрительное эссе о мутационной нагрузке,
+      а статья подаёт его как вывод университета (преувеличение). Опровержения существуют (Калинка и др.), но не открывались.
+      Уровень E0: эссе-мнение, и опознание не подтверждено.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - abstract only. Opened: https://api.crossref.org/works/10.1016/j.tig.2012.10.002;
+    https://api.crossref.org/works/10.1016/j.tig.2012.10.003; https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.tig.2012.10.002;
+    https://www.sciencedaily.com/releases/2012/11/121112135516.htm. Attribution checks passed by the verifier: 2 (partly 1,
+    not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — только аннотация. Открыто: https://api.crossref.org/works/10.1016/j.tig.2012.10.002;
+    https://api.crossref.org/works/10.1016/j.tig.2012.10.003; https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.tig.2012.10.002;
+    https://www.sciencedaily.com/releases/2012/11/121112135516.htm. Проверок атрибуции, принятых проверяющим: 2 (частично
+    1, проверить нельзя 1).'
 - id: iqdrop-tsivin
   kind: interview
   title: Konstantin Tsivin, business mentor, quoted expert
@@ -2144,7 +2224,7 @@ sources:
     Cardiolog» (так в тексте); названия, авторов и года нет.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0302
   identification:
     by: script
@@ -2166,12 +2246,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: journal or similar article named in the text. Not assessable — not identified. Nothing is known
       beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
-      identified shows data; nothing is guessed about its quality.'
+      identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11: not found;
+      2 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: статья (журнальная или подобная), названная в тексте. Оценить нельзя — не идентифицирован. Сверх
       упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
-      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка открыть
+      2026-12-11: не найдено; проверено атрибуций: 2, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 2 (not-checkable 2).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 2 (проверить нельзя 2).'
 - id: keys-aif-literature-implicit
   kind: unspecified
   title: Unnamed data and practice referred to by speakers (post-traumatic therapy data, 'our research')
@@ -2279,7 +2365,7 @@ sources:
   resolution_note_ru: Строка 5 говорит «исходя из текущих научных исследований», не называя работ.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0501
   appraisal:
     basis: metadata
@@ -2293,12 +2379,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
-      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 1 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
-      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка
+      открыть 2026-12-11: не найдено; проверено атрибуций: 1, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 1 (проверить нельзя 1).'
 - id: ld-pravda-interview
   kind: media-article
   title: Pravda.Ru interview with T. Blokhina and D. Banchenko (named in the text as the place the interview was given)
@@ -2447,7 +2539,7 @@ sources:
     поэтому совпадение вероятно, не подтверждено.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0501
   identification:
     by: script
@@ -2469,12 +2561,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: news or magazine item named in the text. Not assessable — not identified. Nothing is known
       beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
-      identified shows data; nothing is guessed about its quality.'
+      identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11: not found;
+      1 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: новостной или журнальный материал, названный в тексте. Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
-      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка
+      открыть 2026-12-11: не найдено; проверено атрибуций: 1, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Also: 1 search(es) without an
+    opened page. Attribution checks passed by the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Также: поисков без открытой
+    страницы — 1. Проверок атрибуции, принятых проверяющим: 1 (проверить нельзя 1).'
 - id: ldru-nft-token
   kind: other
   title: NFT token on Rarible tied to the start of the study (link printed in the article)
@@ -2487,7 +2585,7 @@ sources:
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: open
+  access: unknown
   license: unknown
   file: null
   sha256: null
@@ -2495,14 +2593,16 @@ sources:
   - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:9
   - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
   attribution: explicit
-  resolution: resolved
-  resolution_note_en: The article links a token page; the page was not opened, so what it shows is not checked. The article
-    writes the abbreviation as NTF.
-  resolution_note_ru: Статья даёт ссылку на страницу токена; страница не открывалась, что на ней, не проверено. В статье аббревиатура
-    написана как NTF.
+  resolution: probable
+  resolution_note_en: 'The article links a token page. Opened 2026-12-11: the live page did not answer and the Wayback snapshot
+    of 2025-10-17 is a ''Page Not Found'' page, so the link identifies an address but no content; ''resolved'' and ''open''
+    were not supported. The article writes NTF for NFT.'
+  resolution_note_ru: 'Статья даёт ссылку на страницу токена. Открыто 2026-12-11: живая страница не ответила, снимок Wayback
+    от 2025-10-17 — страница «Page Not Found»; ссылка указывает адрес, но не содержание, поэтому «resolved» и «open» не подтвердились.
+    В статье NTF вместо NFT.'
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0501
   identification:
     by: script
@@ -2525,14 +2625,23 @@ sources:
       (resolution: resolved) by script (http-get); only the page title was checked (''page title: 404 - Page Not Found | Rarible'');
       not opened here, so the content was not read. The title returned reads ''404 - Page Not Found'', so the token page may
       no longer be available. Retraction status: not recorded. ASRP-affiliated; not independent of ASRP. Level E1 records
-      only that a document with this link or identifier is named; its quality is not judged.'
+      only that a document with this link or identifier is named; its quality is not judged. [run-press-1001] Opening attempted
+      2026-12-11: metadata only; 1 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: страница NFT-токена на торговой площадке (Rarible), данная ссылкой в тексте и связанная с исследованием
       ASRP. Идентифицирован (resolution: resolved) скриптом (http-get); проверено только название страницы (''page title:
       404 - Page Not Found | Rarible''); здесь не открывался, содержание не читалось. Возвращённое название — ''404 - Page
       Not Found'', поэтому страница токена, возможно, больше недоступна. Статус отзыва: не зафиксирован. Связан с ASRP; не
-      независим от ASRP. Уровень E1 фиксирует лишь, что назван документ с этой ссылкой или идентификатором; качество не оценивалось.'
-    appraised_by: agent:sonnet:run-press-0901
+      независим от ASRP. Уровень E1 фиксирует лишь, что назван документ с этой ссылкой или идентификатором; качество не оценивалось.
+      [run-press-1001] Попытка открыть 2026-12-11: только метаданные; проверено атрибуций: 1, ни одну не удалось сверить с
+      текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - metadata only. Opened: https://rarible.com/token/0xB66a...4652;
+    http://web.archive.org/web/20251017071913/https://rarible.com/token/0xB66a603f4cFe17e3D27B87a8BfCaD319856518B8:101218639272682299893091159055916965885060385762401266763356720533675754651652.
+    Attribution checks passed by the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — только метаданные. Открыто: https://rarible.com/token/0xB66a...4652;
+    http://web.archive.org/web/20251017071913/https://rarible.com/token/0xB66a603f4cFe17e3D27B87a8BfCaD319856518B8:101218639272682299893091159055916965885060385762401266763356720533675754651652.
+    Проверок атрибуции, принятых проверяющим: 1 (проверить нельзя 1).'
 - id: monroe-institute-keys-aif
   kind: other
   title: Feedback methods of the Monroe institute, USA (as named by Polyakov)
@@ -2920,7 +3029,7 @@ sources:
     без названия работ; одна общая запись.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0502
   appraisal:
     basis: metadata
@@ -2934,12 +3043,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
-      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 5 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
-      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка
+      открыть 2026-12-11: не найдено; проверено атрибуций: 5, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 5 (not-checkable 5).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 5 (проверить нельзя 5).'
 - id: mot-soc-ecol-page
   kind: web
   title: Web page linked as the 'project of the research institute on methods of immersion and living of lucid-dream experience'
@@ -3170,7 +3285,7 @@ sources:
     блок строк 59-122 не называют ни одной работы. У пояснительного блока автор не указан.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0303
   appraisal:
     basis: metadata
@@ -3184,12 +3299,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
-      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 22 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
-      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка
+      открыть 2026-12-11: не найдено; проверено атрибуций: 22, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 22 (not-checkable 22).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 22 (проверить нельзя 22).'
 - id: mp-spcn-2022-report
   kind: report
   title: Report of the Banchenko team on rhythms of the human body and early diagnostics of diseases, presented at the international
@@ -3762,7 +3883,7 @@ sources:
     статья «Суперсолдат для войн будущего» в «Армейском сборнике» (февраль 2019); та же ли это статья, не установлено.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0502
   identification:
     by: script
@@ -3781,15 +3902,23 @@ sources:
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: 'Kind of source: news or magazine item named in the text. Not assessable — not identified. Nothing is known
-      beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
-      identified shows data; nothing is guessed about its quality.'
-    notes_ru: 'Вид источника: новостной или журнальный материал, названный в тексте. Оценить нельзя — не идентифицирован.
-      Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
-      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+    citation_fidelity: misreported
+    notes_en: 'Primary text not found online; two news reports were read (Fontanka 2019-04-04, Zona.media): a feature ''Суперсолдат
+      для войн будущего'' by a retired colonel in the February 2019 issue of a Defence Ministry magazine, which scientists
+      called pseudoscience. Fontanka names the magazine ''Армейский сборник'', Zona.media ''Армейский вестник''; the 26 February
+      date is in neither. A magazine feature, not research (misreported details in the article).'
+    notes_ru: 'Первоисточник в сети не найден; прочитаны два новостных сообщения (Фонтанка 2019-04-04, Зона.медиа): очерк
+      «Суперсолдат для войн будущего» полковника в отставке в февральском номере журнала Минобороны 2019 года, который учёные
+      назвали лженаукой. Фонтанка называет журнал «Армейский сборник», Зона.медиа — «Армейский вестник»; даты 26 февраля нет
+      ни там, ни там. Журнальный очерк, а не исследование (детали в статье искажены).'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - metadata only. Opened: https://zona.media/news/2019/04/03/minobr;
+    https://www.fontanka.ru/2019/04/04/099/. Also: 1 search(es) without an opened page. Attribution checks passed by the verifier:
+    1 (partly 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — только метаданные. Открыто: https://zona.media/news/2019/04/03/minobr;
+    https://www.fontanka.ru/2019/04/04/099/. Также: поисков без открытой страницы — 1. Проверок атрибуции, принятых проверяющим:
+    1 (частично 1).'
 - id: nrev-atlantis-tradition
   kind: tradition
   title: Reports about an artefact from the time of Atlantis in Ancient Egypt, the 'reading machine of the Atlanteans' ('Crown
@@ -3815,7 +3944,7 @@ sources:
   resolution_note_ru: Текст говорит «сохранились сведения»; источник, текст или предание не названы.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0502
   appraisal:
     basis: metadata
@@ -3829,12 +3958,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: oral or esoteric tradition or claims of practitioners, not a document. Not assessable — not
       identified. Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP:
-      not recorded. Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      not recorded. Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening
+      attempted 2026-12-11: not found; 1 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: устная или эзотерическая традиция либо утверждения практиков, а не документ. Оценить нельзя
       — не идентифицирован. Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от
-      ASRP: не зафиксирована. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      ASRP: не зафиксирована. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001]
+      Попытка открыть 2026-12-11: не найдено; проверено атрибуций: 1, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 1 (проверить нельзя 1).'
 - id: nrev-banchenko
   kind: interview
   title: Denis Banchenko, interviewee in the Argumenty i Fakty Samara piece 'Who will lead the neurorevolution?'
@@ -4053,7 +4188,7 @@ sources:
     за издание 1978 года, не сказано.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0502
   identification:
     by: script
@@ -4078,12 +4213,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: book (collected volume) with title, year and editor printed in the text. Not assessable — not
       identified. Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP:
-      not recorded. Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      not recorded. Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening
+      attempted 2026-12-11: not found; 1 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: книга (сборник) с названием, годом и редактором, напечатанными в тексте. Оценить нельзя — не
       идентифицирован. Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP:
-      не зафиксирована. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      не зафиксирована. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001]
+      Попытка открыть 2026-12-11: не найдено; проверено атрибуций: 1, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Also: 1 search(es) without an
+    opened page. Attribution checks passed by the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Также: поисков без открытой
+    страницы — 1. Проверок атрибуции, принятых проверяющим: 1 (проверить нельзя 1).'
 - id: nrev-larson-2008
   kind: article
   title: William Larson's article published in 2008 on the site of the US Department of Energy Office of Scientific and Technical
@@ -4147,7 +4288,7 @@ sources:
   resolution_note_ru: Названы проект и его основатель; документ не указан.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0502
   identification:
     by: script
@@ -4169,12 +4310,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: work, result or project named in the text. Not assessable — not identified. Nothing is known
       beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing
-      identified shows data; nothing is guessed about its quality.'
+      identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11: not found;
+      2 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: работа, результат или проект, названные в тексте. Оценить нельзя — не идентифицирован. Сверх
       упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
-      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка открыть
+      2026-12-11: не найдено; проверено атрибуций: 2, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 2 (not-checkable 2).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 2 (проверить нельзя 2).'
 - id: nrev-noetic-monroe-darpa
   kind: other
   title: Research and contracts of the Institute of Noetic Sciences and the Monroe Institute with DARPA and the US Department
@@ -4306,7 +4453,7 @@ sources:
   resolution_note_ru: Текст утверждает приоритет России и первую публикацию 1966 года, не называя её; одна общая запись.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0502
   appraisal:
     basis: metadata
@@ -4320,12 +4467,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
-      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 2 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
-      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка
+      открыть 2026-12-11: не найдено; проверено атрибуций: 2, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 2 (not-checkable 2).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 2 (проверить нельзя 2).'
 - id: nrev-student-video
   kind: video
   title: A video found by a classmate at the Moscow Aviation Institute showing a pulsed gas-dynamic engine and a parabolic
@@ -4377,7 +4530,7 @@ sources:
   resolution_note_ru: Ссылка на Википедию в тексте на слове «нутригенетика»; использована как указатель, не открывали.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0302
   identification:
     by: script
@@ -4387,25 +4540,27 @@ sources:
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     n: null
     control: n/a
     blinding: n/a
     preregistered: n/a
     coi: unknown
-    level: E1
-    citation_fidelity: not-checked
-    notes_en: 'Kind of source: encyclopedia page (Wikipedia) linked in the text. Identified (resolution: resolved) by script
-      (http-get); only the page title was checked (''page title: Нутригенетика — Википедия''); not opened here, so the content
-      was not read. Retraction status: not recorded. Independence from ASRP: not recorded. Level E1 records only that a document
-      with this link or identifier is named; its quality is not judged.'
-    notes_ru: 'Вид источника: страница энциклопедии (Википедия), данная ссылкой в тексте. Идентифицирован (resolution: resolved)
-      скриптом (http-get); проверено только название страницы (''page title: Нутригенетика — Википедия''); здесь не открывался,
-      содержание не читалось. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень E1 фиксирует
-      лишь, что назван документ с этой ссылкой или идентификатором; качество не оценивалось.'
-    appraised_by: agent:sonnet:run-press-0901
+    level: E0
+    citation_fidelity: overstated
+    notes_en: 'Read in full (plain text of the Russian Wikipedia page). An encyclopedia page used as a pointer on one word:
+      it says the field is at an early stage and says nothing about scientific disputes, so the article''s ''fierce disputes''
+      is not backed by its link (overstated). Level E0: an encyclopedia page is not evidence on the state of a science.'
+    notes_ru: 'Прочитана полностью (текст страницы русской Википедии). Энциклопедия как указатель на одно слово: в ней сказано,
+      что область в начале развития, а о научных спорах ничего нет, так что «ожесточённые споры» ссылкой статьи не подкреплены
+      (преувеличение). Уровень E0: энциклопедия — не доказательство состояния науки.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - full text. Opened: https://ru.wikipedia.org/wiki/Нутригенетика.
+    Attribution checks passed by the verifier: 1 (partly 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — полный текст. Открыто: https://ru.wikipedia.org/wiki/Нутригенетика.
+    Проверок атрибуции, принятых проверяющим: 1 (частично 1).'
 - id: openai-chatgpt-3-5
   kind: other
   title: OpenAI language model ChatGPT-3.5 (written "ChatGPT3.5")
@@ -4594,7 +4749,7 @@ sources:
   resolution_note_ru: Фразы вроде «исследования говорят» и «американские учёные утверждают» не называют работ.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0501
   appraisal:
     basis: metadata
@@ -4608,12 +4763,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
-      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 5 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
-      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка
+      открыть 2026-12-11: не найдено; проверено атрибуций: 5, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 5 (not-checkable 5).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 5 (проверить нельзя 5).'
 - id: pn-pubmed-9690142
   kind: article
   title: Linked PubMed record 9690142, given as other studies confirming pineal calcification as a cause of sleep disorder
@@ -4653,54 +4814,69 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: pn-rhinovirus-study
   kind: article
-  title: Experiment with 153 volunteers aged 21-55 given rhinovirus nasal drops after sleep monitoring (unnamed)
-  authors: []
-  year: null
-  venue: null
+  title: Sleep habits and susceptibility to the common cold
+  authors:
+  - Cohen et al.
+  year: 2009
+  venue: Archives of Internal Medicine
   ids:
-    doi: null
+    doi: 10.1001/archinternmed.2008.505
+    pmid: '19139325'
+    pmcid: PMC2629403
     url: null
-  peer_review: unknown
+  peer_review: 'yes'
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
   attribution: implicit
-  resolution: probable
-  resolution_note_en: The article gives no author, title or link. The design (153 adults aged 21 to 55, rhinovirus drops,
-    2.9 times higher cold risk below 7 hours) matches a published study on sleep habits and susceptibility to the common cold;
-    identified from background knowledge, not opened.
-  resolution_note_ru: Автор, название и ссылка не названы. Описание (153 взрослых 21-55 лет, капли с риновирусом, риск простуды
-    в 2,9 раза выше при сне менее 7 часов) совпадает с опубликованным исследованием о привычках сна и восприимчивости к простуде;
-    опознано по общим знаниям, не открывалось.
+  resolution: resolved
+  resolution_note_en: Identified by design (153 adults aged 21-55, two weeks of sleep records, rhinovirus nasal drops, 2.9
+    times) and confirmed by reading the full text on 2026-12-11; the verifier re-opened PMC2629403 and found the quotes verbatim.
+  resolution_note_ru: Опознано по схеме (153 взрослых 21-55 лет, две недели записей сна, капли с риновирусом, в 2,9 раза)
+    и подтверждено чтением полного текста 2026-12-11; проверяющий повторно открыл PMC2629403 и нашёл цитаты дословно.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0501
   appraisal:
-    basis: metadata
-    design: n/a
-    n: null
+    basis: full-text
+    design: cohort
+    n: 153
     control: n/a
     blinding: n/a
     preregistered: n/a
-    coi: unknown
-    level: E1
-    citation_fidelity: not-checked
-    notes_en: 'Kind of source: journal or similar article named in the text. Identified only as probable (from background
-      knowledge recorded in the source note, no link or identifier printed); not opened, the match to the exact work is unconfirmed.
-      Retraction status: not recorded. Independence from ASRP: independent of ASRP (as recorded). Level E1 records only that
-      a work of this description is named; its quality is not judged.'
-    notes_ru: 'Вид источника: статья (журнальная или подобная), названная в тексте. Опознан лишь как вероятный (по общим знаниям,
-      записанным в примечании к источнику; ссылка или идентификатор не напечатаны); не открывался, точное соответствие работе
-      не подтверждено. Статус отзыва: не зафиксирован. Независимость от ASRP: независим от ASRP (по записи). Уровень E1 фиксирует
-      лишь, что назван материал такого описания; качество не оценивалось.'
-    appraised_by: agent:sonnet:run-press-0901
+    coi: 'no'
+    level: E2
+    citation_fidelity: misreported
+    notes_en: 'Read in full (PMC author manuscript). Prospective cohort with a viral challenge: 153 healthy volunteers aged
+      21-55 recorded sleep in a diary for 14 days, were then quarantined and given rhinovirus drops; under 7 hours of sleep
+      had an odds ratio of 2.94 (95% CI 1.18-7.30) for a cold against 8 hours or more. The authors say the design does not
+      allow causal inference. Funded by NIH grants, independent of ASRP. The article reports it as observed sleep and a risk
+      ratio, without the caveat (misreported).'
+    notes_ru: 'Прочитана полностью (авторская рукопись в PMC). Проспективная когорта с заражением вирусом: 153 здоровых добровольца
+      21-55 лет 14 дней записывали сон в дневник, затем были помещены в карантин и получили капли с риновирусом; при сне менее
+      7 часов отношение шансов простуды — 2,94 (95% ДИ 1,18-7,30) против 8 часов и более. Авторы пишут, что схема не позволяет
+      выводов о причине. Финансирование — гранты NIH, независимо от ASRP. Статья подаёт это как наблюдаемый сон и отношение
+      рисков, без оговорки (искажено).'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - pubmed
+    - pmc
+    note: PMID 19139325, PMC2629403 (author manuscript, full text); design matches every printed detail.
+    checked: '2026-12-11'
+    record: run/deep/readings/src-29.yaml
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - full text. Opened: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19139325;
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC2629403/. Attribution checks passed by the verifier: 2 (partly 2).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — полный текст. Открыто: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19139325;
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC2629403/. Проверок атрибуции, принятых проверяющим: 2 (частично 2).'
 - id: pn-team-study
   kind: own-publication
   title: Unnamed recent study 'by our team' on the effects of sleep deficit (memory, attention, reactions, stress, mood, diseases,
@@ -4727,7 +4903,7 @@ sources:
     Не опознано.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0501
   appraisal:
     basis: metadata
@@ -4741,12 +4917,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: ASRP''s own unnamed recent study (''by our team''). Not assessable — not identified. Nothing
       is known beyond the article''s mention. Retraction status: not recorded. ASRP-affiliated; not independent of ASRP. Level
-      E0: nothing identified shows data; nothing is guessed about its quality.'
+      E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 3 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: собственное безымянное недавнее исследование ASRP («нашей командой»). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень
-      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка открыть
+      2026-12-11: не найдено; проверено атрибуций: 3, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 3 (not-checkable 3).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 3 (проверить нельзя 3).'
 - id: polyakov-speaker-keys-aif
   kind: interview
   title: Aleksandr Polyakov as a speaker in the AiF-Samara piece
@@ -4828,7 +5010,7 @@ sources:
   resolution_note_ru: Общий источник для «разных статистических данных» и «очень мало исследований» без названной работы.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0305
   appraisal:
     basis: metadata
@@ -4842,12 +5024,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: independent
-      of ASRP (as recorded). Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      of ASRP (as recorded). Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001]
+      Opening attempted 2026-12-11: not found; 2 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: независим от ASRP
-      (по записи). Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      (по записи). Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001]
+      Попытка открыть 2026-12-11: не найдено; проверено атрибуций: 2, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 2 (not-checkable 2).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 2 (проверить нельзя 2).'
 - id: pr-earlier-studies
   kind: unspecified
   title: Earlier research on the topic (by the same group), not named
@@ -4874,7 +5062,7 @@ sources:
     называет; сводная запись.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0503
   appraisal:
     basis: metadata
@@ -4888,16 +5076,23 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. ASRP-affiliated; not independent of
-      ASRP. Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      ASRP. Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted
+      2026-12-11: not found; 1 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень
-      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка открыть
+      2026-12-11: не найдено; проверено атрибуций: 1, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 1 (проверить нельзя 1).'
 - id: pr-preprint
   kind: preprint
-  title: Preprint of the dream-synchronisation article by the group led by Denis Banchenko (OSF, January 2024; title not printed
-    in the piece)
+  title: Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including
+    Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search
+    AI Model
   authors:
   - Banchenko, Denis
   year: 2024
@@ -4919,14 +5114,17 @@ sources:
   - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:13
   attribution: explicit
   resolution: resolved
-  resolution_note_en: The piece prints the OSF link and says the preprint appeared in January 2024; the page was not opened
-    and the title is not given, so the match with a specific ASRP paper is not verified. The piece names Banchenko only as
-    group leader.
-  resolution_note_ru: Статья приводит ссылку на OSF и говорит, что препринт вышел в январе 2024; страница не открывалась,
-    название не указано, поэтому совпадение с конкретной работой ASRP не проверено. Банченко назван только руководителем группы.
+  resolution_note_en: The piece prints the OSF link; the preprint was read in full on 2026-12-11 and every number the piece
+    gives (21 to 55 dreams, 62 to 48 lucid dreams, group of 6+1) is in it, so the match is confirmed. Title from Crossref
+    (the piece prints none); the same text is a journal article, International Internal Medicine Journal, DOI 10.33140/iimj.02.01.06
+    (2024-01-29). The piece names Banchenko only as group leader.
+  resolution_note_ru: Статья приводит ссылку на OSF; препринт прочитан полностью 2026-12-11, и каждое число статьи (с 21 до
+    55 снов, с 62 до 48 осознанных, группа 6+1) в нём есть, так что совпадение подтверждено. Название — по Crossref (в статье
+    не напечатано); тот же текст — журнальная статья International Internal Medicine Journal, DOI 10.33140/iimj.02.01.06 (2024-01-29).
+    Банченко назван в статье только руководителем группы.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0503
   identification:
     by: script
@@ -4937,27 +5135,33 @@ sources:
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
   appraisal:
-    basis: metadata
-    design: n/a
-    n: null
-    control: n/a
-    blinding: n/a
+    basis: full-text
+    design: case-series
+    n: 8
+    control: 'no'
+    blinding: none
     preregistered: n/a
     coi: 'yes'
     level: E1
-    citation_fidelity: not-checked
-    notes_en: 'Kind of source: preprint (OSF) of an ASRP dream-synchronisation article. Identified by script (crossref, openalex);
-      the record keeps a DOI and link. Not opened for this appraisal, so the content was not read; the match with a specific
-      ASRP paper is not verified by the article, which prints no title. Retraction status: recorded as not retracted. ASRP-affiliated;
-      not independent of ASRP. Peer review: recorded as none (a preprint); the record notes it was later published as a journal
-      article. Level E1 records only that a document with this link or identifier is named; its quality is not judged.'
-    notes_ru: 'Вид источника: препринт (OSF) статьи ASRP о синхронизации сновидений. Опознан скриптом (crossref, openalex);
-      в записи есть DOI и ссылка. Для этой оценки не открывался, содержание не читалось. Соответствие конкретной работе ASRP
-      статьёй не подтверждено: название в ней не напечатано. Статус отзыва: в записи отмечено «не отозван». Связан с ASRP;
-      не независим от ASRP. Рецензирование: в записи «нет» (препринт); в записи отмечено, что позднее опубликован как журнальная
-      статья. Уровень E1 фиксирует лишь, что назван документ с этой ссылкой или идентификатором; качество не оценивалось.'
-    appraised_by: agent:sonnet:run-press-0901
+    citation_fidelity: overstated
+    notes_en: 'Read in full (OSF preprint, docx). An ASRP-team before/after pilot: 8 people, dream diaries 30 days before
+      and 30 days after a 16-day synchronisation (shared series and chat), counts analysed by the group''s own software, no
+      control group, no statistics. The authors name dream-recall training as a possible cause. The press piece retells 7
+      of 8 checked statements correctly and drops the authors'' caveat once (overstated). OSF moderation is not peer review;
+      the same text is a journal article (IIMJ, 2024).'
+    notes_ru: 'Прочитан полностью (препринт OSF, docx). Пилот команды ASRP «до/после»: 8 человек, дневники снов за 30 дней
+      до и 30 дней после 16-дневной синхронизации (общий сериал и чат), подсчёт собственной программой группы, без контрольной
+      группы и статистики. Авторы называют возможной причиной тренировку запоминания снов. Статья верно пересказывает 7 из
+      8 проверенных утверждений и один раз опускает оговорку авторов (преувеличение). Модерация OSF — не рецензирование; тот
+      же текст — журнальная статья (IIMJ, 2024).'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - full text. Opened: https://api.crossref.org/works/10.31219/osf.io/mgpxn;
+    https://api.crossref.org/works/10.33140/iimj.02.01.06; https://api.osf.io/v2/preprints/mgpxn/; https://osf.io/mgpxn/download.
+    Attribution checks passed by the verifier: 8 (supported 7, partly 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — полный текст. Открыто: https://api.crossref.org/works/10.31219/osf.io/mgpxn;
+    https://api.crossref.org/works/10.33140/iimj.02.01.06; https://api.osf.io/v2/preprints/mgpxn/; https://osf.io/mgpxn/download.
+    Проверок атрибуции, принятых проверяющим: 8 (подтверждено 7, частично 1).'
 - id: prime-moex-25m-investors
   kind: media-article
   title: 1prime.ru news item 20230505/840541698 on private investors on the Moscow Exchange (linked from the word 'превысило')
@@ -5058,12 +5262,19 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: ASRP''s own research protocols, said to be on ResearchGate. Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. ASRP-affiliated; not independent of
-      ASRP. Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      ASRP. Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted
+      2026-12-11: not found; 4 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: собственные исследовательские протоколы ASRP, по словам автора размещённые на ResearchGate.
       Оценить нельзя — не идентифицирован. Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Связан
-      с ASRP; не независим от ASRP. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      с ASRP; не независим от ASRP. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.
+      [run-press-1001] Попытка открыть 2026-12-11: не найдено; проверено атрибуций: 4, ни одну не удалось сверить с текстом
+      источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Also: 1 search(es) without an
+    opened page. Attribution checks passed by the verifier: 4 (not-checkable 4).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Также: поисков без открытой
+    страницы — 1. Проверок атрибуции, принятых проверяющим: 4 (проверить нельзя 4).'
 - id: rfl-banchenko
   kind: interview
   title: Denis Banchenko, speaker in the piece (general director and founder of the company Advanced Scientific Resaerch Projects
@@ -5292,7 +5503,7 @@ sources:
     не названы.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0302
   identification:
     by: script
@@ -5314,12 +5525,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: oral or esoteric tradition or claims of practitioners, not a document. Not assessable — not
       identified. Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP:
-      not recorded. Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      not recorded. Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening
+      attempted 2026-12-11: not found; 3 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: устная или эзотерическая традиция либо утверждения практиков, а не документ. Оценить нельзя
       — не идентифицирован. Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от
-      ASRP: не зафиксирована. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      ASRP: не зафиксирована. Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001]
+      Попытка открыть 2026-12-11: не найдено; проверено атрибуций: 3, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 3 (not-checkable 3).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 3 (проверить нельзя 3).'
 - id: sala-pharma-literature-implicit
   kind: unspecified
   title: Unnamed scientific observations on drugs and lucid-dream ability
@@ -5618,12 +5835,22 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: interview named as the article''s inspiration. Not assessable — not identified. Nothing is
       known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0:
-      nothing identified shows data; nothing is guessed about its quality.'
+      nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 0 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: интервью, названное источником вдохновения статьи. Оценить нельзя — не идентифицирован. Сверх
       упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень
-      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка открыть
+      2026-12-11: не найдено; проверено атрибуций: 0, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. Opened: https://asrp.media; https://asrp.media/en/interviews;
+    https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij. Attribution
+    checks passed by the verifier: 0; failed verification and open: 2. The verifier found the interview on asrp.media (/ru/interviews/u-vas-match
+    and /en/interviews/you-have---match); not yet read, so its attributions stay open.'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Открыто: https://asrp.media; https://asrp.media/en/interviews;
+    https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij. Проверок атрибуции,
+    принятых проверяющим: 0; не прошли проверку и открыты: 2. Проверяющий нашёл интервью на asrp.media (/ru/interviews/u-vas-match
+    и /en/interviews/you-have---match); оно ещё не прочитано, поэтому атрибуции остаются открытыми.'
 - id: tp-ai-article
   kind: media-article
   title: Как ИИ помогает изучать осознанные сновидения (earlier tproger article linked in the text)
@@ -5754,7 +5981,7 @@ sources:
   resolution_note_ru: Гипотеза опирается на механизмы синхронизации ритмов мозга, не называя ни одной работы.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0501
   appraisal:
     basis: metadata
@@ -5768,12 +5995,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
-      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 1 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
-      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка
+      открыть 2026-12-11: не найдено; проверено атрибуций: 1, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 1 (проверить нельзя 1).'
 - id: tp-meme-theory
   kind: other
   title: Theory of memes and tag-memes (named as the basis of the hypothesis)
@@ -5799,7 +6032,7 @@ sources:
   resolution_note_ru: Статья называет теорию мемов и тег-мемов без автора, названия и ссылки. Термин тег-мем не удалось определить.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0501
   identification:
     by: script
@@ -5822,13 +6055,19 @@ sources:
     notes_en: 'Kind of source: theory named in the text without author or title (matched only to a general encyclopedia page).
       Identified only as probable (by script: wikipedia-opensearch, http-get; ''bundle/approximate mention; only one page
       checked''); not opened, the match to the exact work is unconfirmed. Retraction status: not recorded. Independence from
-      ASRP: not recorded. Level E1 records only that a work of this description is named; its quality is not judged.'
+      ASRP: not recorded. Level E1 records only that a work of this description is named; its quality is not judged. [run-press-1001]
+      Opening attempted 2026-12-11: not found; 1 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: теория, названная в тексте без автора и названия (сопоставлена лишь с общей страницей энциклопедии).
       Опознан лишь как вероятный (скриптом: wikipedia-opensearch, http-get; ''bundle/approximate mention; only one page checked'');
       не открывался, точное соответствие работе не подтверждено. Статус отзыва: не зафиксирован. Независимость от ASRP: не
-      зафиксирована. Уровень E1 фиксирует лишь, что назван материал такого описания; качество не оценивалось.'
-    appraised_by: agent:sonnet:run-press-0901
+      зафиксирована. Уровень E1 фиксирует лишь, что назван материал такого описания; качество не оценивалось. [run-press-1001]
+      Попытка открыть 2026-12-11: не найдено; проверено атрибуций: 1, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. Opened: https://en.wikipedia.org/wiki/Meme.
+    Also: 1 search(es) without an opened page. Attribution checks passed by the verifier: 1 (not-checkable 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Открыто: https://en.wikipedia.org/wiki/Meme. Также:
+    поисков без открытой страницы — 1. Проверок атрибуции, принятых проверяющим: 1 (проверить нельзя 1).'
 - id: tp-osf-study
   kind: asrp-study
   title: Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including
@@ -6253,7 +6492,7 @@ sources:
     подсознательной информации, не называя ни одной работы.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0302
   appraisal:
     basis: metadata
@@ -6267,12 +6506,18 @@ sources:
     citation_fidelity: not-checked
     notes_en: 'Kind of source: unnamed or topic-level literature (no specific work cited). Not assessable — not identified.
       Nothing is known beyond the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded.
-      Level E0: nothing identified shows data; nothing is guessed about its quality.'
+      Level E0: nothing identified shows data; nothing is guessed about its quality. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 2 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: безымянная литература или тема (конкретная работа не названа). Оценить нельзя — не идентифицирован.
       Сверх упоминания в статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована.
-      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+      Уровень E0: идентифицированного материала с данными нет; о качестве ничего не угадывается. [run-press-1001] Попытка
+      открыть 2026-12-11: не найдено; проверено атрибуций: 2, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
+    the verifier: 2 (not-checkable 2).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
+    проверяющим: 2 (проверить нельзя 2).'
 - id: tvl-banchenko-algorithm
   kind: asrp-study
   title: The 'Banchenko algorithm' of lucid-dream induction, as named in the piece
@@ -6405,13 +6650,23 @@ sources:
     notes_en: 'Kind of source: ASRP.media interview with a professor, named as the article''s inspiration. Identified only
       as probable: the article prints the interview title but no link or identifier; not opened, and whether a published item
       matches is unconfirmed. Retraction status: not recorded. ASRP-affiliated; not independent of ASRP. Level E1 records
-      only that a work of this description is named; its quality is not judged.'
+      only that a work of this description is named; its quality is not judged. [run-press-1001] Opening attempted 2026-12-11:
+      not found; 0 attribution(s) checked, none could be compared with a source text.'
     notes_ru: 'Вид источника: интервью ASRP.media с профессором, названное источником вдохновения статьи. Опознан лишь как
       вероятный: статья печатает название интервью, но не ссылку и не идентификатор; не открывался, соответствие опубликованному
       материалу не подтверждено. Статус отзыва: не зафиксирован. Связан с ASRP; не независим от ASRP. Уровень E1 фиксирует
-      лишь, что назван материал такого описания; качество не оценивалось.'
-    appraised_by: agent:sonnet:run-press-0901
+      лишь, что назван материал такого описания; качество не оценивалось. [run-press-1001] Попытка открыть 2026-12-11: не
+      найдено; проверено атрибуций: 0, ни одну не удалось сверить с текстом источника.'
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. Opened: https://asrp.media. Also: 2 search(es)
+    without an opened page. Attribution checks passed by the verifier: 0; failed verification and open: 4. The verifier found
+    the interview on asrp.media (/ru/interviews/trenirovki-sportsmenov-vo-sne-vr-daniel-erlacher and its English twin); a
+    first look suggests the injured-athletes words are the interviewer''s; not yet read, so its attributions stay open.'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Открыто: https://asrp.media. Также: поисков без открытой
+    страницы — 2. Проверок атрибуции, принятых проверяющим: 0; не прошли проверку и открыты: 4. Проверяющий нашёл интервью
+    на asrp.media (/ru/interviews/trenirovki-sportsmenov-vo-sne-vr-daniel-erlacher и английская версия); по первому взгляду
+    слова о травмированных спортсменах принадлежат интервьюеру; интервью ещё не прочитано, поэтому атрибуции остаются открытыми.'
 - id: typescript-docs-implicit
   kind: other
   title: TypeScript language (static typing over JavaScript), described without a reference
@@ -6536,61 +6791,63 @@ sources:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0302
 - id: who-causes-of-death-statistics
-  kind: report
-  title: WHO figures on global deaths (56.9 million; ischaemic heart disease and stroke 15.2 million)
+  kind: web
+  title: 'WHO fact sheet: The top 10 causes of death (2016 data)'
   authors:
   - World Health Organization
   year: null
   venue: null
   ids:
     doi: null
-    url: null
+    url: https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
   peer_review: unknown
-  publisher_affiliation: unknown
+  publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
   attribution: named
-  resolution: unresolved
-  resolution_note_en: The text says 'По данным Всемирной организации здравоохранения' and quotes figures; no report title
-    or year given. The figures match WHO's global causes-of-death estimates as remembered from background knowledge; identified
-    from background knowledge, not opened.
-  resolution_note_ru: Текст говорит «По данным Всемирной организации здравоохранения» и приводит цифры; название и год не
-    указаны. Цифры соответствуют оценкам ВОЗ о причинах смерти по памяти; идентифицировано из общих знаний, не открывали.
+  resolution: resolved
+  resolution_note_en: The article's figures (56.9 million, 54%, 15.2 million) are word for word in the 2016-data edition of
+    the WHO fact sheet 'The top 10 causes of death' (archived 2018-06-01); the live page now holds 2023 data. Read on 2026-12-11
+    and re-opened by the verifier.
+  resolution_note_ru: Цифры статьи (56,9 млн, 54%, 15,2 млн) дословно есть в версии бюллетеня ВОЗ «The top 10 causes of death»
+    с данными 2016 года (архив 2018-06-01); живая страница теперь содержит данные 2023 года. Прочитано 2026-12-11, проверяющий
+    открыл повторно.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-press-0302
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): World Health Organization (WHO) (2008, Encyclopedia of Global Health) doi:10.4135/9781412963855.n1236 sim=0.29;
-      Global Institutions – The World Health Organization (WHO)Global Instit (2011, Nursing Standard) doi:10.7748/ns2011.05.25.35.30.b1200
-      sim=0.27; From international to global health (2008, The World Health Organization ) doi:10.4324/9780203029732-13 sim=0.28
-      | no public record found automatically; carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - web-archive
+    - who.int
+    note: Archived edition web.archive.org/web/20180601134918 of the WHO fact sheet; opening paragraph.
+    checked: '2026-12-11'
+    record: run/deep/readings/src-30.yaml
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     n: null
     control: n/a
     blinding: n/a
     preregistered: n/a
-    coi: unknown
-    level: E0
-    citation_fidelity: not-checked
-    notes_en: 'Kind of source: report or review named in the text. Not assessable — not identified. Nothing is known beyond
-      the article''s mention. Retraction status: not recorded. Independence from ASRP: not recorded. Level E0: nothing identified
-      shows data; nothing is guessed about its quality.'
-    notes_ru: 'Вид источника: отчёт или обзор, названный в тексте. Оценить нельзя — не идентифицирован. Сверх упоминания в
-      статье ничего не известно. Статус отзыва: не зафиксирован. Независимость от ASRP: не зафиксирована. Уровень E0: идентифицированного
-      материала с данными нет; о качестве ничего не угадывается.'
-    appraised_by: agent:sonnet:run-press-0901
+    coi: 'no'
+    level: E2
+    citation_fidelity: misreported
+    notes_en: Read in full (archived WHO fact sheet, 2016 data). Global cause-of-death estimates from WHO, independent of
+      ASRP. The article's numbers match, but it says 'seven causes' where WHO says the top 10, omits the year, and adds lifestyle
+      links that are not in the fact sheet (misreported). The live page now has 2023 data (61 million deaths).
+    notes_ru: Прочитан полностью (архивный бюллетень ВОЗ, данные 2016 года). Глобальные оценки причин смерти ВОЗ, независимо
+      от ASRP. Числа статьи совпадают, но она говорит «семь причин», где у ВОЗ десять ведущих, не называет год и добавляет
+      связи с образом жизни, которых в бюллетене нет (искажено). Живая страница теперь содержит данные 2023 года (61 млн смертей).
+    appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
+  notes_en: '[run-press-1001] Reading 2026-12-11: access reached - full text. Opened: http://web.archive.org/web/20180601134918/http://www.who.int:80/news-room/fact-sheets/detail/the-top-10-causes-of-death.
+    Also: 1 search(es) without an opened page. Attribution checks passed by the verifier: 2 (partly 1, supported 1).'
+  notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — полный текст. Открыто: http://web.archive.org/web/20180601134918/http://www.who.int:80/news-room/fact-sheets/detail/the-top-10-causes-of-death.
+    Также: поисков без открытой страницы — 1. Проверок атрибуции, принятых проверяющим: 2 (частично 1, подтверждено 1).'

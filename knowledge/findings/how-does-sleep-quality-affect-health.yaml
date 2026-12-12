@@ -131,6 +131,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-literature-implicit:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -364,6 +366,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-team-study:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open. Own-voice
+      claim, unidentified.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -417,6 +422,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-team-study:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open. A one-team
+      study is unlikely to show cancer outcomes; this is a plausibility remark, not a verdict.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -468,6 +476,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-team-study:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -508,6 +518,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-literature-implicit:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -564,10 +576,141 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-rhinovirus-study:
+      partly - Numbers and design match. But sleep was self-reported in a diary, not observed, and the one ''quality-like''
+      item (feeling rested) was not associated with colds. Participants were quarantined after the 14 days. See f-cc-pn-sleep-cold-study.
+      | source pn-rhinovirus-study: partly - Figure is an odds ratio (OR=2.94, wide CI 1.18-7.30), not a risk ratio; reference
+      group is 8 hours or more, not ''more than 8''. Observational; authors say causal inference is not allowed. Article gives
+      no caveats. See f-cc-pn-sleep-cold-study-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0501
+- id: f-cc-pn-sleep-cold-study
+  claim_en: 'Source check (partly): the study is Cohen et al. 2009 (Archives of Internal Medicine; identified by its design
+    and read in full); numbers and design match (153 volunteers aged 21-55, 14 days, then rhinovirus nasal drops), but sleep
+    was self-reported in a diary, not observed, and the volunteers were quarantined after the 14 days.'
+  claim_ru: 'Проверка источника (частично): исследование — Коэн и др., 2009 (Archives of Internal Medicine; опознано по схеме
+    и прочитано полностью); числа и схема совпадают (153 добровольца 21-55 лет, 14 дней, затем капли с риновирусом в нос),
+    но сон участники записывали сами в дневнике, его не наблюдали; после 14 дней их помещали в карантин.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-pn-sleep-cold-study against pn-rhinovirus-study. Locator
+    in the source: PMC2629403, Methods (abstract).'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-pn-sleep-cold-study сверен с pn-rhinovirus-study. Место в
+    источнике: PMC2629403, Methods (abstract).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    quote: наблюдали за качеством сна 153 добровольцев от 21 до 55 лет
+    relation: supports
+  - source: pn-rhinovirus-study
+    locator: PMC2629403, Methods (abstract)
+    quote: participants were 153 healthy men and women volunteers, ages 21–55. For 14 consecutive days, they reported their
+      sleep duration and sleep efficiency
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: 'The article retells an experiment with 153 volunteers aged 21 to 55 who were monitored for sleep,
+      then given rhinovirus nasal drops: those who slept under 7 hours had a 2.9 times higher cold risk than those who slept
+      over 8.'
+    repo_statement_ru: 'Статья пересказывает эксперимент со 153 добровольцами 21-55 лет: за качеством сна наблюдали, затем
+      вводили капли с риновирусом; спавшие менее 7 часов болели простудой в 2,9 раза чаще спавших более 8.'
+    external_value: participants were 153 healthy men and women volunteers, ages 21–55. For 14 consecutive days, they reported
+      their sleep duration and sleep efficiency
+    result: unconfirmed
+    ratio: null
+- id: f-cc-pn-sleep-cold-study-2
+  claim_en: 'Source check (partly): ''2.9 times'' is an odds ratio (2.94, 95% CI 1.18-7.30) from an observational design,
+    not a risk ratio; the comparison group is 8 hours or more, not ''more than 8''; the authors say the design does not allow
+    causal inference, which the article does not report.'
+  claim_ru: 'Проверка источника (частично): «в 2,9 раза» — отношение шансов (2,94; 95% ДИ 1,18-7,30) из наблюдательной схемы,
+    а не отношение рисков; группа сравнения — 8 часов и более, а не «более 8»; авторы пишут, что схема не позволяет выводов
+    о причине, — статья этого не сообщает.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-pn-sleep-cold-study against pn-rhinovirus-study. Locator
+    in the source: PMC2629403, Abstract, Results.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-pn-sleep-cold-study сверен с pn-rhinovirus-study. Место в
+    источнике: PMC2629403, Abstract, Results.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    quote: наблюдали за качеством сна 153 добровольцев от 21 до 55 лет
+    relation: supports
+  - source: pn-rhinovirus-study
+    locator: PMC2629403, Abstract, Results
+    quote: those with <7 hours sleep 2.94 times (CI[95%]=1.18–7.30) more likely to develop a cold than those with ≥ 8 hours.
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: 'The article retells an experiment with 153 volunteers aged 21 to 55 who were monitored for sleep,
+      then given rhinovirus nasal drops: those who slept under 7 hours had a 2.9 times higher cold risk than those who slept
+      over 8.'
+    repo_statement_ru: 'Статья пересказывает эксперимент со 153 добровольцами 21-55 лет: за качеством сна наблюдали, затем
+      вводили капли с риновирусом; спавшие менее 7 часов болели простудой в 2,9 раза чаще спавших более 8.'
+    external_value: those with <7 hours sleep 2.94 times (CI[95%]=1.18–7.30) more likely to develop a cold than those with
+      ≥ 8 hours.
+    result: unconfirmed
+    ratio: null
 - id: f-pn-sleep-us-hypertension
   claim_en: The article says American scientists claim that sleep under 5 hours raises the risk of arterial hypertension by
     60%.
@@ -616,6 +759,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-literature-implicit:
+      not-checkable - Study, population and measure (risk vs odds) not named. No identifiable work: the corner record has
+      no title, link or DOI, so there is nothing to open.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -748,6 +894,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-literature-implicit:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -888,6 +1036,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-literature-implicit:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'

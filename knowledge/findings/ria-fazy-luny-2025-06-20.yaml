@@ -991,7 +991,9 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Attribution unclear: the sentence is the editor''s continuation of the paragraph after ''Banchenko notes that
-      ...'', not marked as his speech; the claim says ''Banchenko says''.'
+      ...'', not marked as his speech; the claim says ''Banchenko says''. [run-press-1001] Source check 2026-12-11 (readings
+      src-27, src-28, src-29, src-30, verifier pass): source rfl-asrp-protocols: not-checkable - No identifiable work: the
+      corner record has no title, link or DOI, so there is nothing to open.'
   external: 'no'
   as_of: '2026-12-11'
   checked: '2026-12-11'
@@ -1092,6 +1094,8 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source rfl-asrp-protocols:
+      not-checkable - Own-voice number; protocol not found, so sample, control and test are unknown.'
   external: 'no'
   as_of: '2026-12-11'
   checked: '2026-12-11'
@@ -1136,8 +1140,11 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
-    notes: The claim adds the description of dream synchronisation and the ResearchGate protocol; the quote holds only the
-      first confirmed case of 22 October 2023.
+    notes: 'The claim adds the description of dream synchronisation and the ResearchGate protocol; the quote holds only the
+      first confirmed case of 22 October 2023. [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29,
+      src-30, verifier pass): source rfl-asrp-protocols: not-checkable - No identifiable work: the corner record has no title,
+      link or DOI, so there is nothing to open. The OSF preprint (pr-preprint) studies shared dream elements, but it does
+      not report two people in one dream scenario; not the same claim.'
   external: 'no'
   as_of: '2026-12-11'
   checked: '2026-12-11'
@@ -2524,6 +2531,8 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source rfl-asrp-protocols:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open.'
   external: 'no'
   as_of: '2026-12-11'
   checked: '2026-12-11'
@@ -2612,6 +2621,10 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source rfl-asrp-protocols:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open. The
+      OSF preprint (pr-preprint) studies shared dream elements, but it does not report two people in one dream scenario; not
+      the same claim.'
   external: 'no'
   as_of: '2026-12-11'
   checked: '2026-12-11'
@@ -2655,6 +2668,8 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source rfl-asrp-protocols:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open.'
   external: 'no'
   as_of: '2026-12-11'
   checked: '2026-12-11'

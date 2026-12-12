@@ -752,6 +752,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-neuralink:
+      not-checkable - Forecast/opinion by the speaker; no source makes or could support it. No identifiable work: the corner
+      record has no title, link or DOI, so there is nothing to open.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -807,6 +810,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-soviet-biocomm-implicit:
+      not-checkable - Priority claim by the speaker; no work to open. Not checked. | source nrev-soviet-biocomm-implicit:
+      not-checkable - Publication is not named; not located. Not checked.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -908,6 +914,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-krasnogorskaya-1984:
+      not-checkable - Book not opened; neither the existence of a volume 1 chapter on rabbit experiments nor the 1978 item
+      was verified.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1009,10 +1018,82 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-armeyskiy-vestnik-2019:
+      partly - Existence of a MoD-magazine article on metacontact is supported by secondary reports. Differences: magazine
+      name given as Армейский сборник in Fontanka; date 26 Feb not confirmed (only ''February issue''); described use is non-verbal
+      interrogation, the ''electromagnetic biological systems / ... See f-cc-nrev-metacontact-article-2019.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0502
+- id: f-cc-nrev-metacontact-article-2019
+  claim_en: 'Source check (partly; secondary reports only): news reports (Fontanka, 4 April 2019; Zona.media) confirm a February
+    2019 Defence Ministry magazine article on ''metacontact'', described as non-verbal interrogation of a captured soldier;
+    Fontanka names the magazine ''Армейский сборник'', neither report gives 26 February, and the electromagnetic link to other
+    people''s subconscious was not seen. The magazine text itself was not opened.'
+  claim_ru: 'Проверка источника (частично; только вторичные сообщения): новости (Фонтанка, 4 апреля 2019; Зона.медиа) подтверждают
+    статью о «метаконтакте» в февральском номере журнала Минобороны 2019 года, описанном как невербальный допрос пленного;
+    Фонтанка называет журнал «Армейский сборник», дата 26 февраля ни в одном сообщении не указана, электромагнитная связь
+    с подсознанием других людей не найдена. Текст самого журнала не открывался.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (metadata only); checks finding f-nrev-metacontact-article-2019 against nrev-armeyskiy-vestnik-2019.
+    Locator in the source: Fontanka, 2019-04-04 (secondary report of the article).'
+  scope_ru: 'Источник открыт 2026-12-11 (только метаданные); вывод f-nrev-metacontact-article-2019 сверен с nrev-armeyskiy-vestnik-2019.
+    Место в источнике: Fontanka, 2019-04-04 (secondary report of the article).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+    quote: А уже в издании Минобороны РФ «Армейский Вестник» от 26 февраля 2019 года вышла статья, в которой рассказывают
+      о так называемом метаконтакте - технологии, позволяющей по электромагнитным биологическим системам связи подключаться
+      к подсознанию других людей, биологическим или информационным системам.
+    relation: supports
+  - source: nrev-armeyskiy-vestnik-2019
+    locator: Fontanka, 2019-04-04 (secondary report of the article)
+    quote: В публикации Поросков рассказывает про технологии «метаконтакта», которые позволяют вести невербальный допрос взятого
+      в плен солдата.
+    quote_lang: ru
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-28.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: Banchenko says the Ministry of Defence edition 'Армейский Вестник' published on 26 February 2019 an
+      article about so-called metacontact, a technology that allows connecting through electromagnetic biological communication
+      systems to the subconscious of other people and to biological or information systems.
+    repo_statement_ru: Банченко говорит, что в издании Минобороны «Армейский Вестник» 26 февраля 2019 года вышла статья о
+      так называемом метаконтакте — технологии, позволяющей по электромагнитным биологическим системам связи подключаться
+      к подсознанию других людей, биологическим или информационным системам.
+    external_value: В публикации Поросков рассказывает про технологии «метаконтакта», которые позволяют вести невербальный
+      допрос взятого в плен солдата.
+    result: unconfirmed
+    ratio: null
 - id: f-nrev-sounds-fantastic
   claim_en: Banchenko admits the metacontact technology sounds fantastic and calls it a continuation of the history of neurointerfaces.
   claim_ru: Банченко признаёт, что технология метаконтакта звучит фантастично, и называет её продолжением истории нейроинтерфейсов.
@@ -1260,6 +1341,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-atlantis-tradition:
+      not-checkable - No source named; nothing opened.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'

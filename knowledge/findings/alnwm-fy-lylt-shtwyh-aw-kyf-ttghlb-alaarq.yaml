@@ -227,6 +227,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -279,6 +282,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -332,6 +338,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -419,6 +428,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -462,6 +474,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -606,6 +621,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -784,8 +802,11 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: Claim merges two statements by two different voices (the speaker's donozology statement at line 31 and the editor's
-      hope to discuss it later at line 35); the editor's line is not a finding about donozology and the attribution is split.
+    notes: 'Claim merges two statements by two different voices (the speaker''s donozology statement at line 31 and the editor''s
+      hope to discuss it later at line 35); the editor''s line is not a finding about donozology and the attribution is split.
+      [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -871,6 +892,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1006,6 +1030,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1048,6 +1075,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1091,6 +1121,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1139,6 +1172,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1181,8 +1217,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: The text says 'тревожно-маниакальным состоянием' (anxious-manic state); the claim renders it as 'bipolar states',
-      which the text does not say.
+    notes: 'The text says ''тревожно-маниакальным состоянием'' (anxious-manic state); the claim renders it as ''bipolar states'',
+      which the text does not say. [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier
+      pass): source mp-sleep-literature-implicit: not-checkable - No identifiable work is named, so there is nothing to open;
+      the statement cannot be checked against any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1229,6 +1267,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1272,6 +1313,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1318,6 +1362,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1360,6 +1407,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1444,6 +1494,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1492,6 +1545,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1534,6 +1590,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1577,6 +1636,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1621,8 +1683,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: The quote only states the daylight claim in the explainer; that it repeats Banchenko's wording without attribution
-      is a comparison with line 13 that the evidence does not quote.
+    notes: 'The quote only states the daylight claim in the explainer; that it repeats Banchenko''s wording without attribution
+      is a comparison with line 13 that the evidence does not quote. [run-press-1001] Source check 2026-12-11 (readings src-27,
+      src-28, src-29, src-30, verifier pass): source mp-sleep-literature-implicit: not-checkable - No identifiable work is
+      named, so there is nothing to open; the statement cannot be checked against any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'

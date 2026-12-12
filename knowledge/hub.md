@@ -204,6 +204,34 @@ Ideas asserted often with no source at all, or with a source that cannot be iden
 - The RAS joint study (`c-ras-joint-experiment-announced-only`) — announced, no outcome in the corpus.
 - Corpus-wide: "scientists say" (`c-implicit-science-catch-all`) and named-but-unopened works (`c-named-works-retold-not-opened`, **[open]**).
 
+<!-- run-press-1001:start -->
+## Source reading, batches src-27..30 / Чтение источников, партии src-27..30
+
+On 2026-12-11 the press sources of these batches were opened for the first time (37 sources; before that they were appraised from metadata only). Reached: full text 5, abstract only 1, metadata only 4, not found 27. 104 attributions were checked; the verifier passed 98 and failed 6 (kept open, run `run-press-1001`).
+
+| Verdict (passed) | Count |
+|---|---|
+| supported | 8 |
+| partly | 8 |
+| not-in-text-read | 0 |
+| contradicted | 0 |
+| not-checkable | 82 |
+
+Contradicted: none. Partly (8), most material first:
+- WHO figures: 56.9 million and 54% are for the top 10 causes, the article says seven; year (2016) omitted. (`f-cc-geneticfood-who-death-figures`)
+- cold study: '2.9 times' is an odds ratio (CI 1.18-7.30) from an observational design, given as a risk without the authors' no-causation caveat. (`f-cc-pn-sleep-cold-study-2`)
+- cold study: sleep was self-reported in a diary, not observed. (`f-cc-pn-sleep-cold-study`)
+- sync preprint: 'synchronisation is real' drops the authors' own caveat (recall training not ruled out; 8 people, no control). (`f-cc-sync-dream-sync-real-says-authors`)
+- MoD magazine 2019: magazine name and 26 February date not confirmed; the electromagnetic/subconscious mechanism not in the reports. (`f-cc-nrev-metacontact-article-2019`)
+- Hayflick limit: backs a cell-division limit in culture only; telomeres, muscle contractions and 'immortality impossible' are the article's. (`f-cc-geneticfood-limits-hayflick`)
+- nutrigenetics: the linked page says 'early stage', nothing on 'fierce disputes'. (`f-cc-geneticfood-nutrigenetics-disputed`)
+- 'Stanford': probable source is an opinion essay on mutation load (identification unconfirmed), retold as a university finding. (`f-cc-iqdrop-banchenko-stanford-selection`)
+
+Most claims (82) could not be checked: the article names no work ("scientists say"), or the work could not be found. Supported claims come from two sources only: the ASRP synchronisation preprint (an uncontrolled 8-person pilot, so 'supported' means the piece retells it correctly, not that the result holds) and the WHO fact sheet. No record status was raised by this reading (a retold source stays `stated`). The two interviews the verifier found on asrp.media (`tnh-interview`, `tvl-interview`) still need a reading.
+
+Кратко: 37 источников открыты впервые; из 98 принятых проверок — подтверждено 8, частично 8, противоречит 0, проверить нельзя 82; 6 проверок не прошли верификацию и остаются открытыми. Самые существенные расхождения: цифры ВОЗ (десять причин, а не семь), исследование простуды (отношение шансов подано как риск, сон не наблюдали), препринт о синхронизации (опущена оговорка авторов). Статусы записей не повышались.
+<!-- run-press-1001:end -->
+
 ## Presentation over time / Подача во времени
 
 - **2021-08 to 2022-09** (8 documents): Banchenko appears as psychokinetic, mystic, robotics executive, inventor; ASRP's name is

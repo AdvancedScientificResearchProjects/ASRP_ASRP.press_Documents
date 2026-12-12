@@ -304,6 +304,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source insomnia-literature-implicit:
+      not-checkable - No work identified. Note, as a general remark not a verdict: heritability of insomnia and light-exposure
+      effects are topics with published literature, but this was not searched, so the article''s strength (''has been proven'')
+      and the retina mechanism are unchecked.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1113,6 +1117,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source insomnia-literature-implicit:
+      not-checkable - No work identified. Note, as a general remark not a verdict: heritability of insomnia and light-exposure
+      effects are topics with published literature, but this was not searched, so the article''s strength (''has been proven'')
+      and the retina mechanism are unchecked.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1169,6 +1177,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source insomnia-literature-implicit:
+      not-checkable - No work identified. Note, as a general remark not a verdict: heritability of insomnia and light-exposure
+      effects are topics with published literature, but this was not searched, so the article''s strength (''has been proven'')
+      and the retina mechanism are unchecked.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'

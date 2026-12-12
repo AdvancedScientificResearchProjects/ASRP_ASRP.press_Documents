@@ -260,6 +260,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source asrp-body-food-system-record:
+      not-checkable - The page is a client-side (Angular) application; fetched HTML holds only the shell titled ''U.S. Copyright
+      Office Public Records System''. Title, claimant, registration type and date could not be read. Archive.org lists snapshots
+      (2023-12-08, 2025-04-24, 2025-10-07) but they were not opened. Note: ...'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'

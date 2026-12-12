@@ -470,6 +470,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tproger-sleep-literature-implicit:
+      not-checkable - No study named. The corner did not search for an actual study this run.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -655,6 +657,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tproger-sleep-literature-implicit:
+      not-checkable - No study named; "subconscious" is not a defined research term.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'

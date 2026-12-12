@@ -121,6 +121,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review:
+      not-checkable - Source not located, so nothing in it could be compared to the article''s statements; the article attributes
+      only the review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to
+      it only by the corner''s evidence link.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -169,7 +173,11 @@ findings:
     spot_checked: 'no'
     notes: 'Merged and inferred: the second quote (most popular drugs) is attributed to the Banchenko review, which the text
       does not say; the first quote names no source, and the claim joins two statements. [assemble] independence.asrp_affiliated
-      → yes: rests on asrp-affiliated source(s) [''banchenko-lucid-dream-market-review''] (K10).'
+      → yes: rests on asrp-affiliated source(s) [''banchenko-lucid-dream-market-review''] (K10). [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review: not-checkable
+      - Source not located, so nothing in it could be compared to the article''s statements; the article attributes only the
+      review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to it only
+      by the corner''s evidence link.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -210,8 +218,12 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
-      that review; the link is inferred from the preceding sentence. Attribution not shown.
+    notes: 'The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
+      that review; the link is inferred from the preceding sentence. Attribution not shown. [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review: not-checkable
+      - Source not located, so nothing in it could be compared to the article''s statements; the article attributes only the
+      review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to it only
+      by the corner''s evidence link.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -254,8 +266,12 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
-      that review; the link is inferred from the preceding sentence. Attribution not shown.
+    notes: 'The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
+      that review; the link is inferred from the preceding sentence. Attribution not shown. [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review: not-checkable
+      - Source not located, so nothing in it could be compared to the article''s statements; the article attributes only the
+      review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to it only
+      by the corner''s evidence link.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -347,6 +363,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source sala-aromatherapists:
+      not-checkable - No identifiable work exists to open; the article itself marks it as a claim of practitioners.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -393,6 +411,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source sala-aromatherapists:
+      not-checkable - No source identified. Note the article states these as plain facts in the same passage, not clearly
+      as the aromatherapists'' claim.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -434,6 +455,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source sala-aromatherapists:
+      not-checkable - Anonymous "some people"; no work.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -477,8 +500,12 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
-      that review; the link is inferred from the preceding sentence. Attribution not shown.
+    notes: 'The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
+      that review; the link is inferred from the preceding sentence. Attribution not shown. [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review: not-checkable
+      - Source not located, so nothing in it could be compared to the article''s statements; the article attributes only the
+      review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to it only
+      by the corner''s evidence link.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -521,8 +548,12 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
-      that review; the link is inferred from the preceding sentence. Attribution not shown.
+    notes: 'The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
+      that review; the link is inferred from the preceding sentence. Attribution not shown. [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review: not-checkable
+      - Source not located, so nothing in it could be compared to the article''s statements; the article attributes only the
+      review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to it only
+      by the corner''s evidence link.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'

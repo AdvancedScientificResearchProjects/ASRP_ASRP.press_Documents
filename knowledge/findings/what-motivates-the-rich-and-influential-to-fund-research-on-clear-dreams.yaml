@@ -1016,6 +1016,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mot-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1070,7 +1073,9 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Claim merges two statements: what scientists already say (retold, unnamed source) and the author''s own forecast
-      that digital technology will in theory record the docking; they differ in voice and basis.'
+      that digital technology will in theory record the docking; they differ in voice and basis. [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mot-literature-implicit: not-checkable -
+      No identifiable work is named, so there is nothing to open; the statement cannot be checked against any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1222,6 +1227,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mot-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1272,6 +1280,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mot-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1331,6 +1342,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source mot-literature-implicit:
+      not-checkable - No identifiable work is named, so there is nothing to open; the statement cannot be checked against
+      any source.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'

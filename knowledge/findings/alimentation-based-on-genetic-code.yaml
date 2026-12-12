@@ -90,10 +90,143 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source who-causes-of-death-statistics:
+      partly - Numbers match, but WHO says "top 10 causes", the article says seven. The article omits the year (2016). Figures
+      are superseded on the live WHO page (2023, 61 million). See f-cc-geneticfood-who-death-figures. | source who-causes-of-death-statistics:
+      supported - Numbers match 2016 edition. The article''s parenthetical links to lifestyle factors (diet and water quality,
+      air quality, physical activity) do not appear in this fact sheet (searched the page text for water, air quality, physical,
+      diet: 0 hits); they are the article''s own addition. Also the ... See f-cc-geneticfood-who-death-figures-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0302
+- id: f-cc-geneticfood-who-death-figures
+  claim_en: 'Source check (partly): the WHO fact sheet ''The top 10 causes of death'' (2016 data, archived 2018 edition) gives
+    56.9 million deaths and 54%, but for the top 10 causes, not seven; the article omits the year, and the live WHO page now
+    shows 2023 data.'
+  claim_ru: 'Проверка источника (частично): информационный бюллетень ВОЗ «The top 10 causes of death» (данные 2016 года, архивная
+    версия 2018) даёт 56,9 млн смертей и 54%, но для десяти ведущих причин, а не семи; статья не называет год, а живая страница
+    ВОЗ теперь показывает данные 2023 года.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-geneticfood-who-death-figures against who-causes-of-death-statistics.
+    Locator in the source: archived WHO fact sheet 2018-06-01, opening paragraph.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-geneticfood-who-death-figures сверен с who-causes-of-death-statistics.
+    Место в источнике: archived WHO fact sheet 2018-06-01, opening paragraph.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    quote: из 56,9 млн случаев смерти во всём мире более половины (54%) были вызваны
+    relation: supports
+  - source: who-causes-of-death-statistics
+    locator: archived WHO fact sheet 2018-06-01, opening paragraph
+    quote: Of the 56.9 million deaths worldwide in 2016, more than half (54%) were due to the top 10 causes.
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-30.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: The article says that, by WHO data, of 56.9 million deaths worldwide more than half (54%) were caused
+      by seven causes, and lists ischaemic heart disease and stroke at 15.2 million, COPD 3.0 million, lung cancer 1.7 million
+      and diabetes 1.6 million.
+    repo_statement_ru: Статья говорит, что по данным ВОЗ из 56,9 млн смертей в мире более половины (54%) вызваны семью причинами,
+      и перечисляет ишемическую болезнь сердца и инсульт — 15,2 млн, ХОБЛ — 3,0 млн, рак лёгких — 1,7 млн, диабет — 1,6 млн.
+    external_value: Of the 56.9 million deaths worldwide in 2016, more than half (54%) were due to the top 10 causes.
+    result: unconfirmed
+    ratio: null
+- id: f-cc-geneticfood-who-death-figures-2
+  claim_en: 'Source check (supported): the same WHO fact sheet gives 15.2 million deaths from ischaemic heart disease and
+    stroke, 3.0 million from COPD, 1.7 million from lung cancer and 1.6 million from diabetes in 2016; the article''s links
+    to diet, water, air and physical activity are not in the fact sheet and are its own addition.'
+  claim_ru: 'Проверка источника (подтверждено): тот же бюллетень ВОЗ даёт за 2016 год 15,2 млн смертей от ишемической болезни
+    сердца и инсульта, 3,0 млн от ХОБЛ, 1,7 млн от рака лёгких и 1,6 млн от диабета; связей с питанием, водой, воздухом и
+    физической активностью в бюллетене нет — это добавление статьи.'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-geneticfood-who-death-figures against who-causes-of-death-statistics.
+    Locator in the source: archived WHO fact sheet 2018-06-01, opening paragraph; next paragraph gives COPD 3.0 million, lung
+    cancer 1.7 million, diabetes 1.6 million.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-geneticfood-who-death-figures сверен с who-causes-of-death-statistics.
+    Место в источнике: archived WHO fact sheet 2018-06-01, opening paragraph; next paragraph gives COPD 3.0 million, lung
+    cancer 1.7 million, diabetes 1.6 million.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    quote: из 56,9 млн случаев смерти во всём мире более половины (54%) были вызваны
+    relation: supports
+  - source: who-causes-of-death-statistics
+    locator: archived WHO fact sheet 2018-06-01, opening paragraph; next paragraph gives COPD 3.0 million, lung cancer 1.7
+      million, diabetes 1.6 million
+    quote: Ischaemic heart disease and stroke are the world's biggest killers, accounting for a combined 15.2 million deaths
+      in 2016.
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (supported) re-opened and passed by the verifier of the reading (run/deep/verify/src-30.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: The article says that, by WHO data, of 56.9 million deaths worldwide more than half (54%) were caused
+      by seven causes, and lists ischaemic heart disease and stroke at 15.2 million, COPD 3.0 million, lung cancer 1.7 million
+      and diabetes 1.6 million.
+    repo_statement_ru: Статья говорит, что по данным ВОЗ из 56,9 млн смертей в мире более половины (54%) вызваны семью причинами,
+      и перечисляет ишемическую болезнь сердца и инсульт — 15,2 млн, ХОБЛ — 3,0 млн, рак лёгких — 1,7 млн, диабет — 1,6 млн.
+    external_value: Ischaemic heart disease and stroke are the world's biggest killers, accounting for a combined 15.2 million
+      deaths in 2016.
+    result: consistent
+    ratio: null
 - id: f-geneticfood-inconsistency-seven-three-four
   claim_en: The same sentence says the deaths were caused by 'seven causes', calls them 'the top three', and then lists only
     four causes (summing to 21.5 million, not 54% of 56.9 million).
@@ -294,6 +427,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source jacc-mediterranean-diet-study:
+      not-checkable - No work identified; no source opened.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -336,6 +471,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source jacc-mediterranean-diet-study:
+      not-checkable - Existence of some JACC Mediterranean-diet paper is plausible but the specific study is unnamed; nothing
+      opened.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -645,6 +783,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source asrp-body-food-system-record:
+      not-checkable - The page is a client-side (Angular) application; fetched HTML holds only the shell titled ''U.S. Copyright
+      Office Public Records System''. Title, claimant, registration type and date could not be read. Archive.org lists snapshots
+      (2023-12-08, 2025-04-24, 2025-10-07) but they were not opened. Whether ...'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -694,6 +836,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source asrp-body-food-system-record:
+      not-checkable - The page is a client-side (Angular) application; fetched HTML holds only the shell titled ''U.S. Copyright
+      Office Public Records System''. Title, claimant, registration type and date could not be read. Archive.org lists snapshots
+      (2023-12-08, 2025-04-24, 2025-10-07) but they were not opened. Even if ...'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -736,10 +882,74 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nutrigenetics-wikipedia:
+      partly - The page supports only ''early stage''. It has no statement about scientific disputes (searched the full text).
+      Also, an encyclopedia page cannot back the claim about the field''s status. See f-cc-geneticfood-nutrigenetics-disputed.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0302
+- id: f-cc-geneticfood-nutrigenetics-disputed
+  claim_en: 'Source check (partly): the linked Russian Wikipedia page on nutrigenetics supports only that the field is at
+    an early stage; it says nothing about fierce scientific disputes (whole text searched), and an encyclopedia page cannot
+    back a statement about the state of a field.'
+  claim_ru: 'Проверка источника (частично): страница русской Википедии «Нутригенетика» по ссылке подтверждает лишь, что область
+    в начале развития; об ожесточённых научных спорах в ней ничего нет (поиск по всему тексту), а энциклопедия не может подкрепить
+    утверждение о состоянии науки.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-geneticfood-nutrigenetics-disputed against nutrigenetics-wikipedia.
+    Locator in the source: ru.wikipedia.org Нутригенетика, intro paragraph.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-geneticfood-nutrigenetics-disputed сверен с nutrigenetics-wikipedia.
+    Место в источнике: ru.wikipedia.org Нутригенетика, intro paragraph.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    quote: вокруг которой идут ожесточенные научные споры и которая является в настоящее время пионером, находящимся в начале
+      своего пути
+    relation: supports
+  - source: nutrigenetics-wikipedia
+    locator: ru.wikipedia.org Нутригенетика, intro paragraph
+    quote: Нутригенетика находится в начале своего развития в сравнении другими ветвями медицинской науки.
+    quote_lang: ru
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: The article admits that nutrigenetics is the subject of fierce scientific dispute and is currently
+      a pioneer at the start of its path.
+    repo_statement_ru: Статья признаёт, что вокруг нутригенетики идут ожесточённые научные споры и что она сейчас лишь в начале
+      пути.
+    external_value: Нутригенетика находится в начале своего развития в сравнении другими ветвями медицинской науки.
+    result: unconfirmed
+    ratio: null
 - id: f-geneticfood-market-need-ecosystem
   claim_en: The author says the world market clearly needs a product that unites state bodies, institutes, laboratories, fast-food
     chains, suppliers and producers in one ecosystem around life extension and healthy nutrition.
@@ -916,10 +1126,76 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source hayflick-limit-wikipedia:
+      partly - The link only supports the existence of a cell-division limit in cultured cells (scope). The paper says nothing
+      about organism-level immortality, telomeres (not discussed in 1961) or muscle contractions, and the cited page is an
+      encyclopedia, not the work. The ''immortality is impossible'' conclusion ... See f-cc-geneticfood-limits-hayflick.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0302
+- id: f-cc-geneticfood-limits-hayflick
+  claim_en: 'Source check (partly): the article''s Hayflick-limit link is backed only for a limit on cell division in cultured
+    cells (Hayflick and Moorhead 1961, reached through the linked page); the paper says nothing about immortality of the organism,
+    telomeres or a finite number of muscle contractions, which the article adds itself.'
+  claim_ru: 'Проверка источника (частично): ссылка статьи на предел Хейфлика подкреплена только для предела деления клеток
+    в культуре (Хейфлик и Мурхед, 1961, найдено через страницу по ссылке); о бессмертии организма, теломерах и конечном числе
+    мышечных сокращений работа ничего не говорит — это добавляет сама статья.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-geneticfood-limits-hayflick against hayflick-limit-wikipedia.
+    Locator in the source: Hayflick & Moorhead 1961, Summary section (archive copy of the paper).'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-geneticfood-limits-hayflick сверен с hayflick-limit-wikipedia.
+    Место в источнике: Hayflick & Moorhead 1961, Summary section (archive copy of the paper).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    quote: бессмертным пока что стать не получится, так как существуют различные пределы
+    relation: supports
+  - source: hayflick-limit-wikipedia
+    locator: Hayflick & Moorhead 1961, Summary section (archive copy of the paper)
+    quote: non-cumulative external factors are excluded and that the phenomenon is attributable to intrinsic factors which
+      are expressed as senescence at the cellular level
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-27.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: 'The article says that even with ideal nutrition and environment immortality is not yet possible because
+      of limits: the Hayflick limit, telomere shortening and a finite number of muscle contractions.'
+    repo_statement_ru: 'Статья говорит, что даже при идеальном питании и среде бессмертие пока невозможно из-за пределов:
+      предела Хейфлика, укорочения теломер и конечного числа сокращений мышц.'
+    external_value: non-cumulative external factors are excluded and that the phenomenon is attributable to intrinsic factors
+      which are expressed as senescence at the cellular level
+    result: unconfirmed
+    ratio: null
 - id: f-geneticfood-neurodegeneration-next
   claim_en: The article says that surviving heart attack, stroke and cancer leads to neurodegenerative diseases such as Alzheimer's
     and Parkinson's, which more people now live long enough to get.

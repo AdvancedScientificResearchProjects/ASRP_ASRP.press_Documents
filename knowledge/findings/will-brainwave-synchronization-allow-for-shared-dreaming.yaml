@@ -91,11 +91,73 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21). [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-preprint: supported See f-cc-sync-dream-banchenko-hypothesis.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0503
+- id: f-cc-sync-dream-banchenko-hypothesis
+  claim_en: 'Source check (supported): the OSF preprint (read in full) states the hypothesis of non-material, presumably wave-like
+    data transmission between individuals that contributes to collective consciousness, as the article retells.'
+  claim_ru: 'Проверка источника (подтверждено): препринт на OSF (прочитан полностью) формулирует гипотезу нематериальной,
+    предположительно волновой передачи данных между людьми, вносящей вклад в коллективное сознание, как и пересказывает статья.'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-sync-dream-banchenko-hypothesis against pr-preprint. Locator
+    in the source: OSF full text, definitions section (after literature review).'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-sync-dream-banchenko-hypothesis сверен с pr-preprint. Место
+    в источнике: OSF full text, definitions section (after literature review).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:3
+    quote: Группа авторов под руководством Дениса Банченко предположила, что существует биологическая среда, некое поле, внутри
+      которого люди мысленно передают друг другу информацию, формируя коллективное сознание.
+    relation: supports
+  - source: pr-preprint
+    locator: OSF full text, definitions section (after literature review)
+    quote: Non-material data transmission from one individual to another, presumably with a wave-like nature, contributing
+      to collective consciousness.
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (supported) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: A group of authors led by Denis Banchenko supposed that a biological medium, a kind of field, exists
+      in which people mentally pass information to each other and form a collective consciousness.
+    repo_statement_ru: Группа авторов под руководством Дениса Банченко предположила, что существует биологическая среда, некое
+      поле, внутри которого люди мысленно передают друг другу информацию, формируя коллективное сознание.
+    external_value: Non-material data transmission from one individual to another, presumably with a wave-like nature, contributing
+      to collective consciousness.
+    result: consistent
+    ratio: null
 - id: f-sync-dream-joint-activity-hypothesis
   claim_en: The group supposes that joint or synchronous activities (reading texts, watching films, chat discussions) allow
     mutual tuning and synchronisation, so that people see the same dreams or dreams with shared elements.
@@ -145,11 +207,73 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21). [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-preprint: supported See f-cc-sync-dream-joint-activity-hypothesis.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0503
+- id: f-cc-sync-dream-joint-activity-hypothesis
+  claim_en: 'Source check (supported): the preprint''s hypothesis says mutual tuning through synchronized activities (reading,
+    watching films, chat discussions) can be detected through changes in dream content, as the article retells.'
+  claim_ru: 'Проверка источника (подтверждено): гипотеза препринта гласит, что взаимную настройку через синхронные занятия
+    (чтение, фильмы, обсуждения в чате) можно обнаружить по изменению содержания снов, как и пересказывает статья.'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-sync-dream-joint-activity-hypothesis against pr-preprint.
+    Locator in the source: OSF full text, Hypotheses.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-sync-dream-joint-activity-hypothesis сверен с pr-preprint.
+    Место в источнике: OSF full text, Hypotheses.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:3
+    quote: И при совместных или синхронных занятиях (например, чтение текстов, просмотр фильмов, дискуссии в чате) возможна
+      взаимная настройка и синхронизация
+    relation: supports
+  - source: pr-preprint
+    locator: OSF full text, Hypotheses
+    quote: Mutual tuning of individuals in a collective through synchronized activities such as reading, watching movies,
+      chat discussions, forming tag-memes, etc., can be detected through changes in dream content
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (supported) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: The group supposes that joint or synchronous activities (reading texts, watching films, chat discussions)
+      allow mutual tuning and synchronisation, so that people see the same dreams or dreams with shared elements.
+    repo_statement_ru: Группа предполагает, что совместные или синхронные занятия (чтение текстов, просмотр фильмов, дискуссии
+      в чате) позволяют взаимно настроиться и синхронизироваться, так что люди видят одинаковые сны или сны с общими элементами.
+    external_value: Mutual tuning of individuals in a collective through synchronized activities such as reading, watching
+      movies, chat discussions, forming tag-memes, etc., can be detected through changes in dream content
+    result: consistent
+    ratio: null
 - id: f-sync-dream-experiment-held
   claim_en: The piece says an experiment was run to test the hypothesis.
   claim_ru: Материал сообщает, что для проверки гипотезы был проведён эксперимент.
@@ -186,6 +310,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-preprint:
+      supported - Preprint calls the 7-person minimum a hypothesis needing further research; the article reports it as the
+      design basis, which matches. Study had 8 participants. See f-cc-sync-dream-min-seven-people.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -229,11 +356,74 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21). [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-preprint: supported - Preprint calls
+      the 7-person minimum a hypothesis needing further research; the article reports it as the design basis, which matches.
+      Study had 8 participants. See f-cc-sync-dream-min-seven-people.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0503
+- id: f-cc-sync-dream-min-seven-people
+  claim_en: 'Source check (supported): the preprint states a minimum group of 7 (6+1: six in ordinary sleep, one lucid) and
+    its research questions; it calls the minimum a hypothesis for further research, and the study itself had 8 participants.'
+  claim_ru: 'Проверка источника (подтверждено): препринт называет минимальную группу в 7 человек (6+1: шестеро в обычном сне,
+    один в осознанном) и свои вопросы исследования; минимум он называет гипотезой для дальнейшей проверки, а в самом исследовании
+    было 8 участников.'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-sync-dream-min-seven-people against pr-preprint. Locator
+    in the source: OSF full text, Methods (participants, 8 people).'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-sync-dream-min-seven-people сверен с pr-preprint. Место в
+    источнике: OSF full text, Methods (participants, 8 people).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:5
+    quote: группа участников должна состоять минимум из семи человек (согласно одной из гипотез, шестеро должны находиться
+      в состоянии обычного сна, а один – в осознанном сновидении)
+    relation: supports
+  - source: pr-preprint
+    locator: OSF full text, Methods (participants, 8 people)
+    quote: For the formation of this "hive," a minimum of 7 individuals (6+1) is required.
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (supported) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: The authors started from the idea that the group must have at least seven people; according to one
+      hypothesis six should be in ordinary sleep and one in a lucid dream.
+    repo_statement_ru: Авторы исходили из идеи, что в группе должно быть минимум семь человек; по одной из гипотез шестеро
+      должны быть в обычном сне, а один в осознанном сновидении.
+    external_value: For the formation of this "hive," a minimum of 7 individuals (6+1) is required.
+    result: consistent
+    ratio: null
 - id: f-sync-dream-research-questions
   claim_en: The researchers wanted to learn whether topics discussed by day would appear in group members' dreams and whether
     the number of lucid dreams would increase.
@@ -272,6 +462,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-preprint:
+      supported - Preprint calls the 7-person minimum a hypothesis needing further research; the article reports it as the
+      design basis, which matches. Study had 8 participants. See f-cc-sync-dream-min-seven-people.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -312,10 +505,74 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-preprint:
+      partly - Authors do claim this, so ''per the authors'' is accurate. Missing caveat the preprint itself gives: improved
+      dream recall and journaling discipline over time ''should not be ruled out''; no control group, 8 people, own software.
+      See f-cc-sync-dream-sync-real-says-authors.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0503
+- id: f-cc-sync-dream-sync-real-says-authors
+  claim_en: 'Source check (partly): the authors do write that the data confirm the influence of waking synchronisation on
+    dreams, so ''according to the authors'' is accurate; the article drops the preprint''s own caveat that better dream recall
+    and diary discipline ''should not be ruled out'', and the study had 8 people and no control group.'
+  claim_ru: 'Проверка источника (частично): авторы действительно пишут, что данные подтверждают влияние синхронизации в бодрствовании
+    на сны, так что «по словам авторов» верно; статья опускает оговорку самого препринта, что лучшее запоминание снов и дисциплину
+    дневника «не следует исключать», а участников было 8 и контрольной группы не было.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-sync-dream-sync-real-says-authors against pr-preprint.
+    Locator in the source: OSF full text, Results.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-sync-dream-sync-real-says-authors сверен с pr-preprint. Место
+    в источнике: OSF full text, Results.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:7
+    quote: 'По словам авторов, синхронизация реальна: обсуждаемые днём темы появлялись в сновидениях'
+    relation: supports
+  - source: pr-preprint
+    locator: OSF full text, Results
+    quote: The analysis of the acquired data on the quantity and content of dreams over two periods confirms the influence
+      of wakefulness synchronization on dreams.
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: 'According to the authors, synchronisation is real: topics discussed by day appeared in dreams.'
+    repo_statement_ru: 'По словам авторов, синхронизация реальна: обсуждаемые днём темы появлялись в сновидениях.'
+    external_value: The analysis of the acquired data on the quantity and content of dreams over two periods confirms the
+      influence of wakefulness synchronization on dreams.
+    result: unconfirmed
+    ratio: null
 - id: f-sync-dream-dreams-2-5x
   claim_en: According to the authors, the number of dreams with group members rose 2.5 times.
   claim_ru: По словам авторов, количество снов с участием членов группы выросло в 2,5 раза.
@@ -352,10 +609,70 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-preprint:
+      supported - Small counts (21 to 55) from one group, and total dreams also rose 23% (164 to 202). See f-cc-sync-dream-dreams-2-5x.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0503
+- id: f-cc-sync-dream-dreams-2-5x
+  claim_en: 'Source check (supported): the preprint reports dreams involving group members rising from 21 to 55 (''increased
+    by 2.5 times''); these are small counts from one group, and all dreams also rose by 23% (164 to 202).'
+  claim_ru: 'Проверка источника (подтверждено): препринт сообщает рост снов с участием членов группы с 21 до 55 («в 2,5 раза»);
+    это малые числа одной группы, а число всех снов тоже выросло на 23% (со 164 до 202).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-sync-dream-dreams-2-5x against pr-preprint. Locator in
+    the source: OSF full text, Results.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-sync-dream-dreams-2-5x сверен с pr-preprint. Место в источнике:
+    OSF full text, Results.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:7
+    quote: количество снов с участием членов группы выросло в 2,5 раза
+    relation: supports
+  - source: pr-preprint
+    locator: OSF full text, Results
+    quote: 'Dreams involving the studied group as a whole or its individual members: 21 (20 LDs) in period №1, 55 (10 LDs)
+      in period №2. Conclusions: ... increased by 2.5 times.'
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (supported) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: According to the authors, the number of dreams with group members rose 2.5 times.
+    repo_statement_ru: По словам авторов, количество снов с участием членов группы выросло в 2,5 раза.
+    external_value: 'Dreams involving the studied group as a whole or its individual members: 21 (20 LDs) in period №1, 55
+      (10 LDs) in period №2. Conclusions: ... increased by 2.5 times.'
+    result: consistent
+    ratio: null
 - id: f-sync-dream-lucid-not-increased
   claim_en: The number of lucid dreams did not increase; probably other practices must be added for that (null result on lucid
     dreams, as retold from the authors).
@@ -394,10 +711,72 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-preprint:
+      supported - ''Did not increase'' is true but understates: lucid dreams fell by a third. See f-cc-sync-dream-lucid-not-increased.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0503
+- id: f-cc-sync-dream-lucid-not-increased
+  claim_en: 'Source check (supported): the preprint reports lucid dreams falling from 62 to 48, so ''did not increase'' is
+    true but understates the change; the preprint labels it a 33% fall, while 62 to 48 is a 22.6% fall.'
+  claim_ru: 'Проверка источника (подтверждено): препринт сообщает снижение осознанных снов с 62 до 48, так что «не увеличилось»
+    верно, но преуменьшает изменение; препринт называет его падением на 33%, а с 62 до 48 — это 22,6%.'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-sync-dream-lucid-not-increased against pr-preprint. Locator
+    in the source: OSF full text, Results.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-sync-dream-lucid-not-increased сверен с pr-preprint. Место
+    в источнике: OSF full text, Results.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:7
+    quote: Однако число осознанных сновидений не увеличилось – вероятно, для этого надо добавлять другие практики.
+    relation: supports
+  - source: pr-preprint
+    locator: OSF full text, Results
+    quote: 'Total number of lucid dreams (LDs) for all team members is 62 in the period №1 and 48 in the period №2. Conclusions:
+      The number of lucid dreams (LDs) decreased by 33%.'
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (supported) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: The number of lucid dreams did not increase; probably other practices must be added for that (null
+      result on lucid dreams, as retold from the authors).
+    repo_statement_ru: Число осознанных сновидений не увеличилось; вероятно, для этого надо добавлять другие практики (нулевой
+      результат по осознанным снам в пересказе авторов).
+    external_value: 'Total number of lucid dreams (LDs) for all team members is 62 in the period №1 and 48 in the period №2.
+      Conclusions: The number of lucid dreams (LDs) decreased by 33%.'
+    result: consistent
+    ratio: null
 - id: f-sync-dream-rhythm-coordination
   claim_en: The authors suppose that coordination of the brain's biological rhythms is possible and affects the synchronisation
     of dreams.
@@ -435,11 +814,73 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21). [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-preprint: supported - Speculation in
+      the preprint (''might''); brain rhythms were not measured. See f-cc-sync-dream-rhythm-coordination.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0503
+- id: f-cc-sync-dream-rhythm-coordination
+  claim_en: 'Source check (supported): the preprint''s discussion says dream synchronisation ''might be linked'' to coordination
+    of brain rhythms under external stimuli such as the Schumann resonance; this is speculation, brain rhythms were not measured.'
+  claim_ru: 'Проверка источника (подтверждено): в обсуждении препринта сказано, что синхронизация снов «может быть связана»
+    с согласованием ритмов мозга при внешних стимулах вроде резонанса Шумана; это предположение, ритмы мозга не измерялись.'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-sync-dream-rhythm-coordination against pr-preprint. Locator
+    in the source: OSF full text, Discussion.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-sync-dream-rhythm-coordination сверен с pr-preprint. Место
+    в источнике: OSF full text, Discussion.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:7
+    quote: Авторы предполагают, что возможна координация биологических ритмов мозга – что влияет на синхронизацию сновидений.
+    relation: supports
+  - source: pr-preprint
+    locator: OSF full text, Discussion
+    quote: the synchronization of dreams might be linked to the coordination of the subjects' brain biological rhythms in
+      the presence of external stimuli, such as the Schumann resonance.
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (supported) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: The authors suppose that coordination of the brain's biological rhythms is possible and affects the
+      synchronisation of dreams.
+    repo_statement_ru: Авторы предполагают, что возможна координация биологических ритмов мозга, что влияет на синхронизацию
+      сновидений.
+    external_value: the synchronization of dreams might be linked to the coordination of the subjects' brain biological rhythms
+      in the presence of external stimuli, such as the Schumann resonance.
+    result: consistent
+    ratio: null
 - id: f-sync-dream-not-peer-reviewed
   claim_en: Neither the earlier research on this topic nor this article (not even formatted by the scientific community's
     rules) has passed peer review in scientific journals.
@@ -479,6 +920,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-earlier-studies:
+      not-checkable - Earlier studies not named. For the preprint itself see pr-preprint: OSF shows no peer review, but the
+      same text was published in a journal (IIMJ) in January 2024; its review process was not checked.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -559,10 +1003,71 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-preprint:
+      supported - OSF''s own original_publication_date field reads 2023-01-31; Crossref and OSF date_published say 2024-01-18.
+      See f-cc-sync-dream-preprint-osf-jan-2024.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-press-0503
+- id: f-cc-sync-dream-preprint-osf-jan-2024
+  claim_en: 'Source check (supported): Crossref records the OSF preprint as posted on 18 January 2024; OSF''s own original-publication
+    field reads 31 January 2023, and the same text appeared as a journal article (International Internal Medicine Journal,
+    29 January 2024).'
+  claim_ru: 'Проверка источника (подтверждено): Crossref записывает препринт OSF как размещённый 18 января 2024; собственное
+    поле OSF о первой публикации показывает 31 января 2023, а тот же текст вышел журнальной статьёй (International Internal
+    Medicine Journal, 29 января 2024).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-sync-dream-preprint-osf-jan-2024 against pr-preprint.
+    Locator in the source: https://api.crossref.org/works/10.31219/osf.io/mgpxn.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-sync-dream-preprint-osf-jan-2024 сверен с pr-preprint. Место
+    в источнике: https://api.crossref.org/works/10.31219/osf.io/mgpxn.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:13
+    quote: Препринт статьи опубликован в январе 2024 года на портале [OSF](https://osf.io/preprints/osf/mgpxn).
+    relation: supports
+  - source: pr-preprint
+    locator: https://api.crossref.org/works/10.31219/osf.io/mgpxn
+    quote: posted 2024-01-18 (Crossref posted date-parts [2024,1,18])
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (supported) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: The article's preprint was published in January 2024 on the OSF portal (link printed).
+    repo_statement_ru: Препринт статьи опубликован в январе 2024 года на портале OSF (ссылка приведена).
+    external_value: posted 2024-01-18 (Crossref posted date-parts [2024,1,18])
+    result: consistent
+    ratio: null
 - id: f-sync-dream-readers-question
   claim_en: The piece ends by asking readers whether they have had shared dreams, ordinary or lucid.
   claim_ru: Материал заканчивается вопросом к читателям, бывали ли у них совместные сны, обычные или осознанные.
