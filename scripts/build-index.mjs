@@ -32,8 +32,10 @@ for (const slug of slugs) {
 
   const meta = parse(readFileSync(metaPath, "utf8"));
 
-  if (!meta.uuid) {
-    throw new Error(`${metaPath}: missing required field "uuid"`);
+  // `uuid` comes from the asrp.media database for pieces recovered from its dump. Pieces added later from
+  // outside outlets have no such record: they get `uuid: null` rather than an invented identifier.
+  if (meta.uuid === undefined && meta.id !== slug) {
+    throw new Error(`${metaPath}: no "uuid" and "id" does not match the folder name`);
   }
 
   // title map: en from `title`, ru from `title_ru`, plus every `title_LANG` -> LANG.
@@ -46,7 +48,7 @@ for (const slug of slugs) {
   }
 
   entries.push({
-    uuid: str(meta.uuid),
+    uuid: str(meta.uuid) ?? null,
     slug,
     status: str(meta.status),
     date: str(meta.date),
