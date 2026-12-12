@@ -1,0 +1,58 @@
+schema: asrp.project_bootstrap.v1
+asrp_attribution: Advanced Scientific Research Projects (ASRP)
+# Machine-independent: no absolute paths, no generation time. Paths are relative to the repository root of a
+# checkout at <workspace>/asrp.press, with the control-plane repositories as siblings.
+project:
+  name: asrp.press
+  path: .
+  repository_id: asrp.press            # registry/asrp_repositories.yaml in ASRP_Agents_Hierarchy
+  github: https://github.com/AdvancedScientificResearchProjects/asrp.press
+  level: content
+  role: press archive — third-party press pieces that name ASRP or quote its people, with a knowledge corner
+    (content hub) that records what the pieces claim and what each claim rests on; holds no study and no results
+control_plane:
+  agent_hierarchy:
+    status: FOUND
+    path: ../ASRP_Agents_Hierarchy
+    github: https://github.com/AdvancedScientificResearchProjects/ASRP_Agents_Hierarchy
+    policy: used in place, never copied
+  model_vault:
+    status: FOUND
+    path: ../ASRP_Open_AI_Models_Vault
+    github: https://github.com/AdvancedScientificResearchProjects/ASRP_Open_AI_Models_Vault
+    policy: models are used in place from the Vault, never copied
+    configured_binding: NOT_CONFIGURED
+    verified_binding: NOT_VERIFIED
+    runtime_readiness: NOT_PROBED
+repository_standard:
+  adopted: true
+  version: 1.0.0
+  reference_standard_doc: ../ASRP_Agents_Hierarchy/docs/standards/ASRP_REPOSITORY_STANDARD.md
+  adopted_on: '2026-12-12'
+  open_gaps:
+    - id: unverified-links
+      note: pieces with status unverified have no matched original link yet (see press-mentions/README.md)
+    - id: shared-url
+      note: two pieces carry the same original link; which page it belongs to is not settled
+    - id: corners-not-resolved-here
+      note: links_research targets resolve only with check_knowledge.py --corners (warnings K14, K19)
+knowledge:
+  standard: asrp-knowledge/1.2
+  corner: knowledge/
+  corner_type: content-hub
+  views: docs/knowledge/README.md
+  views_generator: tools/build_knowledge_views.py
+  visibility: .asrp/knowledge-views.yaml
+project_agent_profile:
+  status: NOT_BOUND
+  path: null
+  schema: null
+related:
+  memory: https://github.com/AdvancedScientificResearchProjects/asrp.memory   # mounted at sources/press
+  research_hub: https://github.com/AdvancedScientificResearchProjects/asrp.research-hub   # links_research targets
+  dream_study: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study   # retold by several pieces
+  registry_metadata: metadata.yaml
+runtime_bootstrap_files:
+  AGENTS.md: true
+  CLAUDE.md: true
+  opencode_config: false
