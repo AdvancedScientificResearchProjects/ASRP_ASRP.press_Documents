@@ -1,0 +1,4164 @@
+{
+ "findings": {
+  "f-ai-dream-model-ai-potential-trend": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-api-docker": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ai-dream-model-automation-advantage": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-beyond-traditional-methods": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-byline": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-chatgpt-role": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-ai-dream-model-conclusion-new-horizons": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ai-dream-model-data-flow": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ai-dream-model-dreams-studied-for-centuries": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ai-dream-model-ecosystem-based-on-study": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-ai-dream-model-elasticsearch-role": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-ai-dream-model-hidden-patterns": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ai-dream-model-indispensable-claim": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-invitation": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-market-blockchain-benefits": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-market-study": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-ai-dream-model-microservice-architecture": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-model-presented": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-model-role-in-market": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-personalisation": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ai-dream-model-pinecone-role": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-ai-dream-model-trained-on-database": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-typescript-use": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ai-dream-model-use-art": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-use-self-research": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ai-dream-model-use-therapy": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-aif-ldru-agreement": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-aif-ldru-banchenko-role": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-aif-ldru-inception-tease": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-aif-ldru-nft-release": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-aif-ldru-publication-plan": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-aif-ldru-trigger": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-btc-nft-aksakov-mining-position": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-btc-nft-banchenko-intro": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-btc-nft-bestchange-service": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-btc-nft-bitcoin-energy-intensive": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-btc-nft-crypto-alternative-to-state-finance": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-btc-nft-crypto-wins-if-universal": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-btc-nft-entrepreneurs-crypto-settlements": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-btc-nft-experts-forecast-bitcoin-fall": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-btc-nft-how-to-create-nft": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-btc-nft-interest-up-20-40": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-btc-nft-invest-in-canned-food": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-btc-nft-mishustin-deadline": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-btc-nft-nft-definition": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-btc-nft-nft-hidden-fields-gray-markets": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-btc-nft-nft-registers-rights-fast": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-btc-nft-nft-works-when-mass-adopted": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-btc-nft-not-recommend-beginners": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-btc-nft-owner-cannot-be-determined": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-btc-nft-platforms-opensea-rarible": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-btc-nft-states-control-via-exchanges": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-btc-nft-tech-orders-confrontation": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-btc-nft-whales-set-value": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-cc-geneticfood-limits-hayflick": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-geneticfood-nutrigenetics-disputed": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-geneticfood-who-death-figures": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-geneticfood-who-death-figures-2": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-iqdrop-banchenko-stanford-selection": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-nrev-metacontact-article-2019": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-pn-sleep-cold-study": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-pn-sleep-cold-study-2": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-sync-dream-banchenko-hypothesis": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-sync-dream-dreams-2-5x": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-sync-dream-joint-activity-hypothesis": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-sync-dream-lucid-not-increased": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-sync-dream-min-seven-people": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-sync-dream-preprint-osf-jan-2024": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-sync-dream-rhythm-coordination": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-cc-sync-dream-sync-real-says-authors": [
+   "stated",
+   "E1",
+   "pending"
+  ],
+  "f-ed-econ-ai-challenge": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-ai-common-elements": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-ed-econ-army-collection-2019": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-ed-econ-ban-reasons": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-banchenko-algorithm-paper": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-ed-econ-blokhin-cube-dual-use": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ed-econ-body-food-system": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-budanova-review": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-burilova-review": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-cocoa-hypothesis-confirmed": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-cocoa-stock-rise": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-covid-analogy": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-discovered-direction": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-discovery-by-chance": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-dream-content-rebuilt": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-ed-econ-dream-intrusion-danger": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-dreams-no-price-yet": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-ed-econ-economy-new-reality": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-essential-oils": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-grivtsova-collab": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-group-description": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-herbs-teas": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-intro-role": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-ld-definition": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-ld-direct-access": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-ld-market-exists": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-ld-research-geography": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-ld-research-history": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-market-boom-forecast": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-market-growth-claim": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ed-econ-market-paper": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-ed-econ-market-scope": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-marketers-essay": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-ed-econ-new-dream-books": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-new-professions": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-nutrients-diet": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-padova-conference": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-paper-two-in-one": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-ed-econ-polygraph-analogy": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-publication-attempts": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-sibir-breathing": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-sleep-in-protocols": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-speech-reading-devices": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-stress-changes-induction": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ed-econ-sync-partial": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-ed-econ-tdi-advertising-test": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-ed-econ-team-over-year": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-geneticfood-aging-reversible-business": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-author-teaches-diet": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-geneticfood-bfs-2018-concept": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-geneticfood-bfs-how-it-works": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-byline-banchenko": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-geneticfood-country-studies-correlation": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-inconsistency-half-of-deaths-nutrition": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-geneticfood-inconsistency-seven-three-four": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-jacc-publication": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-geneticfood-life-expectancy-not-enough": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-limits-hayflick": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-geneticfood-market-need-ecosystem": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-mediterranean-only-proven": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-geneticfood-metadata-hypothesis": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-neurodegeneration-next": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-nutrigenetics-disputed": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-geneticfood-nutrition-drives-cardiovascular": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-projects-add-decades": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-steenblock-yeast-toxin": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-geneticfood-sugar-salt-harm": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-unesco-2010": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-geneticfood-vejo-model": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-geneticfood-vejo-results-striking": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-white-black-science": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-geneticfood-who-death-figures": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-insomnia-apnea": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-bylines": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-causes-list": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-child-insomnia": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-daylight-determines-sleep": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-definition": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-harmful-factors-uv": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-healthy-lifestyle-and-doctors": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-heritable": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-internal-clock": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-intro-psychokinetic": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-main-feature-short-slow-wave": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-retina-nir-uv-serotonin": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-risk-groups": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-sleep-hygiene-caffeine": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-sleep-underrated-quote": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-sleeping-pills": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-symptom-of-disease": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-insomnia-symptoms": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-three-types": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-tip-anapanasati": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-tip-dont-force": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-tip-rise-no-nap": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-tip-toilet-trick": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-insomnia-uv-harmful-vs-uv-helpful": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-insomnia-vitamins-natural-remedies": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-invest-fail-bfs-idea": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-invest-fail-case2-founders": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-invest-fail-case2-single-market": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-invest-fail-finland-menu": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-invest-fail-finland-mortality-diet": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-invest-fail-lesson-word-of-mouth": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-invest-fail-no-key-points": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-invest-fail-rubric": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-invest-fail-staff-diet": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-invest-fail-third-attempt": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-invest-fail-vision-doc-registered": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-invest-fail-weinvest-failed": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-invest-fail-year-of-mailing": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-iqdrop-akhundov-iq-numbers": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-iqdrop-banchenko-2110-forecast": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-iqdrop-banchenko-erlangen-holiday": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-iqdrop-banchenko-global-dumbing-down": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-iqdrop-banchenko-holidays-worsen": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-iqdrop-banchenko-lynn-2014": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-iqdrop-banchenko-mental-laziness": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-iqdrop-banchenko-role": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-iqdrop-banchenko-stanford-selection": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-iqdrop-iq-drop-size-inconsistent": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-iqdrop-krupchatnikova-eq": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-iqdrop-lead-falling-iq": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-iqdrop-tsivin-education": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-all-dreams-prophetic": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-anyone-can-with-discipline": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-keys-aif-banchenko-intro": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-biathletes": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-brain-more-active-asleep": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-control-interface": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-dorokhov-70-percent": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-dorokhov-dali-spoon": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-dorokhov-dreams-not-for-remembering": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-keys-aif-dorokhov-lab-answers-questions": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-dorokhov-no-harm": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-keys-aif-dorokhov-psyche-stabilises": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-dorokhov-pushkin-notes": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-dorokhov-travel-unproven": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-keys-aif-few-publications-except-kz": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-freud-royal-road": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-keys-aif-harm-speakers-disagree": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-health-rejuvenation-memory": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-lead-5d-unanswered": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-keys-aif-leaders-japan-us-europe": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-learn-skills-in-ld": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-may-change-body-settings": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-military-use-unofficial": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-needs-thousands-dreams-computers": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-keys-aif-no-large-research-russia": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-not-enough-reliable-info": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-over-thousand-techniques": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-polyakov-may-provoke-disorders": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-polyakov-monroe-feedback": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-keys-aif-polyakov-nature-not-studied": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-keys-aif-polyakov-neurologists-oppose": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-polyakov-not-rare": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-polyakov-ptsd-data": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-keys-aif-related-aif-piece": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-keys-aif-third-of-life": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-keys-aif-two-years-max": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-keys-aif-weak-conscious-subconscious-link": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-banchenko-balcony": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-ld-learn-banchenko-definition": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-banchenko-partial": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-banchenko-pinch": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-banchenko-serious": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-blokhina-alarm": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-blokhina-beginner-effect": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-blokhina-caution": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-blokhina-diary": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-blokhina-dream-plan": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-blokhina-levels": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-blokhina-persist": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-blokhina-plan-check": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-blokhina-reality-checks": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-blokhina-suggestion": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-interview-intro": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-pfc-awakens": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-pfc-functions": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ld-learn-pfc-insight": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ldmarket-aromatherapists-oils": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ldmarket-cocoa-hypothesis": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ldmarket-common-items": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ldmarket-diet-foods": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ldmarket-diet-nutrients": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ldmarket-drugs-affect-lucidity": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ldmarket-entertainment-layer": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ldmarket-herbs-sleep-effect-general": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ldmarket-herbs-used": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ldmarket-lavender-peppermint": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ldmarket-market-exists": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ldmarket-oils-help-recall-some-people": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ldmarket-published-aug-2023": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-ldmarket-review-by-banchenko-group": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-ldmarket-safety-disclaimer": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-analysts-puzzled": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-anonymous-editions": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mot-brain-memory-reliability": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mot-devereux-shamanism": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mot-dreams-recorded-by-devices": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mot-equipment-costly-alliance": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-forbidden-topic-aura": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-freud-legitimacy": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mot-harmless-drugs": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mot-hidden-information": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-influential-invest": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-information-hard-to-reach": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-institute-named-two-ways": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-institute-project-new-study": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-mot-laberge-device": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mot-lead-methods": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-lead-project": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-lucid-dream-and-obe": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mot-lucid-dream-old-phenomenon-question": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-more-than-awareness": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mot-nietzsche-first": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-mot-simultaneous-lucid-dream": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mot-subjects-described-unseen-room": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mot-van-eeden-1913": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mot-who-funds-devices-question": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mot-work-1867": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mp-insomnia-anapanasati-advice": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-apnea": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-byline-credits": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-child-insomnia": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-daylight-agree": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-donozology": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mp-insomnia-earlier-sleep-better": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-get-up-routine": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-incandescent-spectrum": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-individual-sleep-conditions": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-insomnia-causes": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-insomnia-definition": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-insomnia-hereditary": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-insomnia-risk-groups": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-insomnia-symptom-of-disease": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mp-insomnia-insomnia-types": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-intro-titles": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-led-mercury-harm": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-other-sleep-factors": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-red-lamps-in-research": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-red-lamps-limit": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-retina-regions": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-rhythm-correction-predicts-disease": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mp-insomnia-rhythms-individual": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-sber-sales-study": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mp-insomnia-schumann-urban-em": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-see-therapist-first": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-serotonin-melatonin-chain": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-sidebar-repeats-daylight": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mp-insomnia-sleeping-pills-risk": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-slow-sleep-short": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-spcn-report": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mp-insomnia-sun-simulating-lamps": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-toilet-trick": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mp-insomnia-us-daylight-study": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mp-insomnia-uv-tension": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mp-insomnia-when-to-see-somnologist": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-access-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-access-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-access-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-access-r4": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-access-r5": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-akht-label": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-akht-universities": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-akht-universities-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-akht-universities-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-authority-law": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-authority-law-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-authority-law-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-authority-law-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-b-access-hyp": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-b-iceberg": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-b-misuse": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-b-mother-call": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-b-musk": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-b-openai-claims": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-b-role": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-b-smarter-opponent": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-b-understates": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-mpc-b-voice-image": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-b-youth-ok": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-berezin-teach": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-berezin-teach-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-berezin-teach-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-chatgpt-own-answer": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-elis-degrees": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-iceberg-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-iceberg-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-iceberg-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-illustration": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-karpuk-patent": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-karpuk-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-karpuk-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-karpuk-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-karpuk-r4": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-karpuk-tool": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-lat-experiment": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mpc-lat-psy-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-lat-psy-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-lat-psychologist": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-lat-rec-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-lat-rec-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-lat-rec-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-lat-recognise": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-mother-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-mother-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-others-bing-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-others-bing-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-others-google-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-others-products": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-others-yandex-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-own-answer-r1": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-own-answer-r2": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-own-answer-r3": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-reuters-100m": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-mpc-rggu-restrict": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-mpc-rggu-restrict-r1": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-mpc-rggu-restrict-r2": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-mpc-smarter-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-smarter-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-smarter-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-thesis": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-thesis-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-thesis-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-zagit-labour": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-zagit-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-zagit-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-zagit-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-zhukov-no-scientist": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-mpc-zhukov-oral": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-zhukov-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-zhukov-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-zhukov-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-zhukov-r4": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-zvag-depends": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-mpc-zvag-harder": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-amsterdam-radar": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-atlantean-reading-machine": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-bezrukov-critical-infrastructure": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-biology-more-efficient": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-brain-25-watt": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-brain-biological-interface": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-direct-to-brain-display": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-discovery-1981-book": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-dismissal-means-catastrophe": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-doe-article-2008": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-intro-role": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-kasperskaya-us-leader": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-laser-craft-mechanism": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-laser-craft-promising": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-mars-criticism-risk": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-nrev-mars-date-not-given": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-mars-film-content": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-mars-race-for-trophies": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-metacontact-article-2019": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-neuralink-pale-shadow": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-neurointerface-balance-of-power": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-nrev-noetic-monroe-darpa": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-personal-use-claim": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-psychokinesis-pseudoscience-danger": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-r7-premise-not-repeated": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-rabbit-experiments-perov": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-rediscovers-old-tech": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-russia-leads-bio-comm": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-russia-top-three": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-samara-3d-printer": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-soli-radars": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-sounds-fantastic": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-space-workers-to-uaptf": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-student-video": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-telepathy-rabbits-1978-1984": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-nrev-ussr-cybernetics-genetics": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-nrev-weight-reason": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-basis-average": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-byline": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-catch-up-cycle": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-cold-study": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-pn-sleep-daylight-sleep": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-expert-intro": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-hygiene-one": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-hygiene-two": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-individual-needs": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-melatonin-70": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-no-banking-sleep": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-others-confirm": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-pineal-calcification": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-pn-sleep-pineal-function": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-pineal-others": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-pn-sleep-red-lamps": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-screen-light": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-see-doctor": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-seven-eight-basis": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-somatotropin": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-stimulants": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-team-deficit-cognition": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-pn-sleep-team-deficit-diseases": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-pn-sleep-team-immunity": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-pn-sleep-tungsten-lamp": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-pn-sleep-us-hypertension": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-vicious-circle": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-pn-sleep-work-errors": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-polar-sleep-banchenko-intro": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-polar-sleep-body-reacts-to-light-spectrum": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-polar-sleep-nir-triggers-melatonin": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-polar-sleep-pharmacy-melatonin-cancer": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-polar-sleep-pharmacy-melatonin-dangerous": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-polar-sleep-red-lamps-better-sleep": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-polar-sleep-red-lamps-mimic-sunset": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-polar-sleep-topic-no-pharmacy-melatonin": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ppd-arg-banchenko-intro": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ppd-arg-care-for-mother": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ppd-arg-child-needs-resourceful-adult": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ppd-arg-father-may-not-be-resource": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ppd-arg-men-also-ppd": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ppd-arg-onset-3-5-weeks": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-ppd-arg-prevalence-10-20": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ppd-arg-recognise-both-parents": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ppd-arg-suicide-risk-20x": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ppd-arg-thesis-serious-illness": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-ppd-arg-titareva-edinburgh-scale": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-ppd-arg-women-more-often": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-prime-banchenko-how-to-earn": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-prime-banchenko-indices": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-prime-banchenko-instruments": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-prime-banchenko-introduced": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-prime-banchenko-pros-cons": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-prime-banchenko-risks": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-prime-date-mismatch-meta": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-prime-exchange-definition": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-prime-expert-advice-no-quick-profit": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-prime-first-exchange-1585": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-prime-lead-agency-material": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-prime-nyse-1792-tokyo-1878": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-prime-russia-two-stock-exchanges": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-primeinv-banchenko-four-rules": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-primeinv-banchenko-introduced": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-primeinv-banchenko-investor-role": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-primeinv-banchenko-learning-resources": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-primeinv-banchenko-no-guarantee": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-primeinv-banchenko-state-risks": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-primeinv-banchenko-where-to-find": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-primeinv-general-25m-moex": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-primeinv-general-investor-definition": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-primeinv-general-tolgsky-5m-accounts": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-primeinv-general-traders-lose": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-b-algorithm": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-rfl-b-algorithm-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-b-asrp-protocols": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-rfl-b-asrp-protocols-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-b-craters": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-b-craters-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-b-craters-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-b-dream-sync": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-rfl-b-dream-sync-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-b-dream-sync-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-b-dream-sync-r3": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-b-lucid-34": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-b-nature": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-b-nature-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-b-nature-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-b-nature-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-b-rhythm": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-b-rhythm-tune": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-b-role": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-b-sumer": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-b-sumer-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-b-swiss": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-rfl-b-swiss-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-b-swiss-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-b-swiss-r3": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-b-vivid": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-b-vivid-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-calendar-days": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-harvest": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-incons-sleep": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-incons-sleep-r1": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-noaa-spawning": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-p-conclusion": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-rfl-p-conclusion-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-p-conclusion-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-p-elongation": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-p-elongation-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-p-elongation-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-p-instruments": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-p-instruments-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-p-instruments-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-p-meta2021": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-rfl-p-meta2021-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-p-meta2021-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-p-nypd": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-rfl-p-nypd-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-p-observe": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-p-observe-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-p-observe-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-p-plants": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-rfl-p-plants-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-p-plants-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-p-plants-r3": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-rfl-p-tides": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-p-tides-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-p-tides-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-p-tides-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-phases-def": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-phases-def-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-phases-def-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-pollinators": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-rfl-pollinators-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-pollinators-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-rfl-synodic": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-sync-dream-banchenko-hypothesis": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-sync-dream-dreams-2-5x": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-sync-dream-experiment-held": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-sync-dream-idea-popular": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-sync-dream-joint-activity-hypothesis": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-sync-dream-lucid-not-increased": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-sync-dream-method-unconfirmed": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-sync-dream-min-seven-people": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-sync-dream-not-peer-reviewed": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-sync-dream-preprint-osf-jan-2024": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-sync-dream-readers-question": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-sync-dream-research-questions": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-sync-dream-rhythm-coordination": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-sync-dream-sync-real-says-authors": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tnh-asrp-tool": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-author-kapustin": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-b-beyond-adaptation": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-b-google-apple": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-b-onboarding-cost": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-b-scheme": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-banchenko-art": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-banchenko-bio": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-banchenko-bio-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-banchenko-bio-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-banchenko-forecast": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-banchenko-transplant": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-bernadotte-bio": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-bernadotte-bio-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-bernadotte-bio-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-bernadotte-title": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-beyond-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-beyond-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-birezka": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-birezka-r1": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-birezka-r2": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-companies-use": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-data-volume": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-data-volume-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-data-volume-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-database": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-database-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-database-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-first-movers": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-first-movers-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-first-movers-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-game-room": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-game-room-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-game-room-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-gms-paper": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tnh-gms-paper-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tnh-gms-paper-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tnh-gms-paper-r3": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tnh-google-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-google-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-google-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-inspired-interview": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tnh-inspired-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tnh-inspired-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tnh-integration-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-integration-r2": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-integration-step": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-onboarding-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-onboarding-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-sounds-unreal": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-sync-basis": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-traditional-bad": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tnh-traditional-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tnh-traditional-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-byline": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-conclusion-discovery": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-founders-aim": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-hypothesis-eccentric": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-hypothesis-memes": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-hypothesis-one": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-hypothesis-two": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-method": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tp-pet-model-built": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tp-pet-model-earlier-article": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tp-pet-no-limit": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-origin-pet": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-pet-lesson": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-programmers-discoveries": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tp-pet-result-accuracy": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tp-pet-result-ai-recognises": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tp-pet-result-one": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tp-pet-study-title": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-aims": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-b-aims-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-aims-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-aims-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-hyp1": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-b-hyp1-r1": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-hyp2": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-b-hyp2-r1": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-hyp2-r2": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-hypothesis-memes": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-b-lesson": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-b-lesson-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-lesson-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-lesson-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-media": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tpp-b-media-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-media-r2": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tpp-b-memes-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-memes-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-origin": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-b-origin-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-origin-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-pineal": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-pineal-autopsy": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-b-pineal-r1": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-pineal-r2": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-pineal-r3": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-ras": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-b-ras-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-ras-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-rem-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-rem-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-rem-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-rem-scope": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-b-res1-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-res1-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-res2-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-res2-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-res2-r3": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-result1": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tpp-b-result2": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tpp-b-role": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-b-roles-of-tech": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tpp-b-roles-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-roles-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-team-r1": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-team-r2": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-team-view": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tpp-b-three-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tpp-b-three-tech": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tpp-b-too-revolutionary": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-e-directions": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-e-ideas-pains": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-e-not-a-shot": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-e-speed": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-e-speed-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-e-speed-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-e-title-years": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-laz-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-laz-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-laz-useful": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-pers-not-startup": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tpp-pers-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-pers-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-terek-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-terek-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-terek-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tpp-terek-three": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tproger-ai-everyday-and-future": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tproger-asrp-expansion": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-author-cto": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-author-cto-asrp": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-banchenko-algorithm-professions": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tproger-best-solutions-in-sleep": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-bukach-adults-progress": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-bukach-banchenko-algorithm-article": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tproger-bukach-children-flexible": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-bukach-lifelong-plasticity": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tproger-bukach-title": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-dream-activates-creative-areas": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-dreams-free-work-with-subconscious": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-ethics-conclusion": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-good-sleep-benefits": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-neurointerface-definition": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-neuroplasticity-author": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-night-coding-disrupts-sleep": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tproger-programmers-dreams-vivid-longer": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tproger-programmers-lucid-more-often": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tproger-programmers-recall-vivid-dreams": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-programmers-see-logic-paths": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tproger-quantum-comm-secure": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-quantum-computing": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tproger-rem-creative-process": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-sleep-builds-creative-connections": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-sleep-conditions-advice": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-sleep-secret-of-genius": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-sleep-to-create-rule": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tproger-workload-explains-vivid-dreams": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-algorithm": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-already-changing": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-athlete-interviews": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tvl-athlete-surveys": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tvl-author": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-began-phd": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tvl-circuits": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tvl-circuits-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-circuits-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-compare": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tvl-compare-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-compare-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-compare-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-compare-r4": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-e-stability": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-e-vr-easier": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-erlacher-role": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-finger-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-finger-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-finger-tapping": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tvl-incons-stable": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tvl-injury-r1": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-injury-r2": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-injury-use": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tvl-inspired": [
+   "open",
+   "E1",
+   "fail"
+  ],
+  "f-tvl-inspired-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-inspired-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-interviews-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-interviews-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-ld-def": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-mass-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-mass-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-mass-use": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tvl-no-universal-method": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-phd-r1": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-phd-r2": [
+   "proven",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-problem-solved": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-stable-r1": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-stable-r2": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-stable-r3": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-stable-r4": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-surveys-r1": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-surveys-r2": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-surveys-r3": [
+   "stated",
+   "E1",
+   "pass"
+  ],
+  "f-tvl-synergy": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-thesis": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tvl-thesis-r1": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-thesis-r2": [
+   "stated",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-vr-cheaper": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-vr-limits": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tvl-vr-limits-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-vr-limits-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-vr-limits-r3": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-vr-limits-r4": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-vr-recovery": [
+   "open",
+   "E0",
+   "fail"
+  ],
+  "f-tvl-vr-recovery-r1": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-vr-recovery-r2": [
+   "proven",
+   "E0",
+   "pass"
+  ],
+  "f-tvl-vr-scenarios": [
+   "proven",
+   "E0",
+   "pass"
+  ]
+ },
+ "claims": {
+  "c-asrp-name-expanded-differently": "pass",
+  "c-asrp-named-from-2023": "fail",
+  "c-asrp-research-retold-by-asrp-voices": "pass",
+  "c-banchenko-algorithm-paper-cited-for-different-things": "pass",
+  "c-banchenko-credited-as-author-of-interviews": "pass",
+  "c-banchenko-expert-outside-asrp-research": "fail",
+  "c-banchenko-titles-vary": "pass",
+  "c-bfs-copyright-record-shared": "pass",
+  "c-bfs-purpose-drifts": "fail",
+  "c-cautious-investing-advice": "pass",
+  "c-cocoa-hypothesis-to-confirmed": "fail",
+  "c-cto-column-in-programmer-outlet": "fail",
+  "c-daylight-sets-night-sleep": "fail",
+  "c-dream-ai-model-accuracy-claimed": "pass",
+  "c-dream-sync-group-size-drift": "fail",
+  "c-dream-sync-lucid-result-diverges": "pass",
+  "c-dream-sync-retold-stronger": "pass",
+  "c-dreams-carry-hidden-information": "pass",
+  "c-establishment-dismisses-the-field": "fail",
+  "c-field-hidden-or-military": "fail",
+  "c-finland-diet-story-unreferenced": "pass",
+  "c-implicit-science-catch-all": "pass",
+  "c-incandescent-lamp-basis-shifts": "pass",
+  "c-inception-promise-to-danger": "fail",
+  "c-insomnia-explainer-reused": "pass",
+  "c-lucid-dream-body-health-claims": "pass",
+  "c-lucid-dream-definitions-drift": "pass",
+  "c-lucid-dream-history-canon": "fail",
+  "c-lucid-dream-market-exists": "pass",
+  "c-lucid-dream-risk-stances": "pass",
+  "c-lucid-dreaming-learnable-skill": "pass",
+  "c-market-lists-shared-2023-2024": "fail",
+  "c-mod-2019-article-two-names": "fail",
+  "c-named-works-retold-not-opened": "fail",
+  "c-neurointerfaces-coming-revolution": "fail",
+  "c-nft-role-drifts": "pass",
+  "c-own-team-studies-unnamed": "pass",
+  "c-ras-joint-experiment-announced-only": "pass",
+  "c-red-lamps-for-sleep": "pass",
+  "c-retina-light-melatonin-chain": "pass",
+  "c-sleep-as-health-lever": "pass",
+  "c-sleep-drugs-warning-escalates": "fail",
+  "c-sleep-hygiene-then-doctor": "fail",
+  "c-soviet-psi-tradition-as-basis": "pass",
+  "c-sync-caveats-only-outside-asrp": "pass",
+  "c-sync-mechanism-field-or-rhythm": "fail",
+  "c-texts-contradict-themselves": "fail",
+  "c-who-leads-the-field": "pass"
+ }
+}
