@@ -132,7 +132,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'The claim adds the interview title; the quote holds only ''inspired by the professor''s interview for ASRP.media''.
-      [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tvl-interview:
+      [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tvl-interview:
       the reading''s ''not-checkable'' failed verification (Interview page exists in EN and RU on asrp.media; "Interview not
       found" is wrong.) - re-read pending, no result recorded.'
   external: 'no'
@@ -183,7 +183,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'The claim adds that VR gives a stable, accessible alternative for modelling training; quote 2 ends at ''inconsistency
-      of lucid dreams''. [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass):
+      of lucid dreams''. [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail):
       source tvl-interview: the reading''s ''not-checkable'' failed verification (Open full text exists; not read to a verdict
       by me or the reader.) - re-read pending, no result recorded.'
   external: 'no'
@@ -505,7 +505,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'The claim adds ''or unable to train traditionally'' and the mental rehearsal without load; the quote ends at ''recovering
-      from injuries''. [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass):
+      from injuries''. [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail):
       source tvl-interview: the reading''s ''not-checkable'' failed verification (Open copy exists. The "injuries" words I
       found sit in the interviewer turn, so this claim may be partly contradicted; needs a proper read.) - re-read pending,
       no result recorded.'
@@ -550,7 +550,7 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tvl-interview:
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tvl-interview:
       the reading''s ''not-checkable'' failed verification (Open copy exists; nearest passage: "none of these stimuli provide
       a 100% guarantee of lucid dreaming" (stimuli only).) - re-read pending, no result recorded.'
   external: 'no'
@@ -771,7 +771,7 @@ findings:
     spot_checked: 'no'
     notes: 'The claim adds that the algorithm is ''gradually'' solving the problem and that the piece does not relate the
       two statements; neither is in the quotes, and a universal guaranteed method and a stable method are not shown to contradict.
-      [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tvl-interview:
+      [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tvl-interview:
       the reading''s ''not-checkable'' failed verification (Open copy exists; nearest passage: "none of these stimuli provide
       a 100% guarantee of lucid dreaming" (stimuli only).) - re-read pending, no result recorded.'
   external: 'no'
@@ -1184,7 +1184,7 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tvl-interview:
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tvl-interview:
       the reading''s ''not-checkable'' failed verification (Interview page exists in EN and RU on asrp.media; "Interview not
       found" is wrong.) - re-read pending, no result recorded.'
   external: 'no'
@@ -1274,7 +1274,7 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tvl-interview:
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tvl-interview:
       the reading''s ''not-checkable'' failed verification (Open full text exists; not read to a verdict by me or the reader.)
       - re-read pending, no result recorded.'
   external: 'no'
@@ -1321,7 +1321,7 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tvl-interview:
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tvl-interview:
       the reading''s ''not-checkable'' failed verification (Open full text exists; not read to a verdict by me or the reader.)
       - re-read pending, no result recorded.'
   external: 'no'
@@ -1848,7 +1848,7 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tvl-interview:
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tvl-interview:
       the reading''s ''not-checkable'' failed verification (Open copy exists. The "injuries" words I found sit in the interviewer
       turn, so this claim may be partly contradicted; needs a proper read.) - re-read pending, no result recorded.'
   external: 'no'
@@ -1895,7 +1895,7 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tvl-interview:
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tvl-interview:
       the reading''s ''not-checkable'' failed verification (Open copy exists. The "injuries" words I found sit in the interviewer
       turn, so this claim may be partly contradicted; needs a proper read.) - re-read pending, no result recorded.'
   external: 'no'
@@ -1942,7 +1942,7 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tvl-interview:
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tvl-interview:
       the reading''s ''not-checkable'' failed verification (Open copy exists; nearest passage: "none of these stimuli provide
       a 100% guarantee of lucid dreaming" (stimuli only).) - re-read pending, no result recorded.'
   external: 'no'

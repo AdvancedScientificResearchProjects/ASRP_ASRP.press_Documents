@@ -400,7 +400,7 @@ findings:
     spot_checked: 'no'
     notes: 'The claim adds the two scientists and what they told about cognitive synchronisation; the quote holds only the
       title of the interview as inspiration. [run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30,
-      verifier pass): source tnh-interview: the reading''s ''not-checkable'' failed verification (Interview exists at asrp.media
+      verifier fail): source tnh-interview: the reading''s ''not-checkable'' failed verification (Interview exists at asrp.media
       (RU and EN pages; page title matches "У Вас - match!"). "Interview not located" is wrong.) - re-read pending, no result
       recorded.'
   external: 'no'
@@ -456,7 +456,7 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tnh-interview:
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tnh-interview:
       the reading''s ''not-checkable'' failed verification (Open copy exists (full page HTML, 700+ KB payload); not-checkable
       is not justified. I did not complete a reading of the interview body, so no final verdict from me.) - re-read pending,
       no result recorded.'
@@ -1328,7 +1328,7 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tnh-interview:
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tnh-interview:
       the reading''s ''not-checkable'' failed verification (Interview exists at asrp.media (RU and EN pages; page title matches
       "У Вас - match!"). "Interview not located" is wrong.) - re-read pending, no result recorded.'
   external: 'no'
@@ -1375,7 +1375,7 @@ findings:
     verified_at: '2026-12-11'
     signed_by: []
     spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tnh-interview:
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier fail): source tnh-interview:
       the reading''s ''not-checkable'' failed verification (Open copy exists (full page HTML, 700+ KB payload); not-checkable
       is not justified. I did not complete a reading of the interview body, so no final verdict from me.) - re-read pending,
       no result recorded.'
