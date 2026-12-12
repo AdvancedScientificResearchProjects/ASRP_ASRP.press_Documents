@@ -1,4 +1,8 @@
+[← asrp.press](../README.md) · [corner guide](README.md) · current counts: [knowledge views](../docs/knowledge/README.md)
+
 # Hub map — press corner / Карта хаба — уголок прессы
+
+> This map is a written reading of the corpus. Some of its counts date from 2026-12-09 and were not all updated when records and findings were added on 2026-12-11 and 2026-12-12 (for example the findings total). Current computed counts and views: [docs/knowledge/README.md](../docs/knowledge/README.md).
 
 What the 28 press pieces about ASRP or its speakers say as a body, what that rests on, and how it meets ASRP research.
 The registry is `knowledge/claims.yaml` (48 hub claims, writer `agent:opus:run-press-0701`; verifier `agent:sonnet:run-press-0702`, 2026-12-09: 29 claims
