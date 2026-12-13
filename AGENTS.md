@@ -21,15 +21,25 @@ documentation, visual, quality) and the ASRP knowledge standard 1.2 (asrp.memory
 ## Generated files and their generators
 | File | Generator |
 |---|---|
-| `docs/counts.json`, `docs/visuals/*.svg`, `press-mentions/README.md`, `press-mentions/README.ru.md`, `press-mentions/meta.yaml`, the `generated:` blocks in `README.md`, `README.ru.md`, `metadata.yaml` | `python3 tools/build_press.py` |
-| `docs/knowledge/*`, the contents block of `knowledge/README.md` | `python3 tools/build_knowledge_views.py` |
+| `README.md`, `README.ru.md`, `guide/CATALOG*.md`, `guide/FIGURES*.md`, `guide/figures/*.svg`, `guide/counts.json`, `archive/README_2026-12-12_pre-showcase.md` | `python3 tools/showcase/build_pages.py` |
+| `guide/knowledge/*` | `python3 tools/build_knowledge_views.py` |
 | `press-mentions/index.json` | `node scripts/build-index.mjs` (CI on main) |
+
+`press-mentions/README.md` and `press-mentions/meta.yaml` (the registry) are kept by hand.
+
+## Showcase layer (ASRP_Agents_Hierarchy tools/showcase standard)
+The README and `guide/` only add to the repository. `python3 -I tools/showcase/verify_no_loss.py` must print
+`RESULT PASS`: every file of tag `pre-showcase-2026-12` unchanged, the old README archived byte-identical, every old
+link and every English / Russian half of each old line present in `README.md` / `README.ru.md` (or waived with a reason
+in `tools/showcase/waivers.json`). Never edit the gate or the waivers to make it pass. Figures are drawn with
+`tools/showcase/showcase_svg.py` and must pass the hierarchy's `audit_svg` (830 px, min 9 px).
 
 ## Before you finish
 ```
-python3 tools/build_press.py && python3 tools/build_knowledge_views.py
+python3 tools/showcase/build_pages.py && python3 tools/build_knowledge_views.py
 node scripts/build-index.mjs            # after npm ci
-python3 -m unittest discover -s tests
+python3 -m unittest discover -s tests/showcase
+python3 -I tools/showcase/verify_no_loss.py
 python3 <asrp.memory>/tools/check_knowledge.py .    # knowledge corner: 0 errors
 ```
 

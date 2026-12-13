@@ -11,17 +11,22 @@
    the text, `article.ru.md` with the original. Machine translations go in `article.en/es/de.md` and are labelled so.
 4. Regenerate and check:
    ```
-   python3 tools/build_press.py
+   python3 tools/showcase/build_pages.py
    python3 tools/build_knowledge_views.py
    npm ci && node scripts/build-index.mjs
-   python3 -m unittest discover -s tests
+   python3 -m unittest discover -s tests/showcase
+   python3 -I tools/showcase/verify_no_loss.py
    ```
 5. A knowledge record for the new piece is made under the ASRP knowledge standard (writer and verifier are different
    agents); until then the piece shows "no knowledge record" and the checker may warn (K18).
 
 ## Change a status
-Edit the piece's `meta.yaml` (`status`, `status_note`, `original_source_url`), then regenerate. The registry, counts and
-pictures follow from it.
+Edit the piece's `meta.yaml` (`status`, `status_note`, `original_source_url`), then regenerate. The catalog
+(`guide/CATALOG.md`), counts and pictures follow from it; the hand-kept registry `press-mentions/README.md` and
+`press-mentions/meta.yaml` are edited by hand.
+
+`tools/showcase/verify_no_loss.py` proves the showcase layer against its base tag `pre-showcase-2026-12`: it fails
+when a file of the base changes. A change to the pieces is its own pull request; after it, the owner moves the base.
 
 ## Rules
 Commit messages follow Conventional Commits. Do not hand-edit generated files ([AGENTS.md](AGENTS.md) lists them).

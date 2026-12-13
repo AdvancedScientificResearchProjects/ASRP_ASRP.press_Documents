@@ -11,17 +11,22 @@
    если ASRP может хранить текст, `article.ru.md` с оригиналом. Машинные переводы — в `article.en/es/de.md`, с пометкой.
 4. Пересоберите и проверьте:
    ```
-   python3 tools/build_press.py
+   python3 tools/showcase/build_pages.py
    python3 tools/build_knowledge_views.py
    npm ci && node scripts/build-index.mjs
-   python3 -m unittest discover -s tests
+   python3 -m unittest discover -s tests/showcase
+   python3 -I tools/showcase/verify_no_loss.py
    ```
 5. Запись в уголке знаний для нового материала делается по стандарту знаний ASRP (пишет и проверяет разные агенты);
    до этого материал показан без записи, и проверка может предупреждать (K18).
 
 ## Изменить статус
-Поправьте `meta.yaml` материала (`status`, `status_note`, `original_source_url`) и пересоберите. Реестр, числа и
-картинки следуют из него.
+Поправьте `meta.yaml` материала (`status`, `status_note`, `original_source_url`) и пересоберите. Каталог
+(`guide/CATALOG.ru.md`), числа и рисунки следуют из него; реестр `press-mentions/README.md` и `press-mentions/meta.yaml`
+ведётся вручную.
+
+`tools/showcase/verify_no_loss.py` проверяет слой витрины относительно базового тега `pre-showcase-2026-12` и падает,
+если меняется файл базы. Изменение материалов — отдельный pull request; после него владелец переносит базу.
 
 ## Правила
 Сообщения коммитов — по Conventional Commits. Не правьте сгенерированные файлы руками (список — в [AGENTS.md](AGENTS.md)).
