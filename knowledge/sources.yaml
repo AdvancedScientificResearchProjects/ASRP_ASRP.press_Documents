@@ -1648,10 +1648,12 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: '[run-press-1001] Reading 2026-12-11: access reached - full text. Opened: https://ru.wikipedia.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D0%B4%D0%B5%D0%BB_%D0%A5%D0%B5%D0%B9%D1%84%D0%BB%D0%B8%D0%BA%D0%B0&action=raw;
     https://api.crossref.org/works/10.1016/0014-4827(61)90192-6; https://eutils.ncbi.nlm.nih.gov; http://web.archive.org/web/20120518072356/http://www.cogforlife.org/Hayflick1961ExpCell.pdf.
-    Attribution checks passed by the verifier: 1 (partly 1).'
+    Attribution checks passed by the verifier: 1 (partly 1). Reader note 2026-12-11: Kind web is right for the linked page;
+    the real underlying work is the 1961 paper.'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — полный текст. Открыто: https://ru.wikipedia.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D0%B4%D0%B5%D0%BB_%D0%A5%D0%B5%D0%B9%D1%84%D0%BB%D0%B8%D0%BA%D0%B0&action=raw;
     https://api.crossref.org/works/10.1016/0014-4827(61)90192-6; https://eutils.ncbi.nlm.nih.gov; http://web.archive.org/web/20120518072356/http://www.cogforlife.org/Hayflick1961ExpCell.pdf.
-    Проверок атрибуции, принятых проверяющим: 1 (частично 1).'
+    Проверок атрибуции, принятых проверяющим: 1 (частично 1). Заметка читателя 2026-12-11: тип web верен для страницы по ссылке;
+    реальная первичная работа — статья 1961 года.'
 - id: insomnia-literature-implicit
   kind: unspecified
   title: Unnamed research and medical consensus on insomnia ('research has proven', sleep hygiene, risk groups)
@@ -2035,10 +2037,10 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: '[run-press-1001] Reading 2026-12-11: access reached - metadata only. Opened: https://api.crossref.org/works?query.bibliographic=Lynn+Harvey+decline+of+the+world''s+IQ;
     https://api.crossref.org/works/10.1016/j.intell.2007.03.004. Attribution checks passed by the verifier: 2 (not-checkable
-    2).'
+    2). Reader note 2026-12-11: A candidate work is proposed but unconfirmed, so year and venue stay null.'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — только метаданные. Открыто: https://api.crossref.org/works?query.bibliographic=Lynn+Harvey+decline+of+the+world''s+IQ;
     https://api.crossref.org/works/10.1016/j.intell.2007.03.004. Проверок атрибуции, принятых проверяющим: 2 (проверить нельзя
-    2).'
+    2). Заметка читателя 2026-12-11: предложена возможная работа, но она не подтверждена, поэтому год и издание остаются null.'
 - id: iqdrop-medinsky-2013
   kind: other
   title: Statement of the Minister of Culture Vladimir Medinsky in 2013 that 35% of people do not read literature after school,
@@ -2163,11 +2165,13 @@ sources:
   notes_en: '[run-press-1001] Reading 2026-12-11: access reached - abstract only. Opened: https://api.crossref.org/works/10.1016/j.tig.2012.10.002;
     https://api.crossref.org/works/10.1016/j.tig.2012.10.003; https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.tig.2012.10.002;
     https://www.sciencedaily.com/releases/2012/11/121112135516.htm. Attribution checks passed by the verifier: 2 (partly 1,
-    not-checkable 1).'
+    not-checkable 1). Reader note 2026-12-11: Work is unidentified. If the Crabtree match is accepted, kind would be article,
+    year 2013 (issue) or 2012 (online), venue Trends in Genetics, peer review likely yes (not verified).'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — только аннотация. Открыто: https://api.crossref.org/works/10.1016/j.tig.2012.10.002;
     https://api.crossref.org/works/10.1016/j.tig.2012.10.003; https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.tig.2012.10.002;
     https://www.sciencedaily.com/releases/2012/11/121112135516.htm. Проверок атрибуции, принятых проверяющим: 2 (частично
-    1, проверить нельзя 1).'
+    1, проверить нельзя 1). Заметка читателя 2026-12-11: работа не идентифицирована. Если принять совпадение с Crabtree: тип
+    article, год 2013 (выпуск) или 2012 (онлайн), издание Trends in Genetics, рецензирование вероятно yes (не проверено).'
 - id: iqdrop-tsivin
   kind: interview
   title: Konstantin Tsivin, business mentor, quoted expert
@@ -2638,10 +2642,12 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: '[run-press-1001] Reading 2026-12-11: access reached - metadata only. Opened: https://rarible.com/token/0xB66a...4652;
     http://web.archive.org/web/20251017071913/https://rarible.com/token/0xB66a603f4cFe17e3D27B87a8BfCaD319856518B8:101218639272682299893091159055916965885060385762401266763356720533675754651652.
-    Attribution checks passed by the verifier: 1 (not-checkable 1).'
+    Attribution checks passed by the verifier: 1 (not-checkable 1). Reader note 2026-12-11: The page is a 404 (snapshot),
+    so ''open'' and ''resolved'' are not supported. Kind ''other'' is fine.'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — только метаданные. Открыто: https://rarible.com/token/0xB66a...4652;
     http://web.archive.org/web/20251017071913/https://rarible.com/token/0xB66a603f4cFe17e3D27B87a8BfCaD319856518B8:101218639272682299893091159055916965885060385762401266763356720533675754651652.
-    Проверок атрибуции, принятых проверяющим: 1 (проверить нельзя 1).'
+    Проверок атрибуции, принятых проверяющим: 1 (проверить нельзя 1). Заметка читателя 2026-12-11: Страница возвращает 404
+    (снимок), поэтому «open» и «resolved» не подтверждены. Тип «other» подходит.'
 - id: monroe-institute-keys-aif
   kind: other
   title: Feedback methods of the Monroe institute, USA (as named by Polyakov)
@@ -3915,10 +3921,12 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: '[run-press-1001] Reading 2026-12-11: access reached - metadata only. Opened: https://zona.media/news/2019/04/03/minobr;
     https://www.fontanka.ru/2019/04/04/099/. Also: 1 search(es) without an opened page. Attribution checks passed by the verifier:
-    1 (partly 1).'
+    1 (partly 1). Reader note 2026-12-11: Title and venue unknown. The outlet is probably ''Армейский сборник'' (Fontanka),
+    not ''Армейский Вестник''; the 26 Feb 2019 date is unconfirmed. Identification rests on secondary reports.'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — только метаданные. Открыто: https://zona.media/news/2019/04/03/minobr;
     https://www.fontanka.ru/2019/04/04/099/. Также: поисков без открытой страницы — 1. Проверок атрибуции, принятых проверяющим:
-    1 (частично 1).'
+    1 (частично 1). Заметка читателя 2026-12-11: Название и издание неизвестны. Вероятное издание — «Армейский сборник» (Фонтанка),
+    а не «Армейский Вестник»; дата 26 февраля 2019 не подтверждена. Опознание опирается на вторичные сообщения.'
 - id: nrev-atlantis-tradition
   kind: tradition
   title: Reports about an artefact from the time of Atlantis in Ancient Egypt, the 'reading machine of the Atlanteans' ('Crown
@@ -4222,9 +4230,11 @@ sources:
     appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
   notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Also: 1 search(es) without an
-    opened page. Attribution checks passed by the verifier: 1 (not-checkable 1).'
+    opened page. Attribution checks passed by the verifier: 1 (not-checkable 1). Reader note 2026-12-11: Nothing confirmed.
+    Possible volume discrepancy (reference says vol. 16, ASRP says vol. 1), unverified, from a search snippet only.'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Также: поисков без открытой
-    страницы — 1. Проверок атрибуции, принятых проверяющим: 1 (проверить нельзя 1).'
+    страницы — 1. Проверок атрибуции, принятых проверяющим: 1 (проверить нельзя 1). Заметка читателя 2026-12-11: Ничего не
+    подтверждено. Возможное расхождение в томе (в ссылке том 16, у ASRP том 1), не проверено, только по фрагменту поиска.'
 - id: nrev-larson-2008
   kind: article
   title: William Larson's article published in 2008 on the site of the US Department of Energy Office of Scientific and Technical
@@ -4476,9 +4486,11 @@ sources:
     appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
   notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. No URL opened. Attribution checks passed by
-    the verifier: 2 (not-checkable 2).'
+    the verifier: 2 (not-checkable 2). Reader note 2026-12-11: Record could be split: the article names a 1981 book and a
+    1966 first publication, both kept unnamed. Not a wrong value, a missing identification.'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Проверок атрибуции, принятых
-    проверяющим: 2 (проверить нельзя 2).'
+    проверяющим: 2 (проверить нельзя 2). Заметка читателя 2026-12-11: Запись можно разделить: статья называет книгу 1981 года
+    и первую публикацию 1966 года, обе остаются без названия. Это не ошибка значения, а отсутствие опознания.'
 - id: nrev-student-video
   kind: video
   title: A video found by a classmate at the Moscow Aviation Institute showing a pulsed gas-dynamic engine and a parabolic
@@ -5158,10 +5170,14 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: '[run-press-1001] Reading 2026-12-11: access reached - full text. Opened: https://api.crossref.org/works/10.31219/osf.io/mgpxn;
     https://api.crossref.org/works/10.33140/iimj.02.01.06; https://api.osf.io/v2/preprints/mgpxn/; https://osf.io/mgpxn/download.
-    Attribution checks passed by the verifier: 8 (supported 7, partly 1).'
+    Attribution checks passed by the verifier: 8 (supported 7, partly 1). Reader note 2026-12-11: Title already matches Crossref.
+    A second (co-publication) DOI 10.33140/iimj.02.01.06 was seen but ids.doi holds one value, so it is not replaced. Peer
+    review ''no'' holds for the preprint only. The author list is incomplete; the text names more people.'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — полный текст. Открыто: https://api.crossref.org/works/10.31219/osf.io/mgpxn;
     https://api.crossref.org/works/10.33140/iimj.02.01.06; https://api.osf.io/v2/preprints/mgpxn/; https://osf.io/mgpxn/download.
-    Проверок атрибуции, принятых проверяющим: 8 (подтверждено 7, частично 1).'
+    Проверок атрибуции, принятых проверяющим: 8 (подтверждено 7, частично 1). Заметка читателя 2026-12-11: Название уже совпадает
+    с Crossref. Виден второй (со-публикация) DOI 10.33140/iimj.02.01.06, но ids.doi хранит одно значение, поэтому замены нет.
+    Рецензирование «no» верно только для препринта. Список авторов неполон: в тексте названы другие люди.'
 - id: prime-moex-25m-investors
   kind: media-article
   title: 1prime.ru news item 20230505/840541698 on private investors on the Moscow Exchange (linked from the word 'превысило')
@@ -6065,9 +6081,13 @@ sources:
     appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
   notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. Opened: https://en.wikipedia.org/wiki/Meme.
-    Also: 1 search(es) without an opened page. Attribution checks passed by the verifier: 1 (not-checkable 1).'
+    Also: 1 search(es) without an opened page. Attribution checks passed by the verifier: 1 (not-checkable 1). Reader note
+    2026-12-11: Stored URL is a general encyclopedia page and does not identify the work behind ''tag-meme''. At best ''theory
+    of memes'' is probable; ''tag-meme'' is unidentified. No specific work found.'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Открыто: https://en.wikipedia.org/wiki/Meme. Также:
-    поисков без открытой страницы — 1. Проверок атрибуции, принятых проверяющим: 1 (проверить нельзя 1).'
+    поисков без открытой страницы — 1. Проверок атрибуции, принятых проверяющим: 1 (проверить нельзя 1). Заметка читателя
+    2026-12-11: Сохранённый URL — общая энциклопедическая страница и не определяет работу о «тег-мемах». В лучшем случае «теория
+    мемов» вероятна; «тег-мем» не опознан. Конкретная работа не найдена.'
 - id: tp-osf-study
   kind: asrp-study
   title: Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including
@@ -6662,11 +6682,15 @@ sources:
   notes_en: '[run-press-1001] Reading 2026-12-11: access reached - not found. Opened: https://asrp.media. Also: 2 search(es)
     without an opened page. Attribution checks passed by the verifier: 0; failed verification and open: 4. The verifier found
     the interview on asrp.media (/ru/interviews/trenirovki-sportsmenov-vo-sne-vr-daniel-erlacher and its English twin); a
-    first look suggests the injured-athletes words are the interviewer''s; not yet read, so its attributions stay open.'
+    first look suggests the injured-athletes words are the interviewer''s; not yet read, so its attributions stay open. Reader
+    note 2026-12-11: Title is the Russian title printed in the article; no matching published item was found, so it remains
+    unconfirmed.'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Открыто: https://asrp.media. Также: поисков без открытой
     страницы — 2. Проверок атрибуции, принятых проверяющим: 0; не прошли проверку и открыты: 4. Проверяющий нашёл интервью
     на asrp.media (/ru/interviews/trenirovki-sportsmenov-vo-sne-vr-daniel-erlacher и английская версия); по первому взгляду
-    слова о травмированных спортсменах принадлежат интервьюеру; интервью ещё не прочитано, поэтому атрибуции остаются открытыми.'
+    слова о травмированных спортсменах принадлежат интервьюеру; интервью ещё не прочитано, поэтому атрибуции остаются открытыми.
+    Заметка читателя 2026-12-11: Название — русское заглавие, напечатанное в статье; подходящая публикация не найдена, поэтому
+    оно не подтверждено.'
 - id: typescript-docs-implicit
   kind: other
   title: TypeScript language (static typing over JavaScript), described without a reference
@@ -6792,7 +6816,7 @@ sources:
   origin: agent:2026-12-09:run-press-0302
 - id: who-causes-of-death-statistics
   kind: web
-  title: 'WHO fact sheet: The top 10 causes of death (2016 data)'
+  title: The top 10 causes of death
   authors:
   - World Health Organization
   year: null
@@ -6848,6 +6872,10 @@ sources:
     appraised_by: agent:opus:run-press-1001
     appraised_at: '2026-12-11'
   notes_en: '[run-press-1001] Reading 2026-12-11: access reached - full text. Opened: http://web.archive.org/web/20180601134918/http://www.who.int:80/news-room/fact-sheets/detail/the-top-10-causes-of-death.
-    Also: 1 search(es) without an opened page. Attribution checks passed by the verifier: 2 (partly 1, supported 1).'
+    Also: 1 search(es) without an opened page. Attribution checks passed by the verifier: 2 (partly 1, supported 1). Reader
+    note 2026-12-11: Year left unchanged: 2016 is the data year, the page edition is about 2018. The ''seven causes'' mismatch
+    is in the article, not the source.'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — полный текст. Открыто: http://web.archive.org/web/20180601134918/http://www.who.int:80/news-room/fact-sheets/detail/the-top-10-causes-of-death.
-    Также: поисков без открытой страницы — 1. Проверок атрибуции, принятых проверяющим: 2 (частично 1, подтверждено 1).'
+    Также: поисков без открытой страницы — 1. Проверок атрибуции, принятых проверяющим: 2 (частично 1, подтверждено 1). Заметка
+    читателя 2026-12-11: Год не менялся: 2016 — год данных, редакция страницы около 2018. Расхождение «семь причин» относится
+    к статье, а не к источнику.'
