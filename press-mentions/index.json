@@ -1,68 +1,5 @@
 [
   {
-    "uuid": null,
-    "slug": "ria-fazy-luny-2025-06-20",
-    "status": "unverified",
-    "date": "2025-06-20",
-    "outlet": "РИА Новости",
-    "language": "ru",
-    "title": {
-      "en": "Moon Phases: What They Are, How to Tell Them, Effect on People",
-      "ru": "Фазы Луны: что это такое, как определить, влияние на человека"
-    },
-    "tags": [
-      "moon",
-      "lucid-dreaming",
-      "dreams"
-    ],
-    "cluster_ids": [],
-    "translations": [
-      "ru"
-    ]
-  },
-  {
-    "uuid": null,
-    "slug": "tproger-vr-lucid-dreams-2024-12-09",
-    "status": "unverified",
-    "date": "2024-12-09",
-    "outlet": "Типичный программист (tproger.ru)",
-    "language": "ru",
-    "title": {
-      "en": "Lucid Dreams and VR: Swiss Olympic Team Training in Sleep",
-      "ru": "Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне"
-    },
-    "tags": [
-      "lucid-dreaming",
-      "vr",
-      "sport"
-    ],
-    "cluster_ids": [],
-    "translations": [
-      "ru"
-    ]
-  },
-  {
-    "uuid": null,
-    "slug": "tproger-neurointerfaces-hr-2024-12-05",
-    "status": "unverified",
-    "date": "2024-12-05",
-    "outlet": "Типичный программист (tproger.ru)",
-    "language": "ru",
-    "title": {
-      "en": "Neurointerfaces in HR: How Technology Is Changing Recruitment",
-      "ru": "Нейроинтерфейсы в HR: как технологии меняют подбор персонала"
-    },
-    "tags": [
-      "neurointerfaces",
-      "hr",
-      "gms"
-    ],
-    "cluster_ids": [],
-    "translations": [
-      "ru"
-    ]
-  },
-  {
     "uuid": "bca4a48c-51db-4136-a1d7-9ed9f4593be8",
     "slug": "economy-of-dreams-how-do-our-dreams-affect-the-global-markets",
     "status": "live",
@@ -86,27 +23,6 @@
       "en",
       "es",
       "de"
-    ]
-  },
-  {
-    "uuid": null,
-    "slug": "tproger-pet-projects-2024-03-25",
-    "status": "unverified",
-    "date": "2024-03-25",
-    "outlet": "Типичный программист (tproger.ru)",
-    "language": "ru",
-    "title": {
-      "en": "Pet Projects That Will Shoot in 2025: Ideas and Advice",
-      "ru": "Пет-проекты, которые выстрелят в 2025 году: идеи и советы"
-    },
-    "tags": [
-      "pet-projects",
-      "dreams",
-      "ai"
-    ],
-    "cluster_ids": [],
-    "translations": [
-      "ru"
     ]
   },
   {
@@ -448,27 +364,6 @@
       "en",
       "es",
       "de"
-    ]
-  },
-  {
-    "uuid": null,
-    "slug": "mospravda-chatgpt-2023-02-08",
-    "status": "unverified",
-    "date": "2023-02-08",
-    "outlet": "Московская правда",
-    "language": "ru",
-    "title": {
-      "en": "ChatGPT Neural Network: A Convenient Tool or a Threat to Humanity?",
-      "ru": "Нейросеть ChatGPT – удобный инструмент или угроза для человечества?"
-    },
-    "tags": [
-      "ai",
-      "chatgpt",
-      "education"
-    ],
-    "cluster_ids": [],
-    "translations": [
-      "ru"
     ]
   },
   {
