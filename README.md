@@ -38,7 +38,13 @@ English · [Русский](README.ru.md)
 
 This archive keeps **34** pieces of outside journalism that name ASRP, its people or its research, dated 2021-08-10 to 2025-06-20, from 13 confirmed outlets; for 5 pieces the original outlet was not found. It holds other people's words, not ASRP's results. Every number on this page is computed from the files by `tools/showcase/build_pages.py`; the previous README's own numbers (29 entries, 2021–2024, July 2026) are kept below as it wrote them.
 
-![Every piece on its date and outlet](guide/figures/clippings-wall.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/clippings-wall-mobile.en.svg"><img src="guide/figures/clippings-wall.en.svg" alt="Every piece on its date and outlet"></picture>
+
+<details><summary>Figure description</summary>
+
+34 pieces, 2021-08-10 to 2025-06-20. One mark is one piece; one row is one outlet. Each mark sits on the piece's date; its shape gives the link status. Pieces per outlet: samara.aif.ru 7, tproger.ru 7, mospravda.ru 3, 1prime.ru 2, digital-report.ru 2, argumenti.ru 1, get-investor.ru 1, kp.ru 1, postnews.ru 1, qje.su 1, rzd-partner.ru 1, severpost.ru 1, РИА Новости 1, outlet not confirmed 5. Pieces per year: 2021 7, 2022 7, 2023 13, 2024 6, 2025 1. Link to the original: live: original found and loads (24); original not found (5); not checked yet (5).
+
+</details>
 
 ### From the previous README
 
@@ -62,18 +68,26 @@ The archive is plain Markdown + YAML, designed to be readable by both humans and
 
 <a id="status-breakdown--разбивка-по-статусам"></a>
 
-| What | Value | Computed from |
-|---|---:|---|
-| Pieces (folders in `press-mentions/` with a `meta.yaml`) | 34 | `press-mentions/*/meta.yaml` |
-| Original link: live / not found / not checked yet | 24 / 5 / 5 | `status:` in each piece's `meta.yaml` |
-| Russian text kept (`article.ru.md`) | 28 | files present in each piece folder |
-| Metadata and link only (copyright) | 6 | pieces without `article.ru.md` |
-| Machine translations EN, ES, DE (`article.en/es/de.md`) | 23 | files present |
-| Pieces with images | 8 (24 images) | `images/image-*` folders |
-| Dates | 2021-08-10 – 2025-06-20 | `date:` |
-| Listed in the registry `press-mentions/meta.yaml` | 29 | `entities` of the registry; not listed yet: `mospravda-chatgpt-2023-02-08`, `ria-fazy-luny-2025-06-20`, `tproger-neurointerfaces-hr-2024-12-05`, `tproger-pet-projects-2024-03-25`, `tproger-vr-lucid-dreams-2024-12-09` |
+| What · computed from | Value |
+|---|---:|
+| Pieces (folders in `press-mentions/` with a `meta.yaml`)<br><sub>`press-mentions/*/meta.yaml`</sub> | 34 |
+| Original link: live / not found / not checked yet<br><sub>`status:` in each piece's `meta.yaml`</sub> | 24 / 5 / 5 |
+| Russian text kept (`article.ru.md`)<br><sub>files present in each piece folder</sub> | 28 |
+| Metadata and link only (copyright)<br><sub>pieces without `article.ru.md`</sub> | 6 |
+| Machine translations EN, ES, DE (`article.en/es/de.md`)<br><sub>files present</sub> | 23 |
+| Pieces with images<br><sub>`images/image-*` folders</sub> | 8 (24 images) |
+| Dates<br><sub>`date:`</sub> | 2021-08-10 – 2025-06-20 |
+| Listed in the registry `press-mentions/meta.yaml`<br><sub>`entities` of the registry</sub> | 29 |
 
-![What the archive keeps of each piece](guide/figures/what-is-kept.en.svg)
+Not listed in the registry yet: `mospravda-chatgpt-2023-02-08`, `ria-fazy-luny-2025-06-20`, `tproger-neurointerfaces-hr-2024-12-05`, `tproger-pet-projects-2024-03-25`, `tproger-vr-lucid-dreams-2024-12-09`.
+
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/what-is-kept-mobile.en.svg"><img src="guide/figures/what-is-kept.en.svg" alt="What the archive keeps of each piece"></picture>
+
+<details><summary>Figure description</summary>
+
+Each bar is all 34 pieces. Numbers are pieces unless marked. Link to the original: 24 live, 5 not found, 5 not checked yet. Text in the archive: 28 Russian text kept, 6 metadata and link only (copyright). Machine translations to EN, ES, DE: 23 translated, 5 Russian only, 6 no text. Images from the original page: 8 with images, 26 without, 24 images in all. Record in the knowledge corner: 28 record, 6 no text to read.
+
+</details>
 
 ### Status breakdown in the previous README
 
@@ -93,16 +107,22 @@ The archive is plain Markdown + YAML, designed to be readable by both humans and
 
 The knowledge corner (`knowledge/`) reads the pieces as a body: what each one states, what the statement rests on, and which statements about the whole corpus hold. A finding records what a piece says; it is not an ASRP result and not a verified fact.
 
-| What | Value | Computed from |
-|---|---:|---|
-| Pieces with a document record | 28 | `knowledge/documents/*.yaml` |
-| Findings: what a piece says, one statement each | 822 | `knowledge/findings/*.yaml` |
-| Record status proven / stated / open | 411 / 259 / 152 | `record_status`; `proven` means a second agent confirmed the piece says it, not that it is true |
-| Evidence level E0 / E1 / E2–E4 | 630 / 192 / 0 | `evidence_level` |
-| Sources the pieces cite | 184 (76 resolved, 20 probable, 88 unresolved) | `knowledge/sources.yaml` |
-| Hub claims about the whole corpus | 48 (29 hold as worded, 19 open) | `knowledge/claims.yaml`, `verification.semantic` |
+| What · computed from | Value |
+|---|---:|
+| Pieces with a document record<br><sub>`knowledge/documents/*.yaml`</sub> | 28 |
+| Findings: what a piece says, one statement each<br><sub>`knowledge/findings/*.yaml`</sub> | 822 |
+| Record status proven / stated / open<br><sub>`record_status`; `proven` means a second agent confirmed the piece says it, not that it is true</sub> | 411 / 259 / 152 |
+| Evidence level E0 / E1 / E2–E4<br><sub>`evidence_level`</sub> | 630 / 192 / 0 |
+| Sources the pieces cite<br><sub>`knowledge/sources.yaml`</sub> | 184 (76 resolved, 20 probable, 88 unresolved) |
+| Hub claims about the whole corpus<br><sub>`knowledge/claims.yaml`, `verification.semantic`</sub> | 48 (29 hold as worded, 19 open) |
 
-![What the press statements rest on](guide/figures/what-it-rests-on.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/what-it-rests-on-mobile.en.svg"><img src="guide/figures/what-it-rests-on.en.svg" alt="What the press statements rest on"></picture>
+
+<details><summary>Figure description</summary>
+
+822 findings recorded from 28 pieces in the knowledge corner (knowledge/findings/). What each finding rests on: the piece's own words only 503; unnamed sources: “scientists say” 114; a named person, body or work, no reference 112; a printed reference: title, link or DOI 84; a mix of the above 9. Strength of evidence of the same findings: E0 only claimed: 630, E1 a document, no data shown: 192, E2, E3, E4: 0. Hub claims: statements about the whole corpus (knowledge/claims.yaml): 29 hold as worded, 19 open: the verifier found only a narrower wording.
+
+</details>
 
 Views per piece and per claim: [guide/knowledge/README.md](guide/knowledge/README.md) (built by `tools/build_knowledge_views.py`). Records: [`knowledge/README.md`](knowledge/README.md), [`knowledge/hub.md`](knowledge/hub.md), [`knowledge/claims.yaml`](knowledge/claims.yaml).
 
@@ -219,7 +239,7 @@ An application is not a granted patent: the Application column lists application
 
 ## How this page is built
 
-This presentation layer only adds files; it changes no piece, record or script. `python3 -I tools/showcase/verify_no_loss.py` proves that every other file is byte-identical to tag `pre-showcase-2026-12` (git blob ids) and that the previous README is archived byte-for-byte in [`archive/`](archive/); every link and every English or Russian half of each old line is present on this page or its Russian twin. Build: `python3 tools/showcase/build_pages.py` (pages, figures, `guide/counts.json`) and `python3 tools/build_knowledge_views.py`. Tests: `python3 -m unittest discover -s tests/showcase`.
+This presentation layer only adds files; it changes no piece, record or script. `python3 -I tools/showcase/verify_no_loss.py` proves that every other file is byte-identical to tag `pre-showcase-2026-12` (git blob ids) and that the previous README is archived byte-for-byte in [`archive/`](archive/); every link and every English or Russian half of each old line is present on this page or its Russian twin. Build: `python3 tools/showcase/build_pages.py` (pages, figures, `guide/counts.json`) and `python3 tools/build_knowledge_views.py`. Tests: `python3 -m unittest discover -s tests/showcase`. On a phone each figure shows its portrait twin and a folded text description (`tools/showcase/mobile_pictures.py`); what to check by hand: [guide/qa/PHONE_CHECK.md](guide/qa/PHONE_CHECK.md).
 
 ## Navigation index
 

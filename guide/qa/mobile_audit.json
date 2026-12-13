@@ -1,0 +1,151 @@
+{
+ "summary": {
+  "schema": "asrp.mobile_audit.v1",
+  "viewport": [
+   390,
+   844
+  ],
+  "pages": 9,
+  "pages_with_issues": 2,
+  "issues_by_kind": {
+   "table_scroll": 5,
+   "code_scroll": 2
+  },
+  "thresholds": {
+   "min_text_px": 9.0,
+   "max_table_screens": 1.0,
+   "tall_row_px": 400
+  },
+  "note": "Local approximation of GitHub Markdown rendering at phone width; not GitHub itself."
+ },
+ "pages": [
+  {
+   "page": "README.md",
+   "screens_tall": 15.0,
+   "screens_tall_open": 16.0,
+   "folded_blocks": 3,
+   "tables": 10,
+   "pictures": 7,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 5,
+     "under": "Data Classification",
+     "columns": 4,
+     "screens": 1.08
+    },
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 2.38
+    }
+   ]
+  },
+  {
+   "page": "README.ru.md",
+   "screens_tall": 16.8,
+   "screens_tall_open": 17.9,
+   "folded_blocks": 3,
+   "tables": 10,
+   "pictures": 7,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 5,
+     "under": "Классификация данных",
+     "columns": 4,
+     "screens": 1.62
+    },
+    {
+     "kind": "table_scroll",
+     "table": 6,
+     "under": "Экосистема ASRP",
+     "columns": 3,
+     "screens": 1.12
+    },
+    {
+     "kind": "table_scroll",
+     "table": 7,
+     "under": "Экосистема ASRP",
+     "columns": 3,
+     "screens": 1.03
+    },
+    {
+     "kind": "table_scroll",
+     "table": 10,
+     "under": "Навигационный индекс",
+     "columns": 3,
+     "screens": 1.17
+    },
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 2.38
+    }
+   ]
+  },
+  {
+   "page": "guide/CATALOG.md",
+   "screens_tall": 9.8,
+   "screens_tall_open": 9.8,
+   "folded_blocks": 0,
+   "tables": 5,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/CATALOG.ru.md",
+   "screens_tall": 11.4,
+   "screens_tall_open": 11.4,
+   "folded_blocks": 0,
+   "tables": 5,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/FIGURES.md",
+   "screens_tall": 5.5,
+   "screens_tall_open": 6.4,
+   "folded_blocks": 3,
+   "tables": 0,
+   "pictures": 3,
+   "issues": []
+  },
+  {
+   "page": "guide/FIGURES.ru.md",
+   "screens_tall": 5.8,
+   "screens_tall_open": 7.0,
+   "folded_blocks": 3,
+   "tables": 0,
+   "pictures": 3,
+   "issues": []
+  },
+  {
+   "page": "guide/knowledge/README.md",
+   "screens_tall": 47.0,
+   "screens_tall_open": 47.0,
+   "folded_blocks": 0,
+   "tables": 3,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/knowledge/README.ru.md",
+   "screens_tall": 50.3,
+   "screens_tall_open": 50.3,
+   "folded_blocks": 0,
+   "tables": 3,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/knowledge/changes.md",
+   "screens_tall": 1.0,
+   "screens_tall_open": 1.0,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  }
+ ]
+}

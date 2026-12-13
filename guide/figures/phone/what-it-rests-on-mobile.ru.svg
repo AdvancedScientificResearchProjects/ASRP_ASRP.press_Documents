@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 998" width="480" height="998" role="img" aria-labelledby="t d">
+<title id="t">На чём стоят утверждения прессы</title><desc id="d">Выводов: 822, записаны по материалам (28) в уголке знаний (knowledge/findings/). На что опирается каждый вывод: только собственные слова материала 503; безымянные источники: «учёные говорят» 114; названный человек, организация или работа без ссылки 112; напечатанная ссылка: название, адрес или DOI 84; смесь перечисленного 9. Сила доказательства тех же выводов: E0 только заявлено: 630, E1 есть документ, данных нет: 192, E2, E3, E4: 0. Утверждения хаба: о корпусе в целом (knowledge/claims.yaml): 29 держатся в этой формулировке, 19 открыты: проверка нашла только более узкую.</desc>
+<rect x="0.0" y="0.0" width="480.0" height="998.0" rx="0" fill="#f7f9fc"/>
+<text x="24.0" y="44.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b2638" text-anchor="start" font-weight="700">На чём стоят утверждения</text>
+<text x="24.0" y="75.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b2638" text-anchor="start" font-weight="700">прессы</text>
+<text x="24.0" y="108.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="start">Выводов: 822, записаны по материалам (28) в</text>
+<text x="24.0" y="130.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="start">уголке знаний (knowledge/findings/).</text>
+<text x="24.0" y="174.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b2638" text-anchor="start" font-weight="700">На что опирается каждый вывод</text>
+<text x="24.0" y="204.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">только собственные слова материала</text>
+<rect x="24.0" y="211.0" width="376.0" height="26.0" rx="6" fill="#dce9fb" stroke="#a3b0c4" stroke-width="2"/>
+<text x="408.0" y="230.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start" font-weight="700">503</text>
+<text x="24.0" y="267.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">безымянные источники: «учёные говорят»</text>
+<rect x="24.0" y="274.0" width="85.2" height="26.0" rx="6" fill="#dce9fb" stroke="#a3b0c4" stroke-width="2"/>
+<text x="117.2" y="293.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start" font-weight="700">114</text>
+<text x="24.0" y="330.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">названный человек, организация или работа без</text>
+<text x="24.0" y="351.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">ссылки</text>
+<rect x="24.0" y="358.0" width="83.7" height="26.0" rx="6" fill="#dce9fb" stroke="#a3b0c4" stroke-width="2"/>
+<text x="115.7" y="377.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start" font-weight="700">112</text>
+<text x="24.0" y="414.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">напечатанная ссылка: название, адрес или DOI</text>
+<rect x="24.0" y="421.0" width="62.8" height="26.0" rx="6" fill="#dce9fb" stroke="#a3b0c4" stroke-width="2"/>
+<text x="94.8" y="440.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start" font-weight="700">84</text>
+<text x="24.0" y="477.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">смесь перечисленного</text>
+<rect x="24.0" y="484.0" width="6.7" height="26.0" rx="6" fill="#dce9fb" stroke="#a3b0c4" stroke-width="2"/>
+<text x="38.7" y="503.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start" font-weight="700">9</text>
+<text x="24.0" y="556.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b2638" text-anchor="start" font-weight="700">Сила доказательства тех же выводов</text>
+<rect x="24.0" y="572.0" width="331.1" height="40.0" rx="7" fill="#f8e3e4" stroke="#a3b0c4" stroke-width="2"/>
+<text x="189.5" y="598.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="middle" font-weight="700">630</text>
+<rect x="355.1" y="572.0" width="100.9" height="40.0" rx="7" fill="#fff0d6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="405.5" y="598.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="middle" font-weight="700">192</text>
+<rect x="24.0" y="625.0" width="16.0" height="16.0" rx="4" fill="#f8e3e4" stroke="#a3b0c4" stroke-width="2"/>
+<text x="50.0" y="638.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b2638" text-anchor="start">E0 только заявлено: 630</text>
+<rect x="24.0" y="651.0" width="16.0" height="16.0" rx="4" fill="#fff0d6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="50.0" y="664.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b2638" text-anchor="start">E1 есть документ, данных нет: 192</text>
+<text x="24.0" y="690.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b2638" text-anchor="start">E2, E3, E4: 0</text>
+<text x="24.0" y="740.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b2638" text-anchor="start" font-weight="700">Утверждения хаба: о корпусе в целом</text>
+<text x="24.0" y="764.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b2638" text-anchor="start" font-weight="700">(knowledge/claims.yaml)</text>
+<rect x="24.0" y="780.0" width="261.0" height="40.0" rx="7" fill="#dff3e7" stroke="#a3b0c4" stroke-width="2"/>
+<text x="154.5" y="806.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="middle" font-weight="700">29</text>
+<rect x="285.0" y="780.0" width="171.0" height="40.0" rx="7" fill="#fff0d6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="370.5" y="806.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="middle" font-weight="700">19</text>
+<rect x="24.0" y="833.0" width="16.0" height="16.0" rx="4" fill="#dff3e7" stroke="#a3b0c4" stroke-width="2"/>
+<text x="50.0" y="846.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b2638" text-anchor="start">29 держатся в этой формулировке</text>
+<rect x="24.0" y="859.0" width="16.0" height="16.0" rx="4" fill="#fff0d6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="50.0" y="872.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b2638" text-anchor="start">19 открыты: проверка нашла только более узкую</text>
+<text x="24.0" y="922.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">Вывод записывает, что говорит материал; это не</text>
+<text x="24.0" y="942.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">результат ASRP. Собрано</text>
+<text x="24.0" y="962.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">tools/showcase/build_pages.py.</text>
+</svg>

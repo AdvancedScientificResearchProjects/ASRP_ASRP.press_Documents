@@ -249,26 +249,25 @@ T = {
                    "next to it. Quote the piece as the piece, not as an ASRP result.",
                    "Тезис принадлежит материалу, его собственным голосом; рядом — наивысший уровень доказательства среди его "
                    "выводов. Цитируйте материал как материал, а не как результат ASRP."),
-    "brief_cols": ("| Date | Piece | Outlet | Link | Highest level | Thesis | Research links |\n|---|---|---|---|---|---|---|",
-                   "| Дата | Материал | Издание | Ссылка | Наивысший уровень | Тезис | Связи с исследованиями |\n|---|---|---|---|---|---|---|"),
+    "brief_meta": ("Outlet: {outlet} · link `{link}` · highest level {top}", "Издание: {outlet} · ссылка `{link}` · наивысший уровень {top}"),
+    "brief_research": ("Research links: {rl}", "Связи с исследованиями: {rl}"),
     "claims": ("Hub claims: statements about the whole corpus", "Утверждения хаба: о корпусе в целом"),
     "claims_note": ("From `knowledge/claims.yaml`. {ok} hold as worded; {op} are open: the verifier found only a narrower "
                     "wording, given under each. Quote only the narrower wording of an open claim.",
                     "Из `knowledge/claims.yaml`. {ok} держатся в этой формулировке; {op} открыты: проверка нашла только более "
                     "узкую формулировку, она дана под каждым. У открытого утверждения цитируйте только узкую формулировку."),
-    "claims_cols": ("| Claim | Kind | Pieces | Status | Statement |\n|---|---|---|---|---|",
-                    "| Утверждение | Вид | Материалов | Статус | Формулировка |\n|---|---|---|---|---|"),
+    "claims_meta": ("{kind} · pieces: {n} · **{status}**", "{kind} · материалов: {n} · **{status}**"),
     "holds": ("holds", "держится"), "open": ("open", "открыто"),
     "narrower": ("Narrower wording that holds:", "Узкая формулировка, которая держится:"),
     "graph": ("Pieces joined by shared claims", "Материалы, связанные общими утверждениями"),
     "graph_note": ("{n} pairs of pieces share at least one hub claim. The pairs that share the most:",
                    "Пар материалов с хотя бы одним общим утверждением хаба: {n}. Пары с наибольшим числом общих:"),
-    "graph_cols": ("| Piece | Piece | Shared claims |\n|---|---|---|", "| Материал | Материал | Общих утверждений |\n|---|---|---|"),
+    "graph_item": ("shared claims: {n}", "общих утверждений: {n}"),
     "internal": ("Links the pieces make to each other (`links_internal`): {rel}.",
                  "Ссылки материалов друг на друга (`links_internal`): {rel}."),
     "evmap": ("Evidence map", "Карта силы доказательств"),
-    "ev_cols": ("| Date | Piece | Findings | Core | E0 | E1 | E2–E4 | proven | stated | open |\n|---|---|---|---|---|---|---|---|---|---|",
-                "| Дата | Материал | Выводов | Ядро | E0 | E1 | E2–E4 | proven | stated | open |\n|---|---|---|---|---|---|---|---|---|---|"),
+    "ev_cols": ("| Date · piece | Findings (core) · E0 / E1 / E2–E4 · proven / stated / open |\n|---|---|",
+                "| Дата · материал | Выводов (ядро) · E0 / E1 / E2–E4 · proven / stated / open |\n|---|---|"),
     "tens": ("Tensions and contradictions", "Напряжения и противоречия"),
     "tens_note": ("Refuted findings: {ref}. Claims of kind `tension` record different stances that can both hold; "
                   "`disputed_by` links mark a piece that a research record contradicts.",
@@ -284,8 +283,7 @@ T = {
     "gaps": ("Gaps", "Пробелы"),
     "gaps_note": ("Works cited by two or more pieces that could not be identified ({n}), and claims of kind `gap`.",
                   "Работы, на которые ссылаются два и более материала, но которые не удалось опознать ({n}), и утверждения вида `gap`."),
-    "gaps_cols": ("| Source | How it is cited | Identification | Pieces |\n|---|---|---|---|",
-                  "| Источник | Как назван | Опознание | Материалов |\n|---|---|---|---|"),
+    "gaps_item": ("cited as: {att} · identification: {res} · pieces: {n}", "как назван: {att} · опознание: {res} · материалов: {n}"),
     "weak": ("Weak supports of each thesis", "Слабые опоры тезисов"),
     "weak_note": ("Every thesis rests on findings at E0–E1 ({n} thesis findings, E2 or higher: {hi}). The list is the queue "
                   "for checking: a claim the press makes about ASRP research is checked in the research corner, not here.",
@@ -293,8 +291,8 @@ T = {
                   "проверку: утверждение прессы об исследовании ASRP проверяется в уголке исследования, а не здесь."),
     "weak_note_mixed": ("Thesis findings: {n}; at E2 or higher: {hi}. Rows with E0–E1 thesis findings are the queue for checking.",
                         "Выводов-опор тезисов: {n}; на уровне E2 и выше: {hi}. Строки с опорами E0–E1 — очередь на проверку."),
-    "weak_cols": ("| Piece | Thesis findings | E0 | E1 | E2–E4 | open |\n|---|---|---|---|---|---|",
-                  "| Материал | Выводов-опор | E0 | E1 | E2–E4 | open |\n|---|---|---|---|---|---|"),
+    "weak_cols": ("| Piece | Thesis findings · E0 / E1 / E2–E4 · open |\n|---|---|",
+                  "| Материал | Выводов-опор · E0 / E1 / E2–E4 · open |\n|---|---|"),
     "circ": ("Circular support and affiliation", "Круговая опора и аффилированность"),
     "circ_note": ("Findings marked circular (the piece rests on a work that itself rests on the piece): {c}. Findings by "
                   "affiliation of what they rest on to ASRP: {aff}. Source records that are ASRP's own studies or carry an "
@@ -332,41 +330,44 @@ def render(h: Hub, lang: str) -> str:
         L.extend([f'<a id="{key}"></a>', "", f"## {t(key, lang)}", ""])
 
     head("brief")
-    L += [t("brief_note", lang), "", t("brief_cols", lang)]
+    # Phone layout: one list item per piece (date and title, then outlet, link, level, thesis, research links on their
+    # own lines) instead of a seven-column table that ran two screens wide at 390 px.
+    L += [t("brief_note", lang), ""]
     for r in v_brief(h):
         rl = "; ".join(f"{x['relation']} → {h.rid(x['target'], lang)}" for x in r["research"]) or t("none", lang)
         outlet = md(r["outlet"])
         if not en and "not found" in outlet:
             outlet = "издание не подтверждено"
-        L.append(f"| {r['date']} | {h.title(r['doc'], lang)} | {outlet} | `{r['link']}` | {r['top_level']} | "
-                 f"{md(r['thesis_en'] if en else r['thesis_ru'])} | {rl} |")
+        L.append(f"- **{r['date']}** · {h.title(r['doc'], lang)}<br>{t('brief_meta', lang, outlet=outlet, link=r['link'], top=r['top_level'])}<br>"
+                 f"{md(r['thesis_en'] if en else r['thesis_ru'])}<br>{t('brief_research', lang, rl=rl)}")
     L.append("")
 
     head("claims")
     cl = v_claims(h)
-    L += [t("claims_note", lang, ok=sum(r["holds"] for r in cl), op=sum(not r["holds"] for r in cl)), "", t("claims_cols", lang)]
-    for r in cl:
+    L += [t("claims_note", lang, ok=sum(r["holds"] for r in cl), op=sum(not r["holds"] for r in cl)), ""]
+    for r in cl:  # a list item per claim (phone layout); the statement and its narrower wording on their own lines
         text = md(r["en"] if en else r["ru"])
         if not r["holds"]:
             nar = r["narrower_en"] if en else (r["narrower_ru"] or r["narrower_en"])
             text += f"<br>**{t('narrower', lang)}** {md(nar)}"
         if r["research"]:
             text += "<br>" + ", ".join(h.rid(x, lang) for x in r["research"])
-        L.append(f"| `{r['id']}` | {r['kind']} | {len(r['docs'])} | {t('holds' if r['holds'] else 'open', lang)} | {text} |")
+        meta = t("claims_meta", lang, kind=r["kind"], n=len(r["docs"]), status=t("holds" if r["holds"] else "open", lang))
+        L.append(f"- `{r['id']}` · {meta}<br>{text}")
     L.append("")
 
     head("graph")
     g = v_graph(h)
-    L += [t("graph_note", lang, n=len(g["pairs"])), "", t("graph_cols", lang)]
+    L += [t("graph_note", lang, n=len(g["pairs"])), ""]
     for p in g["pairs"][:12]:
-        L.append(f"| {h.title(p['a'], lang)} | {h.title(p['b'], lang)} | {p['claims']} |")
+        L.append(f"- {h.title(p['a'], lang)}<br>↔ {h.title(p['b'], lang)}<br>{t('graph_item', lang, n=p['claims'])}")
     L += ["", t("internal", lang, rel=", ".join(f"{k} {v}" for k, v in g["links_internal"].items())), ""]
 
     head("evmap")
     L.append(t("ev_cols", lang))
     for r in v_evidence_map(h):
-        L.append(f"| {r['date']} | {h.title(r['doc'], lang)} | {r['findings']} | {r['core']} | {r['E0']} | {r['E1']} | "
-                 f"{r['E2plus']} | {r['proven']} | {r['stated']} | {r['open']} |")
+        L.append(f"| {r['date']}<br>{h.title(r['doc'], lang)} | {r['findings']} ({r['core']})<br>{r['E0']} / {r['E1']} / {r['E2plus']}<br>"
+                 f"{r['proven']} / {r['stated']} / {r['open']} |")
     L.append("")
 
     head("tens")
@@ -396,9 +397,9 @@ def render(h: Hub, lang: str) -> str:
     gp = v_gaps(h)
     L += [t("gaps_note", lang, n=len(gp["sources"]))]
     if gp["sources"]:
-        L += ["", t("gaps_cols", lang)]
+        L += [""]
     for r in gp["sources"]:
-        L.append(f"| `{r['source']}` | {r['attribution']} | {r['resolution']} | {len(r['docs'])} |")
+        L.append(f"- `{r['source']}`<br>{t('gaps_item', lang, att=r['attribution'], res=r['resolution'], n=len(r['docs']))}")
     L.append("")
     for r in gp["claims"]:
         L.append(f"- `{r['id']}` ({t('holds' if r['holds'] else 'open', lang)}): {md(r['en'] if en else r['ru'])}")
@@ -409,7 +410,7 @@ def render(h: Hub, lang: str) -> str:
     hi = sum(r["E2plus"] for r in wk)
     L += [t("weak_note" if hi == 0 else "weak_note_mixed", lang, n=sum(r["thesis_findings"] for r in wk), hi=hi), "", t("weak_cols", lang)]
     for r in wk:
-        L.append(f"| {h.title(r['doc'], lang)} | {r['thesis_findings']} | {r['E0']} | {r['E1']} | {r['E2plus']} | {r['open']} |")
+        L.append(f"| {h.title(r['doc'], lang)} | {r['thesis_findings']}<br>{r['E0']} / {r['E1']} / {r['E2plus']}<br>{r['open']} |")
     L.append("")
 
     head("circ")

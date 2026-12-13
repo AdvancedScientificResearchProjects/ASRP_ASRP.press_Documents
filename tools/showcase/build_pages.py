@@ -20,6 +20,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import showcase_facts as F  # noqa: E402
 import showcase_svg as S  # noqa: E402
+import mobile_pictures as M  # noqa: E402
 from verify_no_loss import ARCHIVE, split_text, has_cy  # noqa: E402
 
 ROOT = F.ROOT
@@ -96,7 +97,27 @@ def _frac(date):
     return (d - a).days / (b - a).days
 
 
+PHONE_DIR = "phone"  # guide/figures/phone/NAME-mobile.<lang>.svg: portrait twins (tools/showcase/mobile_pictures.py)
+
+
+def _cluster(xs, gap):
+    """[(x_fraction, status)] sorted -> marks placed side by side around their mean date when closer than gap."""
+    clusters, out = [], []
+    for x, s in xs:
+        if clusters and x - clusters[-1][-1][0] < gap:
+            clusters[-1].append((x, s))
+        else:
+            clusters.append([(x, s)])
+    for c in clusters:
+        mid = sum(x for x, _ in c) / len(c)
+        for i, (_, s) in enumerate(c):
+            out.append((mid + (i - (len(c) - 1) / 2) * gap, s))
+    return out
+
+
 def figure_svgs(f):
+    """Desktop figures NAME.<lang>.svg and their phone twins phone/NAME-mobile.<lang>.svg, from the same data.
+    Each SVG's <desc> is the figure's text equivalent; pages fold it under the figure."""
     pieces = F.pieces()
     st = f["status"]
     order = [r for r in f["by_outlet"] if r != "not-found"] + ["not-found"]
@@ -104,34 +125,35 @@ def figure_svgs(f):
     for lang in ("en", "ru"):
         en = lang == "en"
         rows = [((r if r != "not-found" else ("outlet not confirmed" if en else "издание не подтверждено")), f["by_outlet"][r]) for r in order]
-        marks = []
-        gap = 0.021  # one mark width on the time axis; pieces closer than this sit side by side around their mean date
+        marks, pmarks = [], []
+        gap = 0.021  # one mark width on the desktop time axis; pieces closer than this sit side by side around their mean date
+        pgap = 0.036  # the same on the phone strip (412 units wide, marks of radius 6)
         for ri, row in enumerate(order):
             xs = sorted((_frac(p["date"]), p["status"]) for p in pieces if (p["row"] or "not-found") == row)
-            clusters = []
-            for x, s in xs:
-                if clusters and x - clusters[-1][-1][0] < gap:
-                    clusters[-1].append((x, s))
-                else:
-                    clusters.append([(x, s)])
-            for c in clusters:
-                mid = sum(x for x, _ in c) / len(c)
-                for i, (_, s) in enumerate(c):
-                    marks.append((ri, mid + (i - (len(c) - 1) / 2) * gap, s))
+            marks += [(ri, x, s) for x, s in _cluster(xs, gap)]
+            pmarks += [(ri, x, s) for x, s in _cluster(xs, pgap)]
         years = [(str(y), _frac(f"{y}-01-01")) for y in range(2021, 2027)]
         yc = [((f"{n} in {y}" if en else f"{n} в {y}"), _frac(f"{y}-07-02")) for y, n in f["by_year"].items()]
         legend = [("live", (f"live: original found and loads ({st['live']})" if en else f"жива: оригинал найден и открывается ({st['live']})")),
                   ("not-found", (f"original not found ({st['not-found']})" if en else f"оригинал не найден ({st['not-found']})")),
                   ("unverified", (f"not checked yet ({st['unverified']})" if en else f"ещё не проверена ({st['unverified']})"))]
-        out[f"clippings-wall.{lang}.svg"] = S.wall(
-            "Who wrote about ASRP, and is the link still alive" if en else "Кто писал об ASRP и жива ли ссылка",
-            (f"{f['pieces']} pieces, {f['date_first']} to {f['date_last']}. One mark is one piece; one row is one outlet." if en else
-             f"Материалов: {f['pieces']}, с {f['date_first']} по {f['date_last']}. Одна отметка — один материал, одна строка — одно издание."),
-            rows, marks, years, yc, legend,
-            (["Row: the outlet's domain, from the outlet name or the original link. Marks a few days apart sit side by side.",
-              "Source: press-mentions/*/meta.yaml (date, outlet, original_source_url, status). Built by " + GEN + "."] if en else
-             ["Строка — домен издания по его названию или ссылке на оригинал. Отметки с разницей в несколько дней стоят рядом.",
-              "Источник: press-mentions/*/meta.yaml (date, outlet, original_source_url, status). Собрано " + GEN + "."]))
+        title = "Who wrote about ASRP, and is the link still alive" if en else "Кто писал об ASRP и жива ли ссылка"
+        sub = (f"{f['pieces']} pieces, {f['date_first']} to {f['date_last']}. One mark is one piece; one row is one outlet." if en else
+               f"Материалов: {f['pieces']}, с {f['date_first']} по {f['date_last']}. Одна отметка — один материал, одна строка — одно издание.")
+        foot = (["Row: the outlet's domain, from the outlet name or the original link. Marks a few days apart sit side by side.",
+                 "Source: press-mentions/*/meta.yaml (date, outlet, original_source_url, status). Built by " + GEN + "."] if en else
+                ["Строка — домен издания по его названию или ссылке на оригинал. Отметки с разницей в несколько дней стоят рядом.",
+                 "Источник: press-mentions/*/meta.yaml (date, outlet, original_source_url, status). Собрано " + GEN + "."])
+        per_outlet = ", ".join(f"{label} {n}" for label, n in rows)
+        per_year = ", ".join(f"{y} {n}" for y, n in f["by_year"].items())
+        desc = (f"{sub} Each mark sits on the piece's date; its shape gives the link status. Pieces per outlet: {per_outlet}. "
+                f"Pieces per year: {per_year}. Link to the original: {'; '.join(w for _, w in legend)}." if en else
+                f"{sub} Отметка стоит на дате материала, её форма — состояние ссылки. Материалов по изданиям: {per_outlet}. "
+                f"Материалов по годам: {per_year}. Ссылка на оригинал: {'; '.join(w for _, w in legend)}.")
+        out[f"clippings-wall.{lang}.svg"] = S.wall(title, sub, rows, marks, years, yc, legend, foot, desc)
+        out[f"{PHONE_DIR}/clippings-wall-mobile.{lang}.svg"] = S.wall_phone(
+            title, sub, rows, pmarks, years, list(f["by_year"].items()), legend, foot, desc,
+            "Pieces per year" if en else "Материалов по годам")
         n = f["pieces"]
         k = f["k"]
         no_img = n - f["pieces_with_images"]
@@ -157,13 +179,14 @@ def figure_svgs(f):
              (f"{k['documents']} record · {k['pieces_without_record']} no text to read" if en else
               f"{k['documents']} есть запись · {k['pieces_without_record']} нет текста для разбора")),
         ]
-        out[f"what-is-kept.{lang}.svg"] = S.stacked(
-            "What the archive keeps of each piece" if en else "Что архив хранит о каждом материале",
-            (f"Each bar is all {n} pieces. Numbers are pieces unless marked." if en else
-             f"Каждая полоса — все материалы ({n}). Числа — материалы, если не сказано иное."),
-            bars,
-            (["Source: the files present in each press-mentions/<piece>/ folder and knowledge/documents/. Built by " + GEN + "."] if en else
-             ["Источник: файлы в каждой папке press-mentions/<материал>/ и knowledge/documents/. Собрано " + GEN + "."]))
+        title = "What the archive keeps of each piece" if en else "Что архив хранит о каждом материале"
+        sub = (f"Each bar is all {n} pieces. Numbers are pieces unless marked." if en else
+               f"Каждая полоса — все материалы ({n}). Числа — материалы, если не сказано иное.")
+        foot = (["Source: the files present in each press-mentions/<piece>/ folder and knowledge/documents/. Built by " + GEN + "."] if en else
+                ["Источник: файлы в каждой папке press-mentions/<материал>/ и knowledge/documents/. Собрано " + GEN + "."])
+        desc = sub + " " + " ".join(f"{h}: {c.replace(' · ', ', ')}." for h, _, c in bars)
+        out[f"what-is-kept.{lang}.svg"] = S.stacked(title, sub, bars, foot, desc)
+        out[f"{PHONE_DIR}/what-is-kept-mobile.{lang}.svg"] = S.stacked_phone(title, sub, bars, foot, desc)
         ro = k["rests_on"]
         labels = {"self": ("the piece's own words only", "только собственные слова материала"),
                   "implicit": ("unnamed sources: “scientists say”", "безымянные источники: «учёные говорят»"),
@@ -184,14 +207,16 @@ def figure_svgs(f):
              (f"{k['claims_hold']} hold as worded · {k['claims_open']} open: the verifier found only a narrower wording" if en else
               f"{k['claims_hold']} держатся в этой формулировке · {k['claims_open']} открыты: проверка нашла только более узкую")),
         ]
-        out[f"what-it-rests-on.{lang}.svg"] = S.ranked(
-            "What the press statements rest on" if en else "На чём стоят утверждения прессы",
-            (f"{k['findings']} findings recorded from {k['documents']} pieces in the knowledge corner (knowledge/findings/)." if en else
-             f"Выводов: {k['findings']}, записаны по материалам ({k['documents']}) в уголке знаний (knowledge/findings/)."),
-            ("What each finding rests on" if en else "На что опирается каждый вывод"),
-            rows2, "navy", blocks,
-            (["A finding records what a piece says; it is not an ASRP result. Built by " + GEN + "."] if en else
-             ["Вывод записывает, что говорит материал; это не результат ASRP. Собрано " + GEN + "."]))
+        title = "What the press statements rest on" if en else "На чём стоят утверждения прессы"
+        sub = (f"{k['findings']} findings recorded from {k['documents']} pieces in the knowledge corner (knowledge/findings/)." if en else
+               f"Выводов: {k['findings']}, записаны по материалам ({k['documents']}) в уголке знаний (knowledge/findings/).")
+        heading = "What each finding rests on" if en else "На что опирается каждый вывод"
+        foot = (["A finding records what a piece says; it is not an ASRP result. Built by " + GEN + "."] if en else
+                ["Вывод записывает, что говорит материал; это не результат ASRP. Собрано " + GEN + "."])
+        desc = (f"{sub} {heading}: " + "; ".join(f"{label} {v}" for label, v in rows2) + ". "
+                + " ".join(f"{h}: {c.replace(' · ', ', ')}." for h, _, c in blocks))
+        out[f"what-it-rests-on.{lang}.svg"] = S.ranked(title, sub, heading, rows2, "navy", blocks, foot, desc)
+        out[f"{PHONE_DIR}/what-it-rests-on-mobile.{lang}.svg"] = S.ranked_phone(title, sub, heading, rows2, "navy", blocks, foot, desc)
     return out
 
 
@@ -222,9 +247,10 @@ def status_table(f, lang):
             ("Machine translations EN, ES, DE (`article.en/es/de.md`)", f["translated_en_es_de"], "files present"),
             ("Pieces with images", f"{f['pieces_with_images']} ({f['images']} images)", "`images/image-*` folders"),
             ("Dates", f"{f['date_first']} – {f['date_last']}", "`date:`"),
-            ("Listed in the registry `press-mentions/meta.yaml`", f["registered"], f"`entities` of the registry; not listed yet: {nr}"),
+            ("Listed in the registry `press-mentions/meta.yaml`", f["registered"], "`entities` of the registry"),
         ]
-        head = "| What | Value | Computed from |"
+        head = "| What · computed from | Value |"
+        after = f"Not listed in the registry yet: {nr}."
     else:
         rows = [
             ("Материалы (папки в `press-mentions/` с `meta.yaml`)", f["pieces"], "`press-mentions/*/meta.yaml`"),
@@ -234,10 +260,17 @@ def status_table(f, lang):
             ("Машинные переводы EN, ES, DE (`article.en/es/de.md`)", f["translated_en_es_de"], "файлы в папке материала"),
             ("Материалы с изображениями", f"{f['pieces_with_images']} ({f['images']} — всего изображений)", "папки `images/image-*`"),
             ("Даты", f"{f['date_first']} – {f['date_last']}", "`date:`"),
-            ("Перечислены в реестре `press-mentions/meta.yaml`", f["registered"], f"`entities` реестра; ещё не внесены: {nr}"),
+            ("Перечислены в реестре `press-mentions/meta.yaml`", f["registered"], "`entities` реестра"),
         ]
-        head = "| Что | Значение | Откуда вычислено |"
-    return "\n".join([head, "|---|---:|---|"] + [f"| {a} | {b} | {c} |" for a, b, c in rows])
+        head = "| Что · откуда вычислено | Значение |"
+        after = f"Ещё не внесены в реестр: {nr}."
+    return two_col(head, rows) + "\n\n" + after
+
+
+def two_col(head, rows):
+    """A What / Value table that fits a phone: the source goes under the label (`<br>`), the value keeps its own
+    cell (`| 34 |`), so the gate's number check (verify_no_loss H8) reads it as before."""
+    return "\n".join([head, "|---|---:|"] + [f"| {a}<br><sub>{c}</sub> | {b} |" for a, b, c in rows])
 
 
 def knowledge_table(f, lang):
@@ -253,7 +286,7 @@ def knowledge_table(f, lang):
             ("Sources the pieces cite", f"{k['sources']} ({res.get('resolved', 0)} resolved, {res.get('probable', 0)} probable, {res.get('unresolved', 0)} unresolved)", "`knowledge/sources.yaml`"),
             ("Hub claims about the whole corpus", f"{k['claims']} ({k['claims_hold']} hold as worded, {k['claims_open']} open)", "`knowledge/claims.yaml`, `verification.semantic`"),
         ]
-        head = "| What | Value | Computed from |"
+        head = "| What · computed from | Value |"
     else:
         rows = [
             ("Материалы с записью документа", k["documents"], "`knowledge/documents/*.yaml`"),
@@ -263,8 +296,8 @@ def knowledge_table(f, lang):
             ("Источники, на которые ссылаются материалы", f"{k['sources']} ({res.get('resolved', 0)} найдено, {res.get('probable', 0)} вероятно, {res.get('unresolved', 0)} не найдено)", "`knowledge/sources.yaml`"),
             ("Утверждения хаба о корпусе в целом", f"{k['claims']} ({k['claims_hold']} держатся в этой формулировке, {k['claims_open']} открыты)", "`knowledge/claims.yaml`, `verification.semantic`"),
         ]
-        head = "| Что | Значение | Откуда вычислено |"
-    return "\n".join([head, "|---|---:|---|"] + [f"| {a} | {b} | {c} |" for a, b, c in rows])
+        head = "| Что · откуда вычислено | Значение |"
+    return two_col(head, rows)
 
 
 def build_readme(lang, f):
@@ -387,9 +420,9 @@ def build_readme(lang, f):
     # -- how built
     p += [f"## {T[8]}", ""]
     if en:
-        p.append(f"This presentation layer only adds files; it changes no piece, record or script. `python3 -I tools/showcase/verify_no_loss.py` proves that every other file is byte-identical to tag `{F.TAG}` (git blob ids) and that the previous README is archived byte-for-byte in [`archive/`](archive/); every link and every English or Russian half of each old line is present on this page or its Russian twin. Build: `python3 tools/showcase/build_pages.py` (pages, figures, `guide/counts.json`) and `python3 tools/build_knowledge_views.py`. Tests: `python3 -m unittest discover -s tests/showcase`.")
+        p.append(f"This presentation layer only adds files; it changes no piece, record or script. `python3 -I tools/showcase/verify_no_loss.py` proves that every other file is byte-identical to tag `{F.TAG}` (git blob ids) and that the previous README is archived byte-for-byte in [`archive/`](archive/); every link and every English or Russian half of each old line is present on this page or its Russian twin. Build: `python3 tools/showcase/build_pages.py` (pages, figures, `guide/counts.json`) and `python3 tools/build_knowledge_views.py`. Tests: `python3 -m unittest discover -s tests/showcase`. On a phone each figure shows its portrait twin and a folded text description (`tools/showcase/mobile_pictures.py`); what to check by hand: [guide/qa/PHONE_CHECK.md](guide/qa/PHONE_CHECK.md).")
     else:
-        p.append(f"Этот слой только добавляет файлы; материалы, записи и скрипты он не меняет. `python3 -I tools/showcase/verify_no_loss.py` доказывает, что все прочие файлы побайтно совпадают с тегом `{F.TAG}` (идентификаторы blob в git) и что прежний README лежит в [`archive/`](archive/) без изменений; каждая ссылка и каждая английская или русская половина каждой старой строки есть на этой странице или на её английском двойнике. Сборка: `python3 tools/showcase/build_pages.py` (страницы, рисунки, `guide/counts.json`) и `python3 tools/build_knowledge_views.py`. Тесты: `python3 -m unittest discover -s tests/showcase`.")
+        p.append(f"Этот слой только добавляет файлы; материалы, записи и скрипты он не меняет. `python3 -I tools/showcase/verify_no_loss.py` доказывает, что все прочие файлы побайтно совпадают с тегом `{F.TAG}` (идентификаторы blob в git) и что прежний README лежит в [`archive/`](archive/) без изменений; каждая ссылка и каждая английская или русская половина каждой старой строки есть на этой странице или на её английском двойнике. Сборка: `python3 tools/showcase/build_pages.py` (страницы, рисунки, `guide/counts.json`) и `python3 tools/build_knowledge_views.py`. Тесты: `python3 -m unittest discover -s tests/showcase`. На телефоне каждый рисунок показывает свой портретный двойник и свёрнутое текстовое описание (`tools/showcase/mobile_pictures.py`); что проверить вручную: [guide/qa/PHONE_CHECK.ru.md](guide/qa/PHONE_CHECK.ru.md).")
     p.append("")
 
     # -- navigation index
@@ -424,21 +457,25 @@ def build_catalog(lang, f):
     L = []
     if en:
         L += ["# Catalog of pieces", "", "[Русская версия](CATALOG.ru.md) · [README](../README.md) · [Figures](FIGURES.md) · [Knowledge views](knowledge/README.md)", "",
-              f"All {f['pieces']} folders of `press-mentions/` with a `meta.yaml`, oldest first. Built by `{GEN}` from each piece's `meta.yaml` and the files in its folder; nothing here is typed by hand. Status is the piece's own `status:` (live: the original was found and loads; not found: the original could not be resolved; not checked yet: no original link has been matched). A dash in Registry means the folder is not yet listed in `press-mentions/meta.yaml`.", ""]
+              f"All {f['pieces']} folders of `press-mentions/` with a `meta.yaml`, oldest first. Built by `{GEN}` from each piece's `meta.yaml` and the files in its folder; nothing here is typed by hand. Status is the piece's own `status:` (live: the original was found and loads; not found: the original could not be resolved; not checked yet: no original link has been matched). “registry: —” means the folder is not yet listed in `press-mentions/meta.yaml`.", ""]
     else:
         L += ["# Каталог материалов", "", "[English version](CATALOG.md) · [README](../README.ru.md) · [Рисунки](FIGURES.ru.md) · [Виды уголка знаний](knowledge/README.ru.md)", "",
-              f"Все папки `press-mentions/` с `meta.yaml` ({f['pieces']}), от старых к новым. Собрано `{GEN}` из `meta.yaml` каждого материала и файлов в его папке; ничего не набрано вручную. Состояние — собственное поле `status:` материала (живая: оригинал найден и открывается; не найдена: оригинал не удалось найти; ещё не проверена: ссылка на оригинал не сопоставлена). Прочерк в столбце «Реестр» — папка ещё не внесена в `press-mentions/meta.yaml`.", ""]
+              f"Все папки `press-mentions/` с `meta.yaml` ({f['pieces']}), от старых к новым. Собрано `{GEN}` из `meta.yaml` каждого материала и файлов в его папке; ничего не набрано вручную. Состояние — собственное поле `status:` материала (живая: оригинал найден и открывается; не найдена: оригинал не удалось найти; ещё не проверена: ссылка на оригинал не сопоставлена). «реестр: —» значит, что папка ещё не внесена в `press-mentions/meta.yaml`.", ""]
     for year in sorted(f["by_year"]):
         L += [f"## {year}", ""]
-        L += (["| Date | Outlet | Piece | Original | Status | Kept | Registry |", "|---|---|---|---|---|---|---|"] if en else
-              ["| Дата | Издание | Материал | Оригинал | Состояние | Что хранится | Реестр |", "|---|---|---|---|---|---|---|"])
+        # two columns so the table fits a phone (390 px): the piece's facts stack in one cell, one per line
+        L += (["| Date | Piece · outlet · original · status · kept · registry |", "|---|---|"] if en else
+              ["| Дата | Материал · издание · оригинал · состояние · что хранится · реестр |", "|---|---|"])
         for p in F.pieces():
             if not p["date"].startswith(year):
                 continue
             title = (p["title_en"] if en else p["title_ru"]).replace("|", "\\|")
             outlet = p["outlet"].replace("|", "\\|") or "—"
             orig = f"[{'link' if en else 'ссылка'}]({p['url']})" if p["url"] else "—"
-            L.append(f"| {p['date']} | {outlet} | [{title}](../press-mentions/{p['slug']}/) | {orig} | {fmt_status(p['status'], lang)} | {kept(p, lang)} | {'yes' if en and p['slug'] in reg else 'да' if p['slug'] in reg else '—'} |")
+            in_reg = ('yes' if en else 'да') if p['slug'] in reg else '—'
+            facts = (f"Outlet: {outlet}<br>Original: {orig} · status: {fmt_status(p['status'], lang)}<br>Kept: {kept(p, lang)} · registry: {in_reg}" if en else
+                     f"Издание: {outlet}<br>Оригинал: {orig} · состояние: {fmt_status(p['status'], lang)}<br>Хранится: {kept(p, lang)} · реестр: {in_reg}")
+            L.append(f"| {p['date']} | **[{title}](../press-mentions/{p['slug']}/)**<br>{facts} |")
         L.append("")
     if f["shared_urls"]:
         L += (["## Open points", "", "Two pieces carry the same original link; which page it belongs to is not settled:", ""] if en else
@@ -453,6 +490,7 @@ FIGS = ["clippings-wall", "what-is-kept", "what-it-rests-on"]
 
 
 def build_figures(lang, f):
+    """Lists, not tables, so the page fits a phone; every path stays in backticks (verify_no_loss H13 reads them)."""
     en = lang == "en"
     ras = f["raster_files"]
     img_pieces = len({p.split("/")[1] for p in ras})
@@ -471,31 +509,84 @@ def build_figures(lang, f):
         L += ["# Figures", "", "[Русская версия](FIGURES.ru.md) · [README](../README.md) · [Catalog](CATALOG.md)", "",
               f"Every image of the repository at tag `{F.TAG}` is reachable from here. Counts are computed (`git ls-tree` at the tag): {len(f['svg_files'])} SVG and {len(ras)} raster images. The previous README showed no image except four shields.io badges, which the new README keeps.", "",
               "## Drawn for the README", "",
-              f"Generated by `{GEN}` from the repository files with the ASRP showcase palette (`tools/showcase/showcase_svg.py`); each passes the ASRP Agents Hierarchy SVG audit (`audit_svg`, 830 px column, text at least 9 px).", "",
-              "| Figure | What it shows | Data | Where |", "|---|---|---|---|"]
+              f"Generated by `{GEN}` from the repository files with the ASRP showcase palette (`tools/showcase/showcase_svg.py`); each passes the ASRP Agents Hierarchy SVG audit (`audit_svg`, 830 px column, text at least 9 px).", ""]
         for n in FIGS:
-            L.append(f"| `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg` | {desc[n][0]} | {src[n]} | README |")
-        L += ["", "## Images archived with the pieces (not redrawn, not embedded)", "",
+            L += [f"- `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg`: {desc[n][0]}.",
+                  f"  Data: {src[n]}. Shown in: README. Phone twin: `guide/figures/{PHONE_DIR}/{n}-mobile.en.svg · guide/figures/{PHONE_DIR}/{n}-mobile.ru.svg`."]
+        L += ["", "## On a phone", "",
+              f"Each figure above has a portrait twin in `guide/figures/{PHONE_DIR}/`, drawn by the same generator from the same data for a narrow screen (480 units wide, text at least 12 px when shown 390 px wide). Pages show it through `<picture>` on screens up to 600 px wide; under each figure a folded block gives its description as text (`tools/showcase/mobile_pictures.py`). What to check on a real phone: [qa/PHONE_CHECK.md](qa/PHONE_CHECK.md); the automated phone-width audit: [qa/mobile_audit.md](qa/mobile_audit.md).", "",
+              "## Images archived with the pieces (not redrawn, not embedded)", "",
               "Photos downloaded from the original articles, one folder per image with a `meta.yaml` (AI-written description). They belong to their outlets.", "",
-              "| Folder | Files | What they are |", "|---|---:|---|",
-              f"| `press-mentions/*/images/image-*/` | {len(ras)} | photos from {img_pieces} pieces |", ""]
+              f"- `press-mentions/*/images/image-*/`: {len(ras)} files, photos from {img_pieces} pieces.", ""]
         for n in FIGS:
             L += [f"![{desc[n][0]}](figures/{n}.en.svg)", ""]
     else:
         L += ["# Рисунки", "", "[English version](FIGURES.md) · [README](../README.ru.md) · [Каталог](CATALOG.ru.md)", "",
               f"Каждое изображение репозитория на теге `{F.TAG}` доступно отсюда. Числа вычислены (`git ls-tree` на теге): SVG — {len(f['svg_files'])}, растровых изображений — {len(ras)}. В прежнем README не было изображений, кроме четырёх значков shields.io; новый README их сохраняет.", "",
               "## Нарисовано для README", "",
-              f"Собирает `{GEN}` из файлов репозитория в палитре витрины ASRP (`tools/showcase/showcase_svg.py`); каждый рисунок проходит SVG-аудит ASRP Agents Hierarchy (`audit_svg`, колонка 830 px, текст не меньше 9 px).", "",
-              "| Рисунок | Что показывает | Данные | Где |", "|---|---|---|---|"]
+              f"Собирает `{GEN}` из файлов репозитория в палитре витрины ASRP (`tools/showcase/showcase_svg.py`); каждый рисунок проходит SVG-аудит ASRP Agents Hierarchy (`audit_svg`, колонка 830 px, текст не меньше 9 px).", ""]
         for n in FIGS:
-            L.append(f"| `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg` | {desc[n][1]} | {src[n]} | README |")
-        L += ["", "## Изображения, сохранённые вместе с материалами (не перерисованы, не встроены)", "",
+            L += [f"- `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg`: {desc[n][1]}.",
+                  f"  Данные: {src[n]}. Где: README. Вариант для телефона: `guide/figures/{PHONE_DIR}/{n}-mobile.en.svg · guide/figures/{PHONE_DIR}/{n}-mobile.ru.svg`."]
+        L += ["", "## На телефоне", "",
+              f"У каждого рисунка выше есть портретный двойник в `guide/figures/{PHONE_DIR}/`: его рисует тот же генератор по тем же данным для узкого экрана (ширина 480 единиц, текст не меньше 12 px при показе шириной 390 px). Страницы показывают его через `<picture>` на экранах до 600 px; под каждым рисунком свёрнутый блок даёт его описание текстом (`tools/showcase/mobile_pictures.py`). Что проверить на настоящем телефоне: [qa/PHONE_CHECK.ru.md](qa/PHONE_CHECK.ru.md); автоматический отчёт по ширине телефона: [qa/mobile_audit.md](qa/mobile_audit.md).", "",
+              "## Изображения, сохранённые вместе с материалами (не перерисованы, не встроены)", "",
               "Фотографии со страниц оригинальных статей, по папке на изображение с `meta.yaml` (описание написано ИИ). Они принадлежат своим изданиям.", "",
-              "| Папка | Файлов | Что это |", "|---|---:|---|",
-              f"| `press-mentions/*/images/image-*/` | {len(ras)} | фотографии из материалов ({img_pieces}) |", ""]
+              f"- `press-mentions/*/images/image-*/`: файлов — {len(ras)}, фотографии из материалов ({img_pieces}).", ""]
         for n in FIGS:
             L += [f"![{desc[n][1]}](figures/{n}.ru.svg)", ""]
     return "\n".join(L)
+
+
+def build_phone_check(lang, f):
+    """A short list for a person with a phone in hand (after the ecosystem hub's docs/qa/PHONE_CHECK.md)."""
+    if lang == "en":
+        L = ["# Checking on a phone: what to open and what to look at", "", "[Русский](PHONE_CHECK.ru.md) · [Figures](../FIGURES.md) · [README](../../README.md)", "",
+             f"Generated by `{GEN}`. The automated check (`tools/showcase/mobile_audit.py`) draws the pages in a browser at 390 px width with a stylesheet that imitates GitHub; it does not replace a real phone or the GitHub app. This page is a short list for a person with a phone in hand. It takes about 10 minutes.", "",
+             "## Where to look", "", "Check both ways; they show pages differently:", "",
+             "1. The phone's browser, github.com.", "2. The GitHub app.", "", "In each, the light and the dark theme.", "",
+             "## What to open", "",
+             "1. The root `README.md`: the three figures and the two number tables.",
+             f"2. `guide/CATALOG.md`: all {f['pieces']} pieces, one two-column table per year.",
+             "3. `guide/knowledge/README.md`: the longest page; the public brief and the hub claims are lists, the evidence map is two columns.",
+             "4. `guide/FIGURES.md`: the figure list and the three figures again.",
+             "5. Any of them in Russian, for comparison.", "",
+             "## What to look at", "",
+             "- **Figures.** The portrait variant opens, not a shrunken desktop one: on the clippings wall each outlet's name sits above its own time strip. Text reads without zooming. Nothing is cut off at the edges.",
+             "- **Tables.** None of the generated tables runs off the right edge of the screen.",
+             "- **Folded blocks.** The \"Figure description\" line opens on a tap and the text inside gives the figure's numbers.",
+             "- **Links.** The navigation line at the top of the README and the contents line of the knowledge views lead where they should.",
+             "- **Themes.** The figures have a light background of their own; on the dark theme they read as light cards and do not merge with the page.", "",
+             "## Known in advance", "",
+             "- The sections carried over from the previous README keep its tables and its folder tree as they were (the old README text stays intact): on a phone the folder tree and some of these tables, mostly in Russian, scroll sideways. The audit lists them.",
+             "- Find-in-page does not find text inside a folded block until the block is opened.", "",
+             "## How to report a problem", "",
+             "A screenshot and three facts: the page, the way of viewing (browser or app), the theme. That is enough to reproduce it.", "",
+             "Automated report: [mobile_audit.md](mobile_audit.md)."]
+    else:
+        L = ["# Проверка на телефоне: что открыть и на что смотреть", "", "[English](PHONE_CHECK.md) · [Рисунки](../FIGURES.ru.md) · [README](../../README.ru.md)", "",
+             f"Собрано `{GEN}`. Автоматическая проверка (`tools/showcase/mobile_audit.py`) рисует страницы в браузере шириной 390 px со стилями, похожими на GitHub; она не заменяет настоящий телефон и приложение GitHub. Эта страница — короткий список для человека с телефоном в руках. Около 10 минут.", "",
+             "## Где смотреть", "", "Проверьте обоими способами, они показывают страницы по-разному:", "",
+             "1. Браузер телефона, github.com.", "2. Приложение GitHub.", "", "В каждом — светлая и тёмная тема.", "",
+             "## Что открыть", "",
+             "1. Корневой `README.ru.md`: три рисунка и две таблицы с числами.",
+             f"2. `guide/CATALOG.ru.md`: все материалы ({f['pieces']}), по таблице в два столбца на год.",
+             "3. `guide/knowledge/README.ru.md`: самая длинная страница; публичный бриф и утверждения хаба — списки, карта доказательств — два столбца.",
+             "4. `guide/FIGURES.ru.md`: список рисунков и те же три рисунка.",
+             "5. Любую из них по-английски, для сравнения.", "",
+             "## На что смотреть", "",
+             "- **Рисунки.** Открывается портретный вариант, а не уменьшенный настольный: на стене публикаций название издания стоит над его полосой времени. Текст читается без увеличения. Ничего не обрезано по краям.",
+             "- **Таблицы.** Ни одна сгенерированная таблица не уходит за правый край экрана.",
+             "- **Свёрнутые блоки.** Строка «Описание рисунка» раскрывается касанием, текст внутри даёт числа рисунка.",
+             "- **Ссылки.** Строка навигации вверху README и строка содержания видов знаний ведут куда нужно.",
+             "- **Темы.** У рисунков свой светлый фон; на тёмной теме они выглядят светлыми карточками и не сливаются со страницей.", "",
+             "## Известно заранее", "",
+             "- Разделы, перенесённые из прежнего README, сохраняют его таблицы и дерево папок как были (текст прежнего README не меняется): на телефоне дерево папок и часть этих таблиц, в основном в русской версии, прокручиваются вбок. Отчёт их перечисляет.",
+             "- Поиск по странице не находит текст внутри свёрнутого блока, пока блок не раскрыт.", "",
+             "## Как сообщить о проблеме", "",
+             "Снимок экрана и три факта: страница, способ просмотра (браузер или приложение), тема. Этого достаточно, чтобы воспроизвести.", "",
+             "Автоматический отчёт: [mobile_audit.md](mobile_audit.md)."]
+    return "\n".join(L) + "\n"
 
 
 def counts_json(f):
@@ -514,7 +605,14 @@ def outputs():
     for lang, sfx in (("en", ""), ("ru", ".ru")):
         out[f"guide/CATALOG{sfx}.md"] = build_catalog(lang, f)
         out[f"guide/FIGURES{sfx}.md"] = build_figures(lang, f)
+        out[f"guide/qa/PHONE_CHECK{sfx}.md"] = build_phone_check(lang, f)
     out["guide/counts.json"] = counts_json(f)
+    # phone layout: figures offer their portrait twin through <picture>, with a folded text equivalent (mobile_pictures)
+    M.PENDING.clear()
+    M.PENDING.update({(ROOT / rel).resolve(): c for rel, c in out.items() if rel.endswith(".svg")})
+    for rel in [r for r in out if r.endswith(".md") and r != ARCH]:
+        out[rel] = M.apply(out[rel], ROOT / rel)
+    M.PENDING.clear()
     return out
 
 
