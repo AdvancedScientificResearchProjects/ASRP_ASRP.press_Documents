@@ -1,7 +1,7 @@
 # Visibility of the knowledge views (ADR-0006 D13). Read by tools/build_knowledge_views.py.
 # The press pieces themselves are public third-party journalism. What may be private are the ASRP research corners
 # the pieces link to (links_research, research members of hub claims).
-# hub_public: false -> research ids are shown in docs/knowledge/. Set true when this repository is published:
+# hub_public: false -> research ids are shown in guide/knowledge/. Set true when this repository is published:
 # ids in research corners not listed in public_corners are then replaced by "<corner>: not public"; the link stays.
 hub_public: false
 public_corners: []

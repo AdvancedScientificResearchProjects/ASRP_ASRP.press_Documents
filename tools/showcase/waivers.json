@@ -1,0 +1,60 @@
+{
+ "links": [],
+ "segments": [
+  {
+   "file": "README.md",
+   "text": "QUICK NAVIGATION",
+   "reason": "upper-case heading of the previous README renamed to 'Navigation index' (one language per page, sentence case); legacy anchor #quick-navigation--быстрая-навигация kept in the page"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "БЫСТРАЯ НАВИГАЦИЯ",
+   "reason": "заголовок прежнего README заглавными буквами переименован в «Навигационный индекс» (один язык на страницу); старый якорь #quick-navigation--быстрая-навигация сохранён на странице"
+  },
+  {
+   "file": "README.md",
+   "text": "PRESS MENTIONS REGISTRY",
+   "reason": "upper-case heading of the previous README renamed to 'Find a piece' (one language per page, sentence case); legacy anchor #press-mentions-registry--реестр-упоминаний-прессы kept in the page"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "РЕЕСТР УПОМИНАНИЙ ПРЕССЫ",
+   "reason": "заголовок прежнего README заглавными буквами переименован в «Найти материал» (один язык на страницу); старый якорь #press-mentions-registry--реестр-упоминаний-прессы сохранён на странице"
+  },
+  {
+   "file": "README.md",
+   "text": "STATUS BREAKDOWN",
+   "reason": "upper-case heading of the previous README renamed to 'Status' (one language per page, sentence case); legacy anchor #status-breakdown--разбивка-по-статусам kept in the page"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "РАЗБИВКА ПО СТАТУСАМ",
+   "reason": "заголовок прежнего README заглавными буквами переименован в «Состояние» (один язык на страницу); старый якорь #status-breakdown--разбивка-по-статусам сохранён на странице"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "БЕЗОПАСНОСТЬ",
+   "reason": "заголовок прежнего README заглавными буквами переименован в «Безопасность» (один язык на страницу); старый якорь #security--безопасность сохранён на странице"
+  },
+  {
+   "file": "README.md",
+   "text": "ASRP ECOSYSTEM",
+   "reason": "upper-case heading of the previous README renamed to 'ASRP Ecosystem' (one language per page, sentence case); legacy anchor #asrp-ecosystem--экосистема-asrp kept in the page"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "ЭКОСИСТЕМА ASRP",
+   "reason": "заголовок прежнего README заглавными буквами переименован в «Экосистема ASRP» (один язык на страницу); старый якорь #asrp-ecosystem--экосистема-asrp сохранён на странице"
+  },
+  {
+   "file": "README.md",
+   "text": "NAVIGATION INDEX",
+   "reason": "upper-case heading of the previous README renamed to 'Navigation index' (one language per page, sentence case); legacy anchor #navigation-index--навигационный-индекс kept in the page"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "НАВИГАЦИОННЫЙ ИНДЕКС",
+   "reason": "заголовок прежнего README заглавными буквами переименован в «Навигационный индекс» (один язык на страницу); старый якорь #navigation-index--навигационный-индекс сохранён на странице"
+  }
+ ]
+}

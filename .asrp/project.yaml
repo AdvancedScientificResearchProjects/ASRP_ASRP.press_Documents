@@ -40,7 +40,7 @@ knowledge:
   standard: asrp-knowledge/1.2
   corner: knowledge/
   corner_type: content-hub
-  views: docs/knowledge/README.md
+  views: guide/knowledge/README.md
   views_generator: tools/build_knowledge_views.py
   visibility: .asrp/knowledge-views.yaml
 project_agent_profile:

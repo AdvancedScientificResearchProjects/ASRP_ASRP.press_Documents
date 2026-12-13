@@ -1,142 +1,241 @@
-# asrp.press — ASRP in other people's press
+# ASRP PRESS ARCHIVE
 
 <!-- asrp.memory:passport -->
 > **Passport / Паспорт:** `asrp.press` · status `active` · classification `PUBLIC` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/press` · machine-readable: [`metadata.yaml`](./metadata.yaml)
 
-English | [Русский](README.ru.md)
+English · [Русский](README.ru.md)
 
-Outside outlets wrote about ASRP (Advanced Scientific Research Projects), its people and its research: lucid dreaming,
-sleep, neurotechnology, markets. Press links die: outlets restructure, pages are taken down. This archive keeps each
-piece with its outlet, date, link status and, where ASRP holds it, the original Russian text, so the record survives
-the link. A knowledge corner then reads the pieces as one body and records what they claim and what each claim rests on.
+**Archive of third-party press coverage of ASRP (Advanced Scientific Research Projects)**
 
-It holds other people's words. It is **not** an experimental study: there are no protocols or results here, and a
-statement does not become a finding because a newspaper printed it.
+---
 
-<!-- generated:summary -->
-**34 pieces** from 13 confirmed outlets, 2021-08-10 to 2025-06-20. Link check: **24 live**, 5 original not found, 5 not checked yet. Russian text kept for 28; 23 also have EN/ES/DE machine translations; 6 are metadata and link only.
-<!-- /generated:summary -->
+<div align="center">
 
-![One mark per press piece on a timeline, one row per outlet; mark shape shows whether the original link is live, not found or not checked yet](docs/visuals/clippings-wall.en.svg)
+| Repository | Status |
+|-------------------------|----------------|
+| `asrp.press` | ACTIVE |
 
-## Three ways in
+**Organization:** Advanced Scientific Research Projects (ASRP)
 
-| You want to | Start here | Then |
+[![ASRP](https://img.shields.io/badge/ASRP-Research-blue)](https://github.com/AdvancedScientificResearchProjects)
+[![Language](https://img.shields.io/badge/Language-EN%2F%2FRU-brightgreen)]()
+[![Mode](https://img.shields.io/badge/Mode-Hub-informational)]()
+[![Status](https://img.shields.io/badge/Status-Active-success)]()
+
+**Part of Advanced Scientific Research Projects (ASRP) Ecosystem**
+
+</div>
+
+---
+
+**Navigate:** [What it is](#what-it-is) · [Find a piece](#find-a-piece) · [Status](#status) · [Check a claim](#check-a-claim) · [Structure](#structure) · [Security](#security) · [ASRP Ecosystem](#asrp-ecosystem) · [Contact](#contact) · [How this page is built](#how-this-page-is-built) · [Navigation index](#navigation-index)
+
+**Guide:** [Catalog of all 34 pieces](guide/CATALOG.md) · [Figures](guide/FIGURES.md) · [Knowledge views](guide/knowledge/README.md) · [Previous README (archive)](archive/README_2026-12-12_pre-showcase.md)
+
+## What it is
+
+<a id="overview--обзор"></a>
+
+This archive keeps **34** pieces of outside journalism that name ASRP, its people or its research, dated 2021-08-10 to 2025-06-20, from 13 confirmed outlets; for 5 pieces the original outlet was not found. It holds other people's words, not ASRP's results. Every number on this page is computed from the files by `tools/showcase/build_pages.py`; the previous README's own numbers (29 entries, 2021–2024, July 2026) are kept below as it wrote them.
+
+![Every piece on its date and outlet](guide/figures/clippings-wall.en.svg)
+
+### From the previous README
+
+This repository is a **press archive** — a curated record of third-party press coverage of **ASRP** (Advanced Scientific Research Projects): media mentions of the organization, its people, and its research (lucid dreaming, sleep science, neurotechnology) published by outside outlets between 2021 and 2024.
+
+**Why this repo exists.** Press links rot: outlets restructure, articles get taken down, sites disappear. This repo preserves each mention as full text with structured metadata, independent of whether the original URL still loads. The Russian originals were recovered from an `asrp.media` production database dump (2026-07-09), where the mentions had been cached; a web-search pass (2026-07-10) then resolved and verified the original-source URLs.
+
+The archive is plain Markdown + YAML, designed to be readable by both humans and AI agents (it is consumed as a source by the `asrp.memory` knowledge base). It is **not** an experimental study — there are no protocols, results, or experimental-design sections here; the [`press-mentions/`](press-mentions/) registry is the central index.
+
+## Find a piece
+
+<a id="press-mentions-registry--реестр-упоминаний-прессы"></a>
+
+- [guide/CATALOG.md](guide/CATALOG.md): all 34 pieces by date, with outlet, link status and what the archive keeps; built from each piece's `meta.yaml`.
+- [`press-mentions/README.md`](press-mentions/README.md): the registry as kept by hand; it lists 29 pieces (the 5 newer folders are in the catalog). Its `meta.yaml` sets every entry to `unverified`; the per-piece `meta.yaml` carries the checked status.
+- [`press-mentions/index.json`](press-mentions/index.json): machine index written by `scripts/build-index.mjs`; [`metadata.yaml`](metadata.yaml): the repository passport.
+
+**EN / RU:** The full registry — every entry with its title, date, original outlet, status, and links — lives in [`press-mentions/README.md`](press-mentions/README.md). That file is the central index for this archive. The machine-readable index is [`press-mentions/meta.yaml`](press-mentions/meta.yaml).
+
+## Status
+
+<a id="status-breakdown--разбивка-по-статусам"></a>
+
+| What | Value | Computed from |
+|---|---:|---|
+| Pieces (folders in `press-mentions/` with a `meta.yaml`) | 34 | `press-mentions/*/meta.yaml` |
+| Original link: live / not found / not checked yet | 24 / 5 / 5 | `status:` in each piece's `meta.yaml` |
+| Russian text kept (`article.ru.md`) | 28 | files present in each piece folder |
+| Metadata and link only (copyright) | 6 | pieces without `article.ru.md` |
+| Machine translations EN, ES, DE (`article.en/es/de.md`) | 23 | files present |
+| Pieces with images | 8 (24 images) | `images/image-*` folders |
+| Dates | 2021-08-10 – 2025-06-20 | `date:` |
+| Listed in the registry `press-mentions/meta.yaml` | 29 | `entities` of the registry; not listed yet: `mospravda-chatgpt-2023-02-08`, `ria-fazy-luny-2025-06-20`, `tproger-neurointerfaces-hr-2024-12-05`, `tproger-pet-projects-2024-03-25`, `tproger-vr-lucid-dreams-2024-12-09` |
+
+![What the archive keeps of each piece](guide/figures/what-is-kept.en.svg)
+
+### Status breakdown in the previous README
+
+| Status | Count | Meaning |
 |---|---|---|
-| find a piece, its date, outlet and original link | [Registry by year](press-mentions/README.md) | the piece folder: `README.md`, `article.ru.md`, `meta.yaml` |
-| know what the press says ASRP found, and whether a study backs it | [Knowledge views](docs/knowledge/README.md) | [hub map](knowledge/hub.md), [hub claims](knowledge/claims.yaml), [corner guide](knowledge/README.md) |
-| use the archive as data | [`metadata.yaml`](metadata.yaml), [`press-mentions/index.json`](press-mentions/index.json), [`docs/counts.json`](docs/counts.json) | [`knowledge/`](knowledge/README.md), [AGENTS.md](AGENTS.md) |
+| **Live — full text archived** | 18 | Original outlet found and loads; full text + translations preserved |
+| **Live — metadata only** | 6 | Confirmed live via user-supplied URL, archived as metadata + link (added 2026-07-10) |
+| **Not found by web search** | 5 | Original could not be resolved by the 2026-07-10 web-search pass; kept honest |
+| **Total** | **29** | 2021–2024 / 2021–2024 |
 
-## What the archive keeps
+**EN:** 24 confirmed live (18 with full text, 6 metadata-only) · 5 not found. Outlet names and dates are taken from the original articles; none are invented.
 
-![Five bars, each covering all pieces: link status, text kept or metadata only, translations, images, knowledge record](docs/visuals/what-is-kept.en.svg)
+**Last Updated:** July 2026
+**Status:** The archive holds 29 third-party press mentions (2021–2024); 24 are confirmed live and 5 were not found by web search, with no invented outlets or dates.
 
-- **Russian originals** come from ASRP's own `asrp.media` database dump (2026-07-09), where the pieces had been cached.
-  A web-search pass on 2026-07-10 matched them to the outlets' pages.
-- **Translations** (`article.en.md`, `article.es.md`, `article.de.md`) are machine (LLM) translations of the Russian
-  text, made 2026-07-10. Quote the Russian original.
-- **Metadata only.** Six pieces were found later through links supplied and opened on 2026-07-10. Copying freshly
-  fetched third-party journalism was left out on purpose; they keep title, date, outlet, status and the link.
-- **Added 2026-12-11.** Five pieces from outside outlets that name ASRP: Russian text, outlet and date from the text;
-  the original link is not matched yet (`unverified`).
-- Outlet names and dates are taken from the pieces as printed; none is invented. A link that is not found stays
-  `not-found`.
+## Check a claim
 
-## What the press claims, and what it rests on
+The knowledge corner (`knowledge/`) reads the pieces as a body: what each one states, what the statement rests on, and which statements about the whole corpus hold. A finding records what a piece says; it is not an ASRP result and not a verified fact.
 
-![Bars: what the findings rest on; the evidence level of the same findings; how many hub claims hold as worded](docs/visuals/what-it-rests-on.en.svg)
+| What | Value | Computed from |
+|---|---:|---|
+| Pieces with a document record | 28 | `knowledge/documents/*.yaml` |
+| Findings: what a piece says, one statement each | 822 | `knowledge/findings/*.yaml` |
+| Record status proven / stated / open | 411 / 259 / 152 | `record_status`; `proven` means a second agent confirmed the piece says it, not that it is true |
+| Evidence level E0 / E1 / E2–E4 | 630 / 192 / 0 | `evidence_level` |
+| Sources the pieces cite | 184 (76 resolved, 20 probable, 88 unresolved) | `knowledge/sources.yaml` |
+| Hub claims about the whole corpus | 48 (29 hold as worded, 19 open) | `knowledge/claims.yaml`, `verification.semantic` |
 
-<!-- generated:corner -->
-The knowledge corner holds **28 document records** (one per piece with text; 6 pieces have no text to read), **822 findings** (161 core) and **184 sources** (76 identified, 20 probable, 88 unresolved). Every finding is at **E0 or E1**: the press claims, or names a document without showing data (630 E0, 192 E1, none higher). Record status: 411 proven, 259 stated, 152 open. Of **48 hub claims** about the corpus, 29 hold as worded and 19 are open. 45 links point from pieces to ASRP research records (24 same_topic, 9 explains, 9 qualifies, 2 disputed_by, 1 hypothesis_source); a retelling is never counted as support. Data as of 2026-12-11.
-<!-- /generated:corner -->
+![What the press statements rest on](guide/figures/what-it-rests-on.en.svg)
 
-How to read the two axes (ASRP knowledge standard, ADR-0006 D4): `record_status` says whether the **record** is right
-(`proven` = a second agent confirmed the piece really says this; it does **not** mean the claim is true), and the
-evidence level `E0`–`E4` says how strong the **claim** is. A press retelling of an ASRP study is recorded as
-`explains`, never as support; for what the study itself shows, go to the research corner the link names.
+Views per piece and per claim: [guide/knowledge/README.md](guide/knowledge/README.md) (built by `tools/build_knowledge_views.py`). Records: [`knowledge/README.md`](knowledge/README.md), [`knowledge/hub.md`](knowledge/hub.md), [`knowledge/claims.yaml`](knowledge/claims.yaml).
 
-## Layout
+## Structure
+
+<a id="structure--структура"></a>
 
 ```
 asrp.press/
-├── README.md, README.ru.md      this page
-├── metadata.yaml                machine-readable passport and counts
-├── press-mentions/
-│   ├── README.md, README.ru.md  registry by year (generated)
-│   ├── meta.yaml, index.json    machine registries (generated)
-│   └── <slug>/                  one folder per piece
-│       ├── README.md            title, date, outlet, link, status
-│       ├── meta.yaml            structured metadata
-│       ├── article.ru.md        Russian text (original)
-│       ├── article.{en,es,de}.md  machine translations
-│       └── images/image-NN/     archived images with a meta.yaml each
-├── knowledge/                   knowledge corner (ASRP knowledge standard 1.2, content hub)
-├── docs/
-│   ├── knowledge/               knowledge views (generated)
-│   ├── visuals/                 the pictures on this page (generated)
-│   └── counts.json              every number on this page (generated)
-├── tools/                       generators (Python)
-├── scripts/build-index.mjs      builds press-mentions/index.json (Node)
-└── tests/                       checks that run in CI
+├── README.md                    # this file — archive overview (EN/RU)
+├── metadata.yaml                # machine-readable point of truth
+└── press-mentions/
+    ├── README.md                # full registry: 29 entries, status breakdown, outlets
+    ├── meta.yaml                # machine-readable index
+    └── <slug>/                  # one folder per mention (29 total)
+        ├── README.md            # short summary: title, date/outlet, source link, status, excerpt
+        ├── meta.yaml            # structured metadata (title, date, outlet, url, status, tags, ...)
+        ├── article.ru.md        # original article text (Russian)  — 23 entries
+        ├── article.en.md        # LLM translation                  — 23 entries
+        ├── article.es.md        # LLM translation                  — 23 entries
+        ├── article.de.md        # LLM translation                  — 23 entries
+        └── images/              # article images, where present (8 of 23 full-text entries)
+            └── image-NN/
+                ├── photo.<ext>  # downloaded image
+                └── meta.yaml    # image metadata incl. AI-written description
 ```
 
-Every number on this page is computed from the files by [`tools/build_press.py`](tools/build_press.py); the knowledge
-views by [`tools/build_knowledge_views.py`](tools/build_knowledge_views.py). How to add a piece and regenerate:
-[CONTRIBUTING.md](CONTRIBUTING.md).
+**EN:** 23 entries carry full text in 4 languages (the Russian body is the original; EN/ES/DE are LLM translations dated 2026-07-10); the other 6 (metadata-only) carry `README.md` + `meta.yaml` only. Images were downloaded from the source articles and archived with AI-described metadata per image.
 
-## Rights
+Counted now: 34 piece folders, 28 with `article.ru.md`, 23 with EN/ES/DE translations, 8 with images. Added next to the tree above: `knowledge/` (the knowledge corner), and the showcase layer `guide/`, `tools/`, `tests/`, `archive/`.
 
-The pieces belong to their outlets and authors. They are archived here as a record of what was published about ASRP,
-not republished as ASRP's own work, and no licence is granted over them. Rights holders who want a piece removed or
-reduced to a link can write to info@asrp.tech. Bylines are public; no private contact data of journalists or sources
-is stored. Details: [SECURITY.md](SECURITY.md).
+## Security
 
-## Related repositories
+<a id="security--безопасность"></a>
 
-| Repository | Relation to this archive |
-|---|---|
-| [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) | reads this archive at `sources/press` |
-| [asrp.research-hub](https://github.com/AdvancedScientificResearchProjects/asrp.research-hub) | holds the research records that `links_research` in `knowledge/` point to |
-| [Banchenko_Dream_Research_Study](https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study) | the dream-synchronisation study several pieces retell |
-| [ASRP_Agents_Hierarchy](https://github.com/AdvancedScientificResearchProjects/ASRP_Agents_Hierarchy) | repository, documentation and visual standards this archive follows (`.asrp/project.yaml`) |
+### Data Classification
 
-Some of these repositories are not public; a link may need organisation access.
+| Level | Access | Marking | Description |
+|----------------|-----------------|---------------------|----------------------|
+| **PUBLIC** | Open | GREEN | General information |
+| **RESEARCH** | Team Only | YELLOW | Research data |
+| **RESTRICTED** | Core Team | RED | Sensitive analysis |
+| **INTERNAL** | Director Only | BLACK | Director-level review only |
 
-### Patent applications (cross-reference only)
+> **Note:** All content in this archive is **PUBLIC** — it reproduces already-published third-party press. No private personal contact information of journalists or sources is stored beyond public bylines.
 
-This archive is a record of press coverage and is not the subject of any patent filing. The applications below are
-listed only so a reader can tell them apart from what the press says. They are applications, not granted patents,
-unless the linked filing shows a grant; this archive asserts no grant. Two press pieces rest the Body Food System
-concept on a US Copyright Office registration, which is not a patent (hub claim `c-bfs-copyright-record-shared`).
+Removal requests and reports: [SECURITY.md](SECURITY.md).
 
-| Subject | Application | Filing record |
-|---|---|---|
-| Fractal Biomedical System | KZ 2025/1095.1 | [repository](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
-| ASRP.art | KZ 2025/0592.1 + PCT | [repository](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
-| ASRP.drift | KZ 2026/0347.1 (incoming no. 413554) | [repository](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
-| GFS | KZ 2025/1096.1 | [repository](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
-| Biophotonic Neurodiagnostic | KZ 2025/1097.1 | [repository](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
-| Inspira-X | KZ 2025/0914.1 | [repository](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
-| Body Food System | number not recorded here | [repository](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) |
+## ASRP Ecosystem
 
-## Security, contributing, agents
+<a id="asrp-ecosystem--экосистема-asrp"></a>
 
-[SECURITY.md](SECURITY.md) (classification, what is never stored, how to report) ·
-[CONTRIBUTING.md](CONTRIBUTING.md) (add a piece, regenerate, checks) · [AGENTS.md](AGENTS.md) (rules for AI agents).
+<div align="center">
+
+### Related Repositories
+
+</div>
+
+| Repository | Direction | Link |
+|-------------------------|------------------------|---------------|
+| **asrp.press** | Press archive (this repo) | [View](https://github.com/AdvancedScientificResearchProjects/asrp.press) |
+| **UAP Reverse Engineering Study** | UAP research hub | [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
+| **Hyperbolic Field Agricultural Study** | Hyperbolic-field plant & seed study | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
+| **ASRP Portfolio (Public)** | Engineering portfolio | [View](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public) |
+
+> **EN:** Additional ASRP repositories (research studies, hubs, second-brain knowledge bases) exist within the organization; several are still private and are not listed here. No private repository is implied to be open.
+
+<div align="center">
+
+### Patent Portfolio
+
+</div>
+
+> **EN / RU:** This press archive is **not** the subject of any patent filing — it is a record of media coverage, not intellectual property. The table below lists the ASRP organization's grounding patents for cross-reference only.
+
+| Patent | Application | Link |
+|----------------|---------------------|---------------|
+| **Fractal Biomedical System** | KZ 2025/1095.1 | [View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
+| **ASRP.art** | KZ 2025/0592.1 + PCT | [View](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
+| **ASRP.drift** | KZ 413554 | [View](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
+| **GFS** | KZ 2025/1096.1 | [View](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
+| **Biophotonic Neurodiagnostic** | KZ 2025/1097.1 | [View](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
+| **Inspira-X** | KZ 2025/0914.1 | [View](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
+| **Body Food System** | _pending_ | [View](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) |
+
+> **Patent status note:** applications are provisional/pending unless granted; patent status is not asserted as confirmed.
+
+An application is not a granted patent: the Application column lists application numbers, and the applicants are individuals.
 
 ## Contact
 
+<a id="contact--контакты"></a>
+
+<div align="center">
+
+### Corporate Contact
+
+</div>
+
 | Field | Value |
-|---|---|
+|--------------|------------------|
 | **Organization** | ТОО "Перспективные Научно-Исследовательские Разработки" / Advanced Scientific Research Projects LLP |
 | **Country** | Republic of Kazakhstan |
 | **Website** | [asrp.tech](https://asrp.tech) |
 | **Email** | info@asrp.tech |
 
 | Purpose | Contact |
-|---|---|
-| **General inquiries** | info@asrp.tech |
-| **Research collaboration** | info@asrp.tech |
-| **Security issues** | info@asrp.tech |
+|---------------|------------------|
+| **General Inquiries** | info@asrp.tech |
+| **Research Collaboration** | info@asrp.tech |
+| **Security Issues** | info@asrp.tech |
 
 > ⚠️ **Address:** use the organization's registered address only — not any member's home address.
+
+## How this page is built
+
+This presentation layer only adds files; it changes no piece, record or script. `python3 -I tools/showcase/verify_no_loss.py` proves that every other file is byte-identical to tag `pre-showcase-2026-12` (git blob ids) and that the previous README is archived byte-for-byte in [`archive/`](archive/); every link and every English or Russian half of each old line is present on this page or its Russian twin. Build: `python3 tools/showcase/build_pages.py` (pages, figures, `guide/counts.json`) and `python3 tools/build_knowledge_views.py`. Tests: `python3 -m unittest discover -s tests/showcase`.
+
+## Navigation index
+
+<a id="quick-navigation--быстрая-навигация"></a>
+<a id="navigation-index--навигационный-индекс"></a>
+
+Section table and index of the previous README (its anchors still lead to the matching sections above):
+
+| Section | Description | Status |
+|---|---|---|
+| [Overview](#overview--обзор) | What this archive is and why it exists | Defined |
+| [Press Mentions Registry](#press-mentions-registry--реестр-упоминаний-прессы) | Central index of all 29 entries | Available |
+| [Status Breakdown](#status-breakdown--разбивка-по-статусам) | 24 live / 5 not-found honesty | Available |
+| [Structure](#structure--структура) | Folder layout of the archive | In sync |
+| [Security](#security--безопасность) | Data classification | Defined |
+| [ASRP Ecosystem](#asrp-ecosystem--экосистема-asrp) | Related repos + patent portfolio | Defined |
+| [Contact](#contact--контакты) | Corporate contact | Available |
+
+[Overview](#overview--обзор) · [Press Mentions Registry](#press-mentions-registry--реестр-упоминаний-прессы) · [Status Breakdown](#status-breakdown--разбивка-по-статусам) · [Structure](#structure--структура) · [Security](#security--безопасность) · [ASRP Ecosystem](#asrp-ecosystem--экосистема-asrp) · [Contact](#contact--контакты)

@@ -1,0 +1,105 @@
+{
+ "by_outlet": {
+  "1prime.ru": 2,
+  "argumenti.ru": 1,
+  "digital-report.ru": 2,
+  "get-investor.ru": 1,
+  "kp.ru": 1,
+  "mospravda.ru": 3,
+  "not-found": 5,
+  "postnews.ru": 1,
+  "qje.su": 1,
+  "rzd-partner.ru": 1,
+  "samara.aif.ru": 7,
+  "severpost.ru": 1,
+  "tproger.ru": 7,
+  "РИА Новости": 1
+ },
+ "by_year": {
+  "2021": 7,
+  "2022": 7,
+  "2023": 13,
+  "2024": 6,
+  "2025": 1
+ },
+ "date_first": "2021-08-10",
+ "date_last": "2025-06-20",
+ "full_text": 28,
+ "generator": "tools/showcase/build_pages.py",
+ "images": 24,
+ "k": {
+  "basis": {
+   "own-text": 503,
+   "study-text": 319
+  },
+  "claims": 48,
+  "claims_hold": 29,
+  "claims_open": 19,
+  "core": 161,
+  "data_as_of": "2026-12-11",
+  "documents": 28,
+  "evidence_level": {
+   "E0": 630,
+   "E1": 192,
+   "E2": 0,
+   "E3": 0,
+   "E4": 0
+  },
+  "findings": 822,
+  "links_research": 45,
+  "links_research_by_relation": {
+   "disputed_by": 2,
+   "explains": 9,
+   "hypothesis_source": 1,
+   "qualifies": 9,
+   "same_topic": 24
+  },
+  "pieces_without_record": 6,
+  "record_status": {
+   "open": 152,
+   "proven": 411,
+   "stated": 259
+  },
+  "rests_on": {
+   "explicit": 84,
+   "implicit": 114,
+   "mixed": 9,
+   "named": 112,
+   "self": 503
+  },
+  "runs": 20,
+  "source_resolution": {
+   "probable": 20,
+   "resolved": 76,
+   "unresolved": 88
+  },
+  "sources": 184
+ },
+ "knowledge_files": 81,
+ "metadata_only": 6,
+ "not_registered": [
+  "mospravda-chatgpt-2023-02-08",
+  "ria-fazy-luny-2025-06-20",
+  "tproger-neurointerfaces-hr-2024-12-05",
+  "tproger-pet-projects-2024-03-25",
+  "tproger-vr-lucid-dreams-2024-12-09"
+ ],
+ "outlets_confirmed": 13,
+ "piece_folders": 34,
+ "pieces": 34,
+ "pieces_with_images": 8,
+ "registered": 29,
+ "registered_before_2026_12": 29,
+ "russian_only": 5,
+ "shared_urls": [
+  "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya"
+ ],
+ "status": {
+  "live": 24,
+  "not-found": 5,
+  "unverified": 5
+ },
+ "tracked_files": 304,
+ "translated_en_es_de": 23,
+ "years": "2021–2025"
+}
