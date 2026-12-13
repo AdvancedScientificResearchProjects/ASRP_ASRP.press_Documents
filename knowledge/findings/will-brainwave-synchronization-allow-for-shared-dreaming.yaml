@@ -571,7 +571,8 @@ findings:
     repo_statement_ru: 'По словам авторов, синхронизация реальна: обсуждаемые днём темы появлялись в сновидениях.'
     external_value: The analysis of the acquired data on the quantity and content of dreams over two periods confirms the
       influence of wakefulness synchronization on dreams.
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat]
     ratio: null
 - id: f-sync-dream-dreams-2-5x
   claim_en: According to the authors, the number of dreams with group members rose 2.5 times.

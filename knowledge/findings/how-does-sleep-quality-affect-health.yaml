@@ -647,7 +647,8 @@ findings:
       вводили капли с риновирусом; спавшие менее 7 часов болели простудой в 2,9 раза чаще спавших более 8.'
     external_value: participants were 153 healthy men and women volunteers, ages 21–55. For 14 consecutive days, they reported
       their sleep duration and sleep efficiency
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat]
     ratio: null
 - id: f-cc-pn-sleep-cold-study-2
   claim_en: 'Source check (partly): ''2.9 times'' is an odds ratio (2.94, 95% CI 1.18-7.30) from an observational design,
@@ -709,7 +710,8 @@ findings:
       вводили капли с риновирусом; спавшие менее 7 часов болели простудой в 2,9 раза чаще спавших более 8.'
     external_value: those with <7 hours sleep 2.94 times (CI[95%]=1.18–7.30) more likely to develop a cold than those with
       ≥ 8 hours.
-    result: unconfirmed
+    result: partly
+    difference: [strength, number, missing-caveat]
     ratio: null
 - id: f-pn-sleep-us-hypertension
   claim_en: The article says American scientists claim that sleep under 5 hours raises the risk of arterial hypertension by

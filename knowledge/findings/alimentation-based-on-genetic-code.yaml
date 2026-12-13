@@ -159,7 +159,8 @@ findings:
     repo_statement_ru: Статья говорит, что по данным ВОЗ из 56,9 млн смертей в мире более половины (54%) вызваны семью причинами,
       и перечисляет ишемическую болезнь сердца и инсульт — 15,2 млн, ХОБЛ — 3,0 млн, рак лёгких — 1,7 млн, диабет — 1,6 млн.
     external_value: Of the 56.9 million deaths worldwide in 2016, more than half (54%) were due to the top 10 causes.
-    result: unconfirmed
+    result: partly
+    difference: [number, missing-caveat]
     ratio: null
 - id: f-cc-geneticfood-who-death-figures-2
   claim_en: 'Source check (supported): the same WHO fact sheet gives 15.2 million deaths from ischaemic heart disease and
@@ -948,7 +949,8 @@ findings:
     repo_statement_ru: Статья признаёт, что вокруг нутригенетики идут ожесточённые научные споры и что она сейчас лишь в начале
       пути.
     external_value: Нутригенетика находится в начале своего развития в сравнении другими ветвями медицинской науки.
-    result: unconfirmed
+    result: partly
+    difference: [scope]
     ratio: null
 - id: f-geneticfood-market-need-ecosystem
   claim_en: The author says the world market clearly needs a product that unites state bodies, institutes, laboratories, fast-food
@@ -1194,7 +1196,8 @@ findings:
       предела Хейфлика, укорочения теломер и конечного числа сокращений мышц.'
     external_value: non-cumulative external factors are excluded and that the phenomenon is attributable to intrinsic factors
       which are expressed as senescence at the cellular level
-    result: unconfirmed
+    result: partly
+    difference: [scope, population]
     ratio: null
 - id: f-geneticfood-neurodegeneration-next
   claim_en: The article says that surviving heart attack, stroke and cancer leads to neurodegenerative diseases such as Alzheimer's

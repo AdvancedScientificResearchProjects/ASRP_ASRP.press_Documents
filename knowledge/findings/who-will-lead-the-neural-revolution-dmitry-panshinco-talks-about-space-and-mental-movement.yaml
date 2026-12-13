@@ -1092,7 +1092,8 @@ findings:
       к подсознанию других людей, биологическим или информационным системам.
     external_value: В публикации Поросков рассказывает про технологии «метаконтакта», которые позволяют вести невербальный
       допрос взятого в плен солдата.
-    result: unconfirmed
+    result: partly
+    difference: [scope, wrong-work]
     ratio: null
 - id: f-nrev-sounds-fantastic
   claim_en: Banchenko admits the metacontact technology sounds fantastic and calls it a continuation of the history of neurointerfaces.

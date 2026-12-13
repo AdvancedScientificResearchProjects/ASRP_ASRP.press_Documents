@@ -602,7 +602,8 @@ findings:
       прогресс избавил большую часть человечества от необходимости напрягать мозг ради еды, одежды и укрытия.'
     external_value: Analysis of human mutation rates and the number of genes required for human intellectual and emotional
       fitness indicates that we are almost certainly losing these abilities.
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope, wrong-work]
     ratio: null
 - id: f-iqdrop-banchenko-erlangen-holiday
   claim_en: Banchenko says he agrees with German scientists who link the fall in IQ to people resting too much, and quotes
