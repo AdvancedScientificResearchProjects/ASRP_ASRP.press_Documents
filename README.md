@@ -33,7 +33,7 @@
 | Section / Раздел | Description / Описание | Status / Статус |
 |---|---|---|
 | [Overview / Обзор](#overview--обзор) | What this archive is and why it exists / Что это за архив и зачем он нужен | Defined / Определено |
-| [Press Mentions Registry / Реестр упоминаний](#press-mentions-registry--реестр-упоминаний-прессы) | Central index of all 29 entries / Центральный индекс всех 29 записей | Available / Доступно |
+| [Press Mentions Registry / Реестр упоминаний](#press-mentions-registry--реестр-упоминаний-прессы) | Central index of all 61 entries / Центральный индекс всех 61 записи | Available / Доступно |
 | [Status Breakdown / Разбивка по статусам](#status-breakdown--разбивка-по-статусам) | 24 live / 5 not-found honesty / Честность: 24 живых / 5 не найдено | Available / Доступно |
 | [Structure / Структура](#structure--структура) | Folder layout of the archive / Структура папок архива | In sync / Синхронизировано |
 | [Security / Безопасность](#security--безопасность) | Data classification / Классификация данных | Defined / Определено |
@@ -77,7 +77,9 @@ The archive is plain Markdown + YAML, designed to be readable by both humans and
 | **Live — full text archived / Живая — архивирована полным текстом** | 18 | Original outlet found and loads; full text + translations preserved / Оригинальное издание найдено и доступно; полный текст и переводы сохранены |
 | **Live — metadata only / Живая — только метаданные** | 6 | Confirmed live via user-supplied URL, archived as metadata + link (added 2026-07-10) / Подтверждена живой через URL от пользователя, архивирована как метаданные + ссылка (добавлено 2026-07-10) |
 | **Not found by web search / Не найдено веб-поиском** | 5 | Original could not be resolved by the 2026-07-10 web-search pass; kept honest / Оригинал не удалось разрешить проходом веб-поиска 2026-07-10; статус оставлен честным |
-| **Total / Всего** | **29** | 2021–2024 / 2021–2024 |
+| **Unverified — Russian text only / Не подтверждена — только русский текст** | 5 | Added 2026-12-11; text archived, original page not matched by a text comparison / Добавлено 2026-12-11; текст в архиве, оригинальная страница не сверена по тексту |
+| **Link only / Только ссылка** | 27 | Added 2026-12-14; title, date, outlet, links and short quotes, no full text; 18 are ASRP's own publications, 6 could not be re-fetched by the second check / Добавлено 2026-12-14; заголовок, дата, издание, ссылки и короткие цитаты, без полного текста; 18 — собственные публикации ASRP, 6 не удалось повторно скачать при второй проверке |
+| **Total / Всего** | **61** | 2021–2026 / 2021–2026 |
 
 **EN:** 24 confirmed live (18 with full text, 6 metadata-only) · 5 not found. Outlet names and dates are taken from the original articles; none are invented.
 **RU:** 24 подтверждено живых (18 с полным текстом, 6 — только метаданные) · 5 не найдено. Названия изданий и даты взяты из оригинальных статей; ничего не выдумано.
@@ -91,9 +93,9 @@ asrp.press/
 ├── README.md                    # this file — archive overview (EN/RU)
 ├── metadata.yaml                # machine-readable point of truth
 └── press-mentions/
-    ├── README.md                # full registry: 29 entries, status breakdown, outlets
+    ├── README.md                # full registry: 61 entries, status breakdown, outlets
     ├── meta.yaml                # machine-readable index
-    └── <slug>/                  # one folder per mention (29 total)
+    └── <slug>/                  # one folder per mention (61 total)
         ├── README.md            # short summary: title, date/outlet, source link, status, excerpt
         ├── meta.yaml            # structured metadata (title, date, outlet, url, status, tags, ...)
         ├── article.ru.md        # original article text (Russian)  — 23 entries
@@ -193,8 +195,8 @@ asrp.press/
 
 ---
 
-**Last Updated / Последнее обновление:** July 2026 / Июль 2026
-**Status / Статус:** The archive holds 29 third-party press mentions (2021–2024); 24 are confirmed live and 5 were not found by web search, with no invented outlets or dates. / Архив содержит 29 сторонних упоминаний в прессе (2021–2024); 24 подтверждены как живые, 5 не найдены веб-поиском; названия изданий и даты не выдуманы.
+**Last Updated / Последнее обновление:** December 2026 / Декабрь 2026
+**Status / Статус:** The archive holds 61 entries (2021–2026): 24 confirmed live, 5 not found by web search, 5 with archived text but an unmatched original, and 27 link-only entries added 2026-12-14 (18 of them ASRP's own publications); no invented outlets or dates. / В архиве 61 запись (2021–2026): 24 подтверждены как живые, 5 не найдены веб-поиском, 5 с текстом в архиве, но несверенным оригиналом, и 27 записей «только ссылка», добавленных 2026-12-14 (из них 18 — собственные публикации ASRP); названия изданий и даты не выдуманы.
 
 ---
 
