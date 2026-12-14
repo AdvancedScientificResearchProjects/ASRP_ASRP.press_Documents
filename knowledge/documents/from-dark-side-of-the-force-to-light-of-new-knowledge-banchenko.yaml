@@ -1,0 +1,44 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-from-dark-side-of-the-force-to-light-of-new-knowle-ab50
+  title_en: 'From the "Dark Side of the Force" to the Light of Knowledge of the New Era: Interview with Denis Banchenko'
+  title_ru: 'От «тёмной стороны силы» к свету знаний нового времени: интервью с Денисом Банченко'
+  genre: interview
+  topic: asrp-media
+  outlet: asrp.media (собственное издание ASRP)
+  published: '2025-08-10'
+  url: https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+  byline_asrp: 'yes'
+  asrp_role_en: Banchenko is the interviewee in ASRP's own outlet; not an independent mention.
+  asrp_role_ru: Банченко — собеседник в собственном издании ASRP; не независимое упоминание.
+  thesis_en: ASRP.media's interview with Denis Banchenko is announced as a talk on how social networks affect consciousness
+    and why science still shies from recognising prehistoric high-tech civilisations and extrasensory abilities.
+  thesis_ru: Интервью ASRP.media с Денисом Банченко анонсировано как разговор о влиянии соцсетей на сознание и о том, почему
+    наука до сих пор отходит от признания доисторических высокотехнологичных цивилизаций и экстрасенсорных способностей.
+  rests_on:
+  - finding: f-pm-from-dark-side-of-the-fo-ab50-science-distances
+    relation: supports
+  - finding: f-pm-from-dark-side-of-the-fo-ab50-topics
+    relation: supports
+  source_base_en: Only the lead is archived; the statements about science and prehistoric civilisations are stated as fact
+    in the lead with no source.
+  source_base_ru: Архивирован только лид; утверждения о науке и доисторических цивилизациях поданы в лиде как факт без источника.
+  author_en: Marina Kutsina
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - What Banchenko himself says on these topics is not archived here.
+  open_questions_ru:
+  - Что сам Банченко говорит на эти темы, здесь не архивировано.
+  path: press-mentions/from-dark-side-of-the-force-to-light-of-new-knowledge-banchenko
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

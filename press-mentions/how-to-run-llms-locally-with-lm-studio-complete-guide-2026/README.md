@@ -1,0 +1,22 @@
+[← Media Mentions](../README.md)
+
+# How to run LLMs locally with LM Studio: complete guide 2026
+*2026-02-28 — habr.com*
+
+**Original source:** [https://habr.com/ru/articles/1005054/](https://habr.com/ru/articles/1005054/) (live)
+
+**Status:** `live` — Opened in a browser on 2026-12-14 and re-checked by script. Author column of the ASRP CTO on his own Habr blog; ASRP named in the bio and in the workflow sections.
+
+No full text is archived here — see the original source for the complete article.
+
+> Меня зовут Михаил Капустин, я сооснователь и CTO в Advanced Scientific Research Projects (ASRP). За последнее десятилетие я работал across всего технологического стека — от frontend и backend до DevOps и AI/ML инфраструктуры. Недавно я задался целью: построить полностью локальный AI-стек…
+
+**Quoted passages:**
+
+> Меня зовут Михаил Капустин. Я сооснователь и CTO в ASRP, где мы строим трансатлантическую исследовательскую инфраструктуру для AI, блокчейна и исследований сознания.
+
+> Позвольте провести вас через то, как я использую LM Studio в своём рабочем процессе в ASRP.
+
+> Почему это важно: Для исследовательских проектов ASRP это означает, что мы можем свободно использовать LM Studio для разработки и внутренних развёртываний.
+
+Meta: [meta.yaml](meta.yaml)

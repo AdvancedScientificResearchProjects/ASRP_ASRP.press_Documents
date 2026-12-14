@@ -2,16 +2,16 @@ standard: asrp-knowledge/1.2
 corner: press
 type: content-hub
 counts:
-  documents: 28
-  findings: 822
-  sources: 184
-  sources_before_dedup: 190
+  documents: 55
+  findings: 875
+  sources: 188
+  sources_before_dedup: 194
   sources_identified: 80
   core: 161
-  runs: 20
+  runs: 22
   record_status_proven: 411
-  record_status_stated: 259
-  record_status_open: 152
+  record_status_stated: 287
+  record_status_open: 177
   record_status_refuted: 0
 assembled:
   at: '2026-12-09'

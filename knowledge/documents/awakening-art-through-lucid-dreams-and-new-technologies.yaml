@@ -1,0 +1,51 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-awakening-art-through-lucid-dreams-and-new-technologies
+  title_en: 'Awakening of Art: Creativity through Lucid Dreams and New Technologies'
+  title_ru: 'Пробуждение Искусства: творчество через осознанные сны и новые технологии'
+  genre: reference
+  topic: panor-ru
+  outlet: panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама»)
+  published: '2024'
+  url: https://panor.ru/articles/probuzhdenie-iskusstva-tvorchestvo-cherez-osoznannye-sny-i-novye-tekhnologii/108111.html
+  byline_asrp: unknown
+  asrp_role_en: ASRP and its head are the subject of the annotation; it reads as an ASRP-initiated column, not independent
+    press.
+  asrp_role_ru: ASRP и её глава — предмет аннотации; она читается как колонка по инициативе ASRP, а не независимая пресса.
+  thesis_en: A journal annotation presents Denis Banchenko as founder and head of ASRP and an art lover with a 'unique' method
+    of assessing artworks made in altered states of consciousness.
+  thesis_ru: Аннотация журнала представляет Дениса Банченко как учредителя и главу ASRP и ценителя искусства с «уникальной»
+    методикой оценки произведений, созданных в изменённых состояниях сознания.
+  rests_on:
+  - finding: f-pm-awakening-art-through-lu-ad52-founder
+    relation: supports
+  - finding: f-pm-awakening-art-through-lu-ad52-method
+    relation: supports
+  source_base_en: Biography-style text; the claimed method is not described or cited in the annotation.
+  source_base_ru: Текст в форме биографии; заявленная методика в аннотации не описана и не цитируется.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en
+    relation: related
+    note_en: The English catalogue page of the same journal article.
+    note_ru: Английская страница каталога той же журнальной статьи.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Issue date is printed only as 2024; the day is unknown.
+  - The full article is behind a subscription and was not read.
+  open_questions_ru:
+  - Дата выпуска напечатана только как 2024; число неизвестно.
+  - Полная статья по подписке и не читалась.
+  path: press-mentions/awakening-art-through-lucid-dreams-and-new-technologies
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

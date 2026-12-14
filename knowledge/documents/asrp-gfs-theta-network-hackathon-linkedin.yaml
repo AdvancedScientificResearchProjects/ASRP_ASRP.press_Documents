@@ -1,0 +1,45 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-asrp-gfs-theta-network-hackathon-linkedin
+  title_en: ASRP at the Theta Network European Conference & Hackathon, Berlin 2025
+  title_ru: ASRP на Theta Network European Conference & Hackathon, Берлин 2025
+  genre: news
+  topic: linkedin-asrp-company-page
+  outlet: linkedin.com (страница ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC)
+  published: '2025-09-14'
+  url: https://www.linkedin.com/posts/asrptech_eurothetanetwork-hackathon-globalforecastingsystem-activity-7373070252735111168-csez
+  byline_asrp: 'yes'
+  asrp_role_en: 'ASRP is the author: the post comes from the ASRP company page. Independent mention: no (initiated_by asrp).'
+  asrp_role_ru: 'ASRP — автор: пост опубликован на странице компании ASRP. Независимое упоминание: нет (initiated_by asrp).'
+  thesis_en: ASRP's own LinkedIn post says the team presented the Global Forecasting System at a Theta Network conference
+    and hackathon in Berlin and that a third-place winner was announced.
+  thesis_ru: Собственный пост ASRP в LinkedIn сообщает, что команда представила Global Forecasting System на конференции и
+    хакатоне Theta Network в Берлине и что был объявлен победитель третьего места.
+  rests_on:
+  - finding: f-pm-asrp-gfs-theta-network-h-8151-presented
+    relation: supports
+  - finding: f-pm-asrp-gfs-theta-network-h-8151-third-place
+    relation: supports
+  source_base_en: A company post in press-release style; no source, link or result is given for the event or the place.
+  source_base_ru: Пост компании в пресс-релизной подаче; для события и места не дано ни источника, ни ссылки, ни результата.
+  author_en: ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC (company page)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Did ASRP take a place at the hackathon? The organiser's results do not name ASRP.
+  - The date is computed from the post id, not printed.
+  open_questions_ru:
+  - Заняла ли ASRP место на хакатоне? В итогах организатора ASRP не названа.
+  - Дата вычислена по id поста, а не напечатана.
+  path: press-mentions/asrp-gfs-theta-network-hackathon-linkedin
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

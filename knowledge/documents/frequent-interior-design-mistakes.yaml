@@ -1,0 +1,62 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-frequent-interior-design-mistakes
+  title_en: Frequent Interior Design Mistakes
+  title_ru: Частые ошибки проектирования дизайна интерьера
+  genre: explainer
+  topic: decornews-ru
+  outlet: decornews.ru (DecorNews, раздел «Полезные статьи»)
+  published: '2023-07-25'
+  url: https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/
+  byline_asrp: 'no'
+  asrp_role_en: ASRP is cited as a source of research; the piece is not initiated by ASRP as far as is known (initiated_by
+    unknown). The organisation name is garbled.
+  asrp_role_ru: ASRP названа источником исследований; насколько известно, материал не инициирован ASRP (initiated_by unknown).
+    Название организации искажено.
+  thesis_en: An interior-design article tells readers to use red incandescent lamps in the bedroom in the evening, citing
+    2023 research attributed to ASRP and a journal named 'Brain Nreves'.
+  thesis_ru: Статья об интерьере советует использовать вечером в спальне красные лампы накаливания, ссылаясь на исследования
+    2023 года, приписанные ASRP и изданию «Brain Nreves».
+  rests_on:
+  - finding: f-pm-frequent-interior-design-2943-attribution
+    relation: supports
+  - finding: f-pm-frequent-interior-design-2943-red-lamps
+    relation: supports
+  source_base_en: The research is attributed by name only; the journal name is misspelled and no title, link or result is
+    given.
+  source_base_ru: Исследование приписано только по имени; название журнала написано с ошибкой, названия работы, ссылки и результата
+    нет.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house
+    relation: related
+    note_en: A 2026 retail blog repeats the same attribution with the same misspelled journal name; a copy chain is likely.
+    note_ru: Розничный блог 2026 года повторяет ту же атрибуцию с тем же искажённым названием журнала; цепочка копирования
+      вероятна.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-red-light-restores-pineal-melatonin
+    relation: same_topic
+    strength: thematic
+    finding: f-pm-frequent-interior-design-2943-red-lamps
+    note_en: The hub claim says evening red light restores pineal melatonin; the piece gives advice on red evening lamps for
+      biorhythms and names no result.
+    note_ru: 'Утверждение хаба: вечерний красный свет восстанавливает мелатонин эпифиза; материал советует красные лампы вечером
+      для биоритмов и результата не называет.'
+  links_other_hubs: []
+  open_questions_en:
+  - Which ASRP work is meant, and does a journal called 'Brain Nreves' exist? The name looks like a misspelling of 'Brain
+    and Nerves'.
+  open_questions_ru:
+  - Какая работа ASRP имеется в виду, и существует ли издание «Brain Nreves»? Название похоже на искажение «Brain and Nerves».
+  path: press-mentions/frequent-interior-design-mistakes
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

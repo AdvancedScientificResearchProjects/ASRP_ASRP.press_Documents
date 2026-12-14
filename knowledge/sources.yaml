@@ -6915,3 +6915,113 @@ sources:
     Также: поисков без открытой страницы — 1. Проверок атрибуции, принятых проверяющим: 2 (частично 1, подтверждено 1). Заметка
     читателя 2026-12-11: Год не менялся: 2016 — год данных, редакция страницы около 2018. Расхождение «семь причин» относится
     к статье, а не к источнику.'
+- id: pm-red-light-asrp-claim
+  kind: unspecified
+  title: Unnamed 2023 research attributed to ASRP, said to be published in a journal called 'Brain Nreves' (red evening light
+    and biorhythms)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/frequent-interior-design-mistakes/README.md:14
+  - press-mentions/frequent-interior-design-mistakes/README.md:16
+  - press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/README.md:16
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The pieces name ASRP and a journal (misspelled) but no title, authors or link; no work is identified.
+  resolution_note_ru: Материалы называют ASRP и издание (с искажением), но не название, авторов и ссылку; работа не идентифицирована.
+  asrp_ref: null
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: pm-forbes-asrp-sleep-research
+  kind: unspecified
+  title: ASRP research on sleep as an active phase of thinking (named only as 'ASRP research')
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/README.md:16
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The column names ASRP as the source but gives no work, title or link.
+  resolution_note_ru: Колонка называет источником ASRP, но не даёт работы, названия или ссылки.
+  asrp_ref: null
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: pm-induction-literature-implicit
+  kind: unspecified
+  title: Unnamed scientific research said to confirm the effectiveness of lucid dreams in psychotherapy, sport and learning
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/README.md:12
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The lead says research confirms effectiveness but names no work.
+  resolution_note_ru: Лид говорит, что исследования подтверждают эффективность, но не называет работ.
+  asrp_ref: null
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: pm-asrp-dream-ai-model
+  kind: asrp-study
+  title: ASRP AI model for dream research (identified as the dream-matching model by its title and date match with the earlier
+    tproger piece)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - press-mentions/how-ai-helps-study-lucid-dreams/README.md:16
+  attribution: implicit
+  resolution: probable
+  resolution_note_en: The post names no model; the match is inferred from the same title and date as the 2023 tproger article,
+    not opened.
+  resolution_note_ru: Пост не называет модель; соответствие выведено из совпадения заголовка и даты со статьёй tproger 2023
+    года, не открывалось.
+  asrp_ref: banchenko-dream-research
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

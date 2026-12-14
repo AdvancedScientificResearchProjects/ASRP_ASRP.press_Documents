@@ -1,0 +1,61 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-lucid-dreaming-induction-methods-effectiveness-in-c232
+  title_en: 'Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations'
+  title_ru: 'Осознанные сновидения: методы индукции, эффективность их применения в медицине, формирование новых рынков и практические
+    рекомендации'
+  genre: interview
+  topic: asrp-media
+  outlet: asrp.media (собственное издание ASRP)
+  published: '2025-03-06'
+  url: https://asrp.media/ru/interviews/osoznannye-snovideniya-metody-induktsii-effektivnost-v-meditsine-novye-rynki-i-prakticheskie-rekomendatsii
+  byline_asrp: 'yes'
+  asrp_role_en: Banchenko is the interviewee in ASRP's own outlet; not independent. The interviewer is named as a journalist
+    of Izvestia, which is not confirmed.
+  asrp_role_ru: Банченко — собеседник в собственном издании ASRP; не независимое упоминание. Интервьюер назван журналистом
+    «Известий», что не подтверждено.
+  thesis_en: ASRP.media's interview page announces that Denis Banchenko developed a method of inducing lucid dreams and promises
+    research said to confirm the effectiveness of lucid dreams in psychotherapy, sport and learning.
+  thesis_ru: Страница интервью ASRP.media анонсирует, что Денис Банченко разработал методику индукции осознанных сновидений,
+    и обещает исследования, якобы подтверждающие эффективность осознанных снов в психотерапии, спорте и обучении.
+  rests_on:
+  - finding: f-pm-lucid-dreaming-induction-c232-method
+    relation: supports
+  - finding: f-pm-lucid-dreaming-induction-c232-effectiveness
+    relation: supports
+  source_base_en: The claim of confirming research rests on unnamed 'scientific research'.
+  source_base_ru: Утверждение о подтверждающих исследованиях опирается на безымянные «научные исследования».
+  author_en: Oksana Golovina (ASRP.media)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/asrpmedia-lucid-dreaming-induction-video
+    relation: related
+    note_en: The page is the text version of the interview whose video is a separate entry.
+    note_ru: Страница — текстовая версия интервью, видео которого — отдельная запись.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: thematic
+    finding: f-pm-lucid-dreaming-induction-c232-method
+    note_en: The hub claim says the Banchenko algorithm induces lucid dreams, reported from 18 volunteers with self-report;
+      the lead names a method but no result.
+    note_ru: 'Утверждение хаба: алгоритм Банченко индуцирует осознанные сны (18 добровольцев, самоотчёт); лид называет методику,
+      но не результат.'
+  links_other_hubs: []
+  open_questions_en:
+  - Is the Izvestia attribution correct?
+  - Which research confirms effectiveness in psychotherapy, sport and learning?
+  open_questions_ru:
+  - Верна ли атрибуция «Известиям»?
+  - Какие исследования подтверждают эффективность в психотерапии, спорте и обучении?
+  path: press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

@@ -1,0 +1,56 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-how-ai-helps-study-lucid-dreams
+  title_en: How AI helps study lucid dreams
+  title_ru: Как ИИ помогает изучать осознанные сновидения
+  genre: explainer
+  topic: astana-hub
+  outlet: astanahub.com (Astana Hub, блог участника)
+  published: '2025-10-29'
+  url: https://astanahub.com/ru/blog/kak-ii-pomogaet-izuchat-osoznannye-snovideniia1761496278
+  byline_asrp: 'yes'
+  asrp_role_en: ASRP is the author; a release-style repost on a startup-hub blog, not independent press.
+  asrp_role_ru: ASRP — автор; пресс-релизный репост в блоге стартап-хаба, не независимая пресса.
+  thesis_en: A post under ASRP's name presents an AI model developed by ASRP as a way to study dreams more deeply.
+  thesis_ru: Пост от имени ASRP представляет модель ИИ, разработанную ASRP, как способ глубже исследовать сны.
+  rests_on:
+  - finding: f-pm-how-ai-helps-study-lucid-825d-model
+    relation: supports
+  source_base_en: The model is named only as developed by ASRP; no paper, data or accuracy figure is given in the archived
+    lines.
+  source_base_ru: Модель названа лишь как разработанная ASRP; в архивных строках нет статьи, данных или показателя точности.
+  author_en: Mykhailo Kapustin, CTO
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams
+    relation: repeats_idea
+    note_en: Same title and date as the earlier tproger article by the ASRP CTO; the page looks like its repost.
+    note_ru: Тот же заголовок и дата, что у более ранней статьи tproger технического директора ASRP; страница похожа на её
+      репост.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-ai-dream-matching-unpublished
+    relation: explains
+    strength: thematic
+    finding: f-pm-how-ai-helps-study-lucid-825d-model
+    note_en: The hub says the dream-matching model's code, data and hold-out check are unpublished; the post presents the
+      model without such material. That the post means this model is inferred from the earlier tproger piece.
+    note_ru: Хаб говорит, что код, данные и проверка модели сопоставления снов не опубликованы; пост представляет модель без
+      таких материалов. Что пост имеет в виду именно эту модель, выведено из более раннего материала tproger.
+  links_other_hubs: []
+  open_questions_en:
+  - Is the post a full repost of the 2023 tproger article?
+  - The page date (16 June 2023) differs from the listing date (2025-10-29).
+  open_questions_ru:
+  - Является ли пост полным репостом статьи tproger 2023 года?
+  - Дата страницы (16 июня 2023) отличается от даты листинга (2025-10-29).
+  path: press-mentions/how-ai-helps-study-lucid-dreams
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

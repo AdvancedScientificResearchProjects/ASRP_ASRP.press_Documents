@@ -1,0 +1,45 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-overcoming-social-jetlag-what-formula-1-teaches-us-f296
+  title_en: 'Overcoming social jetlag: what Formula 1 experience can teach us about managing sleep'
+  title_ru: 'Преодолеть социальный джетлаг: как опыт «Формулы-1» может научить нас управлять сном'
+  genre: opinion
+  topic: forbes-ru
+  outlet: forbes.ru
+  published: '2026-02-26'
+  url: https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom
+  byline_asrp: 'no'
+  asrp_role_en: 'Independent mention: the authors are an executive coach and a career consultant, not ASRP staff (initiated_by
+    unknown).'
+  asrp_role_ru: 'Независимое упоминание: авторы — executive-коуч и карьерный консультант, не сотрудники ASRP (initiated_by
+    unknown).'
+  thesis_en: A guest business column on sleep and Formula 1 teams cites ASRP research as showing that sleep is an active phase
+    of thinking, not only a pause.
+  thesis_ru: Гостевая бизнес-колонка о сне и командах «Формулы-1» ссылается на исследования ASRP, которые, по ней, показывают,
+    что сон — активная фаза мышления, а не только пауза.
+  rests_on:
+  - finding: f-pm-overcoming-social-jetlag-f296-sleep-active
+    relation: supports
+  source_base_en: The cited research is named only as 'ASRP research'; no work is identified.
+  source_base_ru: Исследование названо только «исследованиями ASRP»; работа не идентифицирована.
+  author_en: Olga Kustova-Krolombi, Maria Blinova
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Which ASRP work is meant?
+  - The printed date is not shown on the archived page.
+  open_questions_ru:
+  - Какая работа ASRP имеется в виду?
+  - Печатная дата на архивной странице не показана.
+  path: press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

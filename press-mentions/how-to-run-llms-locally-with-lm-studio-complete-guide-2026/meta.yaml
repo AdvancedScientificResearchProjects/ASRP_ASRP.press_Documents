@@ -1,0 +1,24 @@
+id: how-to-run-llms-locally-with-lm-studio-complete-guide-2026
+type: media_mention
+title: 'How to run LLMs locally with LM Studio: complete guide 2026'
+title_ru: 'Как запускать LLM локально с LM Studio: Полное руководство 2026'
+date: '2026-02-28'
+original_source_url: https://habr.com/ru/articles/1005054/
+archive_url: null
+outlet: habr.com
+language: ru
+uuid: ce8d83de-1808-4220-964c-898471072ea2
+status: live
+status_note: Opened in a browser on 2026-12-14 and re-checked by script. Author column of the ASRP CTO on his own Habr blog;
+  ASRP named in the bio and in the workflow sections.
+tags:
+- local-llm
+- lm-studio
+- ai-infrastructure
+- cto
+company: asrp
+source_confidence: confirmed
+translations: []
+kind: column-by-asrp
+author: Mikhail Kapustin (kapustinomm)
+initiated_by: asrp

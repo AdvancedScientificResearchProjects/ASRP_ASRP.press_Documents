@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-awakening-art-through-lu-ad52-founder
+  claim_en: The annotation calls Banchenko the founder and head of an international independent research group and an association,
+    naming Advanced Scientific Research Projects and Association of Sleep Research Projects.
+  claim_ru: Аннотация называет Банченко учредителем и главой международной независимой исследовательской группы и ассоциации,
+    указывая Advanced Scientific Research Projects и Association of Sleep Research Projects.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:14
+    quote: Учредитель и глава международной независимой научно-исследовательской группы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-awakening-art-through-lu-ad52-method
+  claim_en: The annotation says Banchenko is the author of a unique method of assessing and analysing artworks created in
+    metacognitive and transcendental states of consciousness; the method is not described.
+  claim_ru: Аннотация говорит, что Банченко — автор уникальной методики оценки и анализа произведений, созданных в метакогнитивных
+    и трансцендентальных состояниях сознания; методика не описана.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:16
+    quote: автор уникальной методики оценки и анализа произведений, созданных в метакогнитивных и трансцендентальных состояниях
+      сознания
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

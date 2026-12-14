@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-my-personal-exam-how-i-b-1a86-role
+  claim_en: The author says he has worked for several years as CTO of ASRP, which develops educational projects and explores
+    new approaches in EdTech.
+  claim_ru: Автор говорит, что несколько лет работает CTO в ASRP, которая развивает образовательные проекты и исследует новые
+    подходы в EdTech.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/README.md:12
+    quote: Уже несколько лет я работаю в качестве CTO компании ASRP, которая развивает образовательные проекты и исследует
+      новые подходы в EdTech.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-my-personal-exam-how-i-b-1a86-arcanum
+  claim_en: The author says ASRP carries prototype experience into its products, including the Arcanum12th platform, where
+    LLM agents already help in tasks, tests and dialogues with students.
+  claim_ru: Автор говорит, что ASRP переносит опыт прототипов в свои продукты, включая платформу Arcanum12th, где LLM-агенты
+    уже помогают в заданиях, тестах и диалогах со студентами.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/README.md:18
+    quote: Там LLM-агенты уже помогают в заданиях, тестах и диалогах со студентами.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

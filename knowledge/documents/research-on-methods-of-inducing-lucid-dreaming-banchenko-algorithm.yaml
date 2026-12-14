@@ -1,0 +1,51 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-research-on-methods-of-inducing-lucid-dreaming-ban-5ea3
+  title_en: Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"
+  title_ru: Исследование методов индукции осознанных сновидений в рамках «Алгоритма Банченко»
+  genre: research-report
+  topic: oatext-com
+  outlet: oatext.com (OAText; журнал Brain and Nerves)
+  published: '2023-03-24'
+  url: https://www.oatext.com/research-on-methods-of-inducing-lucid-dreaming-in-the-framework-of-banchenko-algorithm.php
+  byline_asrp: 'yes'
+  asrp_role_en: ASRP's own paper (ASRP affiliation printed); not a third-party mention (initiated_by asrp).
+  asrp_role_ru: Собственная работа ASRP (аффилиация указана); не упоминание третьей стороны (initiated_by asrp).
+  thesis_en: An article by ASRP authors states that it explores methods of inducing lucid dreams developed and researched
+    by Denis Banchenko over twenty years.
+  thesis_ru: Статья авторов ASRP говорит, что исследует методы индукции осознанных сновидений, разработанные и исследованные
+    Денисом Банченко за двадцать лет.
+  rests_on:
+  - finding: f-pm-research-on-methods-of-i-5ea3-aim
+    relation: supports
+  source_base_en: Only the opening sentence is archived; the paper's results and method are not read here.
+  source_base_ru: Архивировано только первое предложение; результаты и методика работы здесь не читались.
+  author_en: Banchenko D.Y.; Burilova T.V.; Saveliev L.V.; Shishkin L.K.
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: thematic
+    finding: f-pm-research-on-methods-of-i-5ea3-aim
+    note_en: The hub registers the claim that the algorithm induces lucid dreams, from 18 volunteers; this entry archives
+      only the paper's aim sentence.
+    note_ru: Хаб фиксирует утверждение, что алгоритм индуцирует осознанные сны (18 добровольцев); эта запись архивирует только
+      предложение о цели работы.
+  links_other_hubs: []
+  open_questions_en:
+  - The paper's results are not archived; see the research hub for its claims.
+  - 'Publication date: received 10 March 2023, published 24 March 2023.'
+  open_questions_ru:
+  - Результаты работы не архивированы; её утверждения см. в хабе исследований.
+  - 'Дата публикации: получена 10 марта 2023, опубликована 24 марта 2023.'
+  path: press-mentions/research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

@@ -1,0 +1,48 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-my-personal-exam-how-i-built-an-mvp-llm-agent-on-g-1a86
+  title_en: 'My personal exam: how I built an MVP LLM agent on Google ADK'
+  title_ru: 'Мой личный экзамен: как я разработал MVP LLM-агента на Google ADK'
+  genre: practice-guide
+  topic: habr-com
+  outlet: habr.com
+  published: '2025-09-01'
+  url: https://habr.com/ru/articles/942696/
+  byline_asrp: 'yes'
+  asrp_role_en: The author speaks as ASRP's CTO in his own column; not independent.
+  asrp_role_ru: Автор говорит как технический директор ASRP в собственной колонке; не независимое упоминание.
+  thesis_en: The ASRP CTO describes ASRP as developing educational projects and says its LLM agents already help in tasks,
+    tests and dialogues on the Arcanum12th platform.
+  thesis_ru: Технический директор ASRP описывает ASRP как развивающую образовательные проекты и говорит, что LLM-агенты уже
+    помогают в заданиях, тестах и диалогах на платформе Arcanum12th.
+  rests_on:
+  - finding: f-pm-my-personal-exam-how-i-b-1a86-role
+    relation: supports
+  - finding: f-pm-my-personal-exam-how-i-b-1a86-arcanum
+    relation: supports
+  source_base_en: The statement about agents on Arcanum12th is the author's own; no usage data is given in the archived lines.
+  source_base_ru: Утверждение об агентах на Arcanum12th — слова самого автора; данных об использовании в архивных строках
+    нет.
+  author_en: Mykhailo Kapustin (kapustinomm)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'product: Arcanum12th platform'
+    relation: mentions
+    note_en: Named as the ASRP product where LLM agents are used.
+    note_ru: Назван продуктом ASRP, где используются LLM-агенты.
+  open_questions_en:
+  - Is the Arcanum12th claim checkable against the platform's own corner?
+  open_questions_ru:
+  - Можно ли проверить утверждение об Arcanum12th по собственному уголку платформы?
+  path: press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

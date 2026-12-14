@@ -1,0 +1,25 @@
+id: camerton-wikipedia
+type: media_mention
+title: CAMERTON
+title_ru: CAMERTON (Википедия)
+date: null
+original_source_url: https://en.wikipedia.org/wiki/CAMERTON
+archive_url: null
+outlet: en.wikipedia.org
+language: en
+uuid: c167104e-1f26-4381-84f2-760a21a6da5f
+status: live
+status_note: Opened in a browser on 2026-12-14. Encyclopedia article about a vehicle tracking system. It credits an enterprise
+  named 'Advanced Scientific - Research Projects' in St. Petersburg; that this is ASRP is not confirmed, and two of its references
+  are articles by Denis Banchenko. No date on the page. Kept for cross-checking, not counted as an ASRP mention until confirmed.
+tags:
+- camerton
+- same-name-check
+- wikipedia
+- surveillance
+company: asrp
+source_confidence: unverified
+translations: []
+kind: other
+author: null
+initiated_by: unknown

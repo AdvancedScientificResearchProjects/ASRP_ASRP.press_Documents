@@ -1,0 +1,89 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-magnetic-storms-septembe-3fd9-expert
+  claim_en: The piece says scientists Irina Grivtsova of a human-factor research centre and Denis Banchenko of 'Перспективные
+    Научно-Исследовательские Разработки (ПНИР)' told Izvestia that September 2024 is expected to be active geomagnetically.
+  claim_ru: Материал говорит, что учёные Ирина Гривцова из центра исследований человеческого фактора и Денис Банченко из «Перспективных
+    Научно-Исследовательских Разработок (ПНИР)» рассказали «Известиям», что сентябрь 2024 ожидается активным в геомагнитном
+    отношении.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/magnetic-storms-september-2024-izvestia/README.md:18
+    quote: Денис Банченко из Перспективных Научно-Исследовательских Разработок (ПНИР) рассказали «Известиям», что сентябрь
+      2024 года действительно ожидается активным
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-magnetic-storms-septembe-3fd9-neurotraining
+  claim_en: The piece says neurotraining rests on the idea that the brain can be trained like muscles and works through neuroplasticity;
+    the passage does not say who states it and does not mention ASRP.
+  claim_ru: Материал говорит, что нейротренинг основан на идее, что мозг можно тренировать как мышцы, и работает на принципах
+    нейропластичности; фрагмент не говорит, кто это утверждает, и ASRP не упоминает.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/magnetic-storms-september-2024-izvestia/README.md:20
+    quote: Нейротренинг основан на идее, что мозг можно тренировать точно так же, как мы тренируем и мышцы в зале.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

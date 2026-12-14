@@ -1,0 +1,25 @@
+id: voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue
+type: media_mention
+title: 'Voice AI systems powered by Jambonz: from telephony to human-machine dialogue'
+title_ru: 'Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины'
+date: '2025-10-21'
+original_source_url: https://habr.com/ru/articles/958670/
+archive_url: null
+outlet: habr.com
+language: ru
+uuid: 0e5e434f-3f71-4455-ae37-cb8c185365f2
+status: live
+status_note: Opened in a browser on 2026-12-14 and re-checked by script. Author column of the ASRP CTO on his own Habr blog;
+  the introduction names the ASRP holding.
+tags:
+- voice-ai
+- jambonz
+- telephony
+- bci
+- dream-analysis
+company: asrp
+source_confidence: confirmed
+translations: []
+kind: column-by-asrp
+author: Mykhailo Kapustin (kapustinomm)
+initiated_by: asrp

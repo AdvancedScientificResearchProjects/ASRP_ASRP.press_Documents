@@ -1,0 +1,43 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-camerton-wikipedia
+  title_en: CAMERTON
+  title_ru: CAMERTON (Википедия)
+  genre: reference
+  topic: wikipedia-en
+  outlet: en.wikipedia.org
+  url: https://en.wikipedia.org/wiki/CAMERTON
+  byline_asrp: 'no'
+  asrp_role_en: Independent mention only if the named enterprise is ASRP, which is not confirmed (initiated_by unknown).
+  asrp_role_ru: Независимое упоминание, только если названное предприятие — ASRP, что не подтверждено (initiated_by unknown).
+  thesis_en: An encyclopedia article describes CAMERTON as a Russian vehicle tracking system and credits an enterprise called
+    'Advanced Scientific - Research Projects' in St. Petersburg; the link to ASRP is unconfirmed.
+  thesis_ru: Статья энциклопедии описывает CAMERTON как российскую систему слежения за автомобилями и приписывает её предприятию
+    «Advanced Scientific - Research Projects» в Санкт-Петербурге; связь с ASRP не подтверждена.
+  rests_on:
+  - finding: f-pm-camerton-wikipedia-6822-developer
+    relation: supports
+  - finding: f-pm-camerton-wikipedia-6822-definition
+    relation: supports
+  source_base_en: The credit to the enterprise has no source in the quoted lines; two references of the article are by Denis
+    Banchenko.
+  source_base_ru: У приписывания предприятию нет источника в цитируемых строках; две ссылки статьи — работы Дениса Банченко.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Is the 'enterprise in St. Petersburg' ASRP? ASRP LLC is registered in Florida; the owner has not confirmed the identity.
+  open_questions_ru:
+  - «Предприятие в Санкт-Петербурге» — это ASRP? ASRP LLC зарегистрирована во Флориде; владелец тождество не подтвердил.
+  path: press-mentions/camerton-wikipedia
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

@@ -1,0 +1,45 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-magnetic-storms-september-2024-izvestia
+  title_en: 'Magnetic Storms of September 2024: Terrible Days for Weather-Sensitive People'
+  title_ru: 'Магнитные бури в сентябре 2024-го: ужасные дни для метеозависимых'
+  genre: news
+  topic: iz-ru
+  outlet: iz.ru (Известия)
+  published: '2024-09-04'
+  url: https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh
+  byline_asrp: 'no'
+  asrp_role_en: Banchenko is a quoted expert; ASRP is not named, the organisation appears as 'ПНИР' (initiated_by unknown,
+    an independent outlet).
+  asrp_role_ru: Банченко — цитируемый эксперт; ASRP не названа, организация указана как «ПНИР» (initiated_by unknown, независимое
+    издание).
+  thesis_en: A news article on September 2024 magnetic storms quotes two scientists, one of them Denis Banchenko of 'ПНИР',
+    who say the month is expected to be geomagnetically active; it adds a general passage on neurotraining.
+  thesis_ru: Новостная статья о магнитных бурях сентября 2024 цитирует двух учёных, среди них Дениса Банченко из «ПНИР», которые
+    говорят, что месяц ожидается геомагнитно активным; добавляет общий фрагмент о нейротренинге.
+  rests_on:
+  - finding: f-pm-magnetic-storms-septembe-3fd9-expert
+    relation: supports
+  source_base_en: The expectation of an active month is the speakers' statement with no data in the archived lines; the neurotraining
+    passage names no source.
+  source_base_ru: Ожидание активного месяца — слова спикеров без данных в архивных строках; фрагмент о нейротренинге источника
+    не называет.
+  author_en: Naina Kurbanova
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Is 'ПНИР' the Russian name of ASRP? The text does not say; the mention rests on the speaker's name.
+  open_questions_ru:
+  - Является ли «ПНИР» русским названием ASRP? Текст не говорит; упоминание держится на имени спикера.
+  path: press-mentions/magnetic-storms-september-2024-izvestia
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

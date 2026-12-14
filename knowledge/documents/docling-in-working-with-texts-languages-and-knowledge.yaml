@@ -1,0 +1,41 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-docling-in-working-with-texts-languages-and-knowledge
+  title_en: Docling in working with texts, languages, and knowledge
+  title_ru: Docling в работе с текстами, языками и знаниями
+  genre: explainer
+  topic: habr-com
+  outlet: habr.com
+  published: '2025-08-09'
+  url: https://habr.com/en/articles/935584/
+  byline_asrp: 'yes'
+  asrp_role_en: The author speaks for ASRP as its CTO; ASRP's own column, not independent.
+  asrp_role_ru: Автор говорит от лица ASRP как её технический директор; собственная колонка ASRP, не независимое упоминание.
+  thesis_en: The ASRP CTO writes, in his own column, about automating academic-submission workflows with the Docling platform
+    for ASRP's planned journal ASRP.science.
+  thesis_ru: Технический директор ASRP пишет в своей колонке об автоматизации подачи академических материалов с платформой
+    Docling для планируемого журнала ASRP.science.
+  rests_on:
+  - finding: f-pm-docling-in-working-with-abb2-project
+    relation: supports
+  source_base_en: A technical article; its claims concern tooling, not research results.
+  source_base_ru: Техническая статья; её утверждения касаются инструментов, а не результатов исследований.
+  author_en: Mykhailo Kapustin (kapustinomm)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - The status of the ASRP.science journal is not stated in the quoted text.
+  open_questions_ru:
+  - Статус журнала ASRP.science в цитируемом тексте не указан.
+  path: press-mentions/docling-in-working-with-texts-languages-and-knowledge
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

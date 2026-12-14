@@ -36,6 +36,7 @@ counts:
   live_total: 24               # 18 full-text + 6 metadata-only
   live_full_text: 18
   not_found: 5
+  link_only_entries_added_2026_12_14: 27   # meta.yaml + README.md only; totals above not recounted
 
 provenance:
   original_text_source: "asrp.media production DB dump (2026-07-09)"

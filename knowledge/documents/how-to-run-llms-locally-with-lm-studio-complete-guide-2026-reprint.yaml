@@ -1,0 +1,49 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-how-to-run-llms-locally-with-lm-studio-complete-gu-b3d7
+  title_en: 'How to run LLMs locally with LM Studio: complete guide 2026 (reprint)'
+  title_ru: 'Как запускать LLM локально с LM Studio: Полное руководство 2026'
+  genre: practice-guide
+  topic: braintools-ru
+  outlet: braintools.ru
+  published: '2026-02-28'
+  url: https://www.braintools.ru/article/26391
+  byline_asrp: unknown
+  asrp_role_en: The author speaks as ASRP's co-founder and CTO; an aggregator reprint; not independent.
+  asrp_role_ru: Автор говорит как соучредитель и технический директор ASRP; перепечатка агрегатора; не независимое упоминание.
+  thesis_en: The ASRP CTO's guide to running LLMs locally with LM Studio presents it as part of his workflow at ASRP and says
+    LM Studio can be used freely by ASRP research projects for development and internal deployment.
+  thesis_ru: Руководство технического директора ASRP по локальному запуску LLM в LM Studio подаёт это как часть его рабочего
+    процесса в ASRP и говорит, что исследовательские проекты ASRP могут свободно использовать LM Studio для разработки и внутренних
+    развёртываний.
+  rests_on:
+  - finding: f-pm-how-to-run-llms-locally-b3d7-role
+    relation: supports
+  - finding: f-pm-how-to-run-llms-locally-b3d7-licence
+    relation: supports
+  source_base_en: A tooling guide; the licence statement is the author's own reading and is not checked here.
+  source_base_ru: Руководство по инструментам; утверждение о лицензии — собственное прочтение автора, здесь не проверялось.
+  author_en: Mikhail Kapustin
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026
+    relation: repeats_idea
+    note_en: Reprint of the Habr article by the same author.
+    note_ru: Перепечатка статьи того же автора на Хабре.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Are the licence terms for LM Studio as the author states them?
+  open_questions_ru:
+  - Соответствуют ли условия лицензии LM Studio словам автора?
+  path: press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

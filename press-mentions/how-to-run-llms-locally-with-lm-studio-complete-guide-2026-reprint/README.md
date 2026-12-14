@@ -1,0 +1,22 @@
+[← Media Mentions](../README.md)
+
+# How to run LLMs locally with LM Studio: complete guide 2026 (reprint)
+*2026-02-28 — braintools.ru*
+
+**Original source:** [https://www.braintools.ru/article/26391](https://www.braintools.ru/article/26391) (live)
+
+**Status:** `live` — Opened in a browser on 2026-12-14 and re-checked by script. Aggregator reprint of the Habr article by the ASRP CTO; the date 28.02.2026 is printed on the page.
+
+No full text is archived here — see the original source for the complete article.
+
+> Запускайте большие языковые модели оффлайн на своём компьютере — без API-ключей, без облачных зависимостей, полная приватность. Меня зовут Михаил Капустин, я сооснователь и CTO в Advanced Scientific Research Projects (ASRP).
+
+**Quoted passages:**
+
+> Меня зовут Михаил Капустин, я сооснователь и CTO в Advanced Scientific Research Projects (ASRP). За последнее десятилетие я работал across всего технологического стека — от frontend и backend до DevOps и AI/ML инфраструктуры.
+
+> Позвольте провести вас через то, как я использую LM Studio в своём рабочем процессе в ASRP.
+
+> Почему это важно: Для исследовательских проектов ASRP это означает, что мы можем свободно использовать LM Studio для разработки и внутренних развёртываний.
+
+Meta: [meta.yaml](meta.yaml)
