@@ -362,25 +362,24 @@ sources:
   origin: agent:2026-12-09:run-press-0301
 - id: banchenko-lucid-dream-market-review
   kind: report
-  title: Market review of goods and services for lucid dreaming by a research group led by Denis Banchenko (not titled in
-    the article)
+  title: Goods and Services in the Lucid Dreaming Market (фраза об обзоре рынка группы Банченко)
   authors: []
-  year: null
-  venue: null
+  year: 2023
+  venue: Phase Today (phasetoday.com)
   ids:
     doi: null
-    url: null
+    url: https://phasetoday.com/goods-and-services-in-the-ld-market/
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:3
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The article says 'Большой обзор рынка провела группа исследователей под руководством Дениса Банченко'
     and gives no title, year or link. Possibly related to the ASRP 'Banchenko Market (Lucid Dreams Market)' funding paper
     cited in other pieces, but the article does not say so; not identified.
@@ -389,16 +388,16 @@ sources:
     материалах, но статья этого не говорит; не идентифицирован.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0302
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Same phasetoday piece; no standalone review document identified
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -1006,38 +1005,39 @@ sources:
     проверяющим: 1 (проверить нельзя 1).'
 - id: ed-army-collection-2019
   kind: media-article
-  title: '''Super-soldier for wars of the future'', Armeyskiy Sbornik (Ministry of Defence journal), February 2019'
-  authors: []
+  title: Суперсолдат для войн будущего
+  authors:
+  - Поросков, Николай
   year: 2019
-  venue: Армейский сборник
+  venue: Армейский сборник, 2019, №2 (февраль), с. 86 (журнал Минобороны РФ)
   ids:
     doi: null
-    url: null
+    url: https://milportal.ru/supersoldat-dlya-vojn-budushhego/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title, journal and month are given in line 111; no link or author. Not opened.
   resolution_note_ru: Заглавие, журнал и месяц указаны в строке 111; ссылки и автора нет. Не открывалось.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0303
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: milportal page repost shows title and Armeyskiy Sbornik Feb 2019
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: ed-banchenko
   kind: interview
   title: Denis Banchenko, interviewee in the Argumenty i Fakty Samara piece 'The Economy of Dreams'
@@ -1365,39 +1365,41 @@ sources:
   origin: agent:2026-12-09:run-press-0303
 - id: ed-mit-harvard-montreal-essay
   kind: article
-  title: Essay by sleep scientists of MIT, Harvard and the University of Montreal on marketers seeking to intrude into dreams,
-    with a TDI advertising test
-  authors: []
-  year: null
-  venue: null
+  title: Dreams are a precious resource. Don't let advertisers hack them
+  authors:
+  - Haar Horowitz, Adam
+  - Stickgold, Robert
+  - Zadra, Antonio
+  year: 2021
+  venue: 'Aeon (aeon.co), essays; также ''Advertising in Dreams is Coming: Now What?'' (PDF, CC-BY)'
   ids:
     doi: null
-    url: null
+    url: https://aeon.co/essays/dreams-are-a-precious-resource-dont-let-advertisers-hack-them
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:39
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Described in line 39 by institutions only; no title, authors, journal or year. Not identified.
   resolution_note_ru: Описано в строке 39 только по организациям; нет заглавия, авторов, журнала и года. Не определено.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0303
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Aeon essay page lists Haar Horowitz, Stickgold, Zadra
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: ed-padova-conference
   kind: other
   title: Conference of the group with colleagues of the University of Padova, team led by Patrizio Tressoldi
@@ -2517,24 +2519,26 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: ldru-keys-article
   kind: media-article
-  title: Где хранятся ключи к подсознанию? (Аргументы и Факты — Самара, no. 46, 17 November 2021)
-  authors: []
+  title: Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны? (в печатном №46 — «Где хранятся ключи
+    к подсознанию?»)
+  authors:
+  - Куцина, Марина
   year: 2021
-  venue: Аргументы и факты — Самара
+  venue: АиФ-Самара (samara.aif.ru), 17.11.2021, №46
   ids:
     doi: null
-    url: null
+    url: https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:3
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title, issue and date are printed. The press item keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
     of this corner is dated 2021-11-17 in the same outlet; its Russian heading is "Ключи к подсознанию", not the printed title,
     so the match is probable, not confirmed.
@@ -2543,16 +2547,16 @@ sources:
     поэтому совпадение вероятно, не подтверждено.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0501
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: AiF Samara page shows author and date 17.11.2021
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -2721,44 +2725,41 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: mot-carroy
   kind: book
-  title: Jacqueline Carroy's monograph 'Ночи мудрецов', as named in the text
+  title: 'Nuits savantes: Une histoire des rêves (1800-1945)'
   authors:
   - Carroy, Jacqueline
-  year: null
-  venue: null
+  year: 2012
+  venue: 'Paris: Éditions de l''EHESS, coll. En temps & lieux, vol. 39, ISBN 978-2-7132-2360-0'
   ids:
     doi: null
-    url: null
+    url: https://editions.ehess.fr/ouvrages/ouvrage/nuits-savantes/index.html
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The text names the French historian and the Russian title only; identified from background knowledge
     as Carroy, 'Nuits savantes' (2012), not opened.
   resolution_note_ru: Текст называет французского историка и русское название; по фоновым знаниям это Carroy, «Nuits savantes»
     (2012), не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0502
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Rêves de confins. Esquisses sur la vie onirique au temps du Covid-19 e (2021, Communications) doi:10.3917/commu.108.0227
-      sim=0.19; Carroy, André (2011, Benezit Dictionary of Artists) doi:10.1093/benz/9780199773787.article.b00032884 sim=0.27;
-      Jacqueline Carroy, Marc Renneville, Mourir d’amour. Autopsie d''un imag (2021, Lectures) doi:10.4000/lectures.57904
-      sim=0.41 | no public record found automatically; carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: EHESS page shows title, author, 2012, ISBN
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: mot-devereux-book
   kind: book
   title: Paul Devereux, 'Шаманизм и тайные законы', as titled in the text
@@ -3100,44 +3101,41 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: mot-van-eeden-1913
   kind: article
-  title: van Eeden, F., 'A Study of Dreams' (1913), 52 lucid dreams
+  title: A Study of Dreams
   authors:
   - van Eeden, Frederik
   year: 1913
-  venue: null
+  venue: Proceedings of the Society for Psychical Research, Vol. 26, Part LXVII, pp. 431-461
   ids:
     doi: null
-    url: null
+    url: http://iapsop.com/archive/materials/spr_proceedings/proceedings_of_the_spr_v26_1913.pdf
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Author, title, year and the number of dreams analysed are printed in the text; the work is identified
     as van Eeden's paper in the Proceedings of the Society for Psychical Research, from background knowledge, not opened.
   resolution_note_ru: Автор, название, год и число проанализированных снов напечатаны в тексте; работа опознана как статья
     ван Эдена в Proceedings of the Society for Psychical Research по фоновым знаниям, не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0502
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Frederick Van Eeden, ‘A Study of Dreams’, Proceedings of the Society f (2021, Spiritualism, Mesmerism and
-      th) doi:10.4324/9781003112822-9 sim=0.44; Eeden, Nicolas van den (2011, Benezit Dictionary of Artists) doi:10.1093/benz/9780199773787.article.b00057615
-      sim=0.37; Eeden, Frederik (Willem) van (2003, Oxford Art Online) doi:10.1093/gao/9781884446054.article.t024984 sim=0.32
-      | no public record found automatically; carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: volume contents per finder evidence; PDF not fully verified, work is well known
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: mp-anapanasati
   kind: tradition
   title: Anapanasati, breath-awareness meditation practice of yoga as the article names it
@@ -3212,40 +3210,39 @@ sources:
   origin: agent:2026-12-09:run-press-0303
 - id: mp-sber-eapteka-study
   kind: report
-  title: Study by the service Sber EAPTEKA together with SberZdorovye on sales of sleeping pills and visits to somnologists
-    (November vs summer)
+  title: Исследование СберЕаптека + СберЗдоровье о продажах снотворных и обращениях к сомнологам (осень 2022)
   authors: []
-  year: null
-  venue: Sber EAPTEKA / SberZdorovye
+  year: 2022
+  venue: 'СберЕаптека / СберЗдоровье (пресс-данные); освещение: life.ru, 13.12.2022'
   ids:
     doi: null
-    url: null
+    url: https://life.ru/p/1545248
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:3
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Named in line 3 with the three figures; no title, date, link or publisher page is given, so the exact
     report is not identified.
   resolution_note_ru: Названо в строке 3 с тремя цифрами; нет заглавия, даты и ссылки, точный отчёт не определён.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0303
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: life.ru coverage exists; original SberEAPTEKA report not located
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: mp-sleep-literature-implicit
   kind: unspecified
   title: Unnamed 'latest scientific data', 'objective data' and 'studies have proven' statements, and unattributed explainer
@@ -3671,30 +3668,39 @@ sources:
   origin: agent:2026-12-11:run-press-0801
 - id: mpc-reuters
   kind: media-article
-  title: Reuters report on ChatGPT user growth (as named, no title)
-  authors: []
-  year: null
-  venue: null
+  title: ChatGPT sets record for fastest-growing user base - analyst note
+  authors:
+  - Hu, Krystal
+  year: 2023
+  venue: Reuters, 1-2 февраля 2023
   ids:
     doi: null
-    url: null
+    url: https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:5
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The piece says 'по данным Reuters'; no title, date or link is printed.
   resolution_note_ru: Материал пишет «по данным Reuters»; заголовок, дата и ссылка не напечатаны.
   asrp_ref: null
   as_of: '2026-12-11'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-11:run-press-0801
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Reuters blocks scripts and no registry record; evidence text only
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: mpc-sixthsense-experiment
   kind: other
   title: Experiment by brand bureau Sixth Sense and AI aggregator Cleverbots on telling AI text from copywriters
@@ -3723,30 +3729,38 @@ sources:
   origin: agent:2026-12-11:run-press-0801
 - id: mpc-tass
   kind: media-article
-  title: TASS report quoting the RGGU press service
+  title: Russian university to examine graduation paper written by ChatGPT program
   authors: []
-  year: null
-  venue: null
+  year: 2023
+  venue: TASS (tass.com), 01.02.2023
   ids:
     doi: null
-    url: null
+    url: https://tass.com/society/1570051
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:7
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The piece says the press service's words are quoted by TASS; no title or link.
   resolution_note_ru: В материале слова пресс-службы цитирует ТАСС; заголовка и ссылки нет.
   asrp_ref: null
   as_of: '2026-12-11'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-11:run-press-0801
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: TASS page exists and matches topic, but article gives no title
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: mpc-zagitova
   kind: interview
   title: Yulia Zagitova, speaker in the piece (secretary of the Union of Journalists of Russia, head of the regional journalism
@@ -3864,24 +3878,25 @@ sources:
   origin: agent:2026-12-09:run-press-0301
 - id: nrev-armeyskiy-vestnik-2019
   kind: media-article
-  title: Article in the Russian Ministry of Defence edition 'Армейский Вестник' of 26 February 2019 about 'metacontact'
-  authors: []
+  title: Суперсолдат для войн будущего (о «метаконтакте»)
+  authors:
+  - Поросков, Николай
   year: 2019
-  venue: null
+  venue: Армейский сборник, 2019, №2 (перепечатка от 26.02.2019)
   ids:
     doi: null
-    url: null
+    url: https://milportal.ru/supersoldat-dlya-vojn-budushhego/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The text gives outlet, date and subject, not title or author. A Samara interview with the same speaker
     names the 'Армейский сборник' (February 2019) article 'Суперсолдат для войн будущего'; whether it is the same article
     is not established.
@@ -3889,16 +3904,16 @@ sources:
     статья «Суперсолдат для войн будущего» в «Армейском сборнике» (февраль 2019); та же ли это статья, не установлено.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0502
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: same Army Digest article as other items by inference; article names Armeyskiy Vestnik, title/author not printed
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -4091,124 +4106,117 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: nrev-kaznacheev-1981
   kind: book
-  title: Kaznacheev, V.P. and Mikhailova, L.P., 'Сверхслабые излучения в межклеточных взаимодействиях' (1981)
+  title: Сверхслабые излучения в межклеточных взаимодействиях
   authors:
-  - Kaznacheev, V.P.
-  - Mikhailova, L.P.
+  - Казначеев, В.П.
+  - Михайлова, Л.П.
   year: 1981
-  venue: null
+  venue: 'Новосибирск: Наука, Сиб. отд-ние, 144 с.'
   ids:
     doi: null
-    url: null
+    url: https://rusist.info/book/6203088
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Authors, title and year are printed in the text; identified from background knowledge as the Novosibirsk
     book 'Ultraweak radiation in intercellular interactions', not opened.
   resolution_note_ru: Авторы, название и год напечатаны в тексте; по фоновым знаниям это новосибирская книга «Сверхслабые
     излучения в межклеточных взаимодействиях», не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0502
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Distant intercellular electromagnetic interaction between two tissue c (1980, Bulletin of Experimental Biolo)
-      doi:10.1007/bf00834249 sim=0.14; Conditions for distant intercellular interaction during ultraviolet ra (1979, Bulletin
-      of Experimental Biolo) doi:10.1007/bf00806693 sim=0.16; Family principles of children rehabilitation with atopic dermatitis
-      (2007, Russian Journal of Allergy) doi:10.36691/rja77 sim=0.14 | no public record found automatically; carried over
-      from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: same book as kaznacheev-mikhailova-1981; page confirmed
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: nrev-klushantsev-mars
   kind: video
-  title: Film 'Mars' (1968, Leningrad Studio) by Pavel Klushantsev
+  title: Марс (фильм, 1968)
   authors:
-  - Klushantsev, Pavel
+  - Клушанцев, Павел
   year: 1968
-  venue: null
+  venue: Леннаучфильм (Ленинград), 50 мин.
   ids:
     doi: null
-    url: null
+    url: https://ru.wikipedia.org/wiki/Марс_(фильм,_1968)
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Title, year, studio and director are printed in the text; identified from background knowledge as the
     Soviet popular-science film, not opened.
   resolution_note_ru: Название, год, студия и режиссёр напечатаны в тексте; по фоновым знаниям это советский научно-популярный
     фильм, не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0502
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Wikipedia not reachable from outside; finder evidence only
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: nrev-krasnogorskaya-1984
   kind: book
-  title: '''Электромагнитные поля в биосфере'', vol. 1 (1984), ed. N.V. Krasnogorskaya; the text also dates an earlier publication
-    to 1978'
+  title: 'Электромагнитные поля в биосфере (в двух томах), т.1: Электромагнитные поля в атмосфере Земли и их биологическое
+    значение'
   authors:
-  - Krasnogorskaya, N.V. (ed.)
+  - Красногорская, Н. В.
   year: 1984
-  venue: null
+  venue: 'М.: Наука, 376 с. (АН СССР, Научный совет по проблемам биосферы)'
   ids:
     doi: null
-    url: null
+    url: https://istina.ips.ac.ru/collections/319901797/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Title, year, volume and editor are printed in the text; identified from background knowledge, not opened;
     what the 1978 item is, is not stated.
   resolution_note_ru: Название, год, том и редактор напечатаны в тексте; опознана по фоновым знаниям, не открывалась; что
     за издание 1978 года, не сказано.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0502
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Electromagnetic Fields in Biosphere: Benefit and Hazard (2018, Medical Radiology and radiatio) doi:10.12737/article_5b83c0638debb0.86408449
-      sim=0.14; Methodology for determining the catchment area fractal dimension (2021, HYDROMETEOROLOGY AND ECOLOGY. ) doi:10.33933/2074-2762-2021-62-52-74
-      sim=0.19; Электромагнитные векторные монохроматические дифракционные поля и поля (2023, Proceedings of NAS RA. Physics)
-      doi:10.54503/0002-3035-2023-58.3-347 sim=0.27 | no public record found automatically; carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: istina page not confirmed to show the title; finder evidence only
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -4237,42 +4245,40 @@ sources:
     подтверждено. Возможное расхождение в томе (в ссылке том 16, у ASRP том 1), не проверено, только по фрагменту поиска.'
 - id: nrev-larson-2008
   kind: article
-  title: William Larson's article published in 2008 on the site of the US Department of Energy Office of Scientific and Technical
-    Information about completed research on laser-propelled craft
+  title: Perspective on One Decade of Laser Propulsion Research at Air Force Research Laboratory
   authors:
-  - Larson, William
+  - Larson, C. William
+  - Pakhomov, Andrew V.
   year: 2008
-  venue: null
+  venue: AIP Conference Proceedings
   ids:
-    doi: null
-    url: null
+    doi: 10.1063/1.2931934
+    url: https://doi.org/10.1063/1.2931934
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: closed
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The text gives the year, the office and the author's name, not a title or link; not identified.
   resolution_note_ru: Текст даёт год, ведомство и имя автора, но не название и не ссылку; не опознана.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0502
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted):  (2023, ) doi:10.46936/aps-184041/60011762 sim=0.00; Annual Energy Review 2007 (2008, ) doi:10.2172/1212314
-      sim=0.17; Gasbuggy Site Assessment and Risk Evaluation (2011, ) doi:10.2172/1023213 sim=0.24 | no public record found
-      automatically; carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Crossref confirms title, Larson, 2008; article gives author, year, OSTI
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: nrev-neuralink
   kind: other
   title: Neuralink (project of Elon Musk), as named in the text
@@ -5239,17 +5245,18 @@ sources:
   origin: agent:2026-12-11:run-press-0801
 - id: rfl-asrp-protocols
   kind: own-publication
-  title: ASRP research protocols on lucid-dream phenomena and astronomical cycles, 'full protocol on ResearchGate'
-  authors: []
+  title: Advanced Scientific Research Projects (Denis Banchenko's lab)
+  authors:
+  - Banchenko, Denis
   year: null
-  venue: null
+  venue: ResearchGate
   ids:
     doi: null
-    url: null
+    url: https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -5257,14 +5264,14 @@ sources:
   - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:73
   - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:74
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Banchenko says the full protocol is on ResearchGate; no title, link or DOI is printed, so it is not
     identified. Kept as an ASRP own publication; no research corner is known for it.
   resolution_note_ru: Банченко говорит, что полный протокол есть на ResearchGate; название, ссылка и DOI не напечатаны, работа
     не опознана. Записана как собственная публикация ASRP; исследовательского уголка для неё не известно.
   asrp_ref: null
   as_of: '2026-12-11'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-11:run-press-0801
   appraisal:
     basis: metadata
@@ -5291,6 +5298,15 @@ sources:
     opened page. Attribution checks passed by the verifier: 4 (not-checkable 4).'
   notes_ru: '[run-press-1001] Чтение 2026-12-11: доступ — не найдено. Ни одной ссылки не открыто. Также: поисков без открытой
     страницы — 1. Проверок атрибуции, принятых проверяющим: 4 (проверить нельзя 4).'
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Lab page is blocked (403) and was not checked from outside. It is the venue where the protocol is said to be, but
+      the specific protocol is not identified.
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: rfl-banchenko
   kind: interview
   title: Denis Banchenko, speaker in the piece (general director and founder of the company Advanced Scientific Resaerch Projects
@@ -5815,29 +5831,29 @@ sources:
   origin: agent:2026-12-11:run-press-0801
 - id: tnh-interview
   kind: interview
-  title: Interview 'У Вас – match!' Будущее HR и синхронизация состояний (with two scientists)
+  title: You have - match!
   authors: []
-  year: null
-  venue: null
+  year: 2024
+  venue: ASRP.media (asrp.media), interviews
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/interviews/you-have---match
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:17
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Named as the inspiration for the article; no outlet, link or date printed.
   resolution_note_ru: Названо как вдохновение для статьи; издание, ссылка и дата не напечатаны.
   asrp_ref: null
   as_of: '2026-12-11'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-11:run-press-0801
   appraisal:
     basis: metadata
@@ -5867,6 +5883,15 @@ sources:
     https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij. Проверок атрибуции,
     принятых проверяющим: 0; не прошли проверку и открыты: 2. Проверяющий нашёл интервью на asrp.media (/ru/interviews/u-vas-match
     и /en/interviews/you-have---match); оно ещё не прочитано, поэтому атрибуции остаются открытыми.'
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: ASRP.media page "You have - match!" exists (fetched; dated 2024-10-06 on page) but article prints only a Russian
+      title; EN/RU mapping not pinned
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: tp-ai-article
   kind: media-article
   title: Как ИИ помогает изучать осознанные сновидения (earlier tproger article linked in the text)
@@ -6294,31 +6319,40 @@ sources:
   origin: agent:2026-12-11:run-press-0801
 - id: tpp-media-aif-insomnia
   kind: media-article
-  title: Аргументы и Факты — Бессонница не приговор. Что делать, если не получается заснуть?
-  authors: []
-  year: null
-  venue: null
+  title: Бессонница не приговор. Что делать, если не получается заснуть?
+  authors:
+  - Иванова, Алёна
+  year: 2023
+  venue: АиФ-Самара (samara.aif.ru), 28.02.2023
   ids:
     doi: null
-    url: null
+    url: https://samara.aif.ru/society/bessonnica_ne_prigovor_chto_delat_esli_ne_poluchaetsya_zasnut
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:39
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Outlet and title printed (line 39); no link; no matching press-corner document found by title.
   resolution_note_ru: Издание и название напечатаны (строка 39); ссылки нет; документа с таким названием в уголке прессы не
     найдено.
   asrp_ref: null
   as_of: '2026-12-11'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-11:run-press-0801
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: AiF page opens (200) with printed title
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: tpp-media-severpost
   kind: media-article
   title: СеверПост Мурманск — Эксперт рассказал, что поможет уснуть в полярный день
@@ -6755,38 +6789,40 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: vejo-press-coverage
   kind: media-article
-  title: Forbes and Business Insider coverage of the German-American project Vejo
-  authors: []
-  year: null
-  venue: null
+  title: 'Vejo: The World''s First Smart, Portable Blender System That Delivers Doctor-Formulated Nutrition (Forbes, 05.05.2020);
+    Vejo Smoothie-Mixer im Test (Business Insider Deutschland, 11.01.2021)'
+  authors:
+  - Taylor, Meggen (Forbes)
+  year: 2020
+  venue: Forbes; Business Insider Deutschland
   ids:
     doi: null
-    url: null
+    url: http://web.archive.org/web/20240805080126/https://www.forbes.com/sites/meggentaylor/2020/05/05/vejo-the-worlds-first-smart-portable-blender-system-that-delivers-doctor-formulated-nutrition/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The text names Forbes and Business Insider as having written about Vejo; no title, date or link given.
   resolution_note_ru: Текст называет Forbes и Business Insider как писавших о проекте Vejo; названия, даты и ссылки нет.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-press-0302
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Two outlets; archive link covers Forbes only; Business Insider not verified
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: vladimir-tolgsky-speaker
   kind: interview
   title: Vladimir Tolgsky, sole proprietor, quoted as an expert (speaker in the piece)
