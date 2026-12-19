@@ -2,16 +2,22 @@ id: img-keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits-2
 type: figure
 article_id: keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
 figure_number: 2
-title: "Portrait of an interviewed expert (older man)"
-caption: "Fig. 2. An older bald man wearing glasses and a grey V-neck sweater, smiling slightly, against a dark grey background."
+title: Portrait of an older man with glasses
+caption: Fig. 2. Portrait of an older bald man with glasses in a grey V-neck sweater.
 asset: photo.jpg
 format: jpg
 dimensions:
   width: 1500
   height: 2250
-alt: "An older bald man wearing glasses and a grey V-neck sweater, smiling slightly, against a dark grey background."
-description: "Portrait of an older bald man wearing glasses and a grey V-neck sweater over a light-blue shirt, smiling slightly, against a dark grey background. Portrait of one of the experts interviewed in the article."
+bytes: 216351
+alt: Portrait of an older bald man with glasses in a grey V-neck sweater.
+alt_ru: Портрет пожилого лысого мужчины в очках и сером свитере с V-образным вырезом.
+description: 'Photograph, portrait orientation: an older bald man with glasses in a grey V-neck sweater over a light-blue shirt, smiling slightly, on a dark grey background.'
+source_caption: null
+credit_line: null
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "## Special Opinion"
-  after: "- I myself experienced such states in my youth. Rarely does anyone enter lucid dreams spontaneously. 70% of young people have lucid dreams, but they disappear with age. Probably because the psyche becomes more stable...."
+  before: '## Special Opinion'
+  after: '- I myself experienced such states in my youth. Rarely does anyone enter lucid dreams spontaneously. 70% of young people have lucid dreams, but they disappear with age. Probably because the psyche becomes more stable....'

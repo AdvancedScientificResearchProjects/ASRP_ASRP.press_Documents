@@ -1,6 +1,6 @@
 # Bolsa de valores: ¿Qué es, tipos de plataformas de trading, cómo ganar dinero en ellas?
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: РИА Новости / ПРАЙМ (1prime.ru) · Published / Дата: 2023-08-18 · Original / Оригинал: [https://1prime.ru/articles/20230718/841076462.html](https://1prime.ru/articles/20230718/841076462.html) · Archived copy / Архивная копия: [https://web.archive.org/web/20231001043737/https://1prime.ru/articles/20230718/841076462.html](https://web.archive.org/web/20231001043737/https://1prime.ru/articles/20230718/841076462.html). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: РИА Новости / ПРАЙМ (1prime.ru)<br>Published / Дата: 2023-08-18<br>Original / Оригинал: [1prime.ru](https://1prime.ru/articles/20230718/841076462.html) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20231001043737/https://1prime.ru/articles/20230718/841076462.html)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 > **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
 
@@ -10,7 +10,7 @@ Una bolsa de valores — qué es en palabras simples, cómo funciona, qué tipos
 
 "Una bolsa de valores es una plataforma para realizar transacciones de compra y venta de diversos activos e instrumentos financieros, así como sus derivados en modos en línea y fuera de línea. En una bolsa, puede comprar o vender moneda, valores, materias primas y productos básicos, metales preciosos, recursos energéticos, etc.," comenta Vladimir Chernov, analista de Freedom Finance Global. Maxim Fedorov, asesor de inversiones de IC Fontvielle, señala que con el desarrollo de tecnologías de comercio remoto, la capacidad de utilizar instrumentos de bolsa se puso disponible para un amplio rango de personas.
 
-![](images/image-01/photo.jpg)
+<p align="center"><img src="images/image-01/photo.jpg" alt="Red Moscow Exchange logo sign on a building facade; a Kremlin tower at the end of the street." width="720"><br><sub>Fig. 1 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 ## Para qué se necesita
 
@@ -28,7 +28,7 @@ El primer intercambio fue fundado en 1585 en Frankfurt, el centro económico de 
 
 "Los intercambios tomaron un nuevo giro de desarrollo con la aparición del telégrafo, que creó la posibilidad de comercio rápido y eficiente. Durante este período, los intercambios se volvieron organizados y regulados," dice Natalia Timoshkina, asesora financiera independiente, experta en gestión de finanzas personales y familiares. "En 1792, apareció el mayor intercambio del mundo — la Bolsa de Valores de Nueva York, que mantiene una posición líder hoy. En el mercado financiero de Japón, la Bolsa de Valores de Tokio comenzó operaciones en 1878, donde las empresas más grandes de las regiones asiática y europea colocan sus valores. En los siglos XVIII-XIX, solo las empresas y ciudadanos con capital sustancial podían ser participantes en el comercio. El siglo XX llevó el mercado de valores a un nuevo nivel gracias a las plataformas de comercio electrónico, que simplificaron el proceso de comercio e incrementaron la liquidez del mercado.
 
-![](images/image-02/photo.jpg)
+<p align="center"><img src="images/image-02/photo.jpg" alt="Two dice, showing one and six pips, on a glowing blue screen with price lines." width="720"><br><sub>Fig. 2 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 Hoy, varios tipos de intercambios funcionan en el mundo y la participación en el comercio está disponible para todos a través de intermediarios — empresas de corretaje, donde cualquier ciudadano puede abrir una cuenta.
 
@@ -109,7 +109,7 @@ Los factores económicos, las condiciones del mercado, los eventos políticos pu
 
 Los organismos gubernamentales y supervisores regulan las actividades de los intercambios para asegurar la equidad, la transparencia y la protección de los intereses de todos los participantes del mercado. Establecen reglas y estándares, regulan la cotización de empresas, supervisan el cumplimiento de reglas comerciales y requisitos de transparencia de información, y toman medidas en caso de violaciones. Sergey Bylinkin señala que los inspectores de bolsa de valores y los organismos reguladores supervisan el cumplimiento de legislación y estándares para proteger los intereses de los participantes del mercado y asegurar su funcionamiento eficiente.
 
-![](images/image-03/photo.jpg)
+<p align="center"><img src="images/image-03/photo.jpg" alt="A 1-ruble coin standing on a stack of coins in front of an orange bar chart on a dark screen." width="720"><br><sub>Fig. 3 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 ## Ventajas y desventajas de los intercambios
 

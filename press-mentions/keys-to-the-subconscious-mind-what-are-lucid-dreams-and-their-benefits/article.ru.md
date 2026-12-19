@@ -1,6 +1,6 @@
 # Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Аргументы и факты — Самара · Author / Автор: Марина Куцина · Published / Дата: 2021-11-17 · Original / Оригинал: [https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny](https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny) · Archived copy / Архивная копия: [https://web.archive.org/web/20260414191605/https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny](https://web.archive.org/web/20260414191605/https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: Аргументы и факты — Самара<br>Author / Автор: Марина Куцина<br>Published / Дата: 2021-11-17<br>Original / Оригинал: [samara.aif.ru](https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20260414191605/https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 Одну треть своей жизни мы проводим во сне. Зигмунд Фрейд называл сон королевской дорогой в подсознание.
 
@@ -22,7 +22,7 @@
 
 Если говорить об осознанных сновидениях из моего личного опыта, есть разный диапазон овладения ОС. Максимальный срок - два года, когда человек при непрерывных попытках и дисциплине тренирует способность сознания просыпаться в момент сна. Это связано с тем, что на формирование новых нейронных связей нужно время.
 
-![](images/image-01/photo.jpg)
+<p align="center"><img src="images/image-01/photo.jpg" alt="Мужчина спит в кровати, над его головой нарисовано большое белое облако." width="640"><br><sub>Fig. 1 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 [Сон про не сон. Осознанные сновидения бывают реальнее действительности](https://aif.ru/health/life/son_pro_ne_son_osoznannye_snovideniya_byvayut_realnee_deystvitelnosti?from_inject=1)
 
@@ -41,7 +41,7 @@
 ## Особое мнение
 
 **
-![](images/image-02/photo.jpg)
+<img src="images/image-02/photo.jpg" alt="Портрет пожилого лысого мужчины в очках и сером свитере с V-образным вырезом." width="320"><br><sub>Fig. 2 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub><br>
 Владимир Дорохов, доктор биологических наук, заведующий лабораторией нейробиологии сна и бодрствования Института высшей нервной деятельности и нейрофизиологии РАН:**
 
 - Я сам в юности испытывал подобные состояния. Редко, кто входит в осознанные сновидения спонтанно. У 70% молодых людей бывают осознанные сновидения, но с возрастом исчезают. Вероятно, потому, что психика становится более устойчивой. Мне часто задают вопрос: зачем нужно исследовать ОС? Во-первых, это интересно. Есть ряд мифов, что в состоянии такого сна можно путешествовать по разным интересным местам, но это научно не доказано. Во-вторых, это изучение мозга человека в измененном состоянии сознания. Практика осознанных сновидений не приносит вреда. Но увлекаться не стоит. К примеру, есть спорт, а есть спорт высоких достижений, как последний влияет на здоровье, все знают. Нельзя практиковать осознанные сновидения в ущерб основному сну. Вообще сны не для того, чтобы их запоминали. Во сне мы решаем свои проблемы и вопросы, не зря же есть выражение «Утро вечера мудренее». Наш мозг - очень мощный компьютер, он обсчитывает разные варианты событий и выдает во сне образы. Это не просто физическое восстановление, а глубинный мыслительный процесс.
@@ -53,7 +53,7 @@
 ## Комменатрий
 
 **
-![](images/image-03/photo.jpg)
+<img src="images/image-03/photo.jpg" alt="Небольшой зернистый портрет мужчины с короткими тёмными волосами в тёмном пиджаке и полосатой рубашке; за ним на стене прибор." width="250"><br><sub>Fig. 3 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub><br>
 Александр Поляков, врач-психотерапевт высшей категории, сомнолог, руководитель лаборатории сна (г. Санкт-Петербург):**
 
 - Осознанные сновидения на самом деле не редкость. Существуют методики, связанные с механизмами обратной связи, которыми занимаются в США в институте Монро. Происходит вмешательство в сон, разрушение структуры быстрого сна, во время этого пациентов учат справляться с психологическими травмами. Есть данные, что при посттравматическом расстройстве такой подход помогает. Это один из методов психотерапии, который широко применяют в США для борьбы с кошмарными сновидениями у выживших после автокатастроф, у ветеранов войн, жертв терактов. Однако, на мой взгляд, суть этого вмешательства в природу сна еще не изучена, и пока неизвестно, чем это может в итоге закончиться. Не исключаю, что может появиться и бессонница. Некоторые мои коллеги также относятся настороженно к данному методу. Это очень тонкий подход, который находится на грани между нормой и патологией.

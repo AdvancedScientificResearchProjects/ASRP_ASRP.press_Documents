@@ -1,12 +1,12 @@
 # Why is the IQ Level Decreasing?
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Московская правда (mospravda.ru) · Published / Дата: 2023-05-17 · Original / Оригинал: [https://mospravda.ru/2023/05/17/686367/](https://mospravda.ru/2023/05/17/686367/). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: Московская правда (mospravda.ru)<br>Published / Дата: 2023-05-17<br>Original / Оригинал: [mospravda.ru](https://mospravda.ru/2023/05/17/686367/)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 > **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
 
 ***Scientists are sounding the alarm: the average IQ level of humanity is rapidly declining. But is this really true, why does the average intelligence coefficient decline year after year, and can the situation be fixed? Moscow Pravda found out about this from experts.***
 
-![intelligence, confusion, mind, Photo wayhomestudio / Freepik](images/image-01/photo.png)
+<p align="center"><img src="images/image-01/photo.png" alt="Young woman in a straw hat and young man in glasses, both shrugging, on a grey background." width="720"><br><sub>Fig. 1 · Photo: wayhomestudio / Freepik / Фото: wayhomestudio / Freepik (as printed / как в оригинале)</sub></p>
 
 IQ tests appeared at the dawn of the 20th century and remain popular today. They help determine the level of a person's mental abilities. A score of 90-110 points is considered normal, but today it would be appropriate to lower this threshold. What's going on? Scientists cite different reasons – from the general aging of humanity and the unwillingness of women with high IQ to have children to the reduction of brain volume and the use of gadgets.
 

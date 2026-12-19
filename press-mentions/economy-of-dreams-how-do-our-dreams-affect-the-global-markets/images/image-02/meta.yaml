@@ -2,16 +2,23 @@ id: img-economy-of-dreams-how-do-our-dreams-affect-the-global-markets-2
 type: figure
 article_id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
 figure_number: 2
-title: "Portrait of Anna Budanova, article contributor"
-caption: "Fig. 2. Studio headshot of a young woman with long wavy dark hair, smiling softly, in a white top."
+title: Studio portrait of a young woman
+caption: Fig. 2. Studio portrait of a young woman with long wavy dark hair, in a white top.
 asset: photo.webp
 format: webp
 dimensions:
   width: 900
   height: 900
-alt: "Studio headshot of a young woman with long wavy dark hair, smiling softly, in a white top."
-description: "Studio headshot of a young woman with long wavy dark hair, smiling softly, wearing a white top with a dark accent panel, against a plain light background. Portrait of one of the experts/commentators quoted in the article."
+bytes: 127786
+alt: Studio portrait of a young woman with long wavy dark hair, in a white top.
+alt_ru: Студийный портрет молодой женщины с длинными волнистыми тёмными волосами, в белом топе.
+description: 'Photograph, square: studio portrait of a young woman with long wavy dark hair in a white top with a dark panel, on a plain light background.'
+source_caption: null
+credit_line: 'Фото: Из личного архива Анны Будановой'
+credit_where: printed under the image on the original page
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "**Anna Budanova**, also a co-author and member of our group, went even further. She not only studied scientific articles and all LD induction methodologies described in them with effectiveness assessments, but also..."
-  after: "*Photo: [From the personal archive](https://aif.ru/) of Anna Budanova*"
+  before: '**Anna Budanova**, also a co-author and member of our group, went even further. She not only studied scientific articles and all LD induction methodologies described in them with effectiveness assessments, but also...'
+  after: '*Photo: [From the personal archive](https://aif.ru/) of Anna Budanova*'

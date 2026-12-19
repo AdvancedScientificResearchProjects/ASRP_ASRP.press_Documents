@@ -1,6 +1,6 @@
 # Die Traumwirtschaft. Wie beeinflussen unsere Träume die globalen Märkte?
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Аргументы и факты — Самара · Published / Дата: 2024-06-10 · Original / Оригинал: [https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki](https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki) · Archived copy / Архивная копия: [https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki](https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: Аргументы и факты — Самара<br>Published / Дата: 2024-06-10<br>Original / Оригинал: [samara.aif.ru](https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 > **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
 
@@ -54,13 +54,13 @@ Die Traumwirtschaft ist eine neue Realität, die auf die eine oder andere Weise 
 
 - Eine der Mitautorinnen des wirtschaftlichen Konzepts und ein Mitglied der Forschungsgruppe **Tatiana Burilova** hat vielleicht alle wichtigsten Empfehlungen studiert, die es in der Welt gibt. Vielleicht wäre diese Frage besser an sie zu richten. Nach ihrer Arbeit an [meiner Methodik zur LT-Induktion](https://www.researchgate.net/publication/370913525_Research_on_methods_of_inducing_lucid_dreaming_in_the_framework_of_Ban-chenko_Algorithm) beschloss sie, eine Untersuchung und einen Vergleich aller Methoden und Praktiken durchzuführen.
 
-![](images/image-01/photo.webp)
+<p align="center"><img src="images/image-01/photo.webp" alt="Woman resting her chin on her hand at a home desk, with headphones and a notebook; trees outside the window." width="320"><br><sub>Fig. 1 · Photo: from the personal archive of Tatiana Burilova / Фото: из личного архива Татьяны Буриловой (as printed / как в оригинале)</sub></p>
 
 *Foto: [Aus dem Privatarchiv](https://aif.ru) von Tatiana Burilova.*
 
 **Anna Budanova**, ebenfalls Mitautorin und Mitglied unserer Gruppe, ging noch weiter. Sie studierte nicht nur wissenschaftliche Artikel und alle darin beschriebenen LT-Induktionsmethoden mit Wirksamkeitsbewertungen, sondern führte auch persönlich ein Interview mit einem der führenden LT-Trainer, der mit dem Schweizer Olympiateam arbeitet.
 
-![](images/image-02/photo.webp)
+<p align="center"><img src="images/image-02/photo.webp" alt="Studio portrait of a young woman with long wavy dark hair, in a white top." width="360"><br><sub>Fig. 2 · Photo: from the personal archive of Anna Budanova / Фото: из личного архива Анны Будановой (as printed / как в оригинале)</sub></p>
 
 *Foto: [Aus dem Privatarchiv](https://aif.ru/) von Anna Budanova*
 
@@ -76,7 +76,7 @@ Was solltest du also häufiger essen, um luzide Träume zu sehen? Eigelb (Lebens
 
 Wir sind jetzt noch weiter gegangen und haben ein Ernährungssystem auf Grundlage des menschlichen Genetik-Codes und des Mikrobiom-Genetik-Codes entwickelt, das sogenannte Body Food System. Die Essenz des Systems besteht darin, dass die Ernährung individuell ausgewählt wird, basierend auf DNA-Tests des Mikrobioms und der menschlichen Genetik, für die effektivste LT-Induktion und Schlafqualität.
 
-![](images/image-03/photo.webp)
+<p align="center"><img src="images/image-03/photo.webp" alt="Diagram: a green hexagon with a brain at its centre, six head icons around it joined by wavy lines; labels read N=10–12 mW, L=300 m and N=10–11 mW, L=30 m." width="640"><br><sub>Fig. 3 · Photo: from the personal archive of Denis Banchenko / Фото: из личного архива Дениса Банченко (as printed / как в оригинале)</sub></p>
 
 *Foto: [Aus dem Privatarchiv](https://aif.ru) von Denis Banchenko*
 
@@ -96,7 +96,7 @@ Nebenbei bemerkt, der Forscher auf dem Gebiet der Atemwissenschaft und Atempraxi
 
 Seine Forschung unterstreicht die Bedeutung von Atemtechniken in der modernen Wissenschaft und ihr Potenzial zur Verbesserung der Lebensqualität und zur Erweiterung des Bewusstseins, einschließlich der Fähigkeit zu luziden Träumen.
 
-![](images/image-04/photo.webp)
+<p align="center"><img src="images/image-04/photo.webp" alt="Selfie of a bearded man with a hair bun and a patterned scarf, red rock formations behind him at dusk." width="360"><br><sub>Fig. 4 · Photo: from the personal archive of Igor Sibir / Фото: из личного архива Игоря Сибири (as printed / как в оригинале)</sub></p>
 
 *Foto: [Aus dem Privatarchiv](https://aif.ru) von Igor Siberia*
 
@@ -106,7 +106,7 @@ Seine Forschung unterstreicht die Bedeutung von Atemtechniken in der modernen Wi
 
 Im Wesentlichen ist LT zusammen mit, sagen wir, Meditationspraktiken, die von Professor Kaplan erforscht werden, direkter Zugang zum neuronalen Netzwerk, das unsere Persönlichkeit, unser Bewusstsein und Unterbewusstsein bildet. Neue Entdeckungen erwarten uns! Ich denke, dass sehr bald beispielsweise ein Spezialist für Schutz und Sicherheit des Unterbewusstseins, ein Neuro-Ingenieur für Persönlichkeits-Umformatierung und Bewusstseinsfunktions-Erweiterung usw. erscheinen wird.
 
-![](images/image-05/photo.webp)
+<p align="center"><img src="images/image-05/photo.webp" alt="Studio portrait of a young man with short dark hair in a black hoodie, on a light background." width="320"><br><sub>Fig. 5 · Photo: from the personal archive of Mykhailo Kapustin / Фото: из личного архива Mykhailo Kapustin (as printed / как в оригинале)</sub></p>
 
 *Foto: [Aus dem Privatarchiv](https://aif.ru) Mykhailo Kapustin*
 

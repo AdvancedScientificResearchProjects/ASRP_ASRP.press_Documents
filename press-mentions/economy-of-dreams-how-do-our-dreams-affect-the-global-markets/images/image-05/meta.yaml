@@ -2,16 +2,23 @@ id: img-economy-of-dreams-how-do-our-dreams-affect-the-global-markets-5
 type: figure
 article_id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
 figure_number: 5
-title: "Synchronized-brainwave diagram"
-caption: "Fig. 5. Infographic of a hexagon with a human brain at its center, surrounded by six small brain icons connected by wavy lines."
+title: Studio portrait of a young man in a hoodie
+caption: Fig. 5. Studio portrait of a young man with short dark hair in a black hoodie, on a light background.
 asset: photo.webp
 format: webp
 dimensions:
   width: 900
   height: 1200
-alt: "Infographic of a hexagon with a human brain at its center, surrounded by six small brain icons connected by wavy lines."
-description: "Infographic of a green hexagon with a large stylized human brain at its center, surrounded by six small brain icons connected by wavy blue lines, annotated with technical labels (N=10-12 mW, L=300m, etc.). Diagram illustrating a conceptual model of synchronized/shared brainwave activity, tied to the article's discussion of brain research."
+bytes: 193414
+alt: Studio portrait of a young man with short dark hair in a black hoodie, on a light background.
+alt_ru: Студийный портрет молодого человека с короткими тёмными волосами в чёрной толстовке, на светлом фоне.
+description: 'Photograph, portrait orientation: studio portrait of a young man with short dark hair in a black hoodie, on a plain light background.'
+source_caption: null
+credit_line: 'Фото: Из личного архива Mykhailo Kapustin'
+credit_where: printed under the image on the original page
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "In essence, LD, along with, say, meditative practices studied by Professor Kaplan, is direct access to the neural network that forms our personality, consciousness, and subconscious. New discoveries await us! I think..."
-  after: "*Photo: [From the personal archive](https://aif.ru) Mykhailo Kapustin*"
+  before: In essence, LD, along with, say, meditative practices studied by Professor Kaplan, is direct access to the neural network that forms our personality, consciousness, and subconscious. New discoveries await us! I think...
+  after: '*Photo: [From the personal archive](https://aif.ru) Mykhailo Kapustin*'
