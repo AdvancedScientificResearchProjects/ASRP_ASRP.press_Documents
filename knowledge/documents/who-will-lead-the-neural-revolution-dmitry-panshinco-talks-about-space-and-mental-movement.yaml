@@ -63,7 +63,8 @@ document:
     note_en: Another piece in Argumenty i Fakty Samara involving the same speaker's research area.
     note_ru: Другая публикация в «Аргументах и фактах — Самара» о сфере исследований того же спикера.
     evidence: thematic
-  links_research: []
+  links_research:
+  - {target: 'axionetic-art:(private finding)', relation: same_topic}
   links_other_hubs:
   - target: 'company: SMP Robotics Systems Corp'
     relation: mentions
@@ -75,10 +76,6 @@ document:
       in the Samara 'Economy of dreams' piece.
     note_ru: Названа в досье как руководимая спикером (строка 88); название совпадает с названием исследовательской группы
       в самарском материале «Экономика сновидений».
-  - target: 'research: axionetic-art:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - The folder name and metadata titles name 'Dmitry Panshinco' while the text names Denis Banchenko; the slug is a metadata
     mismatch to be resolved.

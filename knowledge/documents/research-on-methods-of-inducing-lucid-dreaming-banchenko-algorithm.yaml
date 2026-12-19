@@ -26,12 +26,9 @@ document:
   shielding_en: null
   shielding_ru: null
   links_internal: []
-  links_research: []
-  links_other_hubs:
-  - target: 'research: banchenko-dream-research:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  links_research:
+  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  links_other_hubs: []
   open_questions_en:
   - The paper's results are not archived here.
   - 'Publication date: received 10 March 2023, published 24 March 2023.'

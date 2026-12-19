@@ -71,16 +71,13 @@ document:
     note_en: Another item in the same outlet (Moskovskaya Pravda).
     note_ru: Другая публикация в том же издании (Московская правда).
     evidence: thematic
-  links_research: []
+  links_research:
+  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
   links_other_hubs:
   - target: 'conference: SPCN 2022, St Petersburg'
     relation: mentions
     note_en: Venue of the team's report on body rhythms.
     note_ru: Площадка доклада команды о ритмах организма.
-  - target: 'research: banchenko-dream-research:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Which American daylight study did the editor mean (line 9)?
   - What is the SPCN 2022 report (title, authors, text) and does it state the disease-prediction claim?

@@ -65,16 +65,13 @@ document:
     note_en: 'Same theme: synchronising dreams between people.'
     note_ru: 'Та же тема: синхронизация снов между людьми.'
     evidence: thematic
-  links_research: []
+  links_research:
+  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
   links_other_hubs:
   - target: 'osf: https://osf.io/bkfhx'
     relation: cites
     note_en: OSF record of the dream-synchronisation study, linked in line 13.
     note_ru: Запись OSF об исследовании синхронизации снов, ссылка в строке 13.
-  - target: 'research: banchenko-dream-research:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Is the OSF record the same paper as the hub pilot, and does it contain the confirmation and the significant accuracy increase
     the article states?

@@ -59,20 +59,14 @@ document:
     note_en: Banchenko lists the SeverPost piece 'Эксперт рассказал, что поможет уснуть в полярный день'.
     note_ru: Банченко приводит материал «СеверПост» «Эксперт рассказал, что поможет уснуть в полярный день».
     evidence: article.ru.md:43
-  links_research: []
+  links_research:
+  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: 'asrp-drift:(private finding)', relation: same_topic}
   links_other_hubs:
   - target: 'media: Argumenty i Fakty piece ''Бессонница не приговор. Что делать, если не получается заснуть?'''
     relation: cites
     note_en: Listed by Banchenko (line 39); no matching press-corner document.
     note_ru: Приведён Банченко (строка 39); подходящего документа в уголке прессы нет.
-  - target: 'research: banchenko-dream-research:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
-  - target: 'research: asrp-drift:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - What are the sample, design and numbers behind 'the first hypothesis was confirmed' and the 'statistically significant
     increase in accuracy'?

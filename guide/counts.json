@@ -108,8 +108,10 @@
    "E4": 0
   },
   "findings": 875,
-  "links_research": 0,
-  "links_research_by_relation": {},
+  "links_research": 34,
+  "links_research_by_relation": {
+   "same_topic": 34
+  },
   "pieces_without_record": 6,
   "record_status": {
    "open": 177,

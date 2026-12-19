@@ -44,12 +44,9 @@ document:
     note_en: Another piece with Banchenko on sleep and health.
     note_ru: Другой материал с Банченко о сне и здоровье.
     evidence: thematic
-  links_research: []
-  links_other_hubs:
-  - target: 'research: banchenko-dream-research:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  links_research:
+  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  links_other_hubs: []
   open_questions_en:
   - No byline is printed; the author of the news item is unknown.
   - The melatonin-to-cancer statement has no source; any later reading would need independent medical literature.
