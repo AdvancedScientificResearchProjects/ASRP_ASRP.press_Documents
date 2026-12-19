@@ -1,3 +1,6 @@
+> **Superseded on 2026-12-19.** Patent, organization and count statements below are outdated; see [README.md](../README.md).
+> **Заменено 2026-12-19.** Сведения о патентах, организации и количествах ниже устарели; см. [README.md](../README.md).
+
 # ASRP PRESS ARCHIVE
 
 <!-- asrp.memory:passport -->
@@ -153,18 +156,7 @@ asrp.press/
 
 </div>
 
-> **EN / RU:** This press archive is **not** the subject of any patent filing — it is a record of media coverage, not intellectual property. The table below lists the ASRP organization's grounding patents for cross-reference only.
-> Этот пресс-архив **не** является объектом патентной заявки — это запись медийного освещения, а не интеллектуальная собственность. Таблица ниже приводит патенты-основания организации ASRP только для перекрёстной ссылки.
-
-| Patent / Патент | Application / Заявка | Link / Ссылка |
-|----------------|---------------------|---------------|
-| **Fractal Biomedical System / Фрактальная биомедицинская система** | KZ 2025/1095.1 | [View / Просмотр](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
-| **ASRP.art / ПНИР.искусство** | KZ 2025/0592.1 + PCT | [View / Просмотр](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
-| **ASRP.drift / ПНИР.дрифт** | KZ 413554 | [View / Просмотр](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
-| **GFS / ГСП** | KZ 2025/1096.1 | [View / Просмотр](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
-| **Biophotonic Neurodiagnostic / Биофотонная нейродиагностика** | KZ 2025/1097.1 | [View / Просмотр](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
-| **Inspira-X / Инспира-X** | KZ 2025/0914.1 | [View / Просмотр](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
-| **Body Food System / Система питания организма** | _pending / ожидается_ | [View / Просмотр](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) |
+[removed: outdated, see README.md]
 
 > **Patent status note / Примечание о статусе патентов:** applications are provisional/pending unless granted; patent status is not asserted as confirmed. / Заявки являются предварительными/на рассмотрении, пока не выдан патент; статус патента не утверждается как подтверждённый.
 
@@ -180,8 +172,7 @@ asrp.press/
 
 | Field / Поле | Value / Значение |
 |--------------|------------------|
-| **Organization / Организация** | ТОО "Перспективные Научно-Исследовательские Разработки" / Advanced Scientific Research Projects LLP |
-| **Country / Страна** | Republic of Kazakhstan / Республика Казахстан |
+[removed: outdated, see README.md]
 | **Website / Веб-сайт** | [asrp.tech](https://asrp.tech) |
 | **Email / Эл. почта** | info@asrp.tech |
 

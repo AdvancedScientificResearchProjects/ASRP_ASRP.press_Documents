@@ -14,9 +14,10 @@ because of this repository's base, none loosens a check:
     .asrp/knowledge-views.yaml, data/press.jsonld, and the licence files LICENSE, LICENSE-code, NOTICE.md.
   * H8 checks the press archive's own computed numbers (tools/showcase/showcase_facts.py).
   * Base: commit showcase_facts.BASE_SHA (main after the knowledge corner and the 61 entries). No tag is needed.
-  * metadata.yaml (the passport) is generated as well; it and README.md are archived byte for byte (H5), after one
-    documented redaction: links to private repositories listed in tools/showcase/redactions.json become plain text.
-    The redaction is applied identically to the base blob, so H5-H7 compare against the redacted base.
+  * metadata.yaml (the passport) is generated as well; it and README.md are archived byte for byte (H5), after the
+    documented redactions of tools/showcase/redactions.json: links to private repositories become plain text (applied
+    identically to the base blob, so H5-H7 compare against the redacted base); and, in the archived copy only, a
+    "superseded" notice on top and each listed block of outdated statements replaced by one line (H5 only).
   * The content folders press-mentions/ and knowledge/ belong to the archive, not to this layer: files there may be
     added or changed (new entries, regenerated index.json, corrected records) without failing H2-H4; a base file
     there may still not be deleted or renamed. So the gate keeps passing as the archive grows.
@@ -27,7 +28,8 @@ Hard checks (exit 1 on any failure):
   H2 every path of the base exists at the ref with the same blob id, except the rewritten files and content folders
   H3 the only modified files are README.md, README.ru.md, metadata.yaml and content files; nothing deleted or renamed
   H4 every added path lies under archive/, guide/, tools/, tests/, a content folder or is a standard repository file
-  H5 archive/ README and passport are byte-identical to the base blobs after the redactions (every redaction used)
+  H5 archive/ README and passport are byte-identical to the base blobs after the redactions and the superseded
+     notice (every redaction used)
   H6 every link / image target of the old README is present in the new README.md and README.ru.md
   H7 every segment of the old README is present in the new README of the same language, or waived with a reason
   H8 computed numbers on the pages equal the repository files
@@ -88,6 +90,40 @@ def redact(name, data):
         if n:
             used.add(r["name"])
     return text.encode("utf-8"), used
+
+
+def supersede(name, data):
+    """Archived copy of `name` (bytes, links already redacted): the superseded notice of tools/showcase/redactions.json
+    on top, each listed block of outdated statements (whole lines from `first` through `last`, matched by line prefix,
+    `first` exactly once) replaced by one line. Returns (bytes, ids of the blocks that matched)."""
+    sup = REDACTIONS.get("superseded", {})
+    spec = sup.get("files", {}).get(name)
+    if not spec:
+        return data, set()
+    lines, used = data.decode("utf-8").split("\n"), set()
+    for b in spec["blocks"]:
+        starts = [i for i, line in enumerate(lines) if line.startswith(b["first"])]
+        if len(starts) != 1:
+            continue
+        i = starts[0]
+        ends = [j for j in range(i, len(lines)) if lines[j].startswith(b.get("last", b["first"]))]
+        if not ends:
+            continue
+        lines[i:ends[0] + 1] = [b.get("replacement", sup["placeholder"])]
+        used.add(f"{name}:{b['first']}")
+    return (spec["notice"] + "\n".join(lines)).encode("utf-8"), used
+
+
+def supersede_ids():
+    sup = REDACTIONS.get("superseded", {}).get("files", {})
+    return {f"{n}:{b['first']}" for n, spec in sup.items() for b in spec["blocks"]}
+
+
+def archived(name, data):
+    """The bytes archive/ must hold for base blob `name`: private links redacted, then superseded. (bytes, used)."""
+    red, used = redact(name, data)
+    out, more = supersede(name, red)
+    return out, used | more
 
 
 def check(name, ok, detail=""):
@@ -229,10 +265,10 @@ def main():
     ok5, used = True, set()
     for name, arch in ARCHIVE.items():
         a = git("cat-file", "blob", f"{ref}:{arch}", raw=True) if arch in t1 else None
-        b, u = redact(name, git("cat-file", "blob", f"{base}:{name}", raw=True))
+        b, u = archived(name, git("cat-file", "blob", f"{base}:{name}", raw=True))
         used |= u
         ok5 &= a == b
-    unused = sorted({r["name"] for r in REDACTIONS["private_repositories"]} - used)
+    unused = sorted(({r["name"] for r in REDACTIONS["private_repositories"]} | supersede_ids()) - used)
     check("H5 archived README and passport byte-identical to base (after redactions.json)", ok5 and not unused,
           f"unused redactions: {unused}" if unused else "")
 

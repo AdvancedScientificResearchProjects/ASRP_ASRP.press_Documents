@@ -48,15 +48,18 @@ class ShowcaseTests(unittest.TestCase):
             self.assertIn(f"| {f['k']['findings']} |", text)
 
     def test_archive_is_byte_identical(self):
-        """The archive equals the base blob after the documented private-link redactions, and every redaction is used."""
+        """The archive equals the base blob after the documented redactions (private links, superseded notice and
+        blocks), and every redaction is used."""
         used = set()
         for name, arch in V.ARCHIVE.items():
             old = subprocess.run(["git", "-C", str(ROOT), "show", f"{F.base_ref()}:{name}"], capture_output=True, check=True).stdout
             red, u = V.redact(name, old)
+            self.assertEqual(V.redact(name, red)[0], red)  # the link redaction is idempotent
+            arch_bytes, u = V.archived(name, old)
             used |= u
-            self.assertEqual((ROOT / arch).read_bytes(), red)
-            self.assertEqual(V.redact(name, red)[0], red)  # idempotent: a shallow clone rebuilds the same bytes
-        self.assertEqual(used, {r["name"] for r in V.REDACTIONS["private_repositories"]})
+            self.assertEqual((ROOT / arch).read_bytes(), arch_bytes)
+            self.assertTrue(arch_bytes.decode("utf-8").startswith(V.REDACTIONS["superseded"]["files"][name]["notice"]))
+        self.assertEqual(used, {r["name"] for r in V.REDACTIONS["private_repositories"]} | V.supersede_ids())
 
     def test_new_relative_links_and_anchors_resolve(self):
         tracked = set(F.git("ls-files").splitlines())

@@ -98,7 +98,7 @@ media-article 10 · book 9 · web 7 · tradition 5 · asrp-study 5 · report 5 �
 | `asrp-body-food-system-record` (US Copyright Office record) | 2 | the BFS concept; a registration, not a patent |
 | `banchenko-market-paper` (ASRP study) | 2 | the "Banchenko Market"; 6 findings |
 
-Likely shared works kept as separate records (not merged; see owner items): Freud (`freud-royal-road-keys-aif`,
+Likely shared works kept as separate records (not merged; see open questions): Freud (`freud-royal-road-keys-aif`,
 `mot-freud-1900`), the Blokhin concept (`tp-blokhin-concept`, `ed-blokhin-concept`), the February 2019 MoD journal article
 (`nrev-armeyskiy-vestnik-2019`, `ed-army-collection-2019`), Finnish diet studies (`finland-and-other-country-nutrition-studies`,
 `finland-diet-studies`), anapanasati (`anapanasati-yoga-tradition`, `mp-anapanasati`).
@@ -239,13 +239,13 @@ Claims were built only on findings with `record_status` proven or stated. Recurr
 findings were left out: the ultraviolet inconsistency (2 documents), "anyone can learn within two years", the 5D dream,
 Dorokhov's "no harm" (carried only via the inconsistency record), the herb and diet lists of the 2023 market digest.
 
-## For the owner / Для владельца
+## Open questions / Открытые вопросы
 
 - `sources.yaml`: `pr-preprint` has no `asrp_ref`; `banchenko-lucid-dream-market-review` is probably ASRP's market paper (same
-  journal issue, same lists) — identify and set `asrp_ref`; decide merges of the five likely-shared pairs above.
+  journal issue, same lists): not yet identified, so no `asrp_ref` is set. Whether to merge the five likely-shared pairs above is open.
 - Same insomnia text recorded as own-text/proven in one document and study-text/stated in the other (`c-insomnia-explainer-reused`).
 - Archive dates differ from live pages for 3 tproger and 2 1prime items and the postnews title/date (browser check); the
   dated claims use archive dates.
 - Two OSF records for the sync study (`tp-osf-study`, `pr-preprint`); the 2023 column reports results before the January 2024
-  preprint — check record dates before any outside use.
-- Health statements (pharmacy melatonin and cancer; lucid-dream health powers) and any `external: ok` use go through owner proposals.
+  preprint; the record dates are unchecked and need checking before any outside use.
+- Health statements (pharmacy melatonin and cancer; lucid-dream health powers) and any `external: ok` use are not cleared for outside use; each needs a separate review first.

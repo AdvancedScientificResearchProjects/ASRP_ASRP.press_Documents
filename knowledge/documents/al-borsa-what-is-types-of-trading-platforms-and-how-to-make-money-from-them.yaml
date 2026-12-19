@@ -60,13 +60,13 @@ document:
   open_questions_en:
   - 'Which date is right: 2023-08-18 (meta) or 2023-07-18 (URL, status note)?'
   - Does the original 1prime.ru text print the 'Advaced Scientific Reserch Projects' spelling or is it a copy error?
-  - Banchenko's expertise in exchange trading is not shown in the piece; whether to keep his role as 'head of the group' in
-    memory is for the owner.
+  - Banchenko's expertise in exchange trading is not shown in the piece; should his role as 'head of the group' be kept in
+    the records?
   open_questions_ru:
   - 'Какая дата верна: 2023-08-18 (meta) или 2023-07-18 (URL, примечание статуса)?'
   - Печатает ли оригинал 1prime.ru написание «Advaced Scientific Reserch Projects» или это ошибка копии?
   - Компетентность Банченко в биржевой торговле в материале не показана; сохранять ли его должность «руководитель группы»
-    в памяти — решение владельца.
+    в записях?
   verification:
     semantic: pending
     verified_by: null

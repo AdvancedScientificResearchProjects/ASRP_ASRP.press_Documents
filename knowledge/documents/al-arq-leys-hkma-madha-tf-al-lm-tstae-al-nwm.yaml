@@ -63,11 +63,11 @@ document:
     note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - The original publication was not found; is this text identical to what was published (EN/ES/DE translations were not read)?
-  - Does 'psychokinetic' as a title of the author belong in memory (owner decision)?
+  - Should 'psychokinetic' be kept as the author's title in the records?
   - Which research stands behind the heredity claim and the retina near-infrared and near-ultraviolet mechanism?
   open_questions_ru:
   - Первоисточник публикации не найден; совпадает ли этот текст с опубликованным (переводы EN/ES/DE не читались)?
-  - Уместно ли «психокинетик» как титул автора в памяти (решение владельца)?
+  - Сохранять ли «психокинетик» как титул автора в записях?
   - Какие исследования стоят за утверждением о наследственности и механизмом ближнего ИК/УФ на сетчатке?
   verification:
     semantic: pending

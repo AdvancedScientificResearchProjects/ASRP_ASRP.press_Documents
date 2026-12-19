@@ -53,6 +53,11 @@ def esc(s):
     return str(s).replace("|", "\\|").strip()
 
 
+def no_outlet(m):
+    """True when meta.yaml records no outlet: empty, or a "not found ..." value such as "not found (self-hosted only)"."""
+    return not m.get("outlet") or str(m["outlet"]).strip().lower().startswith("not found")
+
+
 def label(m):
     tp = m.get("attribution") == "third-party"
     head = ("**Third-party material, kept for the record / Материал третьего лица, приводится для архива.**" if tp else
@@ -64,7 +69,14 @@ def label(m):
     parts.append(f"Original / Оригинал: {link(m['original_source_url']) if m.get('original_source_url') else 'not found / не найден'}")
     if m.get("archive_url"):
         parts.append(f"Archived copy / Архивная копия: {link(m['archive_url'])}")
-    if tp:
+    if tp and no_outlet(m):
+        # outlet "not found (...)": no outlet is known, so the label must not say an outlet wrote the text
+        tail = ["No outlet is known for this text. Statements about ASRP in it are kept as the text has them; ASRP has not "
+                "verified them / Издание этого текста не известно. Утверждения об ASRP в нём приводятся так, как в тексте; "
+                "ASRP их не проверяла.",
+                "Rights stay with the author, not licensed by ASRP / Права у автора, ASRP их не лицензирует.",
+                f"[NOTICE](../../NOTICE.md) · {CONTACT}"]
+    elif tp:
         tail = ["Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them "
                 "/ Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.",
                 "Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.",

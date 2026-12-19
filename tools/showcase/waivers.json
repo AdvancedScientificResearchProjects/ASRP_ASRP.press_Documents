@@ -1208,6 +1208,78 @@
    "line": 166,
    "text": "[Просмотр](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent)",
    "reason": "Текст ссылки называет предмет («Репозиторий заявителя: …») вместо шести одинаковых «Просмотр» (ревью доступности 2026-12-19); адрес не изменился."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 123,
+   "text": "ИССЛЕДОВАТЕЛЬСКИЙ",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 123,
+   "text": "Только команда",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
+  },
+  {
+   "file": "README.md",
+   "line": 123,
+   "text": "Research data",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 123,
+   "text": "Исследовательские данные",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 124,
+   "text": "ОГРАНИЧЕННЫЙ",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 124,
+   "text": "Основная команда",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
+  },
+  {
+   "file": "README.md",
+   "line": 124,
+   "text": "Sensitive analysis",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 124,
+   "text": "Конфиденциальный анализ",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
+  },
+  {
+   "file": "README.md",
+   "line": 125,
+   "text": "Director Only",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 125,
+   "text": "Только директор",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
+  },
+  {
+   "file": "README.md",
+   "line": 125,
+   "text": "Director-level review only",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 125,
+   "text": "Только обзор уровня директора",
+   "reason": "Data classification levels that do not apply to this archive (everything here is PUBLIC); only the PUBLIC row is kept on the README (final audit, 2026-12-19)."
   }
  ]
 }

@@ -57,11 +57,11 @@ document:
     note_ru: В тексте есть блок «Справка АиФ», так что материал, вероятно, из АиФ, но meta.yaml говорит, что оригинал не найден.
   open_questions_en:
   - 'The original publication was not found (meta: not found, self-hosted only); the date and outlet are unconfirmed.'
-  - Statements on legality of NFT ownership, tax visibility and investing are recorded as stated; they are for the owner.
+  - Statements on legality of NFT ownership, tax visibility and investing are recorded as stated; they are not assessed here.
   - The article says 'since the start of the year' and a forecast for 2022; the date 2022-09-23 is consistent but unverified.
   open_questions_ru:
   - 'Оригинал публикации не найден (meta: not found, self-hosted only); дата и издание не подтверждены.'
-  - Высказывания о юридической силе NFT, видимости для налоговых органов и инвестициях записаны как заявленные; они для владельца.
+  - Высказывания о юридической силе NFT, видимости для налоговых органов и инвестициях записаны как заявленные; здесь они не оцениваются.
   - В тексте «с начала года» и прогноз на 2022 год; дата 2022-09-23 согласуется, но не проверена.
   verification:
     semantic: pending
