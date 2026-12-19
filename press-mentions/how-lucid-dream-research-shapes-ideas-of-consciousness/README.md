@@ -1,9 +1,9 @@
-[← Media Mentions](../README.md)
+[ASRP press archive](../../README.md) › [Press mentions](../README.md) › [Catalog, 2025](../../guide/CATALOG.md#2025) · [Каталог, 2025](../../guide/CATALOG.ru.md#2025)
 
 # How Scientific Research on Lucid Dreams Shapes Ideas about Consciousness
-> **ASRP publication / Публикация ASRP.** Outlet / Издание: dzen.ru — авторский канал «Денис Банченко» (5 подписчиков) · Author / Автор: Denis Banchenko (channel) · Published / Дата: 2025-05-07 · Original / Оригинал: [https://dzen.ru/a/aBpwVdaRIgERSKBK](https://dzen.ru/a/aBpwVdaRIgERSKBK). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+> **ASRP publication / Публикация ASRP.**<br>Outlet / Издание: dzen.ru — авторский канал «Денис Банченко» (5 подписчиков)<br>Author / Автор: Denis Banchenko (channel)<br>Published / Дата: 2025-05-07<br>Original / Оригинал: [dzen.ru](https://dzen.ru/a/aBpwVdaRIgERSKBK)<br>Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены.<br>[NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
-**Original source:** [https://dzen.ru/a/aBpwVdaRIgERSKBK](https://dzen.ru/a/aBpwVdaRIgERSKBK) (live)
+**Original source:** [dzen.ru](https://dzen.ru/a/aBpwVdaRIgERSKBK) (live)
 
 **Status:** `live` — The page was opened in a browser on 2026-12-14 but could not be re-fetched by script (anti-bot stub, no archive copy). Author column of the ASRP founder on his own channel at a blogging platform; date from page markup.
 

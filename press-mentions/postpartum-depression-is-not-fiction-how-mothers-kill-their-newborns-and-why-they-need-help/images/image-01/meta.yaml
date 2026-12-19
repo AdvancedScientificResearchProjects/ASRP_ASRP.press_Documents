@@ -2,16 +2,22 @@ id: img-postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and
 type: figure
 article_id: postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help
 figure_number: 1
-title: "Mother with baby, cover image"
-caption: "Fig. 1. A woman sitting by a crib, holding a sleeping baby, resting her head on her hand with a worried expression."
+title: Woman holding a sleeping baby by a cot
+caption: Fig. 1. Woman in an armchair by a cot, holding a sleeping baby and resting her head on her hand.
 asset: photo.jpeg
 format: jpeg
 dimensions:
   width: 500
   height: 281
-alt: "A woman sitting by a crib, holding a sleeping baby, resting her head on her hand with a worried expression."
-description: "A woman sitting in a chair beside a crib, holding a sleeping baby, resting her head on her hand with a worried, distant expression; dim indoor lighting. Cover image for the article on postpartum depression, depicting a mother in emotional distress."
+bytes: 19743
+alt: Woman in an armchair by a cot, holding a sleeping baby and resting her head on her hand.
+alt_ru: Женщина в кресле у детской кроватки держит спящего младенца, подперев голову рукой.
+description: 'Photograph, landscape: a woman sitting in an armchair beside a cot, holding a sleeping baby and resting her head on her hand; dim indoor light.'
+source_caption: 'Послеродовая депрессия не выдумка: как матери убивают своих новорожденных детей и почему им нужна помощь'
+credit_line: null
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "# Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help"
-  after: "**In post-Soviet society, postpartum depression is considered not so much a serious problem as rather an invented one. Women have been giving birth for centuries, the narrative goes, and there were never any problems,..."
+  before: '# Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help'
+  after: '**In post-Soviet society, postpartum depression is considered not so much a serious problem as rather an invented one. Women have been giving birth for centuries, the narrative goes, and there were never any problems,...'

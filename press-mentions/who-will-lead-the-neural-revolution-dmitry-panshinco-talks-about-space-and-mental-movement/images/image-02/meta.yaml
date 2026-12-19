@@ -2,16 +2,22 @@ id: img-who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-a
 type: figure
 article_id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
 figure_number: 2
-title: "Earth's atmosphere from orbit"
-caption: "Fig. 2. View of Earth's curved horizon and cloud cover from orbit."
+title: Earth's horizon with cloud cover
+caption: Fig. 2. Curved horizon of the Earth with cloud cover against a black sky.
 asset: photo.jpg
 format: jpg
 dimensions:
   width: 200
   height: 133
-alt: "View of Earth's curved horizon and cloud cover from orbit."
-description: "View of Earth's curved horizon and cloud cover from orbit, photographed from a spacecraft or satellite. Illustrates the article's discussion of space, referenced in the interview about space and 'mental movement'."
+bytes: 7116
+alt: Curved horizon of the Earth with cloud cover against a black sky.
+alt_ru: Изогнутый горизонт Земли с облачным покровом на фоне чёрного неба.
+description: 'Small photograph, landscape: the curved horizon of the Earth with cloud cover against a black sky.'
+source_caption: null
+credit_line: null
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "- The Russian Federation is among the top three leaders alongside the USA and China. Actually, when it comes to deep space, it is difficult to single out any clear leaders; all deep space exploration projects are..."
-  after: "Related article"
+  before: '- The Russian Federation is among the top three leaders alongside the USA and China. Actually, when it comes to deep space, it is difficult to single out any clear leaders; all deep space exploration projects are...'
+  after: Related article

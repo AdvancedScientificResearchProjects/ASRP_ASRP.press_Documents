@@ -2,16 +2,23 @@ id: img-economy-of-dreams-how-do-our-dreams-affect-the-global-markets-3
 type: figure
 article_id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
 figure_number: 3
-title: "Portrait of Denis, article contributor, in the desert"
-caption: "Fig. 3. A man with a man-bun and beard, wearing a patterned scarf, standing in front of red-rock desert mountains at dusk."
+title: 'Diagram: hexagon with a brain and six heads'
+caption: 'Fig. 3. Diagram: a green hexagon with a brain at its centre, six head icons around it joined by wavy lines; labels read N=10–12 mW, L=300 m and N=10–11 mW, L=30 m.'
 asset: photo.webp
 format: webp
 dimensions:
   width: 640
   height: 425
-alt: "A man with a man-bun and beard, wearing a patterned scarf, standing in front of red-rock desert mountains at dusk."
-description: "Selfie of a man with a man-bun and beard, wearing a patterned scarf, standing in front of red-rock desert mountains at dusk (Sedona-style landscape). Portrait of one of the experts/commentators quoted in the article."
+bytes: 82830
+alt: 'Diagram: a green hexagon with a brain at its centre, six head icons around it joined by wavy lines; labels read N=10–12 mW, L=300 m and N=10–11 mW, L=30 m.'
+alt_ru: 'Схема: зелёный шестиугольник с мозгом в центре, вокруг шесть иконок голов, соединённых волнистыми линиями; подписи «N=10–12 мВт, L=300м» и «N=10–11 мВт, L=30м».'
+description: 'Drawing on a blue background: a green hexagon with a coloured brain at its centre and six head icons with yellow brains around it, joined by wavy lines; small labels read N=10–12 мВт, L=300м and N=10–11 мВт, L=30м.'
+source_caption: null
+credit_line: 'Фото: Из личного архива Дениса Банченко'
+credit_where: printed under the image on the original page
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "We have now gone further and developed a nutrition system based on human genetic code and microbiome genetic code, the so-called Body Food System. The essence of the system is that diet is selected individually, based..."
-  after: "*Photo: [From the personal archive](https://aif.ru) of Denis Banchenko*"
+  before: We have now gone further and developed a nutrition system based on human genetic code and microbiome genetic code, the so-called Body Food System. The essence of the system is that diet is selected individually, based...
+  after: '*Photo: [From the personal archive](https://aif.ru) of Denis Banchenko*'

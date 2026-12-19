@@ -1,12 +1,12 @@
 # Wer wird die Neurorevolution anführen? Denis Banchenko über Kosmos und Psychokinese
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Аргументы и факты — Самара · Author / Автор: Марина Куцина · Published / Дата: 2021-08-10 · Original / Оригинал: [https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike](https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike) · Archived copy / Архивная копия: [https://web.archive.org/web/20260415001256/https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike](https://web.archive.org/web/20260415001256/https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: Аргументы и факты — Самара<br>Author / Автор: Марина Куцина<br>Published / Дата: 2021-08-10<br>Original / Оригинал: [samara.aif.ru](https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20260415001256/https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 > **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
 
 Das Jahr 2021 wurde in unserem Land zum Jahr der Wissenschaft und Technologie erklärt. Es ist kein Geheimnis, dass wirtschaftliche Durchbrüche und komfortables Leben nur mit einem hohen Grad wissenschaftlicher Entwicklung möglich sind.
 
-![](images/image-01/photo.jpg)
+<p align="center"><img src="images/image-01/photo.jpg" alt="Studio portrait of a bearded man with arms crossed, in a light sweater and a checked scarf, on a black background." width="320"><br><sub>Fig. 1 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 Also, welches Potenzial haben wir, und wo müssen wir uns dringend mit dem Rest der Welt auseinandersetzen? Unser Korrespondent sprach hierüber und mehr mit dem Leiter des Europabüros des internationalen RobotikUnternehmens SMP Robotics Systems Corp **Denis Banchenko**.
 
@@ -14,7 +14,7 @@ Also, welches Potenzial haben wir, und wo müssen wir uns dringend mit dem Rest 
 
 - Die Russische Föderation gehört neben den USA und China zu den drei führenden Ländern. Eigentlich ist es schwierig, bei der Weltraumforschung klare Anführer zu nennen; alle Projekte zur Erforschung der Tiefenraums sind international und binden Spezialisten aus verschiedenen Ländern ein. Die Weltraumforschung ist vielgestaltig: man muss verstehen, wovon genau wir sprechen: die Erforschung von Kometen, Planeten, Asteroiden, Sternen. In jedem dieser Bereiche ändert sich die Dominanz bestimmter Länder je nach Forschungsprojekt. Die Europäische Union und Japan zum Beispiel haben auch mehrere interessante abgeschlossene Projekte.
 
-![](images/image-02/photo.jpg)
+<p align="center"><img src="images/image-02/photo.jpg" alt="Curved horizon of the Earth with cloud cover against a black sky." width="200"><br><sub>Fig. 2 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 Verwandter Artikel
 
@@ -24,7 +24,7 @@ Verwandter Artikel
 
 - Ich vergleiche Samara gerne mit einem lebendigen 3D-Drucker, auf dem man alles drucken kann, wenn man die richtigen Baupläne hat. Lassen Sie mich ein Beispiel geben. Auf der Intertraffic Amsterdam-Ausstellung werden Spitzentechnologien im Bereich des maschinellen Sehens und der künstlichen Intelligenz, Radarproduktionstechnologien und ähnliches demonstriert. Auf einer solchen Ausstellung war ich angenehm überrascht von einem in Samara entwickelten Radarkomplex. Die Sache ist, dass Menschen, die lange in der Raumfahrt und der Präzisionsinstrumentierung arbeiteten, die Besonderheiten verstehen und problemlos Komponenten für fortschrittliche Luft- und Raumfahrttransporte (UAPTF) statt Raketenteil herstellen können.
 
-[![Die Spiegelform des Geräts konzentriert die Strahlung so, dass Luftmikroexplosionen in seinem unteren Teil entstehen.](images/image-03/photo.jpg)](images/image-03/photo.jpg)
+<p align="center"><a href="images/image-03/photo.jpg"><img src="images/image-03/photo.jpg" alt="Blurred frame of a metallic cone-shaped object above the ground with bright flashes beneath it." width="640"></a><br><sub>Fig. 3 · Photo: from Denis Banchenko's personal archive / Фото: из личного архива Дениса Банченко (as printed / как в оригинале)</sub></p>
 
 *Die Spiegelform des Geräts konzentriert die Strahlung so, dass Luftmikroexplosionen in seinem unteren Teil entstehen. Foto: [aus Denis Banchenkos persönlichem Archiv](https://www.linkedin.com/in/denisbanchenko/)*
 
@@ -48,7 +48,7 @@ Biologische Systeme sind effizienter als elektronische. Zum Beispiel haben Glüh
 
 Stellen Sie sich vor, wenn wir Monitore und Instrumentenschnittstellen vollständig eliminieren könnten; alle visuellen Informationen würden direkt ins Gehirn übertragen - dies ist nur ein virtuelles Bild, das nichts wiegt und keine Energie verbraucht. Die Neurorevolution-Geschichte ist hauptsächlich eine Folge von Elon Musks Neuralink-Projekt. Aber Neuralink ist nur ein blasses Schattenbild der wahren Neurorevolution, die zweifellos stattfinden wird. Aber welches Land wird sie anführen, ist eine große Frage.
 
-[![Jenes Kaninchen, an dem sowjetische Wissenschaftler Experimente durchführten.](images/image-04/photo.jpg)](images/image-04/photo.jpg)
+<p align="center"><a href="images/image-04/photo.jpg"><img src="images/image-04/photo.jpg" alt="Black-and-white photograph of a rabbit with a strap around its head." width="640"></a><br><sub>Fig. 4 · Photo: from Denis Banchenko's personal archive / Фото: из личного архива Дениса Банченко (as printed / как в оригинале)</sub></p>
 
 *Jenes Kaninchen, an dem sowjetische Wissenschaftler Experimente durchführten. Foto: [aus Denis Banchenkos persönlichem Archiv](https://www.linkedin.com/in/denisbanchenko/)*
 
@@ -56,13 +56,13 @@ Zweitens alternative Kanäle für entfernte Weltraumkommunikation zur Übertragu
 
 Und bereits in der Ausgabe des Russischen Verteidigungsministeriums "Armeebulletin" vom 26. Februar 2019 erschien ein Artikel über den sogenannten Meta-Kontakt - eine Technologie, die es ermöglicht, sich über elektromagnetische biologische Kommunikationssysteme mit dem Unterbewusstsein anderer Menschen, biologischer oder Informationssysteme zu verbinden. So fantastisch das auch klingen mag, die Technologie ist eine Fortsetzung der Neuroschnittstellen-Geschichte, und persönlich habe ich Erfahrung mit der praktischen Anwendung dieser Technologie!
 
-[![Die Lesemaschine der Atlanter, besser bekannt als die "Krone Oberägyptens".](images/image-05/photo.jpg)](images/image-05/photo.jpg)
+<p align="center"><a href="images/image-05/photo.jpg"><img src="images/image-05/photo.jpg" alt="Carved stone head wearing a tall conical crown, lit against a black background." width="320"></a><br><sub>Fig. 5 · Photo: from Denis Banchenko's personal archive / Фото: из личного архива Дениса Банченко (as printed / как в оригинале)</sub></p>
 
 *Die Lesemaschine der Atlanter, besser bekannt als die "Krone Oberägyptens". Foto: [aus Denis Banchenkos persönlichem Archiv](https://www.linkedin.com/in/denisbanchenko/)*
 
 Es gibt viele Technologien auf der Welt, die aufgrund von Unwissenheit wie Magie wirken. Zum Beispiel ermöglichen Soli-Mikroradare von Ivan Popyrev von Google die Steuerung von Geräten durch Gesten und das Fühlen virtueller Objekte. Aber Sie müssen verstehen, dass unsere Zivilisation im Grunde Technologien wiedererkennt, die es vor uns gab. So gibt es Aufzeichnungen über ein Artefakt aus der Zeit von Atlantis im Alten Ägypten, ein technologisches Produkt einer hochentwickelten Zivilisation - die sogenannte Lesemaschine der Atlanter, besser bekannt als die "Krone Oberägyptens". Es ist eine drahtlose Neuroschnittstelle. Das Gerät ermöglichte das Aufzeichnen und Lesen von Informationen direkt aus dem Bewusstsein und das Schreiben dort durch das Gehirn, das im Grunde auch eine biologische Neuroschnittstelle zwischen dem Bewusstsein (Feldform des Lebens) und dem physischen Körper (biologische Lebensform) ist. Wir nähern uns dem jetzt sehr nahe, wir sprechen über Neuralink. Wie wird dies die Machtverteilung auf dem Planeten verändern? Genau wie Atomwaffen es einmal taten. Stellen Sie sich vor, wenn Journalisten Artikel schreiben und Programmierer Code schreiben - nicht mit ihren Fingern, sondern mit Hilfe ihres Gehirns, über eine Neuroschnittstelle. Gedanken werden sofort durch künstliche Intelligenz in sinnvolle Texte und Computercode umgewandelt. In dieser Situation werden Menschen ohne solche Geräte im neuen Welt unwettbewerbsfähig, und das werden ganze Länder sein. Damit Russland nicht zu einem von ihnen wird, müssen wir es schaffen, eine drahtlose bidirektionale Neuroschnittstelle zu schaffen.
 
-[![Die ersten Telepathie-Experimente wurden in Russland durchgeführt.](images/image-06/photo.jpg)](images/image-06/photo.jpg)
+<p align="center"><a href="images/image-06/photo.jpg"><img src="images/image-06/photo.jpg" alt="Scan of a magazine page headed &#x27;Природа и люди&#x27;, No. 32–1911, with a drawing of a head in profile and an article titled &#x27;Передача мыслей на разстояніе&#x27;." width="320"></a><br><sub>Fig. 6 · Photo: from Denis Banchenko's personal archive / Фото: из личного архива Дениса Банченко (as printed / как в оригинале)</sub></p>
 
 *Die ersten Telepathie-Experimente wurden im vorrevolutionären Russland durchgeführt. Foto: [aus Denis Banchenkos persönlichem Archiv](https://www.linkedin.com/in/denisbanchenko/)*
 
@@ -76,7 +76,7 @@ Es ist leichter, über unsere Probleme zu sprechen. Die Sowjetunion erklärte ei
 
 Aber die Hauptgefahr für Russland, meiner Meinung nach, ist, dass Russlands Wissenschaftsgemeinde versucht, psychokinetische Forschung (die Fähigkeit, die es einer Person erlaubt, physische Systeme durch die Psyche ohne physische Wechselwirkung zu beeinflussen) als Pseudowissenschaft zu erklären. Wenn es uns gelänge, uns analog zu den vorherigen auszuzeichnen, dann ist eine Katastrophe unvermeidlich. Übrigens führt die Institute for Noetic Sciences und das Monroe Institute in den USA nicht nur erfolgreich Forschungen auf diesem Gebiet durch, sondern schließen auch Verträge für gemeinsame Arbeiten mit DARPA und dem US-Verteidigungsministerium ab. Ich werde die Folgen solcher Kurzsichtigkeit nicht beschreiben; ich werde nur empfehlen, das Märchen vom Rattenfänger von Hameln erneut zu lesen. Nur dass wir in der Rolle der Ratten enden könnten.
 
-![](images/image-07/photo.jpg)
+<p align="center"><img src="images/image-07/photo.jpg" alt="Purple wireframe drawing of a human brain in profile on a black background." width="200"><br><sub>Fig. 7 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 Verwandte Nachrichten
 

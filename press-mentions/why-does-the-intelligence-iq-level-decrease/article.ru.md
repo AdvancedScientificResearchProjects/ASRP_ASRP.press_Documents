@@ -1,10 +1,10 @@
 # Почему снижается уровень IQ?
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Московская правда (mospravda.ru) · Published / Дата: 2023-05-17 · Original / Оригинал: [https://mospravda.ru/2023/05/17/686367/](https://mospravda.ru/2023/05/17/686367/). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: Московская правда (mospravda.ru)<br>Published / Дата: 2023-05-17<br>Original / Оригинал: [mospravda.ru](https://mospravda.ru/2023/05/17/686367/)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 ***Ученые бьют тревогу: средний уровень IQ человечества стремительно снижается. Так ли это на самом деле, почему средний коэффициент интеллекта снижается год от года и можно ли исправить ситуацию? Об этом «Московская правда» узнала у экспертов.***
 
-![интеллект, непонятки, ум, Фото wayhomestudio / Freepik](images/image-01/photo.png)
+<p align="center"><img src="images/image-01/photo.png" alt="Молодая женщина в соломенной шляпе и молодой человек в очках пожимают плечами, на сером фоне." width="720"><br><sub>Fig. 1 · Photo: wayhomestudio / Freepik / Фото: wayhomestudio / Freepik (as printed / как в оригинале)</sub></p>
 
 Тесты на определения уровня IQ появились на заре XX века и популярны до сих пор. Они помогают определить уровень умственных способностей человека. Нормой считается результат в 90 – 110 баллов, но сегодня впору снижать этот порог. В чем же дело? Причины ученые называют разные – от общего старения человечества и нежелания женщин с высоким уровнем IQ рожать детей до сокращения объема мозга и использования гаджетов.
 

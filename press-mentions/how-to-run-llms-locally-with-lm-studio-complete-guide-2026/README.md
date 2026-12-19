@@ -1,9 +1,9 @@
-[← Media Mentions](../README.md)
+[ASRP press archive](../../README.md) › [Press mentions](../README.md) › [Catalog, 2026](../../guide/CATALOG.md#2026) · [Каталог, 2026](../../guide/CATALOG.ru.md#2026)
 
 # How to run LLMs locally with LM Studio: complete guide 2026
-> **ASRP publication / Публикация ASRP.** Outlet / Издание: habr.com · Author / Автор: Mikhail Kapustin · Published / Дата: 2026-02-28 · Original / Оригинал: [https://habr.com/ru/articles/1005054/](https://habr.com/ru/articles/1005054/) · Archived copy / Архивная копия: [https://web.archive.org/web/20260301221242/https://habr.com/ru/articles/1005054/](https://web.archive.org/web/20260301221242/https://habr.com/ru/articles/1005054/). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+> **ASRP publication / Публикация ASRP.**<br>Outlet / Издание: habr.com<br>Author / Автор: Mikhail Kapustin<br>Published / Дата: 2026-02-28<br>Original / Оригинал: [habr.com](https://habr.com/ru/articles/1005054/) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20260301221242/https://habr.com/ru/articles/1005054/)<br>Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены.<br>[NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
-**Original source:** [https://habr.com/ru/articles/1005054/](https://habr.com/ru/articles/1005054/) (live)
+**Original source:** [habr.com](https://habr.com/ru/articles/1005054/) (live)
 
 **Status:** `live` — Opened in a browser on 2026-12-14 and re-checked by script. Author column of the ASRP CTO on his own Habr blog; ASRP named in the bio and in the workflow sections.
 

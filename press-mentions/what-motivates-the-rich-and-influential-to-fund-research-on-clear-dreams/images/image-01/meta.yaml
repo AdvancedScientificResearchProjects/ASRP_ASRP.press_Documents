@@ -2,16 +2,22 @@ id: img-what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams
 type: figure
 article_id: what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams
 figure_number: 1
-title: "Man sleeping, close-up"
-caption: "Fig. 1. Close-up side profile of a man sleeping shirtless in bed, eyes closed."
+title: Man asleep, close-up
+caption: Fig. 1. Close-up of a man asleep on a pillow, eyes closed, seen in profile.
 asset: photo.jpg
 format: jpg
 dimensions:
   width: 1024
   height: 683
-alt: "Close-up side profile of a man sleeping shirtless in bed, eyes closed."
-description: "Close-up side profile of a man sleeping shirtless in bed, head resting on a pillow, eyes closed. Illustrates the article's theme of sleep and lucid dreaming."
+bytes: 78192
+alt: Close-up of a man asleep on a pillow, eyes closed, seen in profile.
+alt_ru: 'Крупный план: мужчина спит на подушке, глаза закрыты, вид в профиль.'
+description: 'Photograph, landscape: close-up of a man asleep with his head on a white pillow, eyes closed, seen in profile.'
+source_caption: null
+credit_line: null
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "Influential people, in whose hands are concentrated assets that allow them to influence the course of world history, are increasingly becoming investors in scientific projects and research in this new field. Sometimes..."
-  after: "One of the first to speak about his experience of lucid dreaming was ***Friedrich Nietzsche***. Following him and the German mystic ***Jean Paul***, in the ***19th century*** scientists became interested in the human..."
+  before: Influential people, in whose hands are concentrated assets that allow them to influence the course of world history, are increasingly becoming investors in scientific projects and research in this new field. Sometimes...
+  after: One of the first to speak about his experience of lucid dreaming was ***Friedrich Nietzsche***. Following him and the German mystic ***Jean Paul***, in the ***19th century*** scientists became interested in the human...

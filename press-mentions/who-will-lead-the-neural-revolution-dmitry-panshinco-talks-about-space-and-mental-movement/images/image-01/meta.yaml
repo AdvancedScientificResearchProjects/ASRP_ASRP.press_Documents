@@ -2,16 +2,22 @@ id: img-who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-a
 type: figure
 article_id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
 figure_number: 1
-title: "Portrait of Denis Banchenko"
-caption: "Fig. 1. A bearded man with arms crossed, wearing a light sweater and checked scarf, smiling, against a black background."
+title: Studio portrait of a bearded man
+caption: Fig. 1. Studio portrait of a bearded man with arms crossed, in a light sweater and a checked scarf, on a black background.
 asset: photo.jpg
 format: jpg
 dimensions:
   width: 571
   height: 762
-alt: "A bearded man with arms crossed, wearing a light sweater and checked scarf, smiling, against a black background."
-description: "Studio portrait of a man with a beard, arms crossed, wearing a light sweater and a checked scarf, smiling, against a black background. Portrait of the article's interview subject."
+bytes: 53886
+alt: Studio portrait of a bearded man with arms crossed, in a light sweater and a checked scarf, on a black background.
+alt_ru: Студийный портрет бородатого мужчины со скрещёнными руками, в светлом свитере и клетчатом шарфе, на чёрном фоне.
+description: 'Photograph, portrait orientation: studio portrait of a bearded man with his arms crossed, in a light sweater and a checked scarf, smiling, on a black background.'
+source_caption: null
+credit_line: null
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "2021 has been announced in our country as the year of science and technology. It is no secret that economic breakthroughs and comfortable living are only possible with a high level of scientific development."
-  after: "So what potential do we have, and where do we urgently need to catch up with the rest of the world? Our correspondent discussed this and more with the head of the European office of the international robotics company..."
+  before: 2021 has been announced in our country as the year of science and technology. It is no secret that economic breakthroughs and comfortable living are only possible with a high level of scientific development.
+  after: So what potential do we have, and where do we urgently need to catch up with the rest of the world? Our correspondent discussed this and more with the head of the European office of the international robotics company...

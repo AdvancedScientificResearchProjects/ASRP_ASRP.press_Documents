@@ -2,16 +2,23 @@ id: img-economy-of-dreams-how-do-our-dreams-affect-the-global-markets-1
 type: figure
 article_id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
 figure_number: 1
-title: "Portrait of Tatiana, article contributor"
-caption: "Fig. 1. A woman at a home desk, resting her chin on her hand, with headphones and a notebook, greenery visible through the window."
+title: Woman at a desk by a window
+caption: Fig. 1. Woman resting her chin on her hand at a home desk, with headphones and a notebook; trees outside the window.
 asset: photo.webp
 format: webp
 dimensions:
   width: 900
   height: 1200
-alt: "A woman at a home desk, resting her chin on her hand, with headphones and a notebook, greenery visible through the window."
-description: "A woman at a home desk, resting her chin on her hand, with headphones, a notebook and pen, and greenery visible through the window behind her. Author/expert photo accompanying one of the commentators quoted in the article on dreams and global markets."
+bytes: 394096
+alt: Woman resting her chin on her hand at a home desk, with headphones and a notebook; trees outside the window.
+alt_ru: Женщина за домашним столом подпирает подбородок рукой; на столе наушники и тетрадь, за окном деревья.
+description: 'Photograph, portrait orientation: a woman sitting at a home desk with her chin on her hand; headphones, a notebook and a pen on the desk, trees outside the window behind her.'
+source_caption: null
+credit_line: 'Фото: Из личного архива Татьяны Буриловой.'
+credit_where: printed under the image on the original page
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "- One of the co-authors of the economic concept and member of the research group **Tatiana Burilova** has studied, perhaps, all the main recommendations that exist in the world. Perhaps this question would be more..."
-  after: "*Photo: [From the personal archive](https://aif.ru) of Tatiana Burilova.*"
+  before: '- One of the co-authors of the economic concept and member of the research group **Tatiana Burilova** has studied, perhaps, all the main recommendations that exist in the world. Perhaps this question would be more...'
+  after: '*Photo: [From the personal archive](https://aif.ru) of Tatiana Burilova.*'
