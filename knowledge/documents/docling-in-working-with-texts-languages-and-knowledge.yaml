@@ -21,7 +21,7 @@ document:
     relation: supports
   source_base_en: A technical article; its claims concern tooling, not research results.
   source_base_ru: Техническая статья; её утверждения касаются инструментов, а не результатов исследований.
-  author_en: Mykhailo Kapustin (Mykhailo Kapustin)
+  author_en: Mykhailo Kapustin
   series: null
   shielding_en: null
   shielding_ru: null

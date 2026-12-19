@@ -9,8 +9,8 @@ outlet: "Комсомольская правда (kp.ru)"
 language: ru
 uuid: "4ea6d709-82b0-4d75-ad72-d4c86b67eb27"
 status: live
-status_note: "Live 2026-07-10, kp.ru. Denis Banchenko quoted as 'мистик, психокинетик' (mystic, psychokinetic) in a brief expert-commentary sidebar, unrelated to the crime itself. URL provided by the user."
-tags: [crime, occultism, media-commentary]
+status_note: "Live 2026-07-10, kp.ru. Denis Banchenko quoted as 'мистик, психокинетик' (mystic, psychokinetic) in a brief expert-commentary sidebar, unrelated to the crime itself."
+tags: [media-commentary, expert-quote]
 cluster_ids: [media]
 company: asrp
 source_confidence: confirmed
