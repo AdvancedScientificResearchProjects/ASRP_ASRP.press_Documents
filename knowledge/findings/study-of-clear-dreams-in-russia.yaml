@@ -42,7 +42,7 @@ findings:
     verified_by: agent:sonnet:run-press-0601x
     verified_at: '2026-12-09'
     signed_by: []
-    spot_checked: 'no'
+    spot_checked: 'yes'
     notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source ldru-keys-article:
       not-checkable - Earlier article not found online and not opened; the article under review cites it only as a trigger,
       so it cannot be compared.'

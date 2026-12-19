@@ -504,7 +504,7 @@ findings:
     verified_by: agent:sonnet:run-press-0603x
     verified_at: '2026-12-09'
     signed_by: []
-    spot_checked: 'no'
+    spot_checked: 'yes'
     notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pr-preprint:
       partly - Authors do claim this, so ''per the authors'' is accurate. Missing caveat the preprint itself gives: improved
       dream recall and journaling discipline over time ''should not be ruled out''; no control group, 8 people, own software.

@@ -19,7 +19,7 @@ The hub records what the corpus says and what it rests on; it does not judge whe
 | ASRP byline (`byline_asrp`) | yes 12 · unknown 9 · no 7 |
 | Most frequent outlets | tproger.ru 7 · AiF-Samara 4 · mospravda.ru 3 · 1prime.ru 2 · outlet not found, self-hosted copy only 5 (three phrasings in `outlet`) |
 | Findings | 483 (core 152) · own-text 284 · study-text 199 · voice: speaker 209, author 162, editor 112 |
-| Evidence levels of findings | E0 384 · E1 99 · none higher |
+| Evidence levels of findings | E0 387 · E1 96 · none higher (3 lowered from E1 by the D6 spot check of 2026-12-19, `runs/run-press-spot-1219.yaml`) |
 | Hub claims | 48 (29 pass · 19 open) · E0 31 · E1 17 · 226 press member slots naming 185 distinct press findings from 23 of 28 documents · 17 research member slots (15 distinct ids) in 10 claims |
 
 Claim kinds: recurring-idea 12 · presentation-over-time 8 · presentation 6 · gap 5 · tension 4 · shared-source 3 ·

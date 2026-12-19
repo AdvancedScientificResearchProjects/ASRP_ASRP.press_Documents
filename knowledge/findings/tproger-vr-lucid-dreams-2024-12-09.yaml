@@ -1057,7 +1057,7 @@ findings:
     verified_by: agent:sonnet:run-press-0802
     verified_at: '2026-12-11'
     signed_by: []
-    spot_checked: 'no'
+    spot_checked: 'yes'
   external: 'no'
   as_of: '2026-12-11'
   checked: '2026-12-11'

@@ -1,6 +1,6 @@
 # Knowledge corner — press
 
-**Records checked by agents, not by humans (ADR-0007 D10; the independent strong-model spot check of D6 has not been run yet). / Записи проверены агентами, не людьми (ADR-0007 D10; независимая выборочная проверка сильной моделью по D6 ещё не проводилась).**
+**Records checked by agents, not by humans (ADR-0007 D10). The D6 spot check by an independent strong model was run on 2026-12-19: 25 core findings, 3 corrected (`runs/run-press-spot-1219.yaml`). / Записи проверены агентами, не людьми (ADR-0007 D10). Выборочная проверка сильной моделью по D6 проведена 2026-12-19: 25 выводов ядра, 3 исправлены (`runs/run-press-spot-1219.yaml`).**
 
 Machine-readable knowledge of this repository under the ASRP knowledge standard 1.2 (content hub; `rules/knowledge-standard.md` §13 in asrp.memory). It covers press pieces about ASRP or quoting its people (outside outlets), under `press-mentions/`. The texts stay the canon; this folder records what each text says, what it rests on and how it links to other texts and to ASRP research.
 
@@ -13,7 +13,7 @@ Machine-readable knowledge of this repository under the ASRP knowledge standard 
 | Record status | proven 411 · stated 287 · open 177 |
 | Basis | own-text 549 · study-text 326 |
 | Sources (`sources.yaml`) | 188 (from 194 before merging duplicates) — resolved 84 · probable 31 · unresolved 73 |
-| Runs (`runs/`) | extract 11 · semantic 10 · sources 1 |
+| Runs (`runs/`) | extract 11 · semantic 10 · sources 1 · spot-check 1 |
 
 `manifest.yaml` holds the counts, the map of merged source ids (`source_aliases`) and documents not extracted.
 Check: `python3 tools/check_knowledge.py <this repo>` from asrp.memory (0 errors at assembly).

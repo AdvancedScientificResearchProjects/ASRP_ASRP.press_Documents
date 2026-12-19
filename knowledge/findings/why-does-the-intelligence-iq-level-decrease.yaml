@@ -402,7 +402,7 @@ findings:
     verified_by: agent:sonnet:run-press-0602x
     verified_at: '2026-12-09'
     signed_by: []
-    spot_checked: 'no'
+    spot_checked: 'yes'
     notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-lynn:
       not-checkable - Work not opened; identification unconfirmed; numbers unchecked.'
   external: 'no'
@@ -524,7 +524,7 @@ findings:
     verified_by: agent:sonnet:run-press-0602x
     verified_at: '2026-12-09'
     signed_by: []
-    spot_checked: 'no'
+    spot_checked: 'yes'
     notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-stanford:
       partly - Only if the Crabtree essays are the intended work (unconfirmed). Then: the abstract says abilities are being
       lost through accumulating mutations; relaxed selection is part of the mechanism per the press release, but the essay
@@ -621,7 +621,7 @@ findings:
   voice: speaker
   speaker: iqdrop-banchenko
   record_status: stated
-  evidence_level: E1
+  evidence_level: E0
   design: n/a
   evidence:
   - source: iqdrop-erlangen
@@ -663,10 +663,8 @@ findings:
     verified_by: agent:sonnet:run-press-0602x
     verified_at: '2026-12-09'
     signed_by: []
-    spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-erlangen:
-      not-checkable - No primary study found; searches suggest the numbers and the atrophy mechanism are not documented in
-      a peer-reviewed source. Not a verdict of contradiction.'
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-erlangen: not-checkable - No primary study found; searches suggest the numbers and the atrophy mechanism are not documented in a peer-reviewed source. Not a verdict of contradiction. | [run-press-spot-1219] D6 spot check 2026-12-19 (independent reviewer, Opus class): partly, difference strength. evidence_level lowered E1 to E0: no study is named and none was found (iqdrop-erlangen unresolved), so no document is shown. Quote and claim text are supported.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'

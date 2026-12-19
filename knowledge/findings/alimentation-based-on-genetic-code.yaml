@@ -882,7 +882,7 @@ findings:
     verified_by: agent:sonnet:run-press-0602v
     verified_at: '2026-12-09'
     signed_by: []
-    spot_checked: 'no'
+    spot_checked: 'yes'
     notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nutrigenetics-wikipedia:
       partly - The page supports only ''early stage''. It has no statement about scientific disputes (searched the full text).
       Also, an encyclopedia page cannot back the claim about the field''s status. See f-cc-geneticfood-nutrigenetics-disputed.'

@@ -121,7 +121,7 @@ findings:
     verified_by: agent:sonnet:run-press-0604v
     verified_at: '2026-12-09'
     signed_by: []
-    spot_checked: 'no'
+    spot_checked: 'yes'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -222,7 +222,7 @@ findings:
     verified_by: agent:sonnet:run-press-0604v
     verified_at: '2026-12-09'
     signed_by: []
-    spot_checked: 'no'
+    spot_checked: 'yes'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'

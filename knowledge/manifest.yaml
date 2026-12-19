@@ -8,7 +8,7 @@ counts:
   sources_before_dedup: 194
   sources_identified: 80
   core: 161
-  runs: 22
+  runs: 23
   record_status_proven: 411
   record_status_stated: 287
   record_status_open: 177

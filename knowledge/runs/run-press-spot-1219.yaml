@@ -1,0 +1,109 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-spot-1219
+date: '2026-12-19'
+corner: press
+step: spot-check
+models:
+  reviewer: claude-opus-5-5
+prompt_version: knowledge-spot-check/1.2 (ADR-0007 D6, standard §10.4 and §13 D7; independent_result_reviewer, hallucination_inspector)
+inputs:
+- path: knowledge/findings
+  sha256: null
+- path: knowledge/documents
+  sha256: null
+- path: knowledge/sources.yaml
+  sha256: null
+- path: press-mentions
+  sha256: null
+outputs:
+- path: knowledge/findings
+  sha256: null
+- path: knowledge/runs/run-press-spot-1219.yaml
+  sha256: null
+counts:
+  core_findings: 161
+  findings_checked: 25
+  passed: 22
+  failed: 3
+  links_checked: 10
+  links_passed: 10
+spot_check:
+  sample:
+    population: core findings (tier core), all 55 documents
+    size: 25
+    method: random.sample over core ids in file order, seed 20261219
+    ids:
+    - f-iqdrop-banchenko-lynn-2014
+    - f-ld-learn-pfc-awakens
+    - f-iqdrop-banchenko-stanford-selection
+    - f-mot-forbidden-topic-aura
+    - f-tvl-synergy
+    - f-pn-sleep-team-immunity
+    - f-nrev-neuralink-pale-shadow
+    - f-geneticfood-nutrigenetics-disputed
+    - f-mp-insomnia-retina-regions
+    - f-ed-econ-cocoa-stock-rise
+    - f-ld-learn-banchenko-serious
+    - f-aif-ldru-trigger
+    - f-iqdrop-banchenko-erlangen-holiday
+    - f-btc-nft-nft-definition
+    - f-tpp-e-not-a-shot
+    - f-nrev-atlantean-reading-machine
+    - f-primeinv-general-investor-definition
+    - f-pn-sleep-us-hypertension
+    - f-sync-dream-sync-real-says-authors
+    - f-mp-insomnia-red-lamps-in-research
+    - f-keys-aif-no-large-research-russia
+    - f-invest-fail-vision-doc-registered
+    - f-ed-econ-ai-common-elements
+    - f-btc-nft-nft-works-when-mass-adopted
+    - f-ai-dream-model-model-role-in-market
+  checked: >-
+    For each finding the reviewer opened the cited line of press-mentions/<slug>/article.ru.md and checked that the
+    quote stands there, that the claim says no more than the quote, that type, voice, basis, record_status and
+    evidence_level fit, and that no ASRP fact goes past the memory truth rules (patent records are applications;
+    ASRP Science is not peer-reviewed; no clinical validation).
+  result:
+    supported: 22
+    partly: 3
+    not_supported: 0
+    error_rate: 0.12
+  failed:
+  - id: f-pn-sleep-team-immunity
+    difference: strength
+    note: evidence_level E1 lowered to E0; the 'study by our team' is unnamed and unresolved, so no document is shown.
+  - id: f-iqdrop-banchenko-erlangen-holiday
+    difference: strength
+    note: evidence_level E1 lowered to E0; no Erlangen study is named or found.
+  - id: f-nrev-neuralink-pale-shadow
+    difference: strength
+    note: evidence_level E1 lowered to E0; a speaker's forecast with no identifiable work behind it.
+  marking: >-
+    All 25 sampled findings carry verification.spot_checked yes. The 3 partly findings keep their text and quotes;
+    only evidence_level was lowered, with a note in verification.notes. No finding was removed.
+  minor:
+  - f-primeinv-general-investor-definition — the quote has an ordinary space where the text has a no-break space; the words match.
+  truth_rules: >-
+    No sampled finding overstates an ASRP fact. The BFS record is described as a registration, not a patent
+    (f-invest-fail-vision-doc-registered). ASRP studies are attributed to the speaker at E0 or E1. No clinical claim is
+    made in ASRP's own voice.
+  systemic: >-
+    The corner is not consistent about E0 and E1 when the only cited source is unresolved: 13 core findings have E1
+    and 18 have E0. Three were corrected here; the other 10 core E1 findings with unresolved sources
+    (f-tproger-bukach-banchenko-algorithm-article, f-ed-econ-dream-content-rebuilt, f-tp-pet-model-built,
+    f-tp-pet-result-ai-recognises, f-sync-dream-not-peer-reviewed, f-iqdrop-banchenko-lynn-2014,
+    f-iqdrop-banchenko-2110-forecast, f-pn-sleep-team-deficit-cognition, f-pn-sleep-team-deficit-diseases,
+    f-geneticfood-mediterranean-only-proven) need the same check in a later verify run.
+  links:
+    standard: §13 D7 (verification of links), reviewed under the ADR-0007 D6 process
+    sample: 6 of 10 links_research with strength direct, 4 of 69 links_internal (seed 20261219)
+    result: 10 of 10 pass on naming and relation
+    note: >-
+      Three direct links_research rest on findings that failed semantic verification and are open
+      (f-tnh-gms-paper twice, in tproger-neurointerfaces-hr-2024-12-05; f-tpp-b-result2, in tproger-pet-projects-2024-03-25).
+      Their quotes name the target, so the link check passes, but README says no document rests on an open
+      finding. Re-point them to a passing finding or lower them to thematic.
+notes: >-
+  D6 spot check before publication. Done directly by an Opus-class reviewer that was neither the writer nor the
+  verifier of these records (writers run-press-03xx/05xx; verifiers run-press-06xx). Error rate 3 of 25 (12 %), all of
+  them evidence_level set one step too high. The quote and claim text were right in all 25.

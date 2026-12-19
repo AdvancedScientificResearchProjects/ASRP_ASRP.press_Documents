@@ -710,7 +710,7 @@ findings:
   voice: speaker
   speaker: nrev-banchenko
   record_status: stated
-  evidence_level: E1
+  evidence_level: E0
   design: n/a
   evidence:
   - source: nrev-neuralink
@@ -751,10 +751,8 @@ findings:
     verified_by: agent:sonnet:run-press-0602x
     verified_at: '2026-12-09'
     signed_by: []
-    spot_checked: 'no'
-    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-neuralink:
-      not-checkable - Forecast/opinion by the speaker; no source makes or could support it. No identifiable work: the corner
-      record has no title, link or DOI, so there is nothing to open.'
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-neuralink: not-checkable - Forecast/opinion by the speaker; no source makes or could support it. No identifiable work: the corner record has no title, link or DOI, so there is nothing to open. | [run-press-spot-1219] D6 spot check 2026-12-19 (independent reviewer, Opus class): partly, difference strength. evidence_level lowered E1 to E0: a speaker''s forecast with no identifiable work behind it (nrev-neuralink not-checkable). Quote and claim text are supported.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1341,7 +1339,7 @@ findings:
     verified_by: agent:sonnet:run-press-0602x
     verified_at: '2026-12-09'
     signed_by: []
-    spot_checked: 'no'
+    spot_checked: 'yes'
     notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-atlantis-tradition:
       not-checkable - No source named; nothing opened.'
   external: 'no'
