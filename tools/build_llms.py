@@ -45,7 +45,7 @@ def render() -> str:
 ## Caveats
 - Third-party pieces are kept for the record as the outlet wrote them. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.
 - {c['attribution']['asrp-publication']} entries are ASRP's own columns, interviews and posts and {c['attribution']['third-party']} are third-party pieces (field `attribution` in each meta.yaml); each entry page carries its label.
-- Of the ASRP publications, {c['venue']['asrp-channel']} are on ASRP's own channels ({", ".join(P.ASRP_HOSTS)}) and {c['venue']['asrp-author-platform']} are by ASRP authors on third-party platforms ({", ".join(c['venue_hosts']['asrp-author-platform'])}): not independent editorial coverage.
+- Of the ASRP publications, {c['venue']['asrp-channel']} are on ASRP's own channels (ASRP's sites and ASRP's own accounts: {", ".join(c['venue_hosts']['asrp-channel'])}) and {c['venue']['asrp-author-platform']} are by ASRP authors on third-party platforms ({", ".join(c['venue_hosts']['asrp-author-platform'])}): not independent editorial coverage.
 - {c['no_publisher_page']} entries are archived text with no publisher page found (status not-found, no outlet known).
 - Link status as of {c['as_of']}: {s['live']} live, {s['not-found']} not found, {s['unverified']} unverified. Unknown values stay unknown.
 - Patents named in the archive are applications, not granted patents.

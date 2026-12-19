@@ -68,7 +68,7 @@ def label(m):
     head = ("**Third-party material, kept for the record / Материал третьего лица, приводится для архива.**" if tp else
             "**ASRP publication / Публикация ASRP.**")
     parts = []
-    v = P.venue(m.get("attribution"), m.get("original_source_url"))
+    v = P.venue(m.get("attribution"), m.get("original_source_url"), m.get("author"))
     if v in P.VENUE_LABEL:
         parts.append("**" + " / ".join(P.VENUE_LABEL[v]) + ".**")
     if P.no_publisher_page(str(m.get("status")), m.get("outlet")):

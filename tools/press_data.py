@@ -24,6 +24,11 @@ ATTRIBUTIONS = ("third-party", "asrp-publication")
 #   asrp-author-platform  an ASRP publication hosted by someone else (Habr, Astana Hub, LinkedIn, Dzen, tproger, ...)
 VENUES = ("third-party", "asrp-channel", "asrp-author-platform")
 ASRP_HOSTS = ("asrp.media", "asrp.tech")
+# ASRP's own accounts on other platforms, matched by account, not by platform (an ASRP author's personal profile on
+# the same platform stays asrp-author-platform): (host, URL path prefix of the account) or (host, recorded `author`)
+# where the URL does not name the account (a YouTube watch?v= link).
+ASRP_ACCOUNT_PATHS = (("linkedin.com", "/posts/asrptech_"), ("linkedin.com", "/company/asrptech"))
+ASRP_ACCOUNT_AUTHORS = (("youtube.com", "ASRPmedia (channel)"),)
 VENUE_LABEL = {
     "asrp-channel": ("ASRP publication (ASRP's own channel)", "публикация ASRP (собственный канал ASRP)"),
     "asrp-author-platform": ("By an ASRP author on a third-party platform (not independent editorial coverage)",
@@ -51,7 +56,7 @@ def _host(url: str | None) -> str | None:
 _DOMAIN_IN_NAME = re.compile(r"\(([a-z0-9.-]+\.[a-z]{2,})\)")
 
 
-def venue(attribution, url) -> str | None:
+def venue(attribution, url, author=None) -> str | None:
     """VENUES key of a piece; None for an ASRP publication with no original link (host unknown, not guessed)."""
     if attribution == "third-party":
         return "third-party"
@@ -60,7 +65,13 @@ def venue(attribution, url) -> str | None:
     h = _host(url)
     if not h:
         return None
-    return "asrp-channel" if any(h == d or h.endswith("." + d) for d in ASRP_HOSTS) else "asrp-author-platform"
+    if any(h == d or h.endswith("." + d) for d in ASRP_HOSTS):
+        return "asrp-channel"
+    path = urlparse(url).path
+    if any(h == ah and path.startswith(ap) for ah, ap in ASRP_ACCOUNT_PATHS) or \
+            any(h == ah and str(author or "").strip() == aa for ah, aa in ASRP_ACCOUNT_AUTHORS):
+        return "asrp-channel"
+    return "asrp-author-platform"
 
 
 def no_publisher_page(status, outlet) -> bool:
@@ -136,7 +147,7 @@ def load_pieces() -> list[dict]:
             "status": str(m.get("status")),
             "uuid": m.get("uuid"),
             "attribution": m.get("attribution"),  # third-party | asrp-publication (label and NOTICE.md: tools/attribution.py)
-            "venue": venue(m.get("attribution"), m.get("original_source_url")),  # VENUES key, computed
+            "venue": venue(m.get("attribution"), m.get("original_source_url"), m.get("author")),  # VENUES key, computed
             "no_publisher_page": no_publisher_page(str(m.get("status")), m.get("outlet")),
             "confidence": str(m.get("source_confidence")),  # does the opened page match the archived piece
             "date_differs": date_differs(date, m.get("status_note")),

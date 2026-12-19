@@ -60,7 +60,8 @@ ADDED_OK = ("archive/", "guide/", "tools/", "tests/")
 STANDARD_FILES = ("README.ru.md", "AGENTS.md", "CLAUDE.md", "SECURITY.md", "SECURITY.ru.md", "CONTRIBUTING.md",
                   "CONTRIBUTING.ru.md", ".asrp/project.yaml", ".asrp/knowledge-views.yaml", ".github/workflows/checks.yml",
                   "CITATION.cff", "llms.txt", "data/press.jsonld",  # data/press.jsonld: tools/build_jsonld.py
-                  "LICENSE", "LICENSE-code", "NOTICE.md")  # licence files (CC BY 4.0, MIT, third-party notice)
+                  "LICENSE", "LICENSE-code", "NOTICE.md",  # licence files (CC BY 4.0, MIT, third-party notice)
+                  "CHANGELOG.md")  # release notes (keep-a-changelog), added with v1.0.0
 ARCHIVE = {"README.md": f"archive/README_pre-showcase_{F.BASE_SHORT}.md",
            "metadata.yaml": f"archive/metadata_pre-showcase_{F.BASE_SHORT}.yaml"}
 REDACTIONS = json.loads((HERE / "redactions.json").read_text(encoding="utf-8"))

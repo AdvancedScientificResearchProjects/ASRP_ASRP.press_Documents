@@ -47,8 +47,8 @@ counts:                       # computed from press-mentions/*/meta.yaml and the
   images: 24
   third_party: 36                # attribution: third-party (one source: the attribution field)
   asrp_publication: 25           # attribution: asrp-publication (ASRP's own columns, interviews, posts)
-  asrp_own_channel: 2            # of them on ASRP's own domains (asrp.media, asrp.tech)
-  asrp_author_third_party_platform: 23  # of them by ASRP authors on third-party platforms (not independent editorial coverage)
+  asrp_own_channel: 4            # of them on ASRP's own sites or accounts (asrp.media, linkedin.com, youtube.com)
+  asrp_author_third_party_platform: 21  # of them by ASRP authors on third-party platforms (not independent editorial coverage)
   archived_text_no_publisher_page: 5   # status not-found, outlet "not found (self-hosted only)"
   by_year:
     "2021": 7

@@ -13,8 +13,8 @@ All notable changes to this archive are recorded here. The format follows
   third-party material that ASRP does not license.
 - Attribution labels on every entry page and article file ("Third-party material, kept for the record" or
   "ASRP publication"); machine translations are labelled as such. ASRP publications are further marked as on ASRP's
-  own channels or by ASRP authors on third-party platforms (not independent editorial coverage), computed from the
-  host of the original link. Entries with no known outlet are marked "Archived text — no publisher page found".
+  own channels (sites and accounts) or by ASRP authors on third-party platforms (not independent editorial coverage),
+  computed from the original link. Entries with no known outlet are marked "Archived text — no publisher page found".
 - schema.org JSON-LD (`data/press.jsonld`), `llms.txt` and `CITATION.cff`.
 
 ### Changed
