@@ -21,8 +21,8 @@ def render() -> str:
     s = c["status"]
     return f"""# ASRP Press Archive
 
-> Archive of press coverage of Advanced Scientific Research Projects LLC (ASRP) and of publications by
-> ASRP authors, kept for the record: {c['pieces']} entries, {c['date_first'][:4]}-{c['date_last'][:4]}. Each entry has a
+> Archive of third-party press coverage of Advanced Scientific Research Projects LLC (ASRP) and of
+> publications by ASRP authors, kept for the record: {c['pieces']} entries, {c['date_first'][:4]}-{c['date_last'][:4]}. Each entry has a
 > structured meta.yaml; {c['full_text']} also carry the archived text and {c['metadata_only']} are metadata and a link only.
 > Machine-readable index: {B}press-mentions/index.json; schema.org JSON-LD: {B}data/press.jsonld.
 
@@ -45,6 +45,8 @@ def render() -> str:
 ## Caveats
 - Third-party pieces are kept for the record as the outlet wrote them. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.
 - {c['attribution']['asrp-publication']} entries are ASRP's own columns, interviews and posts and {c['attribution']['third-party']} are third-party pieces (field `attribution` in each meta.yaml); each entry page carries its label.
+- Of the ASRP publications, {c['venue']['asrp-channel']} are on ASRP's own channels ({", ".join(P.ASRP_HOSTS)}) and {c['venue']['asrp-author-platform']} are by ASRP authors on third-party platforms ({", ".join(c['venue_hosts']['asrp-author-platform'])}): not independent editorial coverage.
+- {c['no_publisher_page']} entries are archived text with no publisher page found (status not-found, no outlet known).
 - Link status as of {c['as_of']}: {s['live']} live, {s['not-found']} not found, {s['unverified']} unverified. Unknown values stay unknown.
 - Patents named in the archive are applications, not granted patents.
 - ASRP Science is ASRP's own imprint; peer review is not documented there.

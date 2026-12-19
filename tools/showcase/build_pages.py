@@ -21,6 +21,7 @@ sys.path.insert(0, str(HERE))
 import showcase_facts as F  # noqa: E402
 import figures as G  # noqa: E402
 import nav as N  # noqa: E402
+P = F.P  # tools/press_data.py
 import mobile_pictures as M  # noqa: E402
 from verify_no_loss import ARCHIVE, archived, redact, split_text, has_cy  # noqa: E402
 
@@ -277,8 +278,8 @@ def build_readme(lang, f):
     T = [t for t, _ in NAV[lang]]
     p = ["**English | [Русский](README.ru.md)**" if en else "**[English](README.md) | Русский**", ""]
     p += ["# ASRP press archive" if en else "# Архив прессы ASRP", "", anchors("top"), "", GEN_NOTE, ""]
-    p.append("**Archive of press coverage of ASRP (Advanced Scientific Research Projects) and of publications by ASRP authors, kept for the record.**" if en else
-             "**Архив прессы об ASRP (Advanced Scientific Research Projects) и публикаций авторов ASRP, хранимых для архива.**")
+    p.append("**Archive of third-party press coverage of ASRP (Advanced Scientific Research Projects) and of publications by ASRP authors, kept for the record.**" if en else
+             "**Архив сторонней прессы об ASRP (Advanced Scientific Research Projects) и публикаций авторов ASRP, хранимых для архива.**")
     p += [lead_counts(f, lang), ""]
     p.append("> **Third-party material, kept for the record.** Pieces by other outlets are kept as the outlet wrote them: where a piece states a fact about ASRP wrongly, its text is not corrected. Rights in each third-party piece stay with its outlet and author." if en else
              "> **Материал третьего лица, приводится для архива.** Материалы других изданий хранятся так, как их написало издание: если материал неверно излагает факт об ASRP, его текст не исправляется. Права на каждый сторонний материал остаются у издания и автора.")
@@ -293,10 +294,12 @@ def build_readme(lang, f):
     # -- what it is
     p += [f"## {T[0]}", "", anchors("what"), ""]
     yo, ud = len(f["year_only"]), len(f["undated"])
+    vn = f["venue"]
     if en:
         p.append(f"Pieces that name ASRP, its people or its research (lucid dreaming, sleep science, neurotechnology): {at['third-party']} by other outlets and "
-                 f"{at['asrp-publication']} by ASRP people or on ASRP's own channels (`attribution` in each `meta.yaml`); neither kind is an ASRP research result. "
-                 f"They come from {f['outlets_confirmed']} sites, ASRP's own channels among them; for {st['not-found']} pieces the original outlet was not found. "
+                 f"{at['asrp-publication']} by ASRP people or on ASRP's own channels (`attribution` in each `meta.yaml`): {vn['asrp-channel']} on ASRP's own channels and "
+                 f"{vn['asrp-author-platform']} by ASRP authors on third-party platforms, which are not independent editorial coverage. Neither kind is an ASRP research result. "
+                 f"They come from {f['outlets_confirmed']} sites, ASRP's own channels among them; for {st['not-found']} pieces the original outlet was not found ({f['no_publisher_page']} marked “{P.NO_PUBLISHER_LABEL[0]}”). "
                  + (f"{yo} entries give only the year and {ud} has no date. " if (yo or ud) else "")
                  + f"Every number on this page is computed from the files by `{GEN}`.")
         p.append("")
@@ -306,8 +309,9 @@ def build_readme(lang, f):
                  "This is an archive, not an experimental study: it has no protocols and no results.")
     else:
         p.append(f"Материалы, где названы ASRP, её люди или её исследования (осознанные сновидения, сомнология, нейротехнологии): {at['third-party']} — других изданий, "
-                 f"{at['asrp-publication']} — людей ASRP или собственных каналов ASRP (поле `attribution` в каждом `meta.yaml`); ни те, ни другие не являются результатами исследований ASRP. "
-                 f"Они взяты с сайтов ({f['outlets_confirmed']}), среди них и собственные каналы ASRP; для {st['not-found']} материалов оригинальное издание не найдено. "
+                 f"{at['asrp-publication']} — людей ASRP или собственных каналов ASRP (поле `attribution` в каждом `meta.yaml`): на собственных каналах ASRP — {vn['asrp-channel']}, "
+                 f"авторов ASRP на сторонних платформах — {vn['asrp-author-platform']}; последние не являются независимыми редакционными публикациями. Ни те, ни другие не являются результатами исследований ASRP. "
+                 f"Они взяты с сайтов ({f['outlets_confirmed']}), среди них и собственные каналы ASRP; для {st['not-found']} материалов оригинальное издание не найдено (помечены «{P.NO_PUBLISHER_LABEL[1]}»: {f['no_publisher_page']}). "
                  + (f"У {yo} записей указан только год, у {ud} даты нет. " if (yo or ud) else "")
                  + f"Каждое число на этой странице вычислено по файлам скриптом `{GEN}`.")
         p.append("")
@@ -527,7 +531,18 @@ def kept(p, lang):
 
 
 def attribution_tag(p, lang):
-    return ("ASRP publication" if lang == "en" else "публикация ASRP") if p["attribution"] == "asrp-publication" else ""
+    """Tag for ASRP publications: own channel or ASRP author on a third-party platform (venue, tools/press_data.py)."""
+    if p["attribution"] != "asrp-publication":
+        return ""
+    en, ru = P.VENUE_LABEL.get(p["venue"], ("ASRP publication", "публикация ASRP"))
+    return en if lang == "en" else ru
+
+
+def outlet_cell(p, lang):
+    """The outlet, or the visible "Archived text — no publisher page found" label when no publisher page was found."""
+    if p["no_publisher_page"]:
+        return "**" + P.NO_PUBLISHER_LABEL[0 if lang == "en" else 1] + "**"
+    return (p["outlet"] or "—").replace("|", "\\|")
 
 
 def year_groups(f, lang):
@@ -546,9 +561,9 @@ def build_catalog(lang, f):
     L = N.page_head(page, lang, [], "Catalog of pieces" if en else "Каталог материалов", GEN, "press-mentions/*/meta.yaml")
     groups = year_groups(f, lang)
     if en:
-        L += [f"All {f['pieces']} folders of `press-mentions/` with a `meta.yaml`, oldest first: {f['attribution']['third-party']} third-party pieces and {f['attribution']['asrp-publication']} ASRP publications. Status is the piece's own `status:` as of {f['as_of']} (live: the original page opened at the last check; not found: the original could not be resolved; not checked yet: no original link has been matched). Nothing here is typed by hand.", ""]
+        L += [f"All {f['pieces']} folders of `press-mentions/` with a `meta.yaml`, oldest first: {f['attribution']['third-party']} third-party pieces and {f['attribution']['asrp-publication']} ASRP publications. Status is the piece's own `status:` as of {f['as_of']} (live: the original page opened at the last check; not found: the original could not be resolved; not checked yet: no original link has been matched). Pieces whose original was not found and whose outlet is unknown show **{P.NO_PUBLISHER_LABEL[0]}** in place of the outlet. ASRP publications are tagged “{P.VENUE_LABEL['asrp-channel'][0]}” or “{P.VENUE_LABEL['asrp-author-platform'][0]}” (from the host of the original link). Nothing here is typed by hand.", ""]
     else:
-        L += [f"Все папки `press-mentions/` с `meta.yaml` ({f['pieces']}), от старых к новым: материалов третьих лиц — {f['attribution']['third-party']}, публикаций ASRP — {f['attribution']['asrp-publication']}. Состояние — собственное поле `status:` материала на {f['as_of']} (живая: страница оригинала открылась при последней проверке; не найдена: оригинал не удалось найти; ещё не проверена: ссылка на оригинал не сопоставлена). Ничего не набрано вручную.", ""]
+        L += [f"Все папки `press-mentions/` с `meta.yaml` ({f['pieces']}), от старых к новым: материалов третьих лиц — {f['attribution']['third-party']}, публикаций ASRP — {f['attribution']['asrp-publication']}. Состояние — собственное поле `status:` материала на {f['as_of']} (живая: страница оригинала открылась при последней проверке; не найдена: оригинал не удалось найти; ещё не проверена: ссылка на оригинал не сопоставлена). У материалов, оригинал которых не найден и издание неизвестно, вместо издания стоит **{P.NO_PUBLISHER_LABEL[1]}**. Публикации ASRP помечены «{P.VENUE_LABEL['asrp-channel'][1]}» или «{P.VENUE_LABEL['asrp-author-platform'][1]}» (по сайту ссылки на оригинал). Ничего не набрано вручную.", ""]
     L += [("**Years:** " if en else "**Годы:** ") + " · ".join(f"[{h}](#{heading_id(h)})" for _, h in groups), ""]
     for year, head in groups:
         L += [f"## {head}", ""]
@@ -558,10 +573,10 @@ def build_catalog(lang, f):
             if (p["date"] or "")[:4] != (year or ""):
                 continue
             title = (p["title_en"] if en else p["title_ru"]).replace("|", "\\|")
-            outlet = p["outlet"].replace("|", "\\|") or "—"
+            outlet = outlet_cell(p, lang)
             orig = f"[{'original' if en else 'оригинал'}]({p['url']}): {fmt_status(p['status'], lang)}" if p["url"] else fmt_status(p["status"], lang)
             extra = [x for x in (attribution_tag(p, lang), ("not in the registry" if en else "нет в реестре") if p["slug"] not in reg else "") if x]
-            facts = f"{outlet} · {orig}<br><sub>{kept(p, lang)}{''.join(' · ' + x for x in extra)}</sub>"
+            facts = f"{outlet}{'' if p['no_publisher_page'] else ' · ' + orig}<br><sub>{kept(p, lang)}{''.join(' · ' + x for x in extra)}</sub>"
             L.append(f"| {p['date'] or '—'} | **[{title}](../press-mentions/{p['slug']}/)**<br>{facts} |")
         L.append("")
     if f["shared_urls"]:
@@ -800,11 +815,11 @@ def build_registry(lang, f):
     L = N.page_head(page, lang, [], "Press mentions registry" if en else "Реестр упоминаний в прессе", GEN, "press-mentions/*/meta.yaml")
     L += ["".join(anchor(a) for a in REG_IDS), ""]
     if en:
-        L += [f"{f['pieces']} entries, {f['date_first']} to {f['date_last']}: {at['third-party']} third-party pieces and {at['asrp-publication']} ASRP publications; link to the original as of {f['as_of']}: "
+        L += [f"{f['pieces']} entries, {f['date_first']} to {f['date_last']}: {at['third-party']} third-party pieces and {at['asrp-publication']} ASRP publications ({f['venue']['asrp-channel']} on ASRP's own channels, {f['venue']['asrp-author-platform']} by ASRP authors on third-party platforms, not independent editorial coverage); link to the original as of {f['as_of']}: "
               f"{st['live']} live, {st['not-found']} not found, {st['unverified']} not checked yet. Each entry is a folder `press-mentions/<slug>/` with a short `README.md` and a structured `meta.yaml`; "
               f"the machine-readable lists are [`meta.yaml`](meta.yaml) ({f['registered']} entries) and [`index.json`](index.json). The same entries by year: {N.link(page, 'guide/CATALOG', lang, 'catalog')}.", ""]
     else:
-        L += [f"Записей: {f['pieces']}, с {f['date_first']} по {f['date_last']}: материалов третьих лиц — {at['third-party']}, публикаций ASRP — {at['asrp-publication']}; ссылка на оригинал на {f['as_of']}: "
+        L += [f"Записей: {f['pieces']}, с {f['date_first']} по {f['date_last']}: материалов третьих лиц — {at['third-party']}, публикаций ASRP — {at['asrp-publication']} (на собственных каналах ASRP — {f['venue']['asrp-channel']}, авторов ASRP на сторонних платформах, не независимых редакционных публикаций — {f['venue']['asrp-author-platform']}); ссылка на оригинал на {f['as_of']}: "
               f"жива — {st['live']}, не найдена — {st['not-found']}, ещё не проверена — {st['unverified']}. Каждая запись — папка `press-mentions/<slug>/` с кратким `README.md` и структурированным `meta.yaml`; "
               f"машиночитаемые списки — [`meta.yaml`](meta.yaml) (записей: {f['registered']}) и [`index.json`](index.json). Те же записи по годам: {N.link(page, 'guide/CATALOG', lang, 'каталог')}.", ""]
     pieces = F.pieces()
@@ -816,13 +831,13 @@ def build_registry(lang, f):
         L += [f"### {h_en if en else h_ru} ({len(g)})", ""]
         for p in g:
             tag = attribution_tag(p, lang)
-            L.append(f"- [{p['title_en'] if en else p['title_ru']}]({p['slug']}/) — {p['outlet'] or '—'} · {p['date'] or ('no date' if en else 'без даты')}" + (f" · {tag}" if tag else ""))
+            L.append(f"- [{p['title_en'] if en else p['title_ru']}]({p['slug']}/) — {outlet_cell(p, lang)} · {p['date'] or ('no date' if en else 'без даты')}" + (f" · {tag}" if tag else ""))
         L.append("")
     L += ["## Full registry" if en else "## Полный реестр", ""]
     L += ["| Piece | Status |" if en else "| Материал | Состояние |", "|---|---|"]
     for i, p in enumerate(pieces, 1):
         title = (p["title_en"] if en else p["title_ru"]).replace("|", "\\|")
-        sub = " · ".join(x for x in ((p["outlet"] or "—").replace("|", "\\|"), p["date"] or ("no date" if en else "без даты"), attribution_tag(p, lang)) if x)
+        sub = " · ".join(x for x in (outlet_cell(p, lang), p["date"] or ("no date" if en else "без даты"), attribution_tag(p, lang)) if x)
         L.append(f"| {i}. [{title}]({p['slug']}/)<br><sub>{sub}</sub> | {reg_status(p, lang)} |")
     L.append("")
     probable = [p["slug"] for p in pieces if p["status"] == "live" and p["confidence"] == "probable"]
@@ -894,13 +909,13 @@ status: active
 data_classification: PUBLIC
 
 description: >-
-  Archive of press coverage of ASRP (Advanced Scientific Research Projects) and
-  of publications by ASRP authors, kept for the record: media pieces that name
+  Archive of third-party press coverage of ASRP (Advanced Scientific Research
+  Projects) and of publications by ASRP authors, kept for the record: media pieces that name
   the organization, its people or its research (lucid dreaming, sleep science,
   neurotechnology), {f['date_first'][:4]}–{f['date_last'][:4]}.
 description_ru: >-
-  Архив прессы об ASRP (Advanced Scientific Research Projects) и публикаций
-  авторов ASRP, хранимых для архива: материалы СМИ, где названы организация,
+  Архив сторонней прессы об ASRP (Advanced Scientific Research Projects) и
+  публикаций авторов ASRP, хранимых для архива: материалы СМИ, где названы организация,
   её люди или её исследования (осознанные сновидения, сомнология,
   нейротехнологии), {f['date_first'][:4]}–{f['date_last'][:4]}.
 third_party_label: "Third-party material, kept for the record"
@@ -928,6 +943,9 @@ counts:                       # computed from press-mentions/*/meta.yaml and the
   images: {f['images']}
   third_party: {f['attribution']['third-party']}                # attribution: third-party (one source: the attribution field)
   asrp_publication: {f['attribution']['asrp-publication']}           # attribution: asrp-publication (ASRP's own columns, interviews, posts)
+  asrp_own_channel: {f['venue']['asrp-channel']}            # of them on ASRP's own domains ({", ".join(P.ASRP_HOSTS)})
+  asrp_author_third_party_platform: {f['venue']['asrp-author-platform']}  # of them by ASRP authors on third-party platforms (not independent editorial coverage)
+  archived_text_no_publisher_page: {f['no_publisher_page']}   # status not-found, outlet "not found (self-hosted only)"
   by_year:
 {by_year}
 

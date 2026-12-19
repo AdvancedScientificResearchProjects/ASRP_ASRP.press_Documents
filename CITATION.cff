@@ -9,7 +9,7 @@ authors:
 repository-code: "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"
 url: "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"
 license: CC-BY-4.0
-version: "2026.12"
+version: 1.0.0
 date-released: 2026-12-19
 keywords:
   - press archive
@@ -19,6 +19,6 @@ keywords:
   - sleep science
   - neurotechnology
 abstract: >-
-  An archive of press coverage of ASRP and of publications by ASRP authors, kept for the record
+  An archive of third-party press coverage of ASRP and of publications by ASRP authors, kept for the record
   (61 entries, 2021-2026). The licence covers ASRP's own material only. The press texts are
   third-party works and are not covered by it; see NOTICE.

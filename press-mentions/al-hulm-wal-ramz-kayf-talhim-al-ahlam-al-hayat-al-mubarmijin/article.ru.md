@@ -1,6 +1,6 @@
 # Сон и код: как яркие сны вдохновляют программистов
 
-> **ASRP publication / Публикация ASRP.**<br>Outlet / Издание: Типичный программист (tproger.ru)<br>Author / Автор: Капустин Михаил<br>Published / Дата: 2023-09-02<br>Original / Оригинал: [tproger.ru](https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov)<br>Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены.<br>[NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+> **ASRP publication / Публикация ASRP.**<br>**By an ASRP author on a third-party platform (not independent editorial coverage) / Автор ASRP на сторонней платформе (не независимая редакционная публикация).**<br>Outlet / Издание: Типичный программист (tproger.ru)<br>Author / Автор: Капустин Михаил<br>Published / Дата: 2023-09-02<br>Original / Оригинал: [tproger.ru](https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov)<br>Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены.<br>[NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 
 
