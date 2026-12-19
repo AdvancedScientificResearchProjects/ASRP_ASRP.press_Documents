@@ -60,10 +60,9 @@ documents:
   sources_added: 0
   links_removed: 0
   notes_en: 'Two failed: one merged statement and one inferred inconsistency (dropped from rests_on). The hub link stays same_topic
-    only: the piece names no ASRP study and speaks of daytime natural light, the hub claim of evening red light.'
+    only: the piece names no ASRP study and speaks of daytime natural light.'
   notes_ru: 'Две не прошли: одно слитое утверждение и одно выведенное несоответствие (убрано из rests_on). Связь с хабом остаётся
-    только same_topic: в материале не названо ни одно исследование ASRP, и речь идёт о дневном естественном свете, тогда как
-    утверждение хаба — о вечернем красном свете.'
+    только same_topic: в материале не названо ни одно исследование ASRP, и речь идёт о дневном естественном свете.'
 - path: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them
   findings_checked: 13
   passed: 10
@@ -91,9 +90,8 @@ documents:
   sources_added: 0
   links_removed: 0
   notes_en: 'Two merged findings failed. The workload explanation leans on the Banchenko study finding, so it became study-text
-    with that source. The EEG link was downgraded from qualifies to same_topic: the article does not speak of EEG or self-report,
-    so it neither qualifies nor is qualified by the hub claim directly.'
+    with that source. The EEG link was downgraded from qualifies to same_topic: the tie to the private study is topical only.'
   notes_ru: 'Два слитых утверждения не прошли. Объяснение нагрузки опирается на находку исследования Банченко, поэтому оно
-    стало study-text с этим источником. Связь с ЭЭГ понижена с qualifies до same_topic: статья не говорит ни об ЭЭГ, ни о
-    самоотчёте, поэтому она напрямую ни уточняет утверждение хаба, ни уточняется им.'
+    стало study-text с этим источником. Связь с ЭЭГ понижена с qualifies до same_topic: связь с закрытым исследованием только
+    тематическая.'
 notes: Strict default-reject semantic verifier; not the writer of the records.

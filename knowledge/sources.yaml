@@ -448,10 +448,8 @@ sources:
   - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:224
   attribution: explicit
   resolution: resolved
-  resolution_note_en: Title and OSF URL printed in the article; not opened. The corner mapping to the research hub is by theme
-    (Banchenko Market, dream-market claims).
-  resolution_note_ru: Название и адрес OSF напечатаны в статье; не открывалось. Связь с исследовательским хабом — по теме
-    (Banchenko Market, утверждения о рынке снов).
+  resolution_note_en: Title and OSF URL printed in the article; not opened. The link to the private study is by theme.
+  resolution_note_ru: Название и адрес OSF напечатаны в статье; не открывалось. Связь с закрытым исследованием — по теме.
   asrp_ref: banchenko-dream-research
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1181,10 +1179,10 @@ sources:
   resolution: resolved
   resolution_note_en: The link slug reads 'The Application of the Banchenko's Mnemonic Dream Synchronization Method for the
     Joint Synchronization of Dream Elements Including Lucid Dreams within the Framework of Blokhin's Dreaming Cell Concept';
-    this matches the dream-synchronisation study in the research hub by title family, not opened.
+    matched to a private study by title family, not opened.
   resolution_note_ru: Адрес ссылки читается как «The Application of the Banchenko's Mnemonic Dream Synchronization Method
-    ... within the Framework of Blokhin's Dreaming Cell Concept»; по семейству названий это исследование синхронизации снов
-    в хабе, не открывалось.
+    ... within the Framework of Blokhin's Dreaming Cell Concept»; по семейству названий сопоставлено с закрытым исследованием,
+    не открывалось.
   asrp_ref: banchenko-dream-research
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -5821,10 +5819,9 @@ sources:
   - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:81
   attribution: explicit
   resolution: probable
-  resolution_note_en: Title printed in line 72, no link or DOI. Matched by title and by GMS/GFS with the hub's GMS/GFS whitepaper;
-    not opened.
-  resolution_note_ru: Название напечатано в строке 72, ссылки и DOI нет. Сопоставлено по названию и по GMS/GFS с белой книгой
-    GMS/GFS из хаба; не открывалось.
+  resolution_note_en: Title printed in line 72, no link or DOI. Matched to a private study by title and by GMS/GFS; not opened.
+  resolution_note_ru: Название напечатано в строке 72, ссылки и DOI нет. Сопоставлено с закрытым исследованием по названию
+    и по GMS/GFS; не открывалось.
   asrp_ref: global-forecasting-system
   as_of: '2026-12-11'
   checked: '2026-12-11'
@@ -5983,9 +5980,9 @@ sources:
   attribution: named
   resolution: unresolved
   resolution_note_en: Named in the article and in the study title; no model description, code or link to the model itself
-    is given. Identified with the dream-matching model of the research corner by name only.
-  resolution_note_ru: Названа в статье и в названии исследования; описания модели, кода и ссылки на саму модель нет. С моделью
-    сопоставления снов из исследовательского уголка отождествлена только по имени.
+    is given. Identified with a private study by name only.
+  resolution_note_ru: Названа в статье и в названии исследования; описания модели, кода и ссылки на саму модель нет. С закрытым
+    исследованием отождествлена только по имени.
   asrp_ref: banchenko-dream-research
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -6140,10 +6137,10 @@ sources:
   - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:109
   attribution: explicit
   resolution: resolved
-  resolution_note_en: The article prints the full title and an OSF link. The link was not opened. The research corner banchenko-dream-research
-    covers a dream-synchronisation pilot paper; that this is the same paper is inferred from the title, not confirmed.
-  resolution_note_ru: Статья печатает полное название и ссылку OSF. Ссылка не открывалась. Исследовательский уголок banchenko-dream-research
-    описывает работу о пилоте синхронизации снов; что это та же работа, выведено из названия, не подтверждено.
+  resolution_note_en: The article prints the full title and an OSF link. The link was not opened. The match to the private
+    study banchenko-dream-research is inferred from the title, not confirmed.
+  resolution_note_ru: Статья печатает полное название и ссылку OSF. Ссылка не открывалась. Сопоставление с закрытым исследованием
+    banchenko-dream-research выведено из названия, не подтверждено.
   asrp_ref: banchenko-dream-research
   as_of: '2026-12-09'
   checked: '2026-12-09'

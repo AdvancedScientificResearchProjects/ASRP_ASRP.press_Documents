@@ -1,0 +1,9 @@
+# Knowledge views visibility (ADR-0006 D13, ADR-0007 D9, ADR-0008 D8), as in ASRP_Research_Hub.
+# false: internal build — views show findings of all studies (never commit such a build to a public repository).
+# true:  public build — a study whose visibility in the research hub's metadata.yaml (studies[].visibility)
+#        is not "public" is shown only as the fact of a link: its name and "(private finding)", with no claim
+#        or finding text and no ids (knowledge/claims.yaml, links in knowledge/documents/, knowledge/hub.md).
+hub_public: true
+# Private studies at 2026-12-19 (research hub metadata.yaml, matches GitHub): hyperbolic-daat-crystal,
+# axionetic-art, hyperbolic-emitter-programs, hyperbolic-platform, global-forecasting-system, gms, inspira-x,
+# banchenko-dream-research, asrp-drift.

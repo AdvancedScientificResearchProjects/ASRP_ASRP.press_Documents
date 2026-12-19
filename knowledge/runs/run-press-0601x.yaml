@@ -43,13 +43,13 @@ documents:
   notes_en: '18 findings read in context; all pass. Two narrative findings (origin-pet, founders-aim) lean on the ASRP study
     and were moved from own-text to study-text with source tp-osf-study. Core: results, hypotheses, model, conclusion, pet-project
     lesson; hypothesis findings got falsifiability fields. Links: lucid-dream link changed from qualifies to disputed_by (article
-    says lucid dreams synchronised, hub records they fell); sync-changes link downgraded to thematic because the OSF record
-    is only probably the hub pilot.'
+    says lucid dreams synchronised); sync-changes link downgraded to thematic because the OSF record is only probably the
+    hub pilot.'
   notes_ru: '18 находок прочитаны в контексте; все проходят. Две повествовательные находки (origin-pet, founders-aim) опираются
     на исследование ASRP и переведены из own-text в study-text с источником tp-osf-study. Ядро: результаты, гипотезы, модель,
     вывод, урок пет-проекта; гипотезы получили поля опровержимости. Связи: связь об осознанных снах изменена с qualifies на
-    disputed_by (статья говорит, что осознанные сны синхронизировались, а в хабе записано, что они упали); связь о синхронизации
-    понижена до thematic, так как запись OSF — лишь вероятно пилот хаба.'
+    disputed_by (статья говорит, что осознанные сны синхронизировались); связь о синхронизации понижена до thematic, так как
+    запись OSF — лишь вероятно пилот хаба.'
 - path: press-mentions/how-does-sleep-quality-affect-health
   findings_checked: 28
   passed: 28
@@ -98,11 +98,11 @@ documents:
   sources_added: 0
   links_removed: 1
   notes_en: '8 findings read in context; all pass. Five core findings (trigger, agreement, funding, spending, NFT release)
-    carry the thesis; the piece reports a plan, not results. The research link to c-asrp-names-reused-for-different-things
+    carry the thesis; the piece reports a plan, not results. The research link to global-forecasting-system:(private finding)
     was removed: the piece never names Banchenko-Market or a funding model, only an NFT token release. Agreement and NFT findings
     set asrp_affiliated yes (Banchenko is a named party).'
   notes_ru: '8 находок прочитаны в контексте; все проходят. Пять находок ядра (повод, соглашение, финансирование, траты, выпуск
-    NFT) несут тезис; материал сообщает о плане, а не о результатах. Связь с исследованием c-asrp-names-reused-for-different-things
-    убрана: материал нигде не называет Banchenko-Market или модель финансирования, только выпуск NFT-токена. Находкам о соглашении
-    и NFT выставлено asrp_affiliated yes (Банченко — названная сторона).'
+    NFT) несут тезис; материал сообщает о плане, а не о результатах. Связь с исследованием global-forecasting-system:(private
+    finding) убрана: материал нигде не называет Banchenko-Market или модель финансирования, только выпуск NFT-токена. Находкам
+    о соглашении и NFT выставлено asrp_affiliated yes (Банченко — названная сторона).'
 notes: Strict default-reject semantic verifier; not the writer of the records.

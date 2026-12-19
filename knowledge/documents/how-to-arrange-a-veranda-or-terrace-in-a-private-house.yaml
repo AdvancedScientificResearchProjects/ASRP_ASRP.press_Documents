@@ -34,16 +34,12 @@ document:
     note_ru: Материал DecorNews 2023 года использует ту же атрибуцию и то же искажённое название издания; цепочка копирования
       вероятна, но не показана.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-red-light-restores-pineal-melatonin
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
     relation: same_topic
-    strength: thematic
-    finding: f-pm-how-to-arrange-a-veranda-e65c-red-light
-    note_en: The hub claim says evening red light restores pineal melatonin and improves sleep; the post says red light normalises
-      biorhythms and helps the nervous system, with no result shown.
-    note_ru: 'Утверждение хаба: вечерний красный свет восстанавливает мелатонин эпифиза и улучшает сон; пост говорит, что
-      красный свет нормализует биоритмы и помогает нервной системе, результата не показано.'
-  links_other_hubs: []
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Does this post copy DecorNews 2023? Which ASRP work is meant?
   open_questions_ru:

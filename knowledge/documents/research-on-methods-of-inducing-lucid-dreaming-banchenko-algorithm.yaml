@@ -26,21 +26,17 @@ document:
   shielding_en: null
   shielding_ru: null
   links_internal: []
-  links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
     relation: same_topic
-    strength: thematic
-    finding: f-pm-research-on-methods-of-i-5ea3-aim
-    note_en: The hub registers the claim that the algorithm induces lucid dreams, from 18 volunteers; this entry archives
-      only the paper's aim sentence.
-    note_ru: Хаб фиксирует утверждение, что алгоритм индуцирует осознанные сны (18 добровольцев); эта запись архивирует только
-      предложение о цели работы.
-  links_other_hubs: []
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
-  - The paper's results are not archived; see the research hub for its claims.
+  - The paper's results are not archived here.
   - 'Publication date: received 10 March 2023, published 24 March 2023.'
   open_questions_ru:
-  - Результаты работы не архивированы; её утверждения см. в хабе исследований.
+  - Результаты работы здесь не архивированы.
   - 'Дата публикации: получена 10 марта 2023, опубликована 24 марта 2023.'
   path: press-mentions/research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm
   verification:

@@ -79,60 +79,7 @@ document:
     note_en: Another piece in the same outlet (Argumenty i Fakty Samara) on lucid dream research.
     note_ru: Другая публикация в том же издании (Аргументы и факты — Самара) об исследованиях осознанных снов.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-dream-sync-changes-dream-content
-    relation: same_topic
-    strength: thematic
-    finding: f-ed-econ-sync-partial
-    note_en: Both concern the dream-synchronisation pilot; the quoted finding does not name the study and gives a group of
-      seven where the hub claim records an 8-person pilot with rises in dream counts.
-    note_ru: Оба о пилоте синхронизации снов; цитата не называет исследование и даёт группу из семи человек, тогда как утверждение
-      хаба фиксирует пилот из 8 человек с ростом числа снов.
-  - target: research-hub:c-dream-sync-pilot-confounded-no-control
-    relation: qualifies
-    strength: thematic
-    finding: f-ed-econ-sync-partial
-    note_en: The hub records no control group and possible diary-training effects; the article says 'learned to partially
-      synchronise dreams' without limits.
-    note_ru: В хабе записаны отсутствие контрольной группы и возможный эффект тренировки дневника; статья говорит «научились
-      частично синхронизировать сны» без оговорок.
-  - target: research-hub:c-ai-dream-matching-unpublished
-    relation: explains
-    strength: direct
-    finding: f-ed-econ-ai-common-elements
-    note_en: The article retells the AI model developed with Kapustin as finding common dream elements; the hub records that
-      code, data and hold-out check are unpublished.
-    note_ru: Статья пересказывает ИИ-модель, разработанную с Капустиным, как выявляющую общие элементы снов; в хабе записано,
-      что код, данные и проверка на отложенной выборке не опубликованы.
-  - target: research-hub:c-alpha-eeg-audio-normalises-stress
-    relation: same_topic
-    strength: thematic
-    finding: f-ed-econ-dream-content-rebuilt
-    note_en: The article names Grivtsova and stress work changing dream content, but not the EEG-audio method of the hub claim;
-      the joint work is described as forthcoming.
-    note_ru: Материал называет Гривцову и работу со стрессом, меняющую содержание снов, но не метод аудио по ЭЭГ из утверждения
-      хаба; совместная работа названа готовящейся.
-  - target: research-hub:c-stress-correction-prerequisite-for-lucid-dreaming
-    relation: same_topic
-    strength: thematic
-    finding: f-ed-econ-stress-changes-induction
-    note_en: Both say stress changes lucid-dream induction and must be handled first; the article gives no data.
-    note_ru: Обе говорят, что стресс меняет индукцию осознанных снов и им нужно заниматься первым; статья данных не приводит.
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    relation: same_topic
-    strength: thematic
-    note_en: The article only links the Banchenko Algorithm paper and a co-author's comparison of methods; it does not repeat
-      the induction-success claim.
-    note_ru: Статья лишь даёт ссылку на работу об алгоритме Банченко и сравнение методов соавтором; утверждение об успешности
-      индукции не повторяет.
-  - target: research-hub:c-asrp-names-reused-for-different-things
-    relation: same_topic
-    strength: thematic
-    finding: f-ed-econ-market-paper
-    note_en: '''Banchenko Market'' here names a lucid-dream goods market and an NFT funding model in one paper; the hub notes
-      the same name is used for a consciousness-state marketplace elsewhere.'
-    note_ru: «Рынок Банченко» здесь называет рынок товаров для осознанных снов и модель NFT-финансирования в одной статье;
-      хаб отмечает, что то же имя используется для рынка состояний сознания в других местах.
+  links_research: []
   links_other_hubs:
   - target: 'product: Body Food System'
     relation: mentions
@@ -142,11 +89,23 @@ document:
     relation: cites
     note_en: Linked on ResearchGate in line 25.
     note_ru: Дана ссылка на ResearchGate в строке 25.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  - target: 'research: asrp-drift:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  - target: 'research: global-forecasting-system:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Which Russian chocolate producer's shares and which cocoa futures are meant (line 35)? The statement implies, without
     data, that the paper caused the rise; other explanations are not discussed.
   - Does the August 2023 Moscow Economic Journal paper exist under that name and say what is retold (cocoa, nutrients)?
-  - The group size is seven here; the hub records an 8-person pilot. Which is correct?
+  - The group size is seven here; the OSF preprint of the pilot reports 8 participants. Which is correct?
   - What are the MIT/Harvard/Montreal essay and the 'five of 18' TDI test (line 39)?
   - What does 'confirmation of our hypothesis' about cocoa (line 65) rest on?
   - The speaker's personal remark in line 111 about experience of a similar technique is not recorded (health of a named person).
@@ -155,7 +114,7 @@ document:
     без данных, что статья вызвала рост; другие объяснения не обсуждаются.
   - Существует ли статья «Московского экономического журнала» за август 2023 под таким названием и говорит ли она то, что
     пересказано (какао, нутриенты)?
-  - Здесь группа из семи человек; в хабе записан пилот из 8 человек. Что верно?
+  - Здесь группа из семи человек; препринт пилота на OSF сообщает о 8 участниках. Что верно?
   - Что за эссе MIT/Гарвард/Монреаль и тест TDI «пять из 18» (строка 39)?
   - На чём основано «подтверждение нашей гипотезы» о какао (строка 65)?
   - Личное замечание спикера в строке 111 об опыте применения похожей методики не записано (здоровье названного лица).

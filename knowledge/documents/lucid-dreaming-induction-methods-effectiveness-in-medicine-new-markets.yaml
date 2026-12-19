@@ -36,16 +36,12 @@ document:
     note_en: The page is the text version of the interview whose video is a separate entry.
     note_ru: Страница — текстовая версия интервью, видео которого — отдельная запись.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
     relation: same_topic
-    strength: thematic
-    finding: f-pm-lucid-dreaming-induction-c232-method
-    note_en: The hub claim says the Banchenko algorithm induces lucid dreams, reported from 18 volunteers with self-report;
-      the lead names a method but no result.
-    note_ru: 'Утверждение хаба: алгоритм Банченко индуцирует осознанные сны (18 добровольцев, самоотчёт); лид называет методику,
-      но не результат.'
-  links_other_hubs: []
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Is the Izvestia attribution correct?
   - Which research confirms effectiveness in psychotherapy, sport and learning?

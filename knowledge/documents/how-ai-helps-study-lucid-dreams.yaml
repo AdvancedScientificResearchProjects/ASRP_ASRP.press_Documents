@@ -31,16 +31,12 @@ document:
     note_ru: Тот же заголовок и дата, что у более ранней статьи tproger технического директора ASRP; страница похожа на её
       репост.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-ai-dream-matching-unpublished
-    relation: explains
-    strength: thematic
-    finding: f-pm-how-ai-helps-study-lucid-825d-model
-    note_en: The hub says the dream-matching model's code, data and hold-out check are unpublished; the post presents the
-      model without such material. That the post means this model is inferred from the earlier tproger piece.
-    note_ru: Хаб говорит, что код, данные и проверка модели сопоставления снов не опубликованы; пост представляет модель без
-      таких материалов. Что пост имеет в виду именно эту модель, выведено из более раннего материала tproger.
-  links_other_hubs: []
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Is the post a full repost of the 2023 tproger article?
   - The page date (16 June 2023) differs from the listing date (2025-10-29).

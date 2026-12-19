@@ -44,14 +44,12 @@ document:
     note_en: Another piece with Banchenko on sleep and health.
     note_ru: Другой материал с Банченко о сне и здоровье.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-red-light-restores-pineal-melatonin
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
     relation: same_topic
-    strength: thematic
-    finding: f-polar-sleep-red-lamps-better-sleep
-    note_en: Both say evening red light helps sleep; the piece names no study.
-    note_ru: Обе говорят, что вечерний красный свет помогает сну; материал не называет исследования.
-  links_other_hubs: []
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - No byline is printed; the author of the news item is unknown.
   - The melatonin-to-cancer statement has no source; any later reading would need independent medical literature.

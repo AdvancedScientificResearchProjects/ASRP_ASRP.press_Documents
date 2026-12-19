@@ -55,15 +55,12 @@ document:
     note_en: Sleep-health piece quoting the same person.
     note_ru: Материал о здоровье и сне с цитатами того же человека.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-red-light-restores-pineal-melatonin
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
     relation: same_topic
-    strength: thematic
-    note_en: Both link light exposure to serotonin and melatonin and through them to sleep; the hub claim is about evening
-      red light, this piece about daytime natural light, and the piece names no ASRP study.
-    note_ru: Обе связывают свет с серотонином и мелатонином и через них со сном; клейм хаба — о вечернем красном свете, текст
-      — о дневном естественном, и ASRP-исследование не названо.
-  links_other_hubs: []
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - The original publication was not found; is this text identical to what was published (EN/ES/DE translations were not read)?
   - Does 'psychokinetic' as a title of the author belong in memory (owner decision)?

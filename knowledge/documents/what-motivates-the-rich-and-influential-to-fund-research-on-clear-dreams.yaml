@@ -69,23 +69,7 @@ document:
     note_en: Another press piece on lucid-dream research in Russia.
     note_ru: Другая публикация о исследованиях осознанных снов в России.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    relation: same_topic
-    strength: thematic
-    finding: f-mot-lead-methods
-    note_en: The lead says Banchenko's methods are effective; the hub records the Banchenko algorithm claim with 18 volunteers,
-      11 dropouts and self-report only. The piece names no algorithm and no data.
-    note_ru: 'Вводка говорит, что методики Банченко эффективны; в хабе записано утверждение об алгоритме Банченко: 18 добровольцев,
-      11 выбыли, только самоотчёт. Публикация не называет алгоритм и данных.'
-  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
-    relation: same_topic
-    strength: thematic
-    finding: f-mot-subjects-described-unseen-room
-    note_en: The out-of-body room-description story resembles the percipient-style reports that the hub classes as hypothesis
-      generation; the piece names no source.
-    note_ru: Рассказ об описании соседней комнаты при выходе из тела похож на перципиентные отчёты, которые хаб относит к
-      порождению гипотез; источник в публикации не назван.
+  links_research: []
   links_other_hubs:
   - target: 'product: NFT token on rarible.com'
     relation: promotes
@@ -95,6 +79,14 @@ document:
     relation: mentions
     note_en: Named as partner of the joint project (lines 3 and 17), in two different abbreviations.
     note_ru: Назван партнёром совместного проекта (строки 3 и 17), двумя разными сокращениями.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  - target: 'research: axionetic-art:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - 'Who wrote the piece: the text prints no byline; the metadata status note names Denis Banchenko as author. The lead is
     third-person about Banchenko while line 17 speaks of ''the author of this article''.'

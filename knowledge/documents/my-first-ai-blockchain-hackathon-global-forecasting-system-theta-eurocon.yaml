@@ -39,16 +39,16 @@ document:
     note_en: The same column appears on a startup-hub blog.
     note_ru: Та же колонка в блоге стартап-хаба.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-dreams-forecast-events-unproven
-    relation: qualifies
-    strength: thematic
-    finding: f-pm-my-first-ai-blockchain-h-fcbf-gfs
-    note_en: The hub says that forecasting events from dreams is unproven and that no forecast accuracy is shown; the column
-      describes what the system does and gives no accuracy.
-    note_ru: Хаб говорит, что прогнозирование событий по снам не доказано и точность не показана; колонка описывает, что делает
-      система, и точности не даёт.
-  links_other_hubs: []
+  links_research: []
+  links_other_hubs:
+  - target: 'research: asrp-drift:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - No accuracy figure for the system is quoted.
   open_questions_ru:

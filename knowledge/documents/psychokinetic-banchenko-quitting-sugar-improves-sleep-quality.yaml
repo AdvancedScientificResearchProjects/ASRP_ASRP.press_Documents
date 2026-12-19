@@ -30,24 +30,12 @@ document:
   shielding_en: null
   shielding_ru: null
   links_internal: []
-  links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
     relation: same_topic
-    strength: thematic
-    finding: f-pm-psychokinetic-banchenko-eff0-algorithm
-    note_en: The hub claim concerns the algorithm inducing lucid dreams; the piece uses the name for a diet that, it says,
-      helps sleep and dreams.
-    note_ru: Утверждение хаба касается индукции осознанных снов алгоритмом; материал использует это название для диеты, которая,
-      по нему, помогает сну и сновидениям.
-  - target: research-hub:c-banchenko-papers-misstate-duane-kline-kox
-    relation: same_topic
-    strength: thematic
-    finding: f-pm-psychokinetic-banchenko-eff0-algorithm
-    note_en: The hub says ASRP papers misstate sources on sugar abstinence; the piece gives sugar abstinence as part of the
-      diet without a source.
-    note_ru: Хаб говорит, что работы ASRP искажают источники об отказе от сахара; материал включает отказ от сахара в диету
-      без источника.
-  links_other_hubs: []
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - The reprint on a blogging platform was not opened.
   - Is the diet the same as in the ASRP paper on the algorithm?

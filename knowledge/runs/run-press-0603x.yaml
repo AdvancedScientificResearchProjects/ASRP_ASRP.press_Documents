@@ -30,11 +30,9 @@ documents:
   sources_added: 0
   links_removed: 1
   notes_en: One finding failed (question to readers, not a statement). Own-text passes set proven. Two core hypothesis findings
-    got falsifiability, alternatives, assumptions. Removed link to c-lucid-dreams-judged-without-eeg (piece says nothing about
-    how lucid dreams were judged); added direct explains link to c-dream-sync-lucid-not-raised. Quotes are all in article.ru.md.
-    Sources unchanged.
+    got falsifiability, alternatives, assumptions. Removed link to banchenko-dream-research:(private finding); added direct
+    explains link to banchenko-dream-research:(private finding). Quotes are all in article.ru.md. Sources unchanged.
   notes_ru: Одна находка не прошла (вопрос к читателям, а не утверждение). Проходы own-text отмечены proven. Две гипотезы
-    ядра получили опровержимость, альтернативы и допущения. Убрана связь с c-lucid-dreams-judged-without-eeg (материал ничего
-    не говорит о том, как судили об осознанных снах); добавлена прямая связь explains с c-dream-sync-lucid-not-raised. Все
-    цитаты есть в article.ru.md. Источники без изменений.
+    ядра получили опровержимость, альтернативы и допущения. Убрана связь с banchenko-dream-research:(private finding); добавлена
+    прямая связь explains с banchenko-dream-research:(private finding). Все цитаты есть в article.ru.md. Источники без изменений.
 notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -47,26 +47,16 @@ document:
     note_en: Another press piece on lucid dreaming with ASRP involvement.
     note_ru: Другой материал прессы об осознанных снах с участием ASRP.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    relation: explains
-    strength: direct
-    finding: f-tvl-algorithm
-    note_en: The piece calls the Banchenko algorithm a stable induction method with promising first results; the hub records
-      an 18-volunteer report (11 dropped out, 7 completed) judged by self-report.
-    note_ru: Материал называет алгоритм Банченко стабильным методом с многообещающими первыми результатами; хаб фиксирует
-      отчёт по 18 добровольцам (11 выбыли, 7 завершили) с оценкой по самоотчёту.
-  - target: research-hub:c-lucid-dreams-judged-without-eeg
-    relation: qualifies
-    strength: thematic
-    note_en: The piece gives no confirmation method for the algorithm's results; the hub says ASRP lucid dreams are self-reported.
-    note_ru: Материал не называет метода подтверждения результатов алгоритма; хаб говорит, что осознанные сны ASRP определяются
-      по самоотчёту.
+  links_research: []
   links_other_hubs:
   - target: 'media: interview with Prof. Erlacher for ASRP.media'
     relation: cites
     note_en: Named as the inspiration (line 5).
     note_ru: Названо как вдохновение (строка 5).
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Where in the Erlacher interview is the claim that lucid dreams activate neural circuits like real training? The quoted
     interview text speaks of behavioural results for simple movements.

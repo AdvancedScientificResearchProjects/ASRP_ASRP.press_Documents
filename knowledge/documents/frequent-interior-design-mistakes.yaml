@@ -38,16 +38,12 @@ document:
     note_ru: Розничный блог 2026 года повторяет ту же атрибуцию с тем же искажённым названием журнала; цепочка копирования
       вероятна.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-red-light-restores-pineal-melatonin
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
     relation: same_topic
-    strength: thematic
-    finding: f-pm-frequent-interior-design-2943-red-lamps
-    note_en: The hub claim says evening red light restores pineal melatonin; the piece gives advice on red evening lamps for
-      biorhythms and names no result.
-    note_ru: 'Утверждение хаба: вечерний красный свет восстанавливает мелатонин эпифиза; материал советует красные лампы вечером
-      для биоритмов и результата не называет.'
-  links_other_hubs: []
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Which ASRP work is meant, and does a journal called 'Brain Nreves' exist? The name looks like a misspelling of 'Brain
     and Nerves'.

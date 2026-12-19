@@ -20,7 +20,7 @@ The hub records what the corpus says and what it rests on; it does not judge whe
 | Most frequent outlets | tproger.ru 7 · AiF-Samara 4 · mospravda.ru 3 · 1prime.ru 2 · outlet not found, self-hosted copy only 5 (three phrasings in `outlet`) |
 | Findings | 483 (core 152) · own-text 284 · study-text 199 · voice: speaker 209, author 162, editor 112 |
 | Evidence levels of findings | E0 387 · E1 96 · none higher (3 lowered from E1 by the D6 spot check of 2026-12-19, `runs/run-press-spot-1219.yaml`) |
-| Hub claims | 48 (29 pass · 19 open) · E0 31 · E1 17 · 226 press member slots naming 185 distinct press findings from 23 of 28 documents · 17 research member slots (15 distinct ids) in 10 claims |
+| Hub claims | 48 (29 pass · 19 open) · E0 31 · E1 17 · 226 press member slots naming 185 distinct press findings from 23 of 28 documents · research links of 10 claims shown only as private-study links (D8) |
 
 Claim kinds: recurring-idea 12 · presentation-over-time 8 · presentation 6 · gap 5 · tension 4 · shared-source 3 ·
 chain-stronger-than-study 3 · basis 3 · shared-text 2 · basis-drift 1 · chain-drift 1.
@@ -53,7 +53,7 @@ The densest recurring teaching, carried by pieces under Banchenko's name (2022-1
 ### 4. Dream synchronisation and AI — chains to research / Синхронизация снов и ИИ — цепочки к исследованиям
 - `c-dream-sync-retold-stronger` — the 2023 column states more than the study concludes; the 2024 interview drops its caveats.
 - `c-dream-sync-lucid-result-diverges` — "including lucid dreams" (2023) vs "lucid dreams did not increase" (2024): divergence, not contradiction.
-- `c-dream-ai-model-accuracy-claimed` — "statistically significant", "high accuracy", "indispensable" with no figure; research: code and hold-out unpublished.
+- `c-dream-ai-model-accuracy-claimed` — "statistically significant", "high accuracy", "indispensable" with no figure.
 - `c-sync-caveats-only-outside-asrp` — only the piece of unknown authorship says "not peer-reviewed, method unconfirmed".
 - `c-banchenko-algorithm-paper-cited-for-different-things` — one ASRP paper cited for professions, an AI ecosystem and pineal calcification.
 - `c-asrp-research-retold-by-asrp-voices` — 5 of 5 documents resting on ASRP study records have an ASRP byline or speaker.
@@ -109,60 +109,56 @@ no `asrp_ref`. No ASRP study in the press is cited with a control group or a tes
 
 ## Bridges to research / Мосты к исследованиям
 
-33 `links_research` from 13 documents: same_topic 20 · explains 6 · qualifies 5 · disputed_by 1 · hypothesis_source 1;
-strength direct 6 · thematic 27. Most-linked targets: `research-hub:c-banchenko-algorithm-induces-lucid-dreams` 6,
-`research-hub:c-red-light-restores-pineal-melatonin` 4, `c-dream-sync-changes-dream-content`, `c-dream-sync-pilot-confounded-no-control`
-and `c-ai-dream-matching-unpublished` 3 each. In `claims.yaml`, 10 claims carry research members (15 distinct ids from
-`research-hub` and `banchenko-dream-research`; all resolve with `--corners`; the verifier removed 6 research member slots whose tie to the press was only topical).
+Visibility (D8, ADR-0007 D9; `.asrp/knowledge-views.yaml` → `hub_public: true`): every research corner these documents
+link to is a **private** study, so each link is shown only as the fact of a link — the study's name and
+"(private finding)", without the text or id of the research claim; their relation, strength and notes are not
+shown.
 
-| Date | Document | Research id | Relation | Strength | Finding |
-|---|---|---|---|---|---|
-| 2021-08-10 | `who-will-lead-the-neural-revolution-dmitry-pansh` | `research-hub:c-percipient-and-psi-style-reports-unestablished` | same_topic | thematic | `f-nrev-telepathy-rabbits-1978-1984` |
-| 2021-11-17 | `keys-to-the-subconscious-mind-what-are-lucid-dre` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | thematic | — |
-| 2021-11-17 | `keys-to-the-subconscious-mind-what-are-lucid-dre` | `research-hub:c-dreams-forecast-events-unproven` | hypothesis_source | thematic | `f-keys-aif-all-dreams-prophetic` |
-| 2022-01-25 | `what-motivates-the-rich-and-influential-to-fund-` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | thematic | `f-mot-lead-methods` |
-| 2022-01-25 | `what-motivates-the-rich-and-influential-to-fund-` | `research-hub:c-percipient-and-psi-style-reports-unestablished` | same_topic | thematic | `f-mot-subjects-described-unseen-room` |
-| 2022-12-21 | `alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq` | `research-hub:c-em-schumann-mechanism-is-hypothesis` | same_topic | thematic | `f-mp-insomnia-schumann-urban-em` |
-| 2022-12-21 | `alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq` | `research-hub:c-red-light-restores-pineal-melatonin` | same_topic | thematic | `f-mp-insomnia-serotonin-melatonin-chain` |
-| 2023-02-28 | `al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm` | `research-hub:c-red-light-restores-pineal-melatonin` | same_topic | thematic | — |
-| 2023-04-27 | `khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby` | `research-hub:c-red-light-restores-pineal-melatonin` | same_topic | thematic | `f-polar-sleep-red-lamps-better-sleep` |
-| 2023-06-16 | `how-does-artificial-intelligence-help-in-studyin` | `research-hub:c-ai-dream-matching-unpublished` | same_topic | thematic | — |
-| 2023-06-16 | `how-does-artificial-intelligence-help-in-studyin` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | direct | `f-ai-dream-model-ecosystem-based-on-study` |
-| 2023-06-16 | `how-does-artificial-intelligence-help-in-studyin` | `research-hub:c-dream-market-not-deployed` | same_topic | thematic | — |
-| 2023-09-02 | `al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-a` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | explains | direct | `f-tproger-banchenko-algorithm-professions` |
-| 2023-09-02 | `al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-a` | `research-hub:c-lucid-dreams-judged-without-eeg` | same_topic | thematic | `f-tproger-programmers-lucid-more-often` |
-| 2023-09-03 | `4-future-technologies-that-will-change-the-world` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | thematic | `f-tproger-bukach-banchenko-algorithm-article` |
-| 2023-09-05 | `from-side-project-to-scientific-research-the-roa` | `research-hub:c-ai-dream-matching-unpublished` | explains | direct | `f-tp-pet-model-built` |
-| 2023-09-05 | `from-side-project-to-scientific-research-the-roa` | `research-hub:c-dream-sync-changes-dream-content` | explains | thematic | `f-tp-pet-result-one` |
-| 2023-09-05 | `from-side-project-to-scientific-research-the-roa` | `research-hub:c-dream-sync-lucid-not-raised` | disputed_by | thematic | `f-tp-pet-result-one` |
-| 2023-09-05 | `from-side-project-to-scientific-research-the-roa` | `research-hub:c-dream-sync-pilot-confounded-no-control` | qualifies | thematic | `f-tp-pet-method` |
-| 2023-09-05 | `from-side-project-to-scientific-research-the-roa` | `research-hub:c-kapustin-matching-algorithm-unverifiable` | qualifies | thematic | `f-tp-pet-result-accuracy` |
-| 2024-01-10 | `how-does-sleep-quality-affect-health` | `research-hub:c-red-light-restores-pineal-melatonin` | same_topic | thematic | `f-pn-sleep-red-lamps` |
-| 2024-01-18 | `will-brainwave-synchronization-allow-for-shared-` | `research-hub:c-dream-sync-changes-dream-content` | explains | direct | `f-sync-dream-dreams-2-5x` |
-| 2024-01-18 | `will-brainwave-synchronization-allow-for-shared-` | `research-hub:c-dream-sync-lucid-not-raised` | explains | direct | `f-sync-dream-lucid-not-increased` |
-| 2024-01-18 | `will-brainwave-synchronization-allow-for-shared-` | `research-hub:c-dream-sync-pilot-confounded-no-control` | qualifies | thematic | `f-sync-dream-sync-real-says-authors` |
-| 2024-01-18 | `will-brainwave-synchronization-allow-for-shared-` | `research-hub:c-em-schumann-mechanism-is-hypothesis` | same_topic | thematic | `f-sync-dream-banchenko-hypothesis` |
-| 2024-01-18 | `will-brainwave-synchronization-allow-for-shared-` | `research-hub:c-sync-pilot-measured-no-brain-signal` | qualifies | thematic | `f-sync-dream-rhythm-coordination` |
-| 2024-06-10 | `economy-of-dreams-how-do-our-dreams-affect-the-g` | `research-hub:c-ai-dream-matching-unpublished` | explains | direct | `f-ed-econ-ai-common-elements` |
-| 2024-06-10 | `economy-of-dreams-how-do-our-dreams-affect-the-g` | `research-hub:c-alpha-eeg-audio-normalises-stress` | same_topic | thematic | `f-ed-econ-dream-content-rebuilt` |
-| 2024-06-10 | `economy-of-dreams-how-do-our-dreams-affect-the-g` | `research-hub:c-asrp-names-reused-for-different-things` | same_topic | thematic | `f-ed-econ-market-paper` |
-| 2024-06-10 | `economy-of-dreams-how-do-our-dreams-affect-the-g` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | thematic | — |
-| 2024-06-10 | `economy-of-dreams-how-do-our-dreams-affect-the-g` | `research-hub:c-dream-sync-changes-dream-content` | same_topic | thematic | `f-ed-econ-sync-partial` |
-| 2024-06-10 | `economy-of-dreams-how-do-our-dreams-affect-the-g` | `research-hub:c-dream-sync-pilot-confounded-no-control` | qualifies | thematic | `f-ed-econ-sync-partial` |
-| 2024-06-10 | `economy-of-dreams-how-do-our-dreams-affect-the-g` | `research-hub:c-stress-correction-prerequisite-for-lucid-dreaming` | same_topic | thematic | `f-ed-econ-stress-changes-induction` |
+34 links from 24 documents to private studies (one per document and study, in `links_other_hubs`):
+`banchenko-dream-research:(private finding)` 22 · `axionetic-art:(private finding)` 4 · `asrp-drift:(private finding)` 4 · `gms:(private finding)` 2 · `global-forecasting-system:(private finding)` 2.
 
-**Chains source → ASRP research → article.** Where an article retells an ASRP study:
-- *Dream synchronisation* (`banchenko-dream-research:t-main`): retold in 3 documents. The 2023 CTO column is **stronger than
-  the study's conclusion** ("confirmed", "including lucid dreams", "a discovery", "statistically significant increase in
-  accuracy"); the 2024 interview matches the study's own conclusion without its caveats; the January 2024 news item retells
-  the study's direction and its null lucid result. Claims: `c-dream-sync-retold-stronger`, `c-dream-sync-lucid-result-diverges`,
-  `c-dream-ai-model-accuracy-claimed`.
-- *Banchenko Algorithm* (`research-hub:c-banchenko-algorithm-induces-lucid-dreams`): the press cites the paper for results the
-  research record does not hold (professions, pineal calcification, neuroplasticity); recorded as `explains` with notes, not as
-  support. Claim: `c-banchenko-algorithm-paper-cited-for-different-things`.
-- *Banchenko Market* (`research-hub:c-dream-market-not-deployed`, `c-asrp-names-reused-for-different-things`): the press speaks of a
-  goods market and a funding model; the research hub of a conceptual exchange — different objects under one name.
-- Retellings enter every claim as `explains` (checker K22), never as support.
+| Date | Document | Private study |
+|---|---|---|
+| 2021-08-10 | `d-aif-samara-neural-revolution-banchenko-space-p` | `axionetic-art:(private finding)` |
+| 2021-11-17 | `d-keys-to-the-subconscious-mind-lucid-dreams-and` | `asrp-drift:(private finding)` |
+| 2021-11-17 | `d-keys-to-the-subconscious-mind-lucid-dreams-and` | `banchenko-dream-research:(private finding)` |
+| 2022-01-25 | `d-digital-report-what-motivates-the-rich-fund-lu` | `axionetic-art:(private finding)` |
+| 2022-01-25 | `d-digital-report-what-motivates-the-rich-fund-lu` | `banchenko-dream-research:(private finding)` |
+| 2022-12-21 | `d-mospravda-sleep-winter-night-insomnia` | `banchenko-dream-research:(private finding)` |
+| 2023-02-28 | `d-al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm` | `banchenko-dream-research:(private finding)` |
+| 2023-03-24 | `d-research-on-methods-of-inducing-lucid-dreaming` | `banchenko-dream-research:(private finding)` |
+| 2023-04-27 | `d-severpost-expert-on-what-helps-to-sleep-in-pol` | `banchenko-dream-research:(private finding)` |
+| 2023-06-16 | `d-how-does-artificial-intelligence-help-in-study` | `banchenko-dream-research:(private finding)` |
+| 2023-06-16 | `d-how-does-artificial-intelligence-help-in-study` | `gms:(private finding)` |
+| 2023-07-25 | `d-frequent-interior-design-mistakes` | `banchenko-dream-research:(private finding)` |
+| 2023-09-02 | `d-al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat` | `banchenko-dream-research:(private finding)` |
+| 2023-09-03 | `d-4-future-technologies-that-will-change-the-wor` | `banchenko-dream-research:(private finding)` |
+| 2023-09-05 | `d-tproger-from-pet-project-to-research` | `banchenko-dream-research:(private finding)` |
+| 2024-01-10 | `d-postnews-sleep-quality-and-health` | `banchenko-dream-research:(private finding)` |
+| 2024-01-18 | `d-not-found-shared-dreaming-brainwave-sync` | `axionetic-art:(private finding)` |
+| 2024-01-18 | `d-not-found-shared-dreaming-brainwave-sync` | `banchenko-dream-research:(private finding)` |
+| 2024-03-25 | `d-tproger-pet-projects-that-will-shoot` | `asrp-drift:(private finding)` |
+| 2024-03-25 | `d-tproger-pet-projects-that-will-shoot` | `banchenko-dream-research:(private finding)` |
+| 2024-06-10 | `d-aif-samara-economy-of-dreams` | `asrp-drift:(private finding)` |
+| 2024-06-10 | `d-aif-samara-economy-of-dreams` | `banchenko-dream-research:(private finding)` |
+| 2024-06-10 | `d-aif-samara-economy-of-dreams` | `global-forecasting-system:(private finding)` |
+| 2024-10-22 | `d-psychokinetic-banchenko-quitting-sugar-improve` | `banchenko-dream-research:(private finding)` |
+| 2024-12-05 | `d-tproger-neurointerfaces-in-hr` | `axionetic-art:(private finding)` |
+| 2024-12-05 | `d-tproger-neurointerfaces-in-hr` | `global-forecasting-system:(private finding)` |
+| 2024-12-05 | `d-tproger-neurointerfaces-in-hr` | `gms:(private finding)` |
+| 2024-12-09 | `d-tproger-vr-and-lucid-dreams-olympic-training` | `banchenko-dream-research:(private finding)` |
+| 2025-03-06 | `d-lucid-dreaming-induction-methods-effectiveness` | `banchenko-dream-research:(private finding)` |
+| 2025-06-20 | `d-ria-moon-phases-and-human-influence` | `banchenko-dream-research:(private finding)` |
+| 2025-09-17 | `d-my-first-ai-blockchain-hackathon-global-foreca` | `asrp-drift:(private finding)` |
+| 2025-09-17 | `d-my-first-ai-blockchain-hackathon-global-foreca` | `banchenko-dream-research:(private finding)` |
+| 2025-10-29 | `d-how-ai-helps-study-lucid-dreams` | `banchenko-dream-research:(private finding)` |
+| 2026-09-10 | `d-how-to-arrange-a-veranda-or-terrace-in-a-priva` | `banchenko-dream-research:(private finding)` |
+
+**Chains source → ASRP research → article.** Where an article retells an ASRP study, the press side is in the claims
+`c-dream-sync-retold-stronger`, `c-dream-sync-lucid-result-diverges`, `c-dream-ai-model-accuracy-claimed`,
+`c-banchenko-algorithm-paper-cited-for-different-things`, `c-lucid-dream-market-exists` and `c-nft-role-drifts`; the
+research side is `banchenko-dream-research:(private finding)` or `gms:(private finding)`. Retellings enter every claim as
+`explains` (checker K22), never as support.
 
 ## Tensions / Напряжения
 
@@ -229,8 +225,8 @@ same_as` (no additional properties). The brief also asked for these per-claim fi
 - `kind`, `strength`, `counter`, `record_status`, `evidence_level` — written as a fixed-order line in `notes_en/ru`
   ("kind · documents · strength · basis · counter · record_status · evidence_level").
 - `documents` — derivable from the member findings (each finding file is one document); the count is in the notes.
-- `links_research` with relation and note — written as members with research global ids; the member `relation` list has no
-  `same_topic` or `disputed_by`, so thematic and disputing links use `same`, `qualifies` or `undermines` with a note.
+- `links_research` with relation and note — research corners linked here are private studies, so under D8 a claim names
+  them only in its notes as `<study>:(private finding)`; the member slots themselves are kept in the closed module.
 - `carried_by` vs `counter` — both are members; counter-members use `undermines` or `qualifies`.
 - A run record for this hub run is not added to `runs/` (it would change the manifest's run count); provenance is the `origin`.
 The standard was not extended.

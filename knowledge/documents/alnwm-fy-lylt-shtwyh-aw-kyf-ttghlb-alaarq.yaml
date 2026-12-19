@@ -71,27 +71,16 @@ document:
     note_en: Another item in the same outlet (Moskovskaya Pravda).
     note_ru: Другая публикация в том же издании (Московская правда).
     evidence: thematic
-  links_research:
-  - target: research-hub:c-red-light-restores-pineal-melatonin
-    relation: same_topic
-    strength: thematic
-    note_en: The hub claim says evening red light restores pineal melatonin; here the speaker says red and infrared signal
-      after sunset drives melatonin synthesis and that his team uses red lamps. The piece names no study.
-    note_ru: 'Утверждение хаба: вечерний красный свет восстанавливает мелатонин эпифиза; здесь спикер говорит, что сигнал
-      красного и инфракрасного света после заката запускает синтез мелатонина и что его команда использует красные лампы.
-      Исследование не названо.'
-    finding: f-mp-insomnia-serotonin-melatonin-chain
-  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
-    relation: same_topic
-    strength: thematic
-    note_en: The hub treats the Schumann-resonance channel as an untested hypothesis; the speaker names it as a sleep factor.
-    note_ru: Хаб считает канал резонанса Шумана непроверенной гипотезой; спикер называет его фактором сна.
-    finding: f-mp-insomnia-schumann-urban-em
+  links_research: []
   links_other_hubs:
   - target: 'conference: SPCN 2022, St Petersburg'
     relation: mentions
     note_en: Venue of the team's report on body rhythms.
     note_ru: Площадка доклада команды о ритмах организма.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Which American daylight study did the editor mean (line 9)?
   - What is the SPCN 2022 report (title, authors, text) and does it state the disease-prediction claim?

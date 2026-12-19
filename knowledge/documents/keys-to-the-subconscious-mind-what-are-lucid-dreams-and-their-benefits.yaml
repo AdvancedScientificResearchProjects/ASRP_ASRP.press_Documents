@@ -68,26 +68,20 @@ document:
     note_en: Same theme and same named speaker (how lucid dreaming is learned).
     note_ru: Та же тема и тот же говорящий (как осваивают осознанные сны).
     evidence: thematic
-  links_research:
-  - target: research-hub:c-dreams-forecast-events-unproven
-    relation: hypothesis_source
-    strength: thematic
-    finding: f-keys-aif-all-dreams-prophetic
-    note_en: The idea that dreams carry usable information about events, with a call for large dream datasets and computers,
-      predates the ASRP forecasting papers that later tested it.
-    note_ru: Идея, что сны несут информацию о событиях, с призывом к большим массивам снов и компьютерам, предшествует статьям
-      ASRP о прогнозировании, которые её затем проверяли.
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    relation: same_topic
-    strength: thematic
-    finding: null
-    note_en: Both say lucid dreams can be induced in anyone; the piece names no algorithm and no data.
-    note_ru: Обе говорят, что осознанные сны можно вызвать у любого; материал не называет алгоритма и данных.
+  links_research: []
   links_other_hubs:
   - target: 'course: ASRP lucid-dreaming courses (not named in the text)'
     relation: same_topic
     note_en: The piece promotes no course explicitly.
     note_ru: Материал явно не рекламирует курс.
+  - target: 'research: asrp-drift:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Statements about biathletes, unofficial military use and a 'sleep 5D' have no source and no answer in the text.
   - Dorokhov's 'our research' (answering questions in lucid dreams) is not named; a later run could try to resolve it.

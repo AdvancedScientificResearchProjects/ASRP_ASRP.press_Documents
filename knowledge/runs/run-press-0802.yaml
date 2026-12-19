@@ -170,22 +170,17 @@ documents:
     half. Quotes were left as written. Normalised: own-text passes set proven, study-text kept stated. Core: the hypothesis
     (synchronisation as basis of team harmony), the ''companies already use'' claim and Banchenko''s hiring scheme; the first
     two are empirical and carry falsifiability, alternatives and assumptions. rests_on lost the failed database and GMS-paper
-    findings and the ''traditional methods are bad'' finding. Links: the disputed_by link to the hub claim that GMS is design-only
-    holds on the quoted sentence ''GMS allows saving candidate profiles'' even though the finding itself failed on its second
-    half; the explains link to the shared GMS/GFS whitepaper holds because quote 1 prints the title; the EEG same_topic link
-    is the weakest and holds. The related link to the earlier tproger piece holds (same outlet, same ASRP author). No link
-    removed.'
+    findings and the ''traditional methods are bad'' finding. Links: the three links to private studies (gms, global-forecasting-system,
+    axionetic-art) hold. The related link to the earlier tproger piece holds (same outlet, same ASRP author). No link removed.'
   notes_ru: 'Не прошли 14 из 24 находок: утверждение добавляет оговорку, причину или пункт списка, которых нет в цитате (предложение
     об «игровой комнате», «хотелось бы не ошибаться при найме», «шаг к гармоничным командам»), либо цитата оборвана на середине
     предложения (первопроходцы, биография Банченко). Находка о работе про GMS не прошла: цитаты содержат только название и
     половину «сохраняет профили». Цитаты оставлены как есть. Нормализовано: own-text с проверкой — proven, study-text остаётся
     stated. Ядро: гипотеза (синхронизация как основа гармонии в команде), утверждение «компании уже используют» и схема найма
     Банченко; первые два эмпирические и имеют опровержимость, альтернативы и допущения. Из rests_on убраны непрошедшие находки
-    о базе данных, о работе GMS и «традиционные методы плохи». Связи: связь disputed_by с утверждением хаба о том, что GMS
-    только проект, держится на цитате «GMS позволяет сохранять профили кандидатов», хотя сама находка не прошла по второй
-    половине; связь explains с общим белым документом GMS/GFS держится, так как в цитате 1 напечатано название; связь EEG
-    same_topic самая слабая и держится. Связь related с ранней статьёй tproger держится (то же издание, тот же автор из ASRP).
-    Связей не удалено.'
+    о базе данных, о работе GMS и «традиционные методы плохи». Связи: три связи с закрытыми исследованиями (gms, global-forecasting-system,
+    axionetic-art) держатся. Связь related с ранней статьёй tproger держится (то же издание, тот же автор из ASRP). Связей
+    не удалено.'
 - path: press-mentions/tproger-pet-projects-2024-03-25
   findings_checked: 26
   passed: 7
@@ -225,10 +220,9 @@ documents:
     the introduction line of Banchenko is voice editor, not speaker. Core: only f-tpp-e-not-a-shot (the editor''s key takeaway)
     passes among the findings the thesis rests on; the Banchenko origin, hypotheses, results and lesson findings failed and
     left rests_on, so the document thesis, which is Banchenko''s contribution, has no passing support in rests_on. Links:
-    explains to c-dream-sync-changes-dream-content downgraded to same_topic (the piece''s study is matched to the hub pilot
-    only by theme, and its ''dreams synchronised'' result differs from the hub''s group-featuring-dream counts); explains
-    to the AI dream-matching claim holds (quote names the model finding); the two qualifies links hold as thematic; the four
-    internal links hold (titles printed at lines 38, 41, 63 and 89). No link removed.'
+    explains to banchenko-dream-research:(private finding) downgraded to same_topic (matched only by theme); the explains
+    link to a private study holds; the two qualifies links hold as thematic; the four internal links hold (titles printed
+    at lines 38, 41, 63 and 89). No link removed.'
   notes_ru: 'Не прошли 19 из 26 находок, почти всегда потому, что утверждение добавляет оговорку, которой нет в цитате (сравнение
     со случайными совпадениями в гипотезе 1, «участники совершали синхронные действия» в результате 1, неожиданная корреляция
     в результате 2, пункт про DApp и ассистента, «потому что команда считала себя недостаточно компетентной»); цитаты оставлены
@@ -236,10 +230,9 @@ documents:
     (эпифиз) остаётся stated; вводная строка о Банченко — голос editor, а не speaker. Ядро: из находок, на которых стоит тезис,
     прошла только f-tpp-e-not-a-shot (вывод редакции); находки Банченко о происхождении, гипотезах, результатах и уроке не
     прошли и убраны из rests_on, поэтому у тезиса документа, то есть вклада Банченко, нет прошедшей опоры в rests_on. Связи:
-    explains с c-dream-sync-changes-dream-content понижена до same_topic (исследование из материала сопоставлено с пилотом
-    хаба только по теме, а результат «сны синхронизировались» отличается от подсчётов снов о группе в хабе); explains к утверждению
-    об ИИ-подборе снов держится (цитата называет результат модели); две связи qualifies держатся как тематические; четыре
-    внутренние связи держатся (названия напечатаны в строках 38, 41, 63 и 89). Связей не удалено.'
+    explains с banchenko-dream-research:(private finding) понижена до same_topic (сопоставление только по теме); связь explains
+    с закрытым исследованием держится; две связи qualifies держатся как тематические; четыре внутренние связи держатся (названия
+    напечатаны в строках 38, 41, 63 и 89). Связей не удалено.'
 - path: press-mentions/tproger-vr-lucid-dreams-2024-12-09
   findings_checked: 25
   passed: 12
@@ -271,18 +264,16 @@ documents:
     and an interpretive ''without relating'' and the two statements are not shown to contradict. Quotes were left as written.
     Normalised: own-text passes set proven, study-text kept stated. Core: Erlacher''s admission that no universal method exists,
     the double-practice hypothesis (with falsifiability, alternatives and assumptions) and the Banchenko-algorithm statement;
-    the circuits, finger-tapping and VR-limits findings failed and left rests_on. Links: the explains link to the Banchenko-algorithm
-    hub claim holds (quote names the algorithm and ''first results''); the qualifies link to the no-EEG claim is thematic
-    only and holds as the weakest; the internal link to the AI-lucid-dreams article holds (title printed at line 28). No link
-    removed.'
+    the circuits, finger-tapping and VR-limits findings failed and left rests_on. Links: the two links to a private study
+    hold (one names the algorithm, one is thematic); the internal link to the AI-lucid-dreams article holds (title printed
+    at line 28). No link removed.'
   notes_ru: 'Не прошли 13 из 25 находок, в основном потому, что утверждение добавляет оговорку, которой нет в цитате (дизайн
     исследований с постукиванием пальцами, «закреплять навыки во сне» в находке о нейронных цепях, перечни в находках о VR);
     находка об опросах спортсменов относит 20% к спортсменам, а в цитате «опрошенное население»; находка о несоответствии
     добавляет «постепенно» и толкование «не связывая», и противоречие двух утверждений не показано. Цитаты оставлены как есть.
     Нормализовано: own-text с проверкой — proven, study-text остаётся stated. Ядро: признание Эрлахера, что универсального
     метода нет, гипотеза двойной практики (с опровержимостью, альтернативами и допущениями) и утверждение об алгоритме Банченко;
-    находки о нейронных цепях, постукивании пальцами и ограничениях VR не прошли и убраны из rests_on. Связи: связь explains
-    с утверждением хаба об алгоритме Банченко держится (цитата называет алгоритм и «первые результаты»); связь qualifies с
-    утверждением о ЭЭГ только тематическая и держится как самая слабая; внутренняя связь с материалом об ИИ и осознанных снах
-    держится (название напечатано в строке 28). Связей не удалено.'
+    находки о нейронных цепях, постукивании пальцами и ограничениях VR не прошли и убраны из rests_on. Связи: две связи с
+    закрытым исследованием держатся (одна называет алгоритм, одна тематическая); внутренняя связь с материалом об ИИ и осознанных
+    снах держится (название напечатано в строке 28). Связей не удалено.'
 notes: Strict default-reject semantic verifier; not the writer of the records.

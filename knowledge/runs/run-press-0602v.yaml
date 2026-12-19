@@ -61,13 +61,11 @@ documents:
   notes_en: 'Fifteen findings checked against article.ru.md. Five failed: the drug, herb, nutrient and food paragraphs are
     tied to the Banchenko review only by inference, because the text never says those paragraphs retell it. Core is limited
     to the market statement, the common-items list, the review credit, the aromatherapists'' claim, the entertainment layer
-    and the safety caveat. No research links; the catalog entries on dream markets concern the ASRP exchange, not this goods-and-services
-    overview.'
+    and the safety caveat. No research links.'
   notes_ru: 'Пятнадцать находок проверены по article.ru.md. Пять не прошли: абзацы о лекарствах, травах, нутриентах и еде
     связаны с обзором Банченко только по умозаключению, потому что текст нигде не говорит, что эти абзацы пересказывают его.
     Ядро ограничено утверждением о рынке, списком общих предметов, указанием на обзор, утверждением ароматерапевтов, развлекательным
-    слоем и предостережением о безопасности. Связей с исследованиями нет; записи каталога о рынках сновидений касаются биржи
-    ASRP, а не этого обзора товаров и услуг.'
+    слоем и предостережением о безопасности. Связей с исследованиями нет.'
 - path: press-mentions/alimentation-based-on-genetic-code
   findings_checked: 25
   passed: 23

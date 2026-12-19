@@ -58,25 +58,12 @@ document:
     note_en: Same ASRP lucid-dreaming theme and author circle.
     note_ru: Та же тема осознанных снов ASRP и тот же круг авторов.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    relation: explains
-    strength: direct
-    finding: f-tproger-banchenko-algorithm-professions
-    note_en: The article retells the Banchenko Algorithm study by name and URL. The hub claim is about induction success (18
-      volunteers, 11 dropped, 7 completed, self-report); the profession breakdown the article reports is not in the hub claim
-      and is unconfirmed.
-    note_ru: Статья пересказывает исследование «Алгоритм Банченко» по названию и ссылке. Утверждение хаба — об успехе индукции
-      (18 добровольцев, 11 выбыли, 7 закончили, самоотчёт); разбивки по профессиям, о которой пишет статья, в утверждении
-      хаба нет, она не подтверждена.
-  - target: research-hub:c-lucid-dreams-judged-without-eeg
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
     relation: same_topic
-    strength: thematic
-    finding: f-tproger-programmers-lucid-more-often
-    note_en: '''Entered lucid dreaming more often'' is, in ASRP studies, judged by self-report without EEG; the article names
-      no instrument.'
-    note_ru: «Чаще входили в осознанные сны» в исследованиях ASRP определяется по самоотчёту без ЭЭГ; статья не называет инструмента.
-  links_other_hubs: []
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Does the Banchenko Algorithm paper (oatext JBN-8-134) actually report a profession breakdown with programmers leading,
     and with what numbers?

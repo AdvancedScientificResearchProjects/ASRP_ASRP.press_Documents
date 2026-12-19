@@ -127,12 +127,9 @@ claims:
     semantic: pass
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
-    notes: 'Press members hold (3 documents, 2022-12 to 2024-01; limit by the same speaker). Two research members removed:
-      the press never states that red light restores the pineal gland (research-hub:c-red-light-restores-pineal-melatonin),
-      and never cites ASRP papers, so research-hub:c-asrp-citations-misreport-sources has no tie to these pieces; the link
-      is topical only.'
-    notes_ru: 'Члены из прессы подтверждены (3 документа). Две связи с исследованиями убраны: пресса не утверждает восстановление
-      эпифиза и не цитирует статьи ASRP; связь только тематическая.'
+    notes: Press members hold (3 documents, 2022-12 to 2024-01; limit by the same speaker). Two research members removed (banchenko-dream-research:(private
+      finding), inspira-x:(private finding)); the link is topical only.
+    notes_ru: 'Члены из прессы подтверждены (3 документа). Две связи с исследованиями убраны: связь только тематическая.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-incandescent-lamp-basis-shifts
@@ -388,9 +385,9 @@ claims:
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
     notes: 'Five press members hold (unnamed team study, lamp studies, SPCN 2022 report, cocoa confirmation without data,
-      forthcoming Grivtsova work); 3 documents. Research member removed: the press names the collaboration with Grivtsova
-      on stress diagnostics, not the EEG-audio method, so it does not qualify research-hub:c-alpha-eeg-audio-normalises-stress.'
-    notes_ru: 5 членов из прессы подтверждены; связь с c-alpha-eeg-audio-normalises-stress убрана (пресса не называет метод).
+      forthcoming Grivtsova work); 3 documents. Research member asrp-drift:(private finding) removed: the press does not name
+      the method.'
+    notes_ru: 5 членов из прессы подтверждены; связь с asrp-drift:(private finding) убрана (пресса не называет метод).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-lucid-dreaming-learnable-skill
@@ -421,25 +418,21 @@ claims:
     relation: qualifies
     note_en: The waking technique should not be used often
     note_ru: Технику пробуждения не следует применять часто
-  - finding: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    relation: qualifies
-    note_en: The research hub records the algorithm's induction claim from 18 volunteers, 11 dropouts, self-report only.
-    note_ru: 'Хаб исследований фиксирует заявку алгоритма об индукции: 18 добровольцев, 11 выбыли, только самоотчёт.'
   notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2021-11 to 2022-01; direct. · basis: Speakers''
     own teaching and experience; LaBerge named for MILD/WILD; no study of efficacy. · counter: f-ld-learn-blokhina-caution
-    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E0)'
+    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E0)
+    · linked private studies: banchenko-dream-research:(private finding)'
   notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2021-11 — 2022-01; прямые цитаты. · основание: Собственное
     наставление и опыт спикеров; LaBerge назван для MILD/WILD; исследования эффективности нет. · против: f-ld-learn-blokhina-caution
     · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень членов —
-    E0)'
+    E0) · связанные закрытые исследования: banchenko-dream-research:(private finding)'
   same_as: null
   verification:
     semantic: pass
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
     notes: Techniques and the RAS laboratory employee (Blokhina) confirmed in how-to-learn-lucid-dreaming; 'several effective
-      methods beside MILD and WILD' confirmed in the 2022-01 lead; no success rate in any piece; research qualifier acceptable
-      (the algorithm study reports 7 completers of 18).
+      methods beside MILD and WILD' confirmed in the 2022-01 lead; no success rate in any piece.
     notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
@@ -590,17 +583,14 @@ claims:
     relation: same
     note_en: 2024-06-10; forthcoming study
     note_ru: 2024-06-10; готовящееся исследование
-  - finding: research-hub:c-dreams-forecast-events-unproven
-    relation: qualifies
-    note_en: The research hub records dream-based forecasting as unproven (tiny data, null regression).
-    note_ru: Хаб исследований фиксирует прогнозирование по снам как недоказанное (крошечные данные, нулевая регрессия).
   notes_en: 'kind: recurring-idea · documents: 3 · strength: 3 documents, 2021-11 to 2024-06; direct; thematic link to research.
     · basis: Speaker''s voice; an undescribed dream database; a forthcoming study. · counter: none in the corpus · record_status:
-    stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E0)'
+    stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is E0) · linked private
+    studies: asrp-drift:(private finding), banchenko-dream-research:(private finding)'
   notes_ru: 'вид: recurring-idea · документов: 3 · сила: 3 документа, 2021-11 — 2024-06; прямые цитаты; тематическая связь
     с исследованиями. · основание: Голос спикера; неописанная база снов; готовящееся исследование. · против: в корпусе нет
     · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень членов —
-    E0)'
+    E0) · связанные закрытые исследования: asrp-drift:(private finding), banchenko-dream-research:(private finding)'
   same_as: null
   verification:
     semantic: pass
@@ -794,30 +784,21 @@ claims:
     note_ru: Пересказывает статью ASRP о рынке
   - finding: press:f-ed-econ-economy-new-reality
     relation: same
-  - finding: research-hub:c-dream-market-not-deployed
-    relation: qualifies
-    note_en: The research hub records the dream exchange as a conceptual proposal, not an operating market; the press speaks
-      of a goods market, which is a different object.
-    note_ru: Хаб исследований фиксирует биржу снов как концепцию, а не действующий рынок; пресса говорит о рынке товаров,
-      это другой объект.
-  - finding: research-hub:c-asrp-names-reused-for-different-things
-    relation: qualifies
-    note_en: '''Banchenko Market'' names both a goods market and an NFT funding model here.'
-    note_ru: «Рынок Банченко» здесь называет и рынок товаров, и модель NFT-финансирования.
   notes_en: 'kind: presentation-over-time · documents: 2 · strength: 2 documents, 2023-09 and 2024-06; direct. · basis: ASRP''s
     own market paper and the speaker''s statements; no market figures in either piece. · counter: none · record_status: stated
-    (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
+    (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1) · linked private studies:
+    gms:(private finding), global-forecasting-system:(private finding)'
   notes_ru: 'вид: presentation-over-time · документов: 2 · сила: 2 документа, 2023-09 и 2024-06; прямые цитаты. · основание:
     Собственная статья ASRP о рынке и утверждения спикера; цифр рынка нет ни в одном материале. · против: нет · record_status:
-    stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов — E1)'
+    stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов — E1) · связанные
+    закрытые исследования: gms:(private finding), global-forecasting-system:(private finding)'
   same_as: null
   verification:
     semantic: pass
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
     notes: 2023-09 digest (market exists; review by Banchenko's group) and 2024-06 interview ('Banchenko Market', paper of
-      August 2023, 'influences world stock markets', and NFT financing in the same paper) confirmed; both research qualifiers
-      hold on the document text; no market figures.
+      August 2023, 'influences world stock markets', and NFT financing in the same paper) confirmed; no market figures.
     notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
@@ -1020,12 +1001,11 @@ claims:
   claim_en: 'Three press pieces retell ASRP''s dream-synchronisation pilot: the CTO''s 2023 column states more than the study
     concludes (hypothesis ''confirmed'', including lucid dreams, ''a discovery''); the 2024 interview matches the study''s
     own conclusion (''learned to partially synchronise dreams'') but drops its caveats; the January 2024 news item keeps ''according
-    to the authors''. The research corners record the study as an 8-person uncontrolled pilot that cannot show causation.'
+    to the authors''.'
   claim_ru: 'Три материала пересказывают пилот ASRP по синхронизации снов: колонка CTO 2023 года говорит больше, чем заключает
     исследование (гипотеза «подтвердилась», включая осознанные сны, «открытие»); интервью 2024 года совпадает с собственным
     выводом исследования («научились частично синхронизировать сны»), но без его оговорок; новость января 2024 года сохраняет
-    «по словам авторов». Исследовательские уголки фиксируют исследование как неконтролируемый пилот на 8 человек, который
-    не может показать причинность.'
+    «по словам авторов».'
   members:
   - finding: press:f-tp-pet-result-one
     relation: explains
@@ -1047,71 +1027,64 @@ claims:
     relation: explains
     note_en: The only figure retold (2.5 times)
     note_ru: Единственная пересказанная цифра (в 2,5 раза)
-  - finding: banchenko-dream-research:p-pilot-small-uncontrolled
-    relation: undermines
-    note_en: '8 people, no control: causation not shown'
-    note_ru: '8 человек, без контроля: причинность не показана'
-  - finding: research-hub:c-dream-sync-pilot-confounded-no-control
-    relation: undermines
   notes_en: 'kind: chain-stronger-than-study · documents: 3 · strength: 3 documents, 2023-09 to 2024-06; 2 direct links (news
     item), others thematic. · basis: ASRP''s own study (OSF record and preprint); retold by an ASRP author, by the PI in interview,
-    and by an unidentified outlet. · counter: banchenko-dream-research:p-pilot-small-uncontrolled; research-hub:c-dream-sync-pilot-confounded-no-control
-    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
+    and by an unidentified outlet. · counter: banchenko-dream-research:(private finding); banchenko-dream-research:(private
+    finding) · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level
+    is E1) · linked private studies: banchenko-dream-research:(private finding)'
   notes_ru: 'вид: chain-stronger-than-study · документов: 3 · сила: 3 документа, 2023-09 — 2024-06; 2 прямые связи (новость),
     остальные тематические. · основание: Собственное исследование ASRP (запись OSF и препринт); пересказано автором из ASRP,
-    руководителем в интервью и неустановленным изданием. · против: banchenko-dream-research:p-pilot-small-uncontrolled; research-hub:c-dream-sync-pilot-confounded-no-control
-    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов —
-    E1)'
+    руководителем в интервью и неустановленным изданием. · против: banchenko-dream-research:(private finding); banchenko-dream-research:(private
+    finding) · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень
+    членов — E1) · связанные закрытые исследования: banchenko-dream-research:(private finding)'
   same_as: null
   verification:
     semantic: pass
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
     notes: 'Three documents confirmed (2023-09 ''confirmed, including lucid dreams, a discovery''; 2024-06 ''learned to partially
-      synchronise''; 2024-01 ''according to the authors''). Member banchenko-dream-research:p-content-change removed: its
-      relation ''same'' does not describe a claim about retellings. The undermines members stay (uncontrolled 8-person pilot).'
-    notes_ru: Член p-content-change убран (отношение same неверно); связи undermines оставлены.
+      synchronise''; 2024-01 ''according to the authors''). Member banchenko-dream-research:(private finding) removed: its
+      relation ''same'' does not describe a claim about retellings.'
+    notes_ru: Член banchenko-dream-research:(private finding) убран (отношение same неверно).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-dream-sync-lucid-result-diverges
   claim_en: 'On lucid dreams the retellings diverge: the 2023 column says dreams synchronised ''including lucid dreams'',
-    while the 2024 news item says the number of lucid dreams did not increase, as the study reports (62 to 48). The two statements
-    can both hold, so this is a divergence of emphasis, not a contradiction.'
+    while the 2024 news item says the number of lucid dreams did not increase. The two statements can both hold, so this is
+    a divergence of emphasis, not a contradiction.'
   claim_ru: 'Об осознанных снах пересказы расходятся: колонка 2023 года говорит, что сны синхронизировались «включая осознанные»,
-    а новость 2024 года — что число осознанных снов не выросло, как и сообщает исследование (62 → 48). Оба утверждения могут
-    быть верны одновременно, поэтому это расхождение акцентов, а не противоречие.'
+    а новость 2024 года — что число осознанных снов не выросло. Оба утверждения могут быть верны одновременно, поэтому это
+    расхождение акцентов, а не противоречие.'
   members:
   - finding: press:f-tp-pet-result-one
     relation: explains
   - finding: press:f-sync-dream-lucid-not-increased
     relation: explains
-    note_en: Matches the study
-    note_ru: Совпадает с исследованием
-  - finding: banchenko-dream-research:p-lucid-not-raised
-    relation: same
-  - finding: research-hub:c-dream-sync-lucid-not-raised
-    relation: same
+    note_en: '2024-01-18'
+    note_ru: '2024-01-18'
   notes_en: 'kind: tension · documents: 2 · strength: 2 documents, 4 months apart; one direct, one thematic link. · basis:
-    ASRP study. · counter: banchenko-dream-research:p-lucid-not-raised cuts against the 2023 emphasis. · record_status: stated
-    (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
+    ASRP study. · counter: banchenko-dream-research:(private finding) cuts against the 2023 emphasis. · record_status: stated
+    (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1) · linked private studies:
+    banchenko-dream-research:(private finding)'
   notes_ru: 'вид: tension · документов: 2 · сила: 2 документа с разницей 4 месяца; одна прямая, одна тематическая связь. ·
-    основание: Исследование ASRP. · против: banchenko-dream-research:p-lucid-not-raised противоречит акценту 2023 года. ·
-    record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов — E1)'
+    основание: Исследование ASRP. · против: banchenko-dream-research:(private finding) противоречит акценту 2023 года. · record_status:
+    stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов — E1) · связанные
+    закрытые исследования: banchenko-dream-research:(private finding)'
   same_as: null
   verification:
     semantic: pass
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
-    notes: 2023-09 'including lucid dreams' and 2024-01 'lucid dreams did not increase' confirmed; study figures 62 to 48
-      confirmed in the research findings; both statements can hold; 4 months apart.
+    notes: 2023-09 'including lucid dreams' and 2024-01 'lucid dreams did not increase' confirmed; both statements can hold;
+      4 months apart.
     notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-dream-sync-group-size-drift
   claim_en: 'The group behind dream synchronisation is sized differently: a group of seven in the 2024 interview, an assumed
-    minimum of seven (six in ordinary sleep, one lucid) in the January 2024 news item, against 8 participants in the study.'
+    minimum of seven (six in ordinary sleep, one lucid) in the January 2024 news item.'
   claim_ru: 'Размер группы в синхронизации снов указан по-разному: группа из семи в интервью 2024 года, предполагаемый минимум
-    семь (шесть в обычном сне, один в осознанном) в новости января 2024 года — против 8 участников в исследовании.'
+    семь (шесть в обычном сне, один в осознанном) в новости января 2024 года.'
   members:
   - finding: press:f-ed-econ-sync-partial
     relation: explains
@@ -1121,37 +1094,31 @@ claims:
     relation: explains
     note_en: A design assumption, not the sample
     note_ru: Допущение дизайна, а не выборка
-  - finding: banchenko-dream-research:f-p1-dream-sync-participants
-    relation: qualifies
-    note_en: 8 participants
-    note_ru: 8 участников
-  notes_en: 'kind: chain-drift · documents: 2 · strength: 2 documents; thematic. · basis: ASRP study. · counter: banchenko-dream-research:f-p1-dream-sync-participants
-    · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level:
-    E1 (highest member level is E1)'
+  notes_en: 'kind: chain-drift · documents: 2 · strength: 2 documents; thematic. · basis: ASRP study. · counter: banchenko-dream-research:(private
+    finding) · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) ·
+    evidence_level: E1 (highest member level is E1) · linked private studies: banchenko-dream-research:(private finding)'
   notes_ru: 'вид: chain-drift · документов: 2 · сила: 2 документа; тематически. · основание: Исследование ASRP. · против:
-    banchenko-dream-research:f-p1-dream-sync-participants · record_status: open (semantic fail, agent:sonnet:run-press-0702;
-    narrower wording in verification.notes) · evidence_level: E1 (наибольший уровень членов — E1)'
+    banchenko-dream-research:(private finding) · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower
+    wording in verification.notes) · evidence_level: E1 (наибольший уровень членов — E1) · связанные закрытые исследования:
+    banchenko-dream-research:(private finding)'
   same_as: null
   verification:
     semantic: fail
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
-    notes: 'Narrower wording that holds: the 2024-06 interview says dream elements were united in a group of seven, the study
-      reports 8 participants. The 2024-01 ''at least seven'' is a design assumption (6 ordinary sleepers, 1 lucid), not a
-      sample size, and does not conflict with 8.'
-    notes_ru: 'Узкая формулировка: расхождение только у интервью 2024-06 (семь против 8); «минимум семь» в новости — проектное
+    notes: 'Narrower wording that holds: the 2024-06 interview says dream elements were united in a group of seven. The 2024-01
+      ''at least seven'' is a design assumption (6 ordinary sleepers, 1 lucid), not a sample size.'
+    notes_ru: 'Узкая формулировка: расхождение только у интервью 2024-06 (группа из семи); «минимум семь» в новости — проектное
       допущение.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-dream-ai-model-accuracy-claimed
   claim_en: 'ASRP''s AI dream-matching model is presented as accurate without any figure: ''unique'' and ''indispensable''
     (2023-06), ''statistically significant increase in accuracy'' and ''recognises matches with high accuracy'' (2023-09),
-    and as having identified common elements in the whole group''s dreams (2024-06). The research corners record its code,
-    data and hold-out check as unpublished.'
+    and as having identified common elements in the whole group''s dreams (2024-06).'
   claim_ru: 'Модель ИИ ASRP для сопоставления снов преподносится как точная без единой цифры: «уникальная» и «незаменимая»
     (2023-06), «статистически значимый рост точности» и «распознаёт совпадения с высокой точностью» (2023-09), выявила общие
-    элементы снов всей группы (2024-06). Исследовательские уголки фиксируют, что её код, данные и проверка на отложенной выборке
-    не опубликованы.'
+    элементы снов всей группы (2024-06).'
   members:
   - finding: press:f-ai-dream-model-model-presented
     relation: same
@@ -1169,28 +1136,22 @@ claims:
     relation: explains
     note_en: '2024-06-10'
     note_ru: '2024-06-10'
-  - finding: banchenko-dream-research:p-ai-matching
-    relation: same
-  - finding: research-hub:c-ai-dream-matching-unpublished
-    relation: undermines
-  - finding: research-hub:c-kapustin-matching-algorithm-unverifiable
-    relation: undermines
   notes_en: 'kind: chain-stronger-than-study · documents: 3 · strength: 3 documents, 2023-06 to 2024-06; direct links in 2
-    documents. · basis: ASRP''s own study and own model; named software products; no evaluation. · counter: research-hub:c-ai-dream-matching-unpublished;
-    research-hub:c-kapustin-matching-algorithm-unverifiable · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
-    · evidence_level: E1 (highest member level is E1)'
+    documents. · basis: ASRP''s own study and own model; named software products; no evaluation. · counter: banchenko-dream-research:(private
+    finding); banchenko-dream-research:(private finding) · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
+    · evidence_level: E1 (highest member level is E1) · linked private studies: banchenko-dream-research:(private finding)'
   notes_ru: 'вид: chain-stronger-than-study · документов: 3 · сила: 3 документа, 2023-06 — 2024-06; прямые связи в 2 документах.
-    · основание: Собственное исследование и модель ASRP; названные программные продукты; оценки нет. · против: research-hub:c-ai-dream-matching-unpublished;
-    research-hub:c-kapustin-matching-algorithm-unverifiable · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
-    · evidence_level: E1 (наибольший уровень членов — E1)'
+    · основание: Собственное исследование и модель ASRP; названные программные продукты; оценки нет. · против: banchenko-dream-research:(private
+    finding); banchenko-dream-research:(private finding) · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
+    · evidence_level: E1 (наибольший уровень членов — E1) · связанные закрытые исследования: banchenko-dream-research:(private
+    finding)'
   same_as: null
   verification:
     semantic: pass
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
     notes: 'Three documents confirmed: ''unique'' and ''indispensable'' (2023-06), ''statistically significant increase in
-      accuracy'' and ''high accuracy'' (2023-09, no figure), common elements of the whole group''s dreams (2024-06). Research
-      members hold: code, data and hold-out unpublished.'
+      accuracy'' and ''high accuracy'' (2023-09, no figure), common elements of the whole group''s dreams (2024-06).'
     notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
@@ -1222,28 +1183,26 @@ claims:
     relation: same
     note_en: '2021-08-10'
     note_ru: '2021-08-10'
-  - finding: research-hub:c-sync-pilot-measured-no-brain-signal
-    relation: qualifies
   notes_en: 'kind: basis · documents: 4 · strength: 4 documents, 2021-08 to 2024-01; thematic. · basis: Unnamed brain-rhythm
-    science, meme theory (probable), the Blokhin concept, the speaker''s own voice. · counter: research-hub:c-sync-pilot-measured-no-brain-signal
+    science, meme theory (probable), the Blokhin concept, the speaker''s own voice. · counter: axionetic-art:(private finding)
     · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level:
-    E0 (highest member level is E0)'
+    E0 (highest member level is E0) · linked private studies: axionetic-art:(private finding)'
   notes_ru: 'вид: basis · документов: 4 · сила: 4 документа, 2021-08 — 2024-01; тематически. · основание: Неназванная наука
-    о ритмах мозга, теория мемов (probable), концепция Блохина, собственный голос спикера. · против: research-hub:c-sync-pilot-measured-no-brain-signal
-    · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) · evidence_level:
-    E0 (наибольший уровень членов — E0)'
+    о ритмах мозга, теория мемов (probable), концепция Блохина, собственный голос спикера. · против: axionetic-art:(private
+    finding) · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) ·
+    evidence_level: E0 (наибольший уровень членов — E0) · связанные закрытые исследования: axionetic-art:(private finding)'
   same_as: null
   verification:
     semantic: fail
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
-    notes: 'Member research-hub:c-em-schumann-mechanism-is-hypothesis removed: the 2022-12 press statement about the Schumann
-      resonance concerns day-night sleep, not dream synchronisation. Narrower wording that holds: the 2023-09 and 2024-01
-      pieces offer brain-rhythm coordination (with meme theory, a field or biological medium) as the mechanism of dream synchronisation;
+    notes: 'Member banchenko-dream-research:(private finding) removed: the 2022-12 press statement about the Schumann resonance
+      concerns day-night sleep, not dream synchronisation. Narrower wording that holds: the 2023-09 and 2024-01 pieces offer
+      brain-rhythm coordination (with meme theory, a field or biological medium) as the mechanism of dream synchronisation;
       the 2022-12 statement is about sleep, and the 2021 statement is about the brain as interface to consciousness, so ''the
       mechanism offered for linking minds ... throughout'' does not hold across 4 documents.'
-    notes_ru: 'Член c-em-schumann-mechanism-is-hypothesis убран. Узкая формулировка: механизм синхронизации снов (ритмы мозга,
-      мемы, поле) — в материалах 2023-09 и 2024-01; заявления 2022 и 2021 о другом.'
+    notes_ru: 'Член banchenko-dream-research:(private finding) убран. Узкая формулировка: механизм синхронизации снов (ритмы
+      мозга, мемы, поле) — в материалах 2023-09 и 2024-01; заявления 2022 и 2021 о другом.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-sync-caveats-only-outside-asrp
@@ -1287,17 +1246,16 @@ claims:
   claim_en: 'One ASRP paper, the Banchenko Algorithm study, is the corpus''s most-used source (4 documents) and is cited for
     different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis
     of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly people
-    (2024-01). The research hub records the paper as an induction study of 18 volunteers with 11 dropouts and self-report.'
+    (2024-01).'
   claim_ru: 'Одна статья ASRP — исследование «Алгоритм Банченко» — самый используемый источник корпуса (4 документа), и на
     неё ссылаются ради разных результатов: программисты лидировали во входе в осознанные сны и видели более длинные и яркие
     сны (2023-09); она — основа ИИ-экосистемы для снов (2023-06); кальцификация шишковидной железы — главная причина нарушений
-    сна у относительно здоровых пожилых (2024-01). Хаб исследований фиксирует статью как исследование индукции на 18 добровольцах,
-    11 из которых выбыли, с самоотчётом.'
+    сна у относительно здоровых пожилых (2024-01).'
   members:
   - finding: press:f-tproger-banchenko-algorithm-professions
     relation: explains
-    note_en: Profession breakdown not in the research record
-    note_ru: Разбивки по профессиям в записи исследования нет
+    note_en: Profession breakdown
+    note_ru: Разбивка по профессиям
   - finding: press:f-tproger-programmers-lucid-more-often
     relation: explains
   - finding: press:f-ai-dream-model-ecosystem-based-on-study
@@ -1312,28 +1270,24 @@ claims:
       separate unresolved source'
     note_ru: '2023-09-03: невролог говорит, что статья «британского журнала» об алгоритме подтверждает пожизненную нейропластичность;
       отдельный неидентифицированный источник'
-  - finding: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    relation: qualifies
-  - finding: research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18
-    relation: undermines
-  - finding: research-hub:c-lucid-dreams-judged-without-eeg
-    relation: qualifies
   notes_en: 'kind: chain-stronger-than-study · documents: 4 · strength: 4 documents (5 with the unresolved ''British journal''
     quote), 2023-06 to 2024-01; 3 direct. · basis: ASRP''s own paper (banchenko-algorithm-paper, asrp_ref banchenko-dream-research).
-    · counter: research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18 · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
-    · evidence_level: E1 (highest member level is E1)'
+    · counter: research-hub:(private finding) · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
+    E1 (highest member level is E1) · linked private studies: research-hub:(private finding), banchenko-dream-research:(private
+    finding)'
   notes_ru: 'вид: chain-stronger-than-study · документов: 4 · сила: 4 документа (5 с неидентифицированной цитатой о «британском
     журнале»), 2023-06 — 2024-01; 3 прямые. · основание: Собственная статья ASRP (banchenko-algorithm-paper, asrp_ref banchenko-dream-research).
-    · против: research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18 · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
-    · evidence_level: E1 (наибольший уровень членов — E1)'
+    · против: research-hub:(private finding) · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
+    E1 (наибольший уровень членов — E1) · связанные закрытые исследования: research-hub:(private finding), banchenko-dream-research:(private
+    finding)'
   same_as: null
   verification:
     semantic: pass
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
     notes: 'sources.yaml: banchenko-algorithm-paper cited in 4 documents, the maximum in the corpus (next: 2); the pineal-calcification
-      link points to the same oatext URL (JBN-8-134). The research counter-members hold. The fourth cited document (2024-06)
-      has no member; the British-journal quote is a separate unresolved source.'
+      link points to the same oatext URL (JBN-8-134). The fourth cited document (2024-06) has no member; the British-journal
+      quote is a separate unresolved source.'
     notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
@@ -1737,21 +1691,21 @@ claims:
     note_ru: '2024-06-10'
   - finding: press:f-ed-econ-paper-two-in-one
     relation: explains
-  - finding: research-hub:c-asrp-names-reused-for-different-things
-    relation: qualifies
   notes_en: 'kind: presentation-over-time · documents: 3 · strength: 3 documents, 2022-01 to 2024-06; direct. · basis: Editor''s
     and speaker''s statements; one token link; ASRP''s market paper. · counter: none · record_status: stated (semantic pass,
-    agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
+    agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1) · linked private studies: global-forecasting-system:(private
+    finding)'
   notes_ru: 'вид: presentation-over-time · документов: 3 · сила: 3 документа, 2022-01 — 2024-06; прямые цитаты. · основание:
     Утверждения редакции и спикера; одна ссылка на токен; статья ASRP о рынке. · против: нет · record_status: stated (semantic
-    pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов — E1)'
+    pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов — E1) · связанные закрытые исследования:
+    global-forecasting-system:(private finding)'
   same_as: null
   verification:
     semantic: pass
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
-    notes: Three documents confirmed; the research link holds because the 2024-06 interview says the one paper published both
-      the NFT financing model and the dream market.
+    notes: Three documents confirmed; the 2024-06 interview says the one paper published both the NFT financing model and
+      the dream market.
     notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
@@ -1814,10 +1768,10 @@ claims:
     note_en: 2024 interview
     note_ru: Интервью 2024
   notes_en: 'kind: basis · documents: 2 · strength: 2 documents, 2021-08 and 2024-06; direct; one speaker. · basis: Named
-    books and articles (explicit or named, all unresolved) and personal experience. · counter: research-hub:c-percipient-and-psi-style-reports-unestablished
+    books and articles (explicit or named, all unresolved) and personal experience. · counter: axionetic-art:(private finding)
     · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: basis · документов: 2 · сила: 2 документа, 2021-08 и 2024-06; прямые цитаты; один спикер. · основание: Названные
-    книги и статьи (explicit или named, все не идентифицированы) и личный опыт. · против: research-hub:c-percipient-and-psi-style-reports-unestablished
+    книги и статьи (explicit или named, все не идентифицированы) и личный опыт. · против: axionetic-art:(private finding)
     · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов —
     E1)'
   same_as: null
@@ -1825,9 +1779,9 @@ claims:
     semantic: pass
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
-    notes: 'Both documents cite the works named in the claim; one speaker. Research member removed: research-hub:c-percipient-and-psi-style-reports-unestablished
-      concerns ASRP''s ECP sessions, not the Soviet tradition; the tie was topical.'
-    notes_ru: Связь с c-percipient-and-psi-style-reports-unestablished убрана (тематическая).
+    notes: 'Both documents cite the works named in the claim; one speaker. Research member axionetic-art:(private finding)
+      removed: the tie was topical.'
+    notes_ru: Связь с axionetic-art:(private finding) убрана (тематическая).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-establishment-dismisses-the-field

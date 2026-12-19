@@ -55,32 +55,7 @@ document:
     note_en: Same ASRP dream-research programme; no textual link found.
     note_ru: Та же программа исследований снов ASRP; текстовой связи не найдено.
     evidence: thematic
-  links_research:
-  - target: research-hub:c-dream-market-not-deployed
-    relation: same_topic
-    strength: thematic
-    finding: null
-    note_en: The article names the Banchenko Market study and calls the lucid-dream market a forecast; the hub records the
-      dream and consciousness-state exchange as a conceptual proposal. The article does not claim a working market, so it
-      does not dispute the hub claim.
-    note_ru: Статья называет исследование Banchenko Market и называет рынок осознанных снов прогнозом; хаб фиксирует биржу
-      снов и состояний сознания как концептуальное предложение. Статья не утверждает, что рынок работает, поэтому хабу не
-      противоречит.
-  - target: research-hub:c-ai-dream-matching-unpublished
-    relation: same_topic
-    strength: thematic
-    finding: null
-    note_en: The hub records an unpublished ASRP AI model for dream analysis (code, training data and validation not published);
-      this article describes an AI dream-analysis model with the same gaps, but does not name the hub's model, so the identity
-      is not established.
-    note_ru: Хаб фиксирует неопубликованную модель ИИ ASRP для анализа снов (код, данные обучения и проверка не опубликованы);
-      статья описывает модель ИИ для анализа снов с теми же пробелами, но не называет модель хаба, поэтому тождество не установлено.
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    relation: same_topic
-    strength: direct
-    finding: f-ai-dream-model-ecosystem-based-on-study
-    note_en: The article names the Banchenko Algorithm paper as the basis of the ecosystem but does not retell its result.
-    note_ru: Статья называет работу о Banchenko Algorithm основой экосистемы, но её результат не пересказывает.
+  links_research: []
   links_other_hubs:
   - target: 'products: Pinecone, Elasticsearch, OpenAI ChatGPT-3.5, TypeScript, Docker'
     relation: mentions
@@ -90,6 +65,14 @@ document:
     relation: cites
     note_en: ASRP study on blockchain-based funding and a lucid-dream market.
     note_ru: Исследование ASRP о финансировании на блокчейне и рынке осознанных снов.
+  - target: 'research: gms:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   shielding_en: null
   shielding_ru: null
   open_questions_en:

@@ -41,20 +41,16 @@ document:
   shielding_en: null
   shielding_ru: null
   links_internal: []
-  links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    relation: same_topic
-    strength: thematic
-    note_en: The quote names the Banchenko algorithm as confirming neuroplasticity; the hub claim is about the algorithm inducing
-      lucid dreams, so the topic matches but the claimed result differs.
-    note_ru: Цитата называет алгоритм Банченко подтверждением нейропластичности; клейм хаба — об индукции осознанных снов,
-      тема совпадает, заявленный результат разный.
-    finding: f-tproger-bukach-banchenko-algorithm-article
+  links_research: []
   links_other_hubs:
   - target: 'media: tproger.ru (Типичный программист)'
     relation: part_of
     note_en: Originally published on this outlet.
     note_ru: Первоначально опубликовано в этом издании.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Which 'British journal' article about the Banchenko algorithm is meant, and does it say anything about neuroplasticity?
   - Does the piece carry any other ASRP element than the byline (the EN/ES/DE translations were not read)?

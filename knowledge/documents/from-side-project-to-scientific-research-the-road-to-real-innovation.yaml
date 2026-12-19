@@ -65,54 +65,16 @@ document:
     note_en: 'Same theme: synchronising dreams between people.'
     note_ru: 'Та же тема: синхронизация снов между людьми.'
     evidence: thematic
-  links_research:
-  - target: research-hub:c-dream-sync-changes-dream-content
-    relation: explains
-    strength: thematic
-    finding: f-tp-pet-result-one
-    note_en: The article retells the dream-synchronisation study as confirmed synchronisation; the hub records an 8-person
-      pilot with group-featuring dreams rising 21 to 55 and total dreams 164 to 202. That the OSF record is the hub pilot
-      is inferred from the title only, so the link is thematic.
-    note_ru: 'Статья пересказывает исследование синхронизации снов как подтверждённую синхронизацию; в хабе записан пилот
-      из 8 человек: сны о группе выросли с 21 до 55, всего снов с 164 до 202. Что запись OSF это пилот хаба, выведено только
-      по названию, поэтому связь тематическая.'
-  - target: research-hub:c-dream-sync-pilot-confounded-no-control
-    relation: qualifies
-    strength: thematic
-    finding: f-tp-pet-method
-    note_en: The hub records no control group and possible diary-training effects; the article reports confirmation with no
-      control or limits.
-    note_ru: В хабе записаны отсутствие контрольной группы и возможный эффект тренировки дневника; статья сообщает о подтверждении
-      без контроля и оговорок.
-  - target: research-hub:c-dream-sync-lucid-not-raised
-    relation: disputed_by
-    strength: thematic
-    finding: f-tp-pet-result-one
-    note_en: The article says dreams synchronised including lucid dreams; the hub records that lucid dreams did not rise in
-      the pilot (62 to 48).
-    note_ru: Статья говорит о синхронизации снов, включая осознанные; в хабе записано, что число осознанных снов в пилоте
-      не выросло (62 → 48).
-  - target: research-hub:c-ai-dream-matching-unpublished
-    relation: explains
-    strength: direct
-    finding: f-tp-pet-model-built
-    note_en: The article names the Kapustin Dream Match Search AI Model; the hub records that its code, data and hold-out
-      check are unpublished.
-    note_ru: Статья называет модель Kapustin Dream Match Search AI Model; в хабе записано, что её код, данные и проверка на
-      отложенной выборке не опубликованы.
-  - target: research-hub:c-kapustin-matching-algorithm-unverifiable
-    relation: qualifies
-    strength: thematic
-    finding: f-tp-pet-result-accuracy
-    note_en: The article claims a statistically significant accuracy increase without any figure; the hub records the model
-      performance as claimed and unverifiable.
-    note_ru: Статья утверждает статистически значимый рост точности без цифр; в хабе качество модели записано как заявленное
-      и непроверяемое.
+  links_research: []
   links_other_hubs:
   - target: 'osf: https://osf.io/bkfhx'
     relation: cites
     note_en: OSF record of the dream-synchronisation study, linked in line 13.
     note_ru: Запись OSF об исследовании синхронизации снов, ссылка в строке 13.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Is the OSF record the same paper as the hub pilot, and does it contain the confirmation and the significant accuracy increase
     the article states?
