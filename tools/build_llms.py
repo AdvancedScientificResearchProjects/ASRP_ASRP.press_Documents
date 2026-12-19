@@ -23,7 +23,7 @@ def render() -> str:
 > Archive of press coverage of Advanced Scientific Research Projects LLC (ASRP) and of publications by
 > ASRP authors, kept for the record: {c['pieces']} entries, {c['date_first'][:4]}-{c['date_last'][:4]}. Each entry has a
 > structured meta.yaml; {c['full_text']} also carry the archived text and {c['metadata_only']} are metadata and a link only.
-> Machine-readable index: {B}press-mentions/index.json.
+> Machine-readable index: {B}press-mentions/index.json; schema.org JSON-LD: {B}data/press.jsonld.
 
 ## Read first
 - [README]({B}README.md): overview and status of the archive (Russian: [README.ru.md]({B}README.ru.md))
@@ -31,6 +31,10 @@ def render() -> str:
 - [Knowledge corner]({B}knowledge/README.md): what the press says about ASRP research, checked claim by claim
 - [Passport]({B}metadata.yaml): machine-readable summary, generated from the repository files
 - [LICENSE]({B}LICENSE) and [NOTICE]({B}NOTICE.md): terms, and what the licence does not cover
+- [JSON-LD]({B}data/press.jsonld): schema.org Dataset and ItemList of all {c['pieces']} entries (written by tools/build_jsonld.py)
+
+## Related
+- [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP studies; its JSON-LD names ASRP by the same ROR id (https://ror.org/03v7hjb52)
 
 ## Caveats
 - The press texts are third-party works kept for the record. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.
