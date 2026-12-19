@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 716" width="1200" height="716" role="img" aria-labelledby="t d">
+<title id="t">What the press statements rest on</title><desc id="d">875 findings recorded from 55 pieces in the knowledge corner (knowledge/findings/). What each finding rests on: the piece&#x27;s own words only 549; unnamed sources: “scientists say” 116; a named person, body or work, no reference 116; a printed reference: title, link or DOI 85; a mix of the above 9. Strength of evidence of the same findings: E0 only claimed: 684, E1 a document, no data shown: 191, E2, E3, E4: 0. Hub claims: statements about the whole corpus (knowledge/claims.yaml): 29 hold as worded, 19 open: the verifier found only a narrower wording.</desc>
+<rect x="0.0" y="0.0" width="1200.0" height="716.0" rx="0" fill="#f7f9fc"/>
+<text x="55.0" y="52.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#1b2638" text-anchor="start" font-weight="700">What the press statements rest on</text>
+<text x="55.0" y="82.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="start">875 findings recorded from 55 pieces in the knowledge corner (knowledge/findings/).</text>
+<text x="55.0" y="128.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#1b2638" text-anchor="start" font-weight="700">What each finding rests on</text>
+<text x="55.0" y="172.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">the piece&#x27;s own words only</text>
+<rect x="575.0" y="154.0" width="500.0" height="28.0" rx="6" fill="#dce9fb" stroke="#a3b0c4" stroke-width="2"/>
+<text x="1085.0" y="172.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start" font-weight="700">549</text>
+<text x="55.0" y="212.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">unnamed sources: “scientists say”</text>
+<rect x="575.0" y="194.0" width="105.6" height="28.0" rx="6" fill="#dce9fb" stroke="#a3b0c4" stroke-width="2"/>
+<text x="690.6" y="212.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start" font-weight="700">116</text>
+<text x="55.0" y="252.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">a named person, body or work, no reference</text>
+<rect x="575.0" y="234.0" width="105.6" height="28.0" rx="6" fill="#dce9fb" stroke="#a3b0c4" stroke-width="2"/>
+<text x="690.6" y="252.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start" font-weight="700">116</text>
+<text x="55.0" y="292.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">a printed reference: title, link or DOI</text>
+<rect x="575.0" y="274.0" width="77.4" height="28.0" rx="6" fill="#dce9fb" stroke="#a3b0c4" stroke-width="2"/>
+<text x="662.4" y="292.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start" font-weight="700">85</text>
+<text x="55.0" y="332.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">a mix of the above</text>
+<rect x="575.0" y="314.0" width="8.2" height="28.0" rx="6" fill="#dce9fb" stroke="#a3b0c4" stroke-width="2"/>
+<text x="593.2" y="332.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start" font-weight="700">9</text>
+<text x="55.0" y="412.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#1b2638" text-anchor="start" font-weight="700">Strength of evidence of the same findings</text>
+<rect x="55.0" y="426.0" width="852.1" height="46.0" rx="8" fill="#f8e3e4" stroke="#a3b0c4" stroke-width="2"/>
+<text x="481.0" y="456.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b2638" text-anchor="middle" font-weight="700">684</text>
+<rect x="907.1" y="426.0" width="237.9" height="46.0" rx="8" fill="#fff0d6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="1026.0" y="456.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b2638" text-anchor="middle" font-weight="700">191</text>
+<text x="55.0" y="498.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">E0 only claimed: 684 · E1 a document, no data shown: 191 · E2, E3, E4: 0</text>
+<text x="55.0" y="554.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#1b2638" text-anchor="start" font-weight="700">Hub claims: statements about the whole corpus (knowledge/claims.yaml)</text>
+<rect x="55.0" y="568.0" width="658.5" height="46.0" rx="8" fill="#dff3e7" stroke="#a3b0c4" stroke-width="2"/>
+<text x="384.3" y="598.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b2638" text-anchor="middle" font-weight="700">29</text>
+<rect x="713.5" y="568.0" width="431.5" height="46.0" rx="8" fill="#fff0d6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="929.3" y="598.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#1b2638" text-anchor="middle" font-weight="700">19</text>
+<text x="55.0" y="640.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">29 hold as worded · 19 open: the verifier found only a narrower wording</text>
+<text x="55.0" y="684.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">A finding records what a piece says; it is not an ASRP result. Built by tools/showcase/build_pages.py.</text>
+</svg>

@@ -1,0 +1,55 @@
+schema: asrp.project_bootstrap.v1
+asrp_attribution: Advanced Scientific Research Projects (ASRP)
+# Machine-independent: no absolute or sibling paths, no generation time. Paths are relative to the repository root.
+# The ASRP control-plane repositories (agent hierarchy, model vault) are private; a public checkout does not have them,
+# so they are named here without paths or links.
+project:
+  name: ASRP_ASRP.press_Documents
+  path: .
+  repository_id: asrp.press            # id in the ASRP repository registry (kept: it is the archive's id elsewhere)
+  github: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  level: content
+  role: press archive — press pieces that name ASRP or quote its people, and pieces ASRP published itself, with a
+    knowledge corner (content hub) that records what the pieces claim and what each claim rests on; holds no study
+    and no results
+control_plane:
+  agent_hierarchy:
+    status: NOT_FOUND
+    path: null
+    note: private control-plane repository (ASRP agent hierarchy); not part of a public checkout
+  model_vault:
+    status: NOT_FOUND
+    path: null
+    note: private repository; this archive uses no model at build or check time
+repository_standard:
+  adopted: true
+  version: 1.0.0
+  reference_standard: ASRP repository standard 1.0.0 (kept in the private agent hierarchy)
+  adopted_on: '2026-12-12'
+  open_gaps:
+    - id: unverified-links
+      note: pieces with status unverified have no matched original link yet (see guide/CATALOG.md)
+    - id: shared-url
+      note: two pieces carry the same original link; which page it belongs to is not settled
+    - id: corners-not-resolved-here
+      note: links_research targets are private research corners; they resolve only with check_knowledge.py --corners
+    - id: third-party-label-on-entries
+      note: the label "Third-party material, kept for the record" is on the README and metadata.yaml, not yet on each entry page
+knowledge:
+  standard: asrp-knowledge/1.2
+  corner: knowledge/
+  corner_type: content-hub
+  views: guide/knowledge/README.md
+  views_generator: tools/build_knowledge_views.py
+  visibility: .asrp/knowledge-views.yaml
+project_agent_profile:
+  status: NOT_BOUND
+  path: null
+  schema: null
+related:
+  registry_metadata: metadata.yaml
+  # research corners the pieces link to (links_research) are private; they appear only as "<study>:(private finding)"
+runtime_bootstrap_files:
+  AGENTS.md: true
+  CLAUDE.md: true
+  opencode_config: false

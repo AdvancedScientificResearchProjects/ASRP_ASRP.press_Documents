@@ -1,0 +1,130 @@
+{
+ "summary": {
+  "schema": "asrp.mobile_audit.v1",
+  "viewport": [
+   390,
+   844
+  ],
+  "pages": 9,
+  "pages_with_issues": 2,
+  "issues_by_kind": {
+   "table_scroll": 2,
+   "code_scroll": 2
+  },
+  "thresholds": {
+   "min_text_px": 9.0,
+   "max_table_screens": 1.0,
+   "tall_row_px": 400
+  },
+  "note": "Local approximation of GitHub Markdown rendering at phone width; not GitHub itself."
+ },
+ "pages": [
+  {
+   "page": "README.md",
+   "screens_tall": 13.6,
+   "screens_tall_open": 14.7,
+   "folded_blocks": 3,
+   "tables": 6,
+   "pictures": 7,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 3,
+     "under": "Data Classification",
+     "columns": 4,
+     "screens": 1.08
+    },
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 2.35
+    }
+   ]
+  },
+  {
+   "page": "README.ru.md",
+   "screens_tall": 14.8,
+   "screens_tall_open": 16.1,
+   "folded_blocks": 3,
+   "tables": 6,
+   "pictures": 7,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 3,
+     "under": "Классификация данных",
+     "columns": 4,
+     "screens": 1.62
+    },
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 2.4
+    }
+   ]
+  },
+  {
+   "page": "guide/CATALOG.md",
+   "screens_tall": 16.6,
+   "screens_tall_open": 16.6,
+   "folded_blocks": 0,
+   "tables": 7,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/CATALOG.ru.md",
+   "screens_tall": 19.2,
+   "screens_tall_open": 19.2,
+   "folded_blocks": 0,
+   "tables": 7,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/FIGURES.md",
+   "screens_tall": 6.4,
+   "screens_tall_open": 7.5,
+   "folded_blocks": 3,
+   "tables": 0,
+   "pictures": 3,
+   "issues": []
+  },
+  {
+   "page": "guide/FIGURES.ru.md",
+   "screens_tall": 6.7,
+   "screens_tall_open": 8.0,
+   "folded_blocks": 3,
+   "tables": 0,
+   "pictures": 3,
+   "issues": []
+  },
+  {
+   "page": "guide/knowledge/README.md",
+   "screens_tall": 62.1,
+   "screens_tall_open": 62.1,
+   "folded_blocks": 0,
+   "tables": 3,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/knowledge/README.ru.md",
+   "screens_tall": 67.3,
+   "screens_tall_open": 67.3,
+   "folded_blocks": 0,
+   "tables": 3,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/knowledge/changes.md",
+   "screens_tall": 5.2,
+   "screens_tall_open": 5.2,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  }
+ ]
+}
