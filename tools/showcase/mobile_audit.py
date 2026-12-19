@@ -30,7 +30,7 @@ import json, re, sys, tempfile
 
 ROOT = Path(__file__).resolve().parents[2]
 VIEW_W, VIEW_H = 390, 844          # CSS px, a common phone viewport
-MIN_TEXT_PX = 9.0                   # smallest text in a picture, as drawn on the phone
+MIN_TEXT_PX = 11.0                  # smallest text in a picture, as drawn on the phone (the hub's phone rule: 12 units at 380 = 11.3 px)
 MAX_TABLE_SCREENS = 1.0             # table width in screens before it counts as scrolling
 TALL_ROW_PX = 400                   # a single table row taller than this is hard to follow
 

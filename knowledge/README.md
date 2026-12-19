@@ -1,3 +1,5 @@
+[ASRP press archive](../README.md) › **Knowledge corner (records)** · readable views: [Knowledge views](../guide/knowledge/README.md) · [Виды знаний](../guide/knowledge/README.ru.md) <!-- nav: tools/showcase/build_pages.py -->
+
 # Knowledge corner — press
 
 **Records checked by agents, not by humans (ADR-0007 D10). The D6 spot check by an independent strong model was run on 2026-12-19: 25 core findings, 3 corrected (`runs/run-press-spot-1219.yaml`). / Записи проверены агентами, не людьми (ADR-0007 D10). Выборочная проверка сильной моделью по D6 проведена 2026-12-19: 25 выводов ядра, 3 исправлены (`runs/run-press-spot-1219.yaml`).**

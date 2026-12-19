@@ -40,6 +40,116 @@
    "file": "README.ru.md",
    "text": "https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent",
    "reason": "Заявка Body Food System не подтверждена документами; репозиторий перечисляет необъяснённые номера патентов, поэтому как свидетельство патента не приводится."
+  },
+  {
+   "file": "README.md",
+   "text": "#asrp-ecosystem--экосистема-asrp",
+   "reason": "Navigation index moved to guide/README.md (design review 2026-12-19: it duplicated the \"Start here\" table); there these links lead into the README, and the anchor itself stays on this page."
+  },
+  {
+   "file": "README.md",
+   "text": "#contact--контакты",
+   "reason": "Navigation index moved to guide/README.md (design review 2026-12-19: it duplicated the \"Start here\" table); there these links lead into the README, and the anchor itself stays on this page."
+  },
+  {
+   "file": "README.md",
+   "text": "#overview--обзор",
+   "reason": "Navigation index moved to guide/README.md (design review 2026-12-19: it duplicated the \"Start here\" table); there these links lead into the README, and the anchor itself stays on this page."
+  },
+  {
+   "file": "README.md",
+   "text": "#press-mentions-registry--реестр-упоминаний-прессы",
+   "reason": "Navigation index moved to guide/README.md (design review 2026-12-19: it duplicated the \"Start here\" table); there these links lead into the README, and the anchor itself stays on this page."
+  },
+  {
+   "file": "README.md",
+   "text": "#security--безопасность",
+   "reason": "Navigation index moved to guide/README.md (design review 2026-12-19: it duplicated the \"Start here\" table); there these links lead into the README, and the anchor itself stays on this page."
+  },
+  {
+   "file": "README.md",
+   "text": "#status-breakdown--разбивка-по-статусам",
+   "reason": "Navigation index moved to guide/README.md (design review 2026-12-19: it duplicated the \"Start here\" table); there these links lead into the README, and the anchor itself stays on this page."
+  },
+  {
+   "file": "README.md",
+   "text": "#structure--структура",
+   "reason": "Navigation index moved to guide/README.md (design review 2026-12-19: it duplicated the \"Start here\" table); there these links lead into the README, and the anchor itself stays on this page."
+  },
+  {
+   "file": "README.md",
+   "text": "https://img.shields.io/badge/ASRP-Research-blue",
+   "reason": "shields.io badges removed (design review 2026-12-19: the research hub shows none; each was an external request, three had no link). The hero banner replaces them."
+  },
+  {
+   "file": "README.md",
+   "text": "https://img.shields.io/badge/Language-EN%2F%2FRU-brightgreen",
+   "reason": "shields.io badges removed (design review 2026-12-19: the research hub shows none; each was an external request, three had no link). The hero banner replaces them."
+  },
+  {
+   "file": "README.md",
+   "text": "https://img.shields.io/badge/Mode-Hub-informational",
+   "reason": "shields.io badges removed (design review 2026-12-19: the research hub shows none; each was an external request, three had no link). The hero banner replaces them."
+  },
+  {
+   "file": "README.md",
+   "text": "https://img.shields.io/badge/Status-Active-success",
+   "reason": "shields.io badges removed (design review 2026-12-19: the research hub shows none; each was an external request, three had no link). The hero banner replaces them."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "#asrp-ecosystem--экосистема-asrp",
+   "reason": "Навигационный индекс перенесён в guide/README.ru.md (дизайн-ревью 2026-12-19: он повторял таблицу «С чего начать»); оттуда эти ссылки ведут в README, а сам якорь остаётся на этой странице."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "#contact--контакты",
+   "reason": "Навигационный индекс перенесён в guide/README.ru.md (дизайн-ревью 2026-12-19: он повторял таблицу «С чего начать»); оттуда эти ссылки ведут в README, а сам якорь остаётся на этой странице."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "#overview--обзор",
+   "reason": "Навигационный индекс перенесён в guide/README.ru.md (дизайн-ревью 2026-12-19: он повторял таблицу «С чего начать»); оттуда эти ссылки ведут в README, а сам якорь остаётся на этой странице."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "#press-mentions-registry--реестр-упоминаний-прессы",
+   "reason": "Навигационный индекс перенесён в guide/README.ru.md (дизайн-ревью 2026-12-19: он повторял таблицу «С чего начать»); оттуда эти ссылки ведут в README, а сам якорь остаётся на этой странице."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "#security--безопасность",
+   "reason": "Навигационный индекс перенесён в guide/README.ru.md (дизайн-ревью 2026-12-19: он повторял таблицу «С чего начать»); оттуда эти ссылки ведут в README, а сам якорь остаётся на этой странице."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "#status-breakdown--разбивка-по-статусам",
+   "reason": "Навигационный индекс перенесён в guide/README.ru.md (дизайн-ревью 2026-12-19: он повторял таблицу «С чего начать»); оттуда эти ссылки ведут в README, а сам якорь остаётся на этой странице."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "#structure--структура",
+   "reason": "Навигационный индекс перенесён в guide/README.ru.md (дизайн-ревью 2026-12-19: он повторял таблицу «С чего начать»); оттуда эти ссылки ведут в README, а сам якорь остаётся на этой странице."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "https://img.shields.io/badge/ASRP-Research-blue",
+   "reason": "Значки shields.io убраны (дизайн-ревью 2026-12-19: у научного хаба их нет; каждый был внешним запросом, у трёх не было ссылки). Их заменил баннер."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "https://img.shields.io/badge/Language-EN%2F%2FRU-brightgreen",
+   "reason": "Значки shields.io убраны (дизайн-ревью 2026-12-19: у научного хаба их нет; каждый был внешним запросом, у трёх не было ссылки). Их заменил баннер."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "https://img.shields.io/badge/Mode-Hub-informational",
+   "reason": "Значки shields.io убраны (дизайн-ревью 2026-12-19: у научного хаба их нет; каждый был внешним запросом, у трёх не было ссылки). Их заменил баннер."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "https://img.shields.io/badge/Status-Active-success",
+   "reason": "Значки shields.io убраны (дизайн-ревью 2026-12-19: у научного хаба их нет; каждый был внешним запросом, у трёх не было ссылки). Их заменил баннер."
   }
  ],
  "segments": [
@@ -972,6 +1082,132 @@
    "line": 205,
    "text": "[Обзор](#overview--обзор) · [Реестр упоминаний](#press-mentions-registry--реестр-упоминаний-прессы) · [Разбивка по статусам](#status-breakdown--разбивка-по-статусам) · [Структура](#structure--структура) · [Безопасность](#security--безопасность) · [Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) · [Контакты](#contact--контакты)",
    "reason": "Навигационный индекс: старые ссылки сохранены с новыми названиями разделов (один язык на страницу); каждый старый якорь ведёт в свой раздел."
+  },
+  {
+   "file": "README.md",
+   "line": 20,
+   "text": "[![ASRP](https://img.shields.io/badge/ASRP-Research-blue)]",
+   "reason": "shields.io badges removed (design review 2026-12-19: the research hub shows none; each was an external request, three had no link). The hero banner replaces them."
+  },
+  {
+   "file": "README.md",
+   "line": 205,
+   "text": "[Structure](#structure--структура)",
+   "reason": "Navigation index moved to guide/README.md (design review 2026-12-19: it duplicated the \"Start here\" table); there these links lead into the README, and the anchor itself stays on this page."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 205,
+   "text": "[Структура](#structure--структура)",
+   "reason": "Навигационный индекс перенесён в guide/README.ru.md (дизайн-ревью 2026-12-19: он повторял таблицу «С чего начать»); оттуда эти ссылки ведут в README, а сам якорь остаётся на этой странице."
+  },
+  {
+   "file": "README.md",
+   "line": 205,
+   "text": "[Security](#security--безопасность)",
+   "reason": "Navigation index moved to guide/README.md (design review 2026-12-19: it duplicated the \"Start here\" table); there these links lead into the README, and the anchor itself stays on this page."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 205,
+   "text": "[Безопасность](#security--безопасность)",
+   "reason": "Навигационный индекс перенесён в guide/README.ru.md (дизайн-ревью 2026-12-19: он повторял таблицу «С чего начать»); оттуда эти ссылки ведут в README, а сам якорь остаётся на этой странице."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 205,
+   "text": "[Экосистема ASRP](#asrp-ecosystem--экосистема-asrp)",
+   "reason": "Навигационный индекс перенесён в guide/README.ru.md (дизайн-ревью 2026-12-19: он повторял таблицу «С чего начать»); оттуда эти ссылки ведут в README, а сам якорь остаётся на этой странице."
+  },
+  {
+   "file": "README.md",
+   "line": 205,
+   "text": "[Contact](#contact--контакты)",
+   "reason": "Navigation index moved to guide/README.md (design review 2026-12-19: it duplicated the \"Start here\" table); there these links lead into the README, and the anchor itself stays on this page."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 205,
+   "text": "[Контакты](#contact--контакты)",
+   "reason": "Навигационный индекс перенесён в guide/README.ru.md (дизайн-ревью 2026-12-19: он повторял таблицу «С чего начать»); оттуда эти ссылки ведут в README, а сам якорь остаётся на этой странице."
+  },
+  {
+   "file": "README.md",
+   "line": 161,
+   "text": "Fractal Biomedical System",
+   "reason": "Subject named as the research hub names it: \"Fractal Biomedical Hyperbolic Field System (FBHFS)\" (cross-repository consistency review 2026-12-19, T5)."
+  },
+  {
+   "file": "README.md",
+   "line": 161,
+   "text": "[View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent)",
+   "reason": "Link text names the subject (\"Applicant’s repository: …\") instead of six identical \"View\" links (accessibility review 2026-12-19); the target is unchanged."
+  },
+  {
+   "file": "README.md",
+   "line": 162,
+   "text": "[View](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent)",
+   "reason": "Link text names the subject (\"Applicant’s repository: …\") instead of six identical \"View\" links (accessibility review 2026-12-19); the target is unchanged."
+  },
+  {
+   "file": "README.md",
+   "line": 163,
+   "text": "[View](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent)",
+   "reason": "Link text names the subject (\"Applicant’s repository: …\") instead of six identical \"View\" links (accessibility review 2026-12-19); the target is unchanged."
+  },
+  {
+   "file": "README.md",
+   "line": 164,
+   "text": "[View](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent)",
+   "reason": "Link text names the subject (\"Applicant’s repository: …\") instead of six identical \"View\" links (accessibility review 2026-12-19); the target is unchanged."
+  },
+  {
+   "file": "README.md",
+   "line": 165,
+   "text": "[View](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent)",
+   "reason": "Link text names the subject (\"Applicant’s repository: …\") instead of six identical \"View\" links (accessibility review 2026-12-19); the target is unchanged."
+  },
+  {
+   "file": "README.md",
+   "line": 166,
+   "text": "[View](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent)",
+   "reason": "Link text names the subject (\"Applicant’s repository: …\") instead of six identical \"View\" links (accessibility review 2026-12-19); the target is unchanged."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 161,
+   "text": "[Просмотр](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent)",
+   "reason": "Текст ссылки называет предмет («Репозиторий заявителя: …») вместо шести одинаковых «Просмотр» (ревью доступности 2026-12-19); адрес не изменился."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 162,
+   "text": "[Просмотр](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent)",
+   "reason": "Текст ссылки называет предмет («Репозиторий заявителя: …») вместо шести одинаковых «Просмотр» (ревью доступности 2026-12-19); адрес не изменился."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 163,
+   "text": "[Просмотр](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent)",
+   "reason": "Текст ссылки называет предмет («Репозиторий заявителя: …») вместо шести одинаковых «Просмотр» (ревью доступности 2026-12-19); адрес не изменился."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 164,
+   "text": "[Просмотр](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent)",
+   "reason": "Текст ссылки называет предмет («Репозиторий заявителя: …») вместо шести одинаковых «Просмотр» (ревью доступности 2026-12-19); адрес не изменился."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 165,
+   "text": "[Просмотр](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent)",
+   "reason": "Текст ссылки называет предмет («Репозиторий заявителя: …») вместо шести одинаковых «Просмотр» (ревью доступности 2026-12-19); адрес не изменился."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 166,
+   "text": "[Просмотр](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent)",
+   "reason": "Текст ссылки называет предмет («Репозиторий заявителя: …») вместо шести одинаковых «Просмотр» (ревью доступности 2026-12-19); адрес не изменился."
   }
  ]
 }

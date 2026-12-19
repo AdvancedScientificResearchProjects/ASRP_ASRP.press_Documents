@@ -1,8 +1,43 @@
 {
+ "archive_copy_linked": 39,
  "as_of": "2026-12-14",
  "attribution": {
   "asrp-publication": 25,
   "third-party": 36
+ },
+ "attribution_by_year": {
+  "2021": {
+   "asrp-publication": 1,
+   "third-party": 6
+  },
+  "2022": {
+   "asrp-publication": 1,
+   "third-party": 6
+  },
+  "2023": {
+   "asrp-publication": 6,
+   "third-party": 9
+  },
+  "2024": {
+   "asrp-publication": 2,
+   "third-party": 10
+  },
+  "2025": {
+   "asrp-publication": 13,
+   "third-party": 2
+  },
+  "2026": {
+   "asrp-publication": 2,
+   "third-party": 2
+  },
+  "none": {
+   "asrp-publication": 0,
+   "third-party": 1
+  }
+ },
+ "by_language": {
+  "en": 5,
+  "ru": 56
  },
  "by_outlet": {
   "1prime.ru": 2,
@@ -54,7 +89,6 @@
  "full_text": 28,
  "generator": "tools/showcase/build_pages.py",
  "images": 24,
- "initiated_by_asrp": 25,
  "k": {
   "basis": {
    "own-text": 549,
@@ -97,6 +131,10 @@
   },
   "sources": 188
  },
+ "labels_on_pages": {
+  "asrp-publication": 25,
+  "third-party": 36
+ },
  "live_match": {
   "confirmed": 41,
   "not_verified": 8,
@@ -104,6 +142,7 @@
  },
  "metadata_only": 33,
  "not_registered": [],
+ "original_link_recorded": 56,
  "outlets_confirmed": 29,
  "pieces": 61,
  "pieces_with_images": 8,
