@@ -1,9 +1,9 @@
-[← Media Mentions](../README.md)
+[ASRP press archive](../../README.md) › [Press mentions](../README.md) › [Catalog, 2026](../../guide/CATALOG.md#2026) · [Каталог, 2026](../../guide/CATALOG.ru.md#2026)
 
 # How to arrange a veranda or terrace in a private house: design ideas with photos
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: hoff.ru · Published / Дата: 2026-09-10 · Original / Оригинал: [https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/](https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: hoff.ru<br>Published / Дата: 2026-09-10<br>Original / Оригинал: [hoff.ru](https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
-**Original source:** [https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/](https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/) (live)
+**Original source:** [hoff.ru](https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/) (live)
 
 **Status:** `live` — The page was opened in a browser on 2026-12-14 but could not be re-fetched by script (the site answers HTTP 401, no archive copy). A retail blog post that names ASRP as the source of red-light research; the journal name is misspelled in the same way as in the 2023 DecorNews entry, so a copy chain is likely.
 

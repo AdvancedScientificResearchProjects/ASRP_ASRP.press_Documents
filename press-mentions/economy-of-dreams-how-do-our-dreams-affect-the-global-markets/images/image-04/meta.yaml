@@ -2,16 +2,23 @@ id: img-economy-of-dreams-how-do-our-dreams-affect-the-global-markets-4
 type: figure
 article_id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
 figure_number: 4
-title: "Portrait of Igor, article contributor"
-caption: "Fig. 4. Studio headshot of a young man with dark curly hair, wearing a black hoodie."
+title: Selfie in front of red rocks
+caption: Fig. 4. Selfie of a bearded man with a hair bun and a patterned scarf, red rock formations behind him at dusk.
 asset: photo.webp
 format: webp
 dimensions:
   width: 900
   height: 900
-alt: "Studio headshot of a young man with dark curly hair, wearing a black hoodie."
-description: "Studio headshot of a young man with dark curly hair, wearing a black hoodie, against a plain light background. Portrait of one of the experts/commentators quoted in the article."
+bytes: 302078
+alt: Selfie of a bearded man with a hair bun and a patterned scarf, red rock formations behind him at dusk.
+alt_ru: Селфи бородатого мужчины с пучком волос и в узорчатом шарфе; позади красные скалы в сумерках.
+description: 'Photograph, square: selfie of a bearded man with a hair bun and a patterned scarf, with red rock formations and desert scrub behind him at dusk.'
+source_caption: null
+credit_line: 'Фото: Из личного архива Игоря Сибири'
+credit_where: printed under the image on the original page
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "His research emphasizes the significance of breathing practices in modern science and their potential for improving quality of life and expanding consciousness, including the ability to have lucid dreams."
-  after: "*Photo: [From the personal archive](https://aif.ru) of Igor Siberia*"
+  before: His research emphasizes the significance of breathing practices in modern science and their potential for improving quality of life and expanding consciousness, including the ability to have lucid dreams.
+  after: '*Photo: [From the personal archive](https://aif.ru) of Igor Siberia*'

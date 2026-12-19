@@ -1,6 +1,6 @@
 # Claves del subconsciente. ¿Qué son los sueños lúcidos y para qué sirven?
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Аргументы и факты — Самара · Author / Автор: Марина Куцина · Published / Дата: 2021-11-17 · Original / Оригинал: [https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny](https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny) · Archived copy / Архивная копия: [https://web.archive.org/web/20260414191605/https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny](https://web.archive.org/web/20260414191605/https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: Аргументы и факты — Самара<br>Author / Автор: Марина Куцина<br>Published / Дата: 2021-11-17<br>Original / Оригинал: [samara.aif.ru](https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20260414191605/https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 > **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
 
@@ -24,7 +24,7 @@ Puedo dar un ejemplo: cuando estudias una composición musical, al principio nad
 
 Si hablo de los sueños lúcidos desde mi experiencia personal, hay un rango diferente de dominar el SL. El período máximo es de dos años, cuando una persona a través de intentos continuos y disciplina entrena la capacidad de la conciencia de despertarse en el momento del sueño. Esto se debe a que se necesita tiempo para formar nuevas conexiones neuronales.
 
-![](images/image-01/photo.jpg)
+<p align="center"><img src="images/image-01/photo.jpg" alt="Man asleep in bed with a large white cloud drawn above his head." width="640"><br><sub>Fig. 1 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 [Sueño sobre no dormir. Los sueños lúcidos pueden ser más reales que la realidad](https://aif.ru/health/life/son_pro_ne_son_osoznannye_snovideniya_byvayut_realnee_deystvitelnosti?from_inject=1)
 
@@ -43,7 +43,7 @@ Los sueños en sí siguen siendo un misterio, y los sueños lúcidos aún más. 
 ## Opinión Especial
 
 **
-![](images/image-02/photo.jpg)
+<img src="images/image-02/photo.jpg" alt="Portrait of an older bald man with glasses in a grey V-neck sweater." width="320"><br><sub>Fig. 2 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub><br>
 Vladimir Dorokhov, Doctor en Ciencias Biológicas, Jefe del Laboratorio de Neurobiología del Sueño y Vigilia del Instituto de Actividad Nerviosa Superior y Neurofisiología de la Academia de Ciencias de Rusia:**
 
 - Yo mismo experimenté tales estados en mi juventud. Rara vez alguien entra en sueños lúcidos espontáneamente. El 70% de los jóvenes tienen sueños lúcidos, pero desaparecen con la edad. Probablemente porque la psique se vuelve más estable. A menudo me preguntan: ¿por qué investigar el SL? Primero, es interesante. Hay varios mitos de que en tal estado de sueño puedes viajar a varios lugares interesantes, pero esto no está científicamente comprobado. Segundo, es el estudio del cerebro humano en un estado alterado de conciencia. La práctica de los sueños lúcidos no causa daño. Pero no hay que obsesionarse. Por ejemplo, hay deporte, y hay deporte de alto nivel; todos saben cómo este último afecta la salud. No se puede practicar sueños lúcidos a expensas del sueño regular. En realidad, los sueños no están destinados a ser recordados. En el sueño resolvemos nuestros problemas y preguntas, y por eso existe la expresión "la mañana es más sabia que la tarde". Nuestro cerebro es una computadora muy poderosa; calcula diferentes escenarios de eventos y produce imágenes en sueños. Esto no es solo recuperación física, sino un proceso de pensamiento profundo.
@@ -55,7 +55,7 @@ Salvador Dalí, por ejemplo, sostenía una pequeña cuchara sobre un recipiente 
 ## Comentario
 
 **
-![](images/image-03/photo.jpg)
+<img src="images/image-03/photo.jpg" alt="Small, grainy portrait of a man with short dark hair in a dark jacket and striped shirt; equipment on the wall behind him." width="250"><br><sub>Fig. 3 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub><br>
 Alexander Polyakov, psicoterapeuta de la categoría más alta, especialista en sueño, jefe del laboratorio de sueño (San Petersburgo):**
 
 - Los sueños lúcidos en realidad no son raros. Existen técnicas relacionadas con mecanismos de retroalimentación que se utilizan en los EE. UU. en el Instituto Monroe. Hay interferencia con el sueño, alteración de la estructura del sueño REM, durante la cual se enseña a los pacientes a afrontar traumas psicológicos. Hay evidencia de que en el trastorno de estrés postraumático tal enfoque ayuda. Este es uno de los métodos de psicoterapia que se utiliza ampliamente en los EE. UU. para combatir las pesadillas en sobrevivientes de accidentes automovilísticos, veteranos de guerra y víctimas de ataques terroristas. Sin embargo, en mi opinión, la esencia de esta interferencia con la naturaleza del sueño aún no está estudiada, y aún se desconoce cómo puede terminar en última instancia. No excluyo la posibilidad de que aparezca el insomnio. Algunos de mis colegas también son cautelosos respecto a este método. Es un enfoque muy delicado que se encuentra en la frontera entre lo normal y lo patológico.

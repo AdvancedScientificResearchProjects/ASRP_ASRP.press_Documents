@@ -1,6 +1,6 @@
 # Börse: Was ist das, Arten von Handelsplattformen, wie man darauf Geld verdienen kann
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: РИА Новости / ПРАЙМ (1prime.ru) · Published / Дата: 2023-08-18 · Original / Оригинал: [https://1prime.ru/articles/20230718/841076462.html](https://1prime.ru/articles/20230718/841076462.html) · Archived copy / Архивная копия: [https://web.archive.org/web/20231001043737/https://1prime.ru/articles/20230718/841076462.html](https://web.archive.org/web/20231001043737/https://1prime.ru/articles/20230718/841076462.html). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: РИА Новости / ПРАЙМ (1prime.ru)<br>Published / Дата: 2023-08-18<br>Original / Оригинал: [1prime.ru](https://1prime.ru/articles/20230718/841076462.html) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20231001043737/https://1prime.ru/articles/20230718/841076462.html)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 > **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
 
@@ -10,7 +10,7 @@ Eine Börse — was ist das in einfachen Worten, wie sie funktioniert, welche Ar
 
 "Eine Börse ist eine Plattform für Transaktionen zum Kauf und Verkauf verschiedener Vermögenswerte und Finanzinstrumente sowie ihrer Derivate im Online- und Offline-Modus. An einer Börse können Sie Währungen, Wertpapiere, Rohstoffe und Rohmaterialien, Edelmetalle, Energieträger usw. kaufen oder verkaufen," kommentiert Vladimir Chernov, Analyst bei Freedom Finance Global. Maxim Fedorov, Anlageberater bei Fontvielle IC, merkt an, dass mit der Entwicklung von Fernhandelstechnologien die Möglichkeit, Instrumente der Börse zu nutzen, für einen breiten Kreis von Menschen verfügbar wurde.
 
-![](images/image-01/photo.jpg)
+<p align="center"><img src="images/image-01/photo.jpg" alt="Red Moscow Exchange logo sign on a building facade; a Kremlin tower at the end of the street." width="720"><br><sub>Fig. 1 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 ## Wofür ist sie notwendig
 
@@ -28,7 +28,7 @@ Die erste Börse wurde 1585 in Frankfurt, dem Wirtschaftszentrum Deutschlands, g
 
 "Börsen erfuhren eine neue Entwicklung mit dem Aufkommen des Telegraphen, der schnelle und effiziente Handelsgewinne ermöglichte. In diesem Zeitraum wurden Börsen organisiert und reguliert," sagt Natalia Timoshkina, unabhängige Finanzberaterin, Expertin für persönliches und familienfinanzielles Management. "1792 erschien die größte Börse der Welt — die New York Stock Exchange, die heute eine führende Position einnimmt. Auf Japans Finanzmarkt nahm die Tokioter Börse 1878 ihren Betrieb auf, wo die größten Unternehmen der asiatischen und europäischen Regionen ihre Wertpapiere platzieren. In den Jahrhunderten XVIII-XIX konnten nur Unternehmen und Bürger mit beträchtlichem Kapital Handelsteilnehmer sein. Das 20. Jahrhundert brachte den Aktienmarkt auf ein neues Niveau durch elektronische Handelsplattformen, die den Handelsprozess vereinfachten und die Marktliquidität erhöhten.
 
-![](images/image-02/photo.jpg)
+<p align="center"><img src="images/image-02/photo.jpg" alt="Two dice, showing one and six pips, on a glowing blue screen with price lines." width="720"><br><sub>Fig. 2 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 Heute funktionieren verschiedene Arten von Börsen weltweit und die Teilnahme am Handel ist für alle über Vermittler — Maklerunternehmen — verfügbar, bei denen jeder Bürger ein Konto eröffnen kann.
 
@@ -109,7 +109,7 @@ Wirtschaftliche Faktoren, Marktbedingungen, politische Ereignisse können Preise
 
 Regierungs- und Aufsichtsbehörden regulieren die Aktivitäten von Börsen, um Fairness, Transparenz und Schutz der Interessen aller Marktteilnehmer zu gewährleisten. Sie legen Regeln und Standards fest, regulieren die Notierung von Unternehmen, überwachen die Einhaltung von Handelsregeln und Anforderungen für Informationstransparenz und ergreifen Maßnahmen im Falle von Verstößen. Sergey Bylinkin weist darauf hin, dass Börsenspektoren und Regulierungsbehörden die Einhaltung von Gesetzen und Standards überwachen, um die Interessen von Marktteilnehmern zu schützen und seine effiziente Funktionsfähigkeit zu gewährleisten.
 
-![](images/image-03/photo.jpg)
+<p align="center"><img src="images/image-03/photo.jpg" alt="A 1-ruble coin standing on a stack of coins in front of an orange bar chart on a dark screen." width="720"><br><sub>Fig. 3 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 ## Vor- und Nachteile von Börsen
 

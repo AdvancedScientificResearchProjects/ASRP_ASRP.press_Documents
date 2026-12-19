@@ -1,9 +1,9 @@
-[← Media Mentions](../README.md)
+[ASRP press archive](../../README.md) › [Press mentions](../README.md) › [Catalog, 2025](../../guide/CATALOG.md#2025) · [Каталог, 2025](../../guide/CATALOG.ru.md#2025)
 
 # My personal exam: how I built an MVP LLM agent on Google ADK
-> **ASRP publication / Публикация ASRP.** Outlet / Издание: habr.com · Author / Автор: Mykhailo Kapustin · Published / Дата: 2025-09-01 · Original / Оригинал: [https://habr.com/ru/articles/942696/](https://habr.com/ru/articles/942696/) · Archived copy / Архивная копия: [https://web.archive.org/web/20250902120141/https://habr.com/ru/articles/942696/](https://web.archive.org/web/20250902120141/https://habr.com/ru/articles/942696/). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+> **ASRP publication / Публикация ASRP.**<br>Outlet / Издание: habr.com<br>Author / Автор: Mykhailo Kapustin<br>Published / Дата: 2025-09-01<br>Original / Оригинал: [habr.com](https://habr.com/ru/articles/942696/) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20250902120141/https://habr.com/ru/articles/942696/)<br>Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены.<br>[NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
-**Original source:** [https://habr.com/ru/articles/942696/](https://habr.com/ru/articles/942696/) (live)
+**Original source:** [habr.com](https://habr.com/ru/articles/942696/) (live)
 
 **Status:** `live` — Opened in a browser on 2026-12-14 and re-checked by script. Author column of the ASRP CTO; ASRP named as his company (EdTech, Arcanum12th platform).
 

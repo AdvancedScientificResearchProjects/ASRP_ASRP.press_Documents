@@ -5,11 +5,13 @@
     python3 tools/attribution.py --check    # exit 1 if anything is stale or a meta.yaml is invalid
 
 What it owns (nothing else in the piece folders is touched):
+  * line 1 of every press-mentions/<slug>/README.md: the breadcrumb (archive › registry › catalog year, EN · RU).
   * NOTICE.md: the rights notice and the register of third-party entries and of ASRP publications.
   * line 4 of every press-mentions/<slug>/README.md: the label, chosen by the `attribution:` field of meta.yaml
       third-party       "Third-party material, kept for the record / Материал третьего лица, приводится для архива"
       asrp-publication  "ASRP publication / Публикация ASRP" (columns by ASRP people, ASRP's own channels and papers)
-    with outlet, author (only if recorded), date, original link and archive link (only if recorded). The label
+    with outlet, author (only if recorded), date, original link and archive link (only if recorded), one fact per
+    rendered line (<br>) but on one physical line; links show the host name. The label
     replaces the former "*date — outlet*" line, so no other line moves: knowledge/ locators (README.md:N) stay valid.
   * lines 2-3 of every article.ru/en/es/de.md: a blank line and the same label; article.en/es/de.md add lines 4-5, a
     blank line and the machine-translation label. Inserted after the H1 once, then kept up to date; the article text
@@ -19,6 +21,7 @@ Third-party texts themselves are never edited, also where they state ASRP facts 
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import yaml
 
@@ -40,7 +43,10 @@ def pieces():
 
 
 def link(url):
-    return f"[{url}]({url})"
+    """Short link text (the host name), full URL in the href: the label stays readable on a phone."""
+    host = urlsplit(url).netloc.lower()
+    host = host[4:] if host.startswith("www.") else host
+    return f"[{host or url}]({url})"
 
 
 def esc(s):
@@ -59,19 +65,33 @@ def label(m):
     if m.get("archive_url"):
         parts.append(f"Archived copy / Архивная копия: {link(m['archive_url'])}")
     if tp:
-        tail = ("Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them "
-                "/ Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. "
-                "Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. "
-                f"[NOTICE](../../NOTICE.md) · {CONTACT}")
+        tail = ["Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them "
+                "/ Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.",
+                "Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.",
+                f"[NOTICE](../../NOTICE.md) · {CONTACT}"]
     else:
-        tail = ("Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not "
+        tail = ["Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not "
                 "independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова "
-                "авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md)")
-    return "> " + head + " " + " · ".join(parts) + ". " + tail + " " + MARK
+                "авторов в опубликованном виде, независимо не проверены.", "[NOTICE](../../NOTICE.md)"]
+    # One physical line (knowledge/ locators count lines), one fact per rendered line via <br>.
+    facts = parts[:-2] + [parts[-2] + " · " + parts[-1]] if m.get("archive_url") else parts
+    return "> " + "<br>".join([head] + facts + tail) + " " + MARK
 
 
 MT = ("> **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не "
       "проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). " + MARK)
+
+
+CRUMB_OLD = "[← Media Mentions](../README.md)"
+
+
+def entry_crumb(m):
+    """Line 1 of an entry README: archive › registry › catalog year (EN · RU)."""
+    y = str(m.get("date") or "")[:4]
+    en, ru = (f"Catalog, {y}", f"Каталог, {y}") if y.isdigit() else ("Catalog, no date", "Каталог, без даты")
+    a_en, a_ru = (y, y) if y.isdigit() else ("no-date", "без-даты")
+    return (f"[ASRP press archive](../../README.md) › [Press mentions](../README.md) › "
+            f"[{en}](../../guide/CATALOG.md#{a_en}) · [{ru}](../../guide/CATALOG.ru.md#{a_ru})")
 
 
 def readme_text(path, m):
@@ -81,6 +101,9 @@ def readme_text(path, m):
     old = lines[3]
     if not (old.endswith(MARK) or re.fullmatch(r"\*.*\*", old)):
         raise ValueError(f"{path}: line 4 is neither a label nor the former '*date — outlet*' line")
+    if not (lines[0] == CRUMB_OLD or lines[0].startswith("[ASRP press archive](../../README.md) › ")):
+        raise ValueError(f"{path}: line 1 is not the entry crumb")
+    lines[0] = entry_crumb(m)
     lines[3] = label(m)
     return "\n".join(lines)
 

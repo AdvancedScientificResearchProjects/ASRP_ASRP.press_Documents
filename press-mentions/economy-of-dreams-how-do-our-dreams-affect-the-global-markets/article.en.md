@@ -1,6 +1,6 @@
 # The Economy of Dreams. How do our dreams influence global markets?
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Аргументы и факты — Самара · Published / Дата: 2024-06-10 · Original / Оригинал: [https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki](https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki) · Archived copy / Архивная копия: [https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki](https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: Аргументы и факты — Самара<br>Published / Дата: 2024-06-10<br>Original / Оригинал: [samara.aif.ru](https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 > **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
 
@@ -54,13 +54,13 @@ The economy of dreams is a new reality that, one way or another, has entered our
 
 - One of the co-authors of the economic concept and member of the research group **Tatiana Burilova** has studied, perhaps, all the main recommendations that exist in the world. Perhaps this question would be more appropriate to address to her. After working on [my LD induction methodology](https://www.researchgate.net/publication/370913525_Research_on_methods_of_inducing_lucid_dreaming_in_the_framework_of_Ban-chenko_Algorithm), she decided to conduct research and a comparative analysis of all methods and practices.
 
-![](images/image-01/photo.webp)
+<p align="center"><img src="images/image-01/photo.webp" alt="Woman resting her chin on her hand at a home desk, with headphones and a notebook; trees outside the window." width="320"><br><sub>Fig. 1 · Photo: from the personal archive of Tatiana Burilova / Фото: из личного архива Татьяны Буриловой (as printed / как в оригинале)</sub></p>
 
 *Photo: [From the personal archive](https://aif.ru) of Tatiana Burilova.*
 
 **Anna Budanova**, also a co-author and member of our group, went even further. She not only studied scientific articles and all LD induction methodologies described in them with effectiveness assessments, but also personally interviewed one of the leading LD trainers who works with the Swiss Olympic team.
 
-![](images/image-02/photo.webp)
+<p align="center"><img src="images/image-02/photo.webp" alt="Studio portrait of a young woman with long wavy dark hair, in a white top." width="360"><br><sub>Fig. 2 · Photo: from the personal archive of Anna Budanova / Фото: из личного архива Анны Будановой (as printed / как в оригинале)</sub></p>
 
 *Photo: [From the personal archive](https://aif.ru/) of Anna Budanova*
 
@@ -76,7 +76,7 @@ So, what should you eat more often to see lucid dreams? Egg yolks (products with
 
 We have now gone further and developed a nutrition system based on human genetic code and microbiome genetic code, the so-called Body Food System. The essence of the system is that diet is selected individually, based on DNA testing of the microbiome and human genetics, for the most effective LD induction and sleep quality.
 
-![](images/image-03/photo.webp)
+<p align="center"><img src="images/image-03/photo.webp" alt="Diagram: a green hexagon with a brain at its centre, six head icons around it joined by wavy lines; labels read N=10–12 mW, L=300 m and N=10–11 mW, L=30 m." width="640"><br><sub>Fig. 3 · Photo: from the personal archive of Denis Banchenko / Фото: из личного архива Дениса Банченко (as printed / как в оригинале)</sub></p>
 
 *Photo: [From the personal archive](https://aif.ru) of Denis Banchenko*
 
@@ -96,7 +96,7 @@ By the way, researcher in respiratory science and breathing practices specialist
 
 His research emphasizes the significance of breathing practices in modern science and their potential for improving quality of life and expanding consciousness, including the ability to have lucid dreams.
 
-![](images/image-04/photo.webp)
+<p align="center"><img src="images/image-04/photo.webp" alt="Selfie of a bearded man with a hair bun and a patterned scarf, red rock formations behind him at dusk." width="360"><br><sub>Fig. 4 · Photo: from the personal archive of Igor Siberia / Фото: из личного архива Игоря Сибири (as printed / как в оригинале)</sub></p>
 
 *Photo: [From the personal archive](https://aif.ru) of Igor Siberia*
 
@@ -106,7 +106,7 @@ His research emphasizes the significance of breathing practices in modern scienc
 
 In essence, LD, along with, say, meditative practices studied by Professor Kaplan, is direct access to the neural network that forms our personality, consciousness, and subconscious. New discoveries await us! I think that very soon there will appear, for example, a specialist in protecting and securing the subconscious, a neuroengineering specialist in personality reformatting and expanding consciousness functions, and so on.
 
-![](images/image-05/photo.webp)
+<p align="center"><img src="images/image-05/photo.webp" alt="Studio portrait of a young man with short dark hair in a black hoodie, on a light background." width="320"><br><sub>Fig. 5 · Photo: from the personal archive of Mykhailo Kapustin / Фото: из личного архива Mykhailo Kapustin (as printed / как в оригинале)</sub></p>
 
 *Photo: [From the personal archive](https://aif.ru) Mykhailo Kapustin*
 

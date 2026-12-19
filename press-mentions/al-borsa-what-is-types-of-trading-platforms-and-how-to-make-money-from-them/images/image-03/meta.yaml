@@ -2,16 +2,29 @@ id: img-al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-t
 type: figure
 article_id: al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them
 figure_number: 3
-title: "Ruble coin on a rising bar chart"
-caption: "Fig. 3. A Russian 1-ruble coin balanced on a stack of coins in front of an orange ascending bar chart."
+title: Coin on a stack in front of a bar chart
+caption: Fig. 3. A 1-ruble coin standing on a stack of coins in front of an orange bar chart on a dark screen.
 asset: photo.jpg
 format: jpg
 dimensions:
+  width: 1600
+  height: 1036
+bytes: 161621
+alt: A 1-ruble coin standing on a stack of coins in front of an orange bar chart on a dark screen.
+alt_ru: Монета в 1 рубль на стопке монет на фоне оранжевой столбчатой диаграммы на тёмном экране.
+description: 'Photograph, landscape: a 1-ruble coin standing on top of a stack of coins, with an orange bar chart on a dark screen behind it.'
+source_caption: null
+credit_line: null
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
+original:
   width: 3161
   height: 2047
-alt: "A Russian 1-ruble coin balanced on a stack of coins in front of an orange ascending bar chart."
-description: "A Russian 1-ruble coin balanced on top of a stack of coins, with an orange ascending bar chart glowing on a dark screen behind it. Symbolizes financial growth and currency/exchange-rate themes covered in the article."
+  bytes: 529627
+  sha256: 9c306773ba9a3e36d976689e22a2d6c090245a7e0a8a93867e8bf984a5c154af
+  git: 6c19bd2:press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/images/image-03/photo.jpg
+derivative: 'resized for the web on 2026-12-19: long edge at most 1600 px, aspect kept, JPEG quality 85; the original file is in git history at the commit above'
 placement:
   article: article.en.md
-  before: "Government and supervisory bodies regulate the activities of exchanges to ensure fairness, transparency and protection of the interests of all market participants. They establish rules and standards, regulate the..."
-  after: "## Advantages and disadvantages of exchanges"
+  before: Government and supervisory bodies regulate the activities of exchanges to ensure fairness, transparency and protection of the interests of all market participants. They establish rules and standards, regulate the...
+  after: '## Advantages and disadvantages of exchanges'

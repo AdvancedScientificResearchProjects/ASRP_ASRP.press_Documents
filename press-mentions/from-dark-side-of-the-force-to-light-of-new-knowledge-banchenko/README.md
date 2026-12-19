@@ -1,9 +1,9 @@
-[← Media Mentions](../README.md)
+[ASRP press archive](../../README.md) › [Press mentions](../README.md) › [Catalog, 2025](../../guide/CATALOG.md#2025) · [Каталог, 2025](../../guide/CATALOG.ru.md#2025)
 
 # From the "Dark Side of the Force" to the Light of Knowledge of the New Era: Interview with Denis Banchenko
-> **ASRP publication / Публикация ASRP.** Outlet / Издание: asrp.media (собственное издание ASRP) · Author / Автор: Marina Kutsina · Published / Дата: 2025-08-10 · Original / Оригинал: [https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko](https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+> **ASRP publication / Публикация ASRP.**<br>Outlet / Издание: asrp.media (собственное издание ASRP)<br>Author / Автор: Marina Kutsina<br>Published / Дата: 2025-08-10<br>Original / Оригинал: [asrp.media](https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko)<br>Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены.<br>[NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
-**Original source:** [https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko](https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko) (live)
+**Original source:** [asrp.media](https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko) (live)
 
 **Status:** `live` — Opened in a browser on 2026-12-14. ASRP.media's own interview with the founder; kept as a public interview of the speaker, not as an external outlet.
 

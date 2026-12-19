@@ -1,6 +1,6 @@
 # Keys to the Subconscious. What are Lucid Dreams and What Are They For?
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Аргументы и факты — Самара · Author / Автор: Марина Куцина · Published / Дата: 2021-11-17 · Original / Оригинал: [https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny](https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny) · Archived copy / Архивная копия: [https://web.archive.org/web/20260414191605/https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny](https://web.archive.org/web/20260414191605/https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: Аргументы и факты — Самара<br>Author / Автор: Марина Куцина<br>Published / Дата: 2021-11-17<br>Original / Оригинал: [samara.aif.ru](https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20260414191605/https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 > **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
 
@@ -24,7 +24,7 @@ I can give such an example: when you study a musical composition, at first nothi
 
 If I speak about lucid dreams from my personal experience, there is a different range of mastering LD. The maximum timeframe is two years, when a person through continuous attempts and discipline trains the ability of consciousness to awaken at the moment of sleep. This is because it takes time to form new neural connections.
 
-![](images/image-01/photo.jpg)
+<p align="center"><img src="images/image-01/photo.jpg" alt="Man asleep in bed with a large white cloud drawn above his head." width="640"><br><sub>Fig. 1 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 [Sleep about not sleeping. Lucid dreams can be more real than reality](https://aif.ru/health/life/son_pro_ne_son_osoznannye_snovideniya_byvayut_realnee_deystvitelnosti?from_inject=1)
 
@@ -43,7 +43,7 @@ Dreams themselves remain a mystery, and lucid dreams all the more so. Because of
 ## Special Opinion
 
 **
-![](images/image-02/photo.jpg)
+<img src="images/image-02/photo.jpg" alt="Portrait of an older bald man with glasses in a grey V-neck sweater." width="320"><br><sub>Fig. 2 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub><br>
 Vladimir Dorokhov, Doctor of Biological Sciences, Head of the Laboratory of Sleep and Wakefulness Neurobiology at the Institute of Higher Nervous Activity and Neurophysiology of the Russian Academy of Sciences:**
 
 - I myself experienced such states in my youth. Rarely does anyone enter lucid dreams spontaneously. 70% of young people have lucid dreams, but they disappear with age. Probably because the psyche becomes more stable. I'm often asked: why research LD? First, it's interesting. There are a number of myths that in such a dream state you can travel to various interesting places, but this is not scientifically proven. Second, it's the study of the human brain in an altered state of consciousness. The practice of lucid dreaming does no harm. But one shouldn't get carried away. For example, there is sport, and there is high-level sport; everyone knows how the latter affects health. One cannot practice lucid dreams at the expense of regular sleep. Actually, dreams are not meant to be remembered. In sleep we solve our problems and questions, and that's why there's an expression "the morning is wiser than the evening." Our brain is a very powerful computer; it calculates different scenarios of events and produces images in dreams. This is not just physical recovery, but a deep thought process.
@@ -55,7 +55,7 @@ How, then, do lucid dreams differ from ordinary dreams? In that we perceive info
 ## Comment
 
 **
-![](images/image-03/photo.jpg)
+<img src="images/image-03/photo.jpg" alt="Small, grainy portrait of a man with short dark hair in a dark jacket and striped shirt; equipment on the wall behind him." width="250"><br><sub>Fig. 3 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub><br>
 Alexander Polyakov, psychotherapist of the highest category, sleep specialist, head of the sleep laboratory (St. Petersburg):**
 
 - Lucid dreams are actually not rare. There are techniques related to biofeedback mechanisms that are used in the USA at the Monroe Institute. There is interference with sleep, disruption of the structure of REM sleep, during which patients are taught to cope with psychological trauma. There is evidence that in post-traumatic stress disorder such an approach helps. This is one of the psychotherapy methods that is widely used in the USA to combat nightmares in survivors of car accidents, war veterans, and victims of terrorist attacks. However, in my view, the essence of this interference with the nature of sleep is not yet studied, and it is still unknown how it can ultimately end. I do not exclude the possibility that insomnia may appear. Some of my colleagues are also cautious about this method. It is a very delicate approach that stands on the border between normal and pathological.

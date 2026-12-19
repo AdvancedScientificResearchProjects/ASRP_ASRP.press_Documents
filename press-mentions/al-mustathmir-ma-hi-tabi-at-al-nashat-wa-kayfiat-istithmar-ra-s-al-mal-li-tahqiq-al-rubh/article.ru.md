@@ -1,10 +1,10 @@
 # Инвестор: в чем суть деятельности, как вложить капитал, чтобы заработать?
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: РИА Новости / ПРАЙМ (1prime.ru) · Published / Дата: 2023-10-01 · Original / Оригинал: [https://1prime.ru/articles/20230731/841226220.html](https://1prime.ru/articles/20230731/841226220.html) · Archived copy / Архивная копия: [https://web.archive.org/web/20231213154448/https://1prime.ru/articles/20230731/841226220.html](https://web.archive.org/web/20231213154448/https://1prime.ru/articles/20230731/841226220.html). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: РИА Новости / ПРАЙМ (1prime.ru)<br>Published / Дата: 2023-10-01<br>Original / Оригинал: [1prime.ru](https://1prime.ru/articles/20230731/841226220.html) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20231213154448/https://1prime.ru/articles/20230731/841226220.html)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 ## Инвестор: в чем суть деятельности, как вложить капитал, чтобы заработать
 
-![Экран, транслирующий биржевые графики и диаграммы](images/image-01/photo.jpg)
+<p align="center"><img src="images/image-01/photo.jpg" alt="Мужчина в костюме говорит по телефону перед двумя мониторами с графиками цен и биржевыми данными." width="630"><br><sub>Fig. 1 · Photo: © RIA Novosti. Alexey Filippov / Фото: © РИА Новости. Алексей Филиппов (as printed / как в оригинале)</sub></p>
 
 *Экран, транслирующий биржевые графики и диаграммы © [РИА Новости](http://www.rian.ru/docs/about/copyright.html). Алексей Филиппов / [Перейти в фотобанк](http://visualrian.ru/images/item/1252075)*
 

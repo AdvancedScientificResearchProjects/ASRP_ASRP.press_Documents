@@ -1,6 +1,6 @@
 # La economía de los sueños. ¿Cómo influyen nuestros sueños en los mercados mundiales?
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Аргументы и факты — Самара · Published / Дата: 2024-06-10 · Original / Оригинал: [https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki](https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki) · Archived copy / Архивная копия: [https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki](https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: Аргументы и факты — Самара<br>Published / Дата: 2024-06-10<br>Original / Оригинал: [samara.aif.ru](https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 > **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
 
@@ -54,13 +54,13 @@ La economía de los sueños es una nueva realidad que, de una forma u otra, ha e
 
 - Uno de los coautores del concepto económico y miembro del grupo de investigación **Tatiana Burilova** ha estudiado, quizás, todas las recomendaciones principales que existen en el mundo. Quizás esta pregunta sería más apropiada dirigirla a ella. Después de trabajar en [mi metodología de inducción de SL](https://www.researchgate.net/publication/370913525_Research_on_methods_of_inducing_lucid_dreaming_in_the_framework_of_Ban-chenko_Algorithm), ella decidió realizar una investigación y un análisis comparativo de todos los métodos y prácticas.
 
-![](images/image-01/photo.webp)
+<p align="center"><img src="images/image-01/photo.webp" alt="Woman resting her chin on her hand at a home desk, with headphones and a notebook; trees outside the window." width="320"><br><sub>Fig. 1 · Photo: from the personal archive of Tatiana Burilova / Фото: из личного архива Татьяны Буриловой (as printed / как в оригинале)</sub></p>
 
 *Foto: [Del archivo personal](https://aif.ru) de Tatiana Burilova.*
 
 **Anna Budanova**, también coautora y miembro de nuestro grupo, fue aún más lejos. No solo estudió artículos científicos y todas las metodologías de inducción de SL descritas en ellos con evaluaciones de efectividad, sino que también entrevistó personalmente a uno de los principales entrenadores de SL que trabaja con el equipo olímpico suizo.
 
-![](images/image-02/photo.webp)
+<p align="center"><img src="images/image-02/photo.webp" alt="Studio portrait of a young woman with long wavy dark hair, in a white top." width="360"><br><sub>Fig. 2 · Photo: from the personal archive of Anna Budanova / Фото: из личного архива Анны Будановой (as printed / как в оригинале)</sub></p>
 
 *Foto: [Del archivo personal](https://aif.ru/) de Anna Budanova*
 
@@ -76,7 +76,7 @@ Entonces, ¿qué deberías comer más a menudo para ver sueños lúcidos? Yemas 
 
 Ahora hemos ido más lejos y desarrollamos un sistema de nutrición basado en el código genético humano y el código genético del microbioma, el llamado Body Food System. La esencia del sistema es que la dieta se selecciona individualmente, basada en pruebas de ADN del microbioma y genética humana, para la inducción de SL más efectiva y calidad del sueño.
 
-![](images/image-03/photo.webp)
+<p align="center"><img src="images/image-03/photo.webp" alt="Diagram: a green hexagon with a brain at its centre, six head icons around it joined by wavy lines; labels read N=10–12 mW, L=300 m and N=10–11 mW, L=30 m." width="640"><br><sub>Fig. 3 · Photo: from the personal archive of Denis Banchenko / Фото: из личного архива Дениса Банченко (as printed / как в оригинале)</sub></p>
 
 *Foto: [Del archivo personal](https://aif.ru) de Denis Banchenko*
 
@@ -96,7 +96,7 @@ A propósito, el investigador en ciencia respiratoria y especialista en práctic
 
 Su investigación enfatiza la importancia de las prácticas de respiración en la ciencia moderna y su potencial para mejorar la calidad de vida y expandir la conciencia, incluyendo la capacidad de tener sueños lúcidos.
 
-![](images/image-04/photo.webp)
+<p align="center"><img src="images/image-04/photo.webp" alt="Selfie of a bearded man with a hair bun and a patterned scarf, red rock formations behind him at dusk." width="360"><br><sub>Fig. 4 · Photo: from the personal archive of Igor Siberia / Фото: из личного архива Игоря Сибири (as printed / как в оригинале)</sub></p>
 
 *Foto: [Del archivo personal](https://aif.ru) de Igor Siberia*
 
@@ -106,7 +106,7 @@ Su investigación enfatiza la importancia de las prácticas de respiración en l
 
 En esencia, el SL, junto con, digamos, prácticas meditativas estudiadas por el Profesor Kaplan, es acceso directo a la red neuronal que forma nuestra personalidad, conciencia e inconsciente. ¡Nuevos descubrimientos nos esperan! Creo que muy pronto aparecerá, por ejemplo, un especialista en protección y seguridad del inconsciente, un especialista en ingeniería neural en reformateo de personalidad y expansión de funciones de conciencia, y así sucesivamente.
 
-![](images/image-05/photo.webp)
+<p align="center"><img src="images/image-05/photo.webp" alt="Studio portrait of a young man with short dark hair in a black hoodie, on a light background." width="320"><br><sub>Fig. 5 · Photo: from the personal archive of Mykhailo Kapustin / Фото: из личного архива Mykhailo Kapustin (as printed / как в оригинале)</sub></p>
 
 *Foto: [Del archivo personal](https://aif.ru) Mykhailo Kapustin*
 
