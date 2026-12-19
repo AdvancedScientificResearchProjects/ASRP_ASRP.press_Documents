@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "showcase"))
 import build_pages as B  # noqa: E402
+import figures as G  # noqa: E402
 import showcase_facts as F  # noqa: E402
 import verify_no_loss as V  # noqa: E402
 
@@ -61,6 +62,8 @@ class ShowcaseTests(unittest.TestCase):
         tracked = set(F.git("ls-files").splitlines())
         dirs = {p.rsplit("/", i)[0] for p in tracked for i in range(1, p.count("/") + 1)}
         pages = ["README.md", "README.ru.md"] + sorted(p for p in tracked if p.startswith("guide/") and p.endswith(".md"))
+        # the registry pair and the entry pages: their crumbs point at the catalog's year anchors
+        pages += sorted(p for p in tracked if p.startswith("press-mentions/") and p.endswith("/README.md") or p == "press-mentions/README.ru.md")
 
         def ids(page):
             text = (ROOT / page).read_text(encoding="utf-8")
@@ -72,7 +75,8 @@ class ShowcaseTests(unittest.TestCase):
         for page in pages:
             base = Path(page).parent
             text = (ROOT / page).read_text(encoding="utf-8")
-            for target in re.findall(r"\]\(([^)\s]*)\)", text) + re.findall(r'(?:src|srcset)="([^"]+)"', text):
+            for target in (re.findall(r"\]\(([^)\s]*)\)", text) + re.findall(r'(?:src|srcset)="([^"]+)"', text)
+                           + re.findall(r'href="([^"]+)"', text)):
                 if not target or re.match(r"^[a-z]+:", target):
                     continue
                 path, _, frag = target.partition("#")
@@ -89,15 +93,58 @@ class ShowcaseTests(unittest.TestCase):
                          ("**Last Updated:** July 2026", "**Последнее обновление:** Июль 2026"))
 
     def test_svgs_are_wellformed_and_follow_the_palette(self):
-        svgs = sorted((ROOT / "guide/figures").glob("*.svg"))
-        self.assertEqual(len(svgs), 6)
+        """Every drawn SVG uses only the colours of the vendored hub theme (tools/theme/asrp-dark.json) and its fonts."""
+        theme = json.loads((ROOT / "tools/theme/asrp-dark.json").read_text(encoding="utf-8"))
+        palette = {c.upper() for c in theme["colors"].values()}
+        svgs = sorted((ROOT / "guide/figures").rglob("*.svg")) + sorted((ROOT / "guide/icons").glob("*.svg"))
+        self.assertEqual(len(list((ROOT / "guide/figures").glob("*.svg"))), 2 * len(G.FIGS))
         for p in svgs:
             text = p.read_text(encoding="utf-8")
             xml.dom.minidom.parseString(text)
-            self.assertIn("<title", text)
-            self.assertNotIn('font-family="Helvetica', text)
-            fills = set(re.findall(r'fill="(#[0-9a-fA-F]{6})"', text))
-            self.assertGreaterEqual(len(fills), 3, p.name)
+            self.assertIn("<title" if "/icons/" not in p.as_posix() else "aria-hidden", text)
+            colours = {c.upper() for c in re.findall(r'(?:fill|stroke|stop-color)="(#[0-9a-fA-F]{6})"', text)}
+            self.assertLessEqual(colours, palette, f"{p.name}: colours outside asrp-dark: {colours - palette}")
+            for fam in re.findall(r'font-family="([^"]+)"', text):
+                self.assertIn(fam.replace("&#x27;", "'"), (theme["fonts"]["sans"], theme["fonts"]["mono"]), p.name)
+
+    def test_theme_is_the_hubs(self):
+        """tools/theme/asrp-dark.json is vendored byte for byte; figures.py reads it and no colour of its own."""
+        self.assertEqual(G.THEME, json.loads((ROOT / "tools/theme/asrp-dark.json").read_text(encoding="utf-8")))
+        src = (ROOT / "tools/showcase/figures.py").read_text(encoding="utf-8")
+        self.assertFalse(re.findall(r'"#[0-9A-Fa-f]{6}"', src), "figures.py hard-codes a colour")
+
+    def test_figures_encode_attribution_and_one_as_of(self):
+        f = F.facts()
+        for p in sorted((ROOT / "guide/figures").rglob("*.svg")):
+            text = p.read_text(encoding="utf-8")
+            self.assertIn(f["as_of"], text, p.name)
+        banner = (ROOT / "guide/figures/hero-banner.en.svg").read_text(encoding="utf-8")
+        for y, a in f["attribution_by_year"].items():
+            if y != "none":
+                self.assertIn(f"{y}: {a['third-party']} · {a['asrp-publication']}", banner)
+        kept = (ROOT / "guide/figures/what-is-kept.en.svg").read_text(encoding="utf-8")
+        self.assertIn(f"on {f['labels_on_pages']['third-party']} of {f['attribution']['third-party']} third-party", kept)
+
+    def test_current_anchors_kept(self):
+        """The ids public links may point at (tests/showcase/anchors.json, README twins at main 6c19bd2) stay."""
+        snap = json.loads((ROOT / "tests/showcase/anchors.json").read_text(encoding="utf-8"))["anchors"]
+        for name, ids in snap.items():
+            new = (ROOT / name).read_text(encoding="utf-8")
+            self.assertFalse(set(ids) - (V.heading_ids(new) | V.explicit_ids(new)), name)
+
+    def test_generated_pages_open_with_the_hub_head(self):
+        """Language switch on line 1 (hub form), then the GEN note, the section bar and the trail from the root."""
+        for rel in ("README.md", "guide/CATALOG.md", "guide/FIGURES.md", "guide/README.md", "guide/knowledge/README.md",
+                    "press-mentions/README.md", "guide/qa/PHONE_CHECK.md"):
+            for name in (rel, rel[:-3] + ".ru.md"):
+                first = (ROOT / name).read_text(encoding="utf-8").split("\n", 1)[0]
+                self.assertRegex(first, r"^\*\*(English \| \[Русский\]\(\S+\.ru\.md\)|\[English\]\(\S+\.md\) \| Русский)\*\*$", name)
+                if name not in ("README.md", "README.ru.md"):
+                    self.assertIn(" › ", (ROOT / name).read_text(encoding="utf-8").split("\n# ", 1)[0], name)
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertNotIn("img.shields.io", readme)
+        self.assertLess(readme.index("Third-party material, kept for the record"), readme.index("hero-banner"))
+        self.assertEqual(len(re.findall(r"\[View\]|\[Просмотр\]", readme + (ROOT / "README.ru.md").read_text(encoding="utf-8"))), 0)
 
     @unittest.skipUnless((HIERARCHY / "src/asrp_hierarchy/actions/design_media.py").exists(), "ASRP_HIERARCHY not set (private agent hierarchy, audit_svg)")
     def test_svgs_pass_the_hierarchy_audit(self):
@@ -131,12 +178,13 @@ class PublicTextTests(unittest.TestCase):
     """What a public reader sees: no private repository links, no sibling paths, the facts as documented."""
     # ASRP_Research_Hub is public since 2026-12 (gh repo view: visibility PUBLIC) and is linked; its _Sensitive twin is not.
     PRIVATE = ("asrp.memory", "ASRP_All_Memory", "asrp-portfolio-public", "ASRP_Research_Hub_Sensitive", "ASRP_Agents_Hierarchy", "Model_Vault",
-               "Models_Vault", "asrp.research-hub", "Banchenko_Dream_Research_Study")
+               "Models_Vault", "asrp.research-hub", "Banchenko_Dream_Research_Study", "ASRP_Arcanum12th_Documents")
 
     def public_files(self):
         out = ["README.md", "README.ru.md", "metadata.yaml", "AGENTS.md", "CLAUDE.md", "SECURITY.md", "SECURITY.ru.md",
                "CONTRIBUTING.md", "CONTRIBUTING.ru.md", ".asrp/project.yaml", ".asrp/knowledge-views.yaml",
-               "tools/showcase/waivers.json", "tools/showcase/redactions.json"]
+               "tools/showcase/waivers.json", "tools/showcase/redactions.json", "llms.txt", "press-mentions/README.md",
+               "press-mentions/README.ru.md"]
         out += sorted(str(p.relative_to(ROOT)) for p in (ROOT / "archive").glob("*"))
         return out + sorted(str(p.relative_to(ROOT)) for p in (ROOT / "guide").rglob("*") if p.suffix in (".md", ".json", ".svg"))
 
@@ -145,7 +193,7 @@ class PublicTextTests(unittest.TestCase):
             text = (ROOT / rel).read_text(encoding="utf-8")
             for name in self.PRIVATE:
                 self.assertNotRegex(text, r"github\.com/[\w.-]+/" + re.escape(name), f"{rel}: link to private {name}")
-            if not rel.startswith("guide/"):  # guide pages link back up the tree (../README.md), which is fine
+            if not rel.startswith(("guide/", "press-mentions/")):  # pages in sub-folders link back up the tree (../README.md)
                 self.assertNotRegex(text, r"(?<![\w.])\.\./(?!README|press-mentions|knowledge|guide)", f"{rel}: sibling path")
 
     def test_documented_facts(self):

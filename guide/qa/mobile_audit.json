@@ -5,14 +5,14 @@
    390,
    844
   ],
-  "pages": 9,
-  "pages_with_issues": 2,
+  "pages": 11,
+  "pages_with_issues": 3,
   "issues_by_kind": {
-   "table_scroll": 2,
+   "table_scroll": 1,
    "code_scroll": 2
   },
   "thresholds": {
-   "min_text_px": 9.0,
+   "min_text_px": 11.0,
    "max_table_screens": 1.0,
    "tall_row_px": 400
   },
@@ -21,52 +21,34 @@
  "pages": [
   {
    "page": "README.md",
-   "screens_tall": 13.6,
-   "screens_tall_open": 14.8,
-   "folded_blocks": 3,
-   "tables": 6,
-   "pictures": 7,
-   "issues": [
-    {
-     "kind": "table_scroll",
-     "table": 3,
-     "under": "Data Classification",
-     "columns": 4,
-     "screens": 1.08
-    },
-    {
-     "kind": "code_scroll",
-     "block": 1,
-     "screens": 2.35
-    }
-   ]
+   "screens_tall": 15.9,
+   "screens_tall_open": 18.2,
+   "folded_blocks": 4,
+   "tables": 7,
+   "pictures": 12,
+   "issues": []
   },
   {
    "page": "README.ru.md",
-   "screens_tall": 14.9,
-   "screens_tall_open": 16.2,
-   "folded_blocks": 3,
-   "tables": 6,
-   "pictures": 7,
+   "screens_tall": 17.4,
+   "screens_tall_open": 20.0,
+   "folded_blocks": 4,
+   "tables": 7,
+   "pictures": 12,
    "issues": [
     {
      "kind": "table_scroll",
-     "table": 3,
+     "table": 4,
      "under": "Классификация данных",
-     "columns": 4,
-     "screens": 1.62
-    },
-    {
-     "kind": "code_scroll",
-     "block": 1,
-     "screens": 2.4
+     "columns": 2,
+     "screens": 1.03
     }
    ]
   },
   {
    "page": "guide/CATALOG.md",
-   "screens_tall": 16.6,
-   "screens_tall_open": 16.6,
+   "screens_tall": 14.0,
+   "screens_tall_open": 14.0,
    "folded_blocks": 0,
    "tables": 7,
    "pictures": 0,
@@ -74,8 +56,8 @@
   },
   {
    "page": "guide/CATALOG.ru.md",
-   "screens_tall": 19.2,
-   "screens_tall_open": 19.2,
+   "screens_tall": 15.2,
+   "screens_tall_open": 15.2,
    "folded_blocks": 0,
    "tables": 7,
    "pictures": 0,
@@ -83,26 +65,56 @@
   },
   {
    "page": "guide/FIGURES.md",
-   "screens_tall": 6.4,
-   "screens_tall_open": 7.5,
-   "folded_blocks": 3,
+   "screens_tall": 7.7,
+   "screens_tall_open": 10.0,
+   "folded_blocks": 4,
    "tables": 0,
-   "pictures": 3,
+   "pictures": 4,
    "issues": []
   },
   {
    "page": "guide/FIGURES.ru.md",
-   "screens_tall": 6.7,
-   "screens_tall_open": 8.0,
-   "folded_blocks": 3,
+   "screens_tall": 8.1,
+   "screens_tall_open": 10.6,
+   "folded_blocks": 4,
    "tables": 0,
-   "pictures": 3,
+   "pictures": 4,
    "issues": []
   },
   {
+   "page": "guide/README.md",
+   "screens_tall": 2.8,
+   "screens_tall_open": 2.8,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": [
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 1.67
+    }
+   ]
+  },
+  {
+   "page": "guide/README.ru.md",
+   "screens_tall": 2.8,
+   "screens_tall_open": 2.8,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": [
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 1.58
+    }
+   ]
+  },
+  {
    "page": "guide/knowledge/README.md",
-   "screens_tall": 62.1,
-   "screens_tall_open": 62.1,
+   "screens_tall": 62.3,
+   "screens_tall_open": 62.3,
    "folded_blocks": 0,
    "tables": 3,
    "pictures": 0,
@@ -110,8 +122,8 @@
   },
   {
    "page": "guide/knowledge/README.ru.md",
-   "screens_tall": 67.3,
-   "screens_tall_open": 67.3,
+   "screens_tall": 67.5,
+   "screens_tall_open": 67.5,
    "folded_blocks": 0,
    "tables": 3,
    "pictures": 0,
@@ -119,8 +131,8 @@
   },
   {
    "page": "guide/knowledge/changes.md",
-   "screens_tall": 5.2,
-   "screens_tall_open": 5.2,
+   "screens_tall": 5.4,
+   "screens_tall_open": 5.4,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,

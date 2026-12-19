@@ -26,7 +26,7 @@ def shown_figures():
     out = set()
     for page in M.pages():
         for src in re.findall(r'(?:!\[[^\]]*\]\(|<img\b[^>]*\bsrc=")([\w./-]+\.svg)', page.read_text(encoding="utf-8")):
-            if "-mobile" not in src:
+            if "-mobile" not in src and "/figures/" in "/" + src:  # guide/icons/ are decorative, alt="", no twin
                 out.add((page.parent / src).resolve())
     return out
 
@@ -41,7 +41,7 @@ class MobileTest(unittest.TestCase):
             self.assertIn("-mobile", tw.name)
             self.assertTrue((FIG / tw.name.replace("-mobile", "")).is_file(), f"phone variant without desktop figure: {tw.name}")
 
-    def test_twins_are_portrait_480_wide_with_readable_text(self):
+    def test_twins_are_portrait_380_wide_with_readable_text(self):
         twins = sorted(PHONE.glob("*-mobile.*.svg"))
         self.assertEqual(len(twins), len(list(FIG.glob("*.svg"))))
         for svg in twins:
@@ -49,11 +49,11 @@ class MobileTest(unittest.TestCase):
             m = re.search(r'viewBox="\s*[-0-9.]+[ ,]+[-0-9.]+[ ,]+([0-9.]+)[ ,]+([0-9.]+)', raw)
             self.assertTrue(m, "no viewBox: " + svg.name)
             w, h = float(m.group(1)), float(m.group(2))
-            self.assertLessEqual(w, 480.5, svg.name)
+            self.assertLessEqual(w, 380.5, svg.name)
             self.assertGreater(h, w, svg.name + " is not portrait")
             sizes = [float(x) for x in re.findall(r'font-size\s*[=:]\s*["\']?([0-9.]+)', raw)]
-            # 15 units at 480 wide is 12.2 px when the picture is shown 390 px wide
-            self.assertGreaterEqual(min(sizes), 15, svg.name + " has text below 15 units")
+            # the hub's phone rule: 12 units at 380 wide = 11.3 px in the 358 px column of a 390 px phone
+            self.assertGreaterEqual(min(sizes), 12, svg.name + " has text below 12 units")
 
     def test_twin_carries_the_desktop_title_and_desc(self):
         for svg in FIG.glob("*.svg"):
@@ -101,7 +101,7 @@ class MobileTest(unittest.TestCase):
                     blocks += 1
                 else:
                     self.assertFalse(m, f"description under {src} although the desc is no longer than the alt")
-        self.assertGreaterEqual(blocks, 12)  # 3 figures on each of README, README.ru, FIGURES, FIGURES.ru
+        self.assertGreaterEqual(blocks, 16)  # 4 figures on each of README, README.ru, FIGURES, FIGURES.ru
 
     def test_descriptions_are_idempotent_and_replace(self):
         page = ROOT / "README.md"
@@ -116,7 +116,8 @@ class MobileTest(unittest.TestCase):
     def test_generated_tables_have_at_most_three_columns(self):
         """Tables written by the generators (not the ones carried over from the previous README) stay narrow."""
         pages = ["guide/CATALOG.md", "guide/CATALOG.ru.md", "guide/FIGURES.md", "guide/FIGURES.ru.md",
-                 "guide/knowledge/README.md", "guide/knowledge/README.ru.md"]
+                 "guide/knowledge/README.md", "guide/knowledge/README.ru.md", "guide/README.md", "guide/README.ru.md",
+                 "press-mentions/README.md", "press-mentions/README.ru.md"]
         for rel in pages:
             for line in (ROOT / rel).read_text(encoding="utf-8").split("\n"):
                 if re.match(r"^\|[-: |]+\|$", line.strip()):
@@ -129,7 +130,8 @@ class MobileTest(unittest.TestCase):
         carried = {"Data Classification", "Классификация данных", "Экосистема ASRP", "ASRP Ecosystem", "Навигационный индекс", "Navigation index"}
         for page in data["pages"]:
             for issue in page["issues"]:
-                self.assertIn(page["page"], ("README.md", "README.ru.md"), f"{page['page']}: {issue}")
+                # the folder tree moved from the README to the site map (guide/README*.md) and scrolls there
+                self.assertIn(page["page"], ("README.md", "README.ru.md", "guide/README.md", "guide/README.ru.md"), f"{page['page']}: {issue}")
                 if issue["kind"] == "table_scroll":
                     self.assertIn(issue["under"], carried, issue)
                 else:

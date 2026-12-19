@@ -19,7 +19,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import showcase_facts as F  # noqa: E402
-import showcase_svg as S  # noqa: E402
+import figures as G  # noqa: E402
+import nav as N  # noqa: E402
 import mobile_pictures as M  # noqa: E402
 from verify_no_loss import ARCHIVE, redact, split_text, has_cy  # noqa: E402
 
@@ -97,8 +98,7 @@ def fmt_status(s, lang):
 
 # ---------------------------------------------------------------------------------------------- figures
 def axis(f):
-    """First and last year of the time axis, from the data: the axis runs from 1 January of the first year to
-    1 January of the year after the last one, so a new piece in a new year widens it."""
+    """First and last year of the time axis, from the data (used by the date tests and the catalog year jump)."""
     years = [int(y) for y in f["by_year"]]
     return min(years), max(years)
 
@@ -115,132 +115,30 @@ def _frac(date, ax):
 PHONE_DIR = "phone"  # guide/figures/phone/NAME-mobile.<lang>.svg: portrait twins (tools/showcase/mobile_pictures.py)
 
 
-def _cluster(xs, gap):
-    """[(x_fraction, status)] sorted -> marks placed side by side around their mean date when closer than gap."""
-    clusters, out = [], []
-    for x, s in xs:
-        if clusters and x - clusters[-1][-1][0] < gap:
-            clusters[-1].append((x, s))
-        else:
-            clusters.append([(x, s)])
-    for c in clusters:
-        mid = sum(x for x, _ in c) / len(c)
-        for i, (_, s) in enumerate(c):
-            out.append((mid + (i - (len(c) - 1) / 2) * gap, s))
-    return out
-
-
 def figure_svgs(f):
-    """Desktop figures NAME.<lang>.svg and their phone twins phone/NAME-mobile.<lang>.svg, from the same data.
-    Each SVG's <desc> is the figure's text equivalent; pages fold it under the figure."""
-    pieces = F.pieces()
-    st = f["status"]
-    ax = axis(f)
-    order = [r for r in f["by_outlet"] if r != "not-found"] + ["not-found"]
-    out = {}
-    for lang in ("en", "ru"):
-        en = lang == "en"
-        rows = [((r if r != "not-found" else ("outlet not confirmed" if en else "издание не подтверждено")), f["by_outlet"][r]) for r in order]
-        marks, pmarks = [], []
-        gap = 0.021  # one mark width on the desktop time axis; pieces closer than this sit side by side around their mean date
-        pgap = 0.036  # the same on the phone strip (412 units wide, marks of radius 6)
-        for ri, row in enumerate(order):
-            xs = sorted((_frac(p["date"], ax), p["status"]) for p in pieces if (p["row"] or "not-found") == row and p["date"])
-            marks += [(ri, x, s) for x, s in _cluster(xs, gap)]
-            pmarks += [(ri, x, s) for x, s in _cluster(xs, pgap)]
-        years = [(str(y), _frac(f"{y}-01-01", ax)) for y in range(ax[0], ax[1] + 2)]
-        yc = [((f"{n} in {y}" if en else f"{n} в {y}"), _frac(f"{y}-07-02", ax)) for y, n in f["by_year"].items()]
-        legend = [("live", (f"live: page opened at check ({st['live']})" if en else f"жива: открылась при проверке ({st['live']})")),
-                  ("not-found", (f"original not found ({st['not-found']})" if en else f"оригинал не найден ({st['not-found']})")),
-                  ("unverified", (f"not checked yet ({st['unverified']})" if en else f"ещё не проверена ({st['unverified']})"))]
-        title = "Who wrote about ASRP, and is the link still alive" if en else "Кто писал об ASRP и жива ли ссылка"
-        sub = (f"As of {f['as_of']}: {f['pieces']} entries, {f['date_first']} to {f['date_last']}. One mark is one piece; one row is one outlet." if en else
-               f"На {f['as_of']}: записей {f['pieces']}, с {f['date_first']} по {f['date_last']}. Одна отметка — один материал, одна строка — одно издание.")
-        foot = (["Row: the outlet's domain, from the outlet name or the original link. Marks a few days apart sit side by side."] if en else
-                ["Строка — домен издания по его названию или ссылке на оригинал. Отметки с разницей в несколько дней стоят рядом."])
-        if f["year_only"]:
-            foot.append(f"The source gives only the year for {len(f['year_only'])} pieces; their marks sit in the middle of the year." if en else
-                        f"Для материалов ({len(f['year_only'])}) источник даёт только год; их отметки стоят в середине года.")
-        if f["undated"]:
-            foot.append(f"No date recorded, so not on the time axis but counted in its row: {', '.join(f['undated'])}." if en else
-                        f"Дата не записана, поэтому нет на оси времени, но учтено в строке: {', '.join(f['undated'])}.")
-        foot.append("Source: press-mentions/*/meta.yaml (date, outlet, original_source_url, status). Built by " + GEN + "." if en else
-                    "Источник: press-mentions/*/meta.yaml (date, outlet, original_source_url, status). Собрано " + GEN + ".")
-        per_outlet = ", ".join(f"{label} {n}" for label, n in rows)
-        per_year = ", ".join(f"{y} {n}" for y, n in f["by_year"].items()) + (
-            (f", no date {len(f['undated'])}" if en else f", без даты {len(f['undated'])}") if f["undated"] else "")
-        desc = (f"{sub} Each mark sits on the piece's date; its shape gives the link status. Pieces per outlet: {per_outlet}. "
-                f"Pieces per year: {per_year}. Link to the original: {'; '.join(w for _, w in legend)}." if en else
-                f"{sub} Отметка стоит на дате материала, её форма — состояние ссылки. Материалов по изданиям: {per_outlet}. "
-                f"Материалов по годам: {per_year}. Ссылка на оригинал: {'; '.join(w for _, w in legend)}.")
-        out[f"clippings-wall.{lang}.svg"] = S.wall(title, sub, rows, marks, years, yc, legend, foot, desc)
-        out[f"{PHONE_DIR}/clippings-wall-mobile.{lang}.svg"] = S.wall_phone(
-            title, sub, rows, pmarks, years, list(f["by_year"].items()), legend, foot, desc,
-            "Pieces per year" if en else "Материалов по годам")
-        n = f["pieces"]
-        k = f["k"]
-        no_img = n - f["pieces_with_images"]
-        bars = [
-            (("Link to the original" if en else "Ссылка на оригинал"),
-             [(st["live"], "green", str(st["live"])), (st["not-found"], "rose", str(st["not-found"])), (st["unverified"], "amber", str(st["unverified"]))],
-             (f"{st['live']} live · {st['not-found']} not found · {st['unverified']} not checked yet" if en else
-              f"{st['live']} жива · {st['not-found']} не найдена · {st['unverified']} ещё не проверена")),
-            (("Text in the archive" if en else "Текст в архиве"),
-             [(f["full_text"], "green", str(f["full_text"])), (f["metadata_only"], "grey", str(f["metadata_only"]))],
-             (f"{f['full_text']} Russian text kept · {f['metadata_only']} metadata and link only" if en else
-              f"{f['full_text']} русский текст сохранён · {f['metadata_only']} только метаданные и ссылка")),
-            (("Machine translations to EN, ES, DE" if en else "Машинные переводы на EN, ES, DE"),
-             [(f["translated_en_es_de"], "teal", str(f["translated_en_es_de"])), (f["russian_only"], "amber", str(f["russian_only"])), (f["metadata_only"], "grey", str(f["metadata_only"]))],
-             (f"{f['translated_en_es_de']} translated · {f['russian_only']} Russian only · {f['metadata_only']} no text" if en else
-              f"{f['translated_en_es_de']} переведено · {f['russian_only']} только русский · {f['metadata_only']} нет текста")),
-            (("Images from the original page" if en else "Изображения со страницы оригинала"),
-             [(f["pieces_with_images"], "violet", str(f["pieces_with_images"])), (no_img, "grey", str(no_img))],
-             (f"{f['pieces_with_images']} with images · {no_img} without · {f['images']} images in all" if en else
-              f"{f['pieces_with_images']} с изображениями · {no_img} без изображений · всего изображений: {f['images']}")),
-            (("Record in the knowledge corner" if en else "Запись в уголке знаний"),
-             [(k["documents"], "navy", str(k["documents"])), (k["pieces_without_record"], "grey", str(k["pieces_without_record"]))],
-             (f"{k['documents']} record · {k['pieces_without_record']} no text to read" if en else
-              f"{k['documents']} есть запись · {k['pieces_without_record']} нет текста для разбора")),
-        ]
-        title = "What the archive keeps of each piece" if en else "Что архив хранит о каждом материале"
-        sub = (f"As of {f['as_of']}: each bar is all {n} entries. Numbers are pieces unless marked." if en else
-               f"На {f['as_of']}: каждая полоса — все записи ({n}). Числа — материалы, если не сказано иное.")
-        foot = (["Source: the files present in each press-mentions/<piece>/ folder and knowledge/documents/. Built by " + GEN + "."] if en else
-                ["Источник: файлы в каждой папке press-mentions/<материал>/ и knowledge/documents/. Собрано " + GEN + "."])
-        desc = sub + " " + " ".join(f"{h}: {c.replace(' · ', ', ')}." for h, _, c in bars)
-        out[f"what-is-kept.{lang}.svg"] = S.stacked(title, sub, bars, foot, desc)
-        out[f"{PHONE_DIR}/what-is-kept-mobile.{lang}.svg"] = S.stacked_phone(title, sub, bars, foot, desc)
-        ro = k["rests_on"]
-        labels = {"self": ("the piece's own words only", "только собственные слова материала"),
-                  "implicit": ("unnamed sources: “scientists say”", "безымянные источники: «учёные говорят»"),
-                  "named": ("a named person, body or work, no reference", "названный человек, организация или работа без ссылки"),
-                  "explicit": ("a printed reference: title, link or DOI", "напечатанная ссылка: название, адрес или DOI"),
-                  "mixed": ("a mix of the above", "смесь перечисленного")}
-        rows2 = [(labels.get(key, (key, key))[0 if en else 1], v) for key, v in ro.items()]
-        ev = k["evidence_level"]
-        hi = ev["E2"] + ev["E3"] + ev["E4"]
-        blocks = [
-            (("Strength of evidence of the same findings" if en else "Сила доказательства тех же выводов"),
-             [(ev["E0"], "rose", str(ev["E0"])), (ev["E1"], "amber", str(ev["E1"]))] + ([(hi, "green", str(hi))] if hi else []),
-             (f"E0 only claimed: {ev['E0']} · E1 a document, no data shown: {ev['E1']} · E2, E3, E4: {hi}" if en else
-              f"E0 только заявлено: {ev['E0']} · E1 есть документ, данных нет: {ev['E1']} · E2, E3, E4: {hi}")),
-            (("Hub claims: statements about the whole corpus (knowledge/claims.yaml)" if en else
-              "Утверждения хаба: о корпусе в целом (knowledge/claims.yaml)"),
-             [(k["claims_hold"], "green", str(k["claims_hold"])), (k["claims_open"], "amber", str(k["claims_open"]))],
-             (f"{k['claims_hold']} hold as worded · {k['claims_open']} open: the verifier found only a narrower wording" if en else
-              f"{k['claims_hold']} держатся в этой формулировке · {k['claims_open']} открыты: проверка нашла только более узкую")),
-        ]
-        title = "What the press statements rest on" if en else "На чём стоят утверждения прессы"
-        sub = (f"{k['findings']} findings recorded from {k['documents']} pieces in the knowledge corner (knowledge/findings/)." if en else
-               f"Выводов: {k['findings']}, записаны по материалам ({k['documents']}) в уголке знаний (knowledge/findings/).")
-        heading = "What each finding rests on" if en else "На что опирается каждый вывод"
-        foot = (["A finding records what a piece says; it is not an ASRP result. Built by " + GEN + "."] if en else
-                ["Вывод записывает, что говорит материал; это не результат ASRP. Собрано " + GEN + "."])
-        desc = (f"{sub} {heading}: " + "; ".join(f"{label} {v}" for label, v in rows2) + ". "
-                + " ".join(f"{h}: {c.replace(' · ', ', ')}." for h, _, c in blocks))
-        out[f"what-it-rests-on.{lang}.svg"] = S.ranked(title, sub, heading, rows2, "navy", blocks, foot, desc)
-        out[f"{PHONE_DIR}/what-it-rests-on-mobile.{lang}.svg"] = S.ranked_phone(title, sub, heading, rows2, "navy", blocks, foot, desc)
-    return out
+    """{path under guide/: svg}: the figures (desktop + phone twin, EN + RU) and the navigation icons, all drawn by
+    tools/showcase/figures.py from this same `f` dict and piece list."""
+    return G.build(f, F.pieces())
+
+
+def alt(name, f, lang):
+    """Alt text of a figure: subject, as-of date and the key counts (the full data is in the folded description)."""
+    en, at, st = lang == "en", f["attribution"], f["status"]
+    k = f["k"]
+    return {
+        "hero-banner": (f"ASRP Press Archive: {f['pieces']} entries as of {f['as_of']} — {at['third-party']} third-party pieces and {at['asrp-publication']} ASRP publications, {f['years']}" if en else
+                        f"Архив прессы ASRP: записей {f['pieces']} на {f['as_of']} — материалов третьих лиц {at['third-party']}, публикаций ASRP {at['asrp-publication']}, {f['years']}"),
+        "outlets-languages": (f"Outlets and languages of the {f['pieces']} entries (as of {f['as_of']}): {f['outlets_confirmed']} outlets, {at['third-party']} third-party, {at['asrp-publication']} ASRP publications, {st['not-found']} originals not found" if en else
+                              f"Издания и языки записей ({f['pieces']}) на {f['as_of']}: изданий {f['outlets_confirmed']}, третьих лиц {at['third-party']}, публикаций ASRP {at['asrp-publication']}, оригинал не найден у {st['not-found']}"),
+        "what-is-kept": (f"What the archive keeps of each of the {f['pieces']} entries (as of {f['as_of']}): original opens {st['live']}, Russian text {f['full_text']}, machine translations {f['translated_en_es_de']}, labels {f['labels_on_pages']['third-party']} + {f['labels_on_pages']['asrp-publication']}" if en else
+                         f"Что архив хранит о записях ({f['pieces']}) на {f['as_of']}: оригинал открывается у {st['live']}, русский текст у {f['full_text']}, машинные переводы у {f['translated_en_es_de']}, метки {f['labels_on_pages']['third-party']} + {f['labels_on_pages']['asrp-publication']}"),
+        "what-it-rests-on": (f"What the {k['findings']} press findings rest on (as of {f['as_of']}): own words only {k['rests_on'].get('self', 0)}, evidence E0 {k['evidence_level']['E0']}, hub claims {k['claims_hold']} hold of {k['claims']}" if en else
+                             f"На чём стоят выводы прессы ({k['findings']}) на {f['as_of']}: только собственные слова {k['rests_on'].get('self', 0)}, уровень E0 {k['evidence_level']['E0']}, утверждения хаба: держатся {k['claims_hold']} из {k['claims']}"),
+    }[name]
+
+
+def fig(name, f, lang, folder="guide/figures/"):
+    return f"![{alt(name, f, lang)}]({folder}{name}.{lang}.svg)"
 
 
 # ---------------------------------------------------------------------------------------------- README
@@ -269,17 +167,50 @@ LEGACY = {
 }
 # Patent applications related to ASRP research. Wording and numbers follow the company's fact records (kazpatent,
 # drift-patent, axionetic-patent, body-food-system); product names are proper names and are never translated.
+# (subject, short name for the link, EN application, RU application, applicant's repository)
 KAZ = "https://github.com/denisbanchenko/Kazpatent_"
 PATENTS = [
-    ("Fractal Biomedical System", "KZ 2025/1095.1", "KZ 2025/1095.1", KAZ + "Fractal_Biomedical_System_Patent"),
-    ("ASRP.art", "KZ 2025/0592.1", "KZ 2025/0592.1", KAZ + "Axionetic_Sensing_Reactions_Platform_in_Art_Patent"),
-    ("ASRP.drift", "KZ 2026/0347.1 (413554 was its incoming number)", "KZ 2026/0347.1 (413554 — её входящий номер)",
+    ("Fractal Biomedical Hyperbolic Field System (FBHFS)", "FBHFS", "KZ 2025/1095.1", "KZ 2025/1095.1", KAZ + "Fractal_Biomedical_System_Patent"),
+    ("ASRP.art", "ASRP.art", "KZ 2025/0592.1", "KZ 2025/0592.1", KAZ + "Axionetic_Sensing_Reactions_Platform_in_Art_Patent"),
+    ("ASRP.drift", "ASRP.drift", "KZ 2026/0347.1 (413554 was its incoming number)", "KZ 2026/0347.1 (413554 — её входящий номер)",
      KAZ + "Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent"),
-    ("GFS", "KZ 2025/1096.1", "KZ 2025/1096.1", KAZ + "Global_Forecasting_System_Patent"),
-    ("Biophotonic Neurodiagnostic", "KZ 2025/1097.1", "KZ 2025/1097.1", KAZ + "Biophotonic_Neurodiagnostic_System_Patent"),
-    ("Inspira-X", "KZ 2025/0914.1", "KZ 2025/0914.1", KAZ + "Inspira-X_Respiratory_Analysis_Patent"),
-    ("Body Food System", "no patent application documented; US Copyright registration TXu002116250, a copyright record, not a patent",
+    ("GFS", "GFS", "KZ 2025/1096.1", "KZ 2025/1096.1", KAZ + "Global_Forecasting_System_Patent"),
+    ("Biophotonic Neurodiagnostic", "Biophotonic Neurodiagnostic", "KZ 2025/1097.1", "KZ 2025/1097.1", KAZ + "Biophotonic_Neurodiagnostic_System_Patent"),
+    ("Inspira-X", "Inspira-X", "KZ 2025/0914.1", "KZ 2025/0914.1", KAZ + "Inspira-X_Respiratory_Analysis_Patent"),
+    ("Body Food System", None, "no patent application documented; US Copyright registration TXu002116250, a copyright record, not a patent",
      "заявка на патент документами не подтверждена; регистрация US Copyright TXu002116250 — запись об авторском праве, не патент", None),
+]
+# Public ASRP repositories this archive links (checked with `gh repo view --json visibility`: PUBLIC, 2026-12-19).
+# Private ones are not listed; their names are never linked from a public page.
+ECOSYSTEM = [
+    ("ASRP_Research_Hub", "The registry of ASRP studies, publications and patent applications; its JSON-LD names ASRP by the same ROR id as `data/press.jsonld`, so the two graphs join",
+     "Реестр исследований, публикаций и патентных заявок ASRP; его JSON-LD называет ASRP тем же ROR-идентификатором, что и `data/press.jsonld`, поэтому графы связываются"),
+    ("ASRP_Ecosystem_Marketing", "The ASRP ecosystem: directions, products and how they connect", "Экосистема ASRP: направления, продукты и их связи"),
+    ("ASRP_ASRP.media_Documents", "ASRP's own media channel asrp.media, the source of the first entries' Russian texts",
+     "Собственный медиаканал ASRP asrp.media, источник русских текстов первых записей"),
+    ("ASRP_UAP_Reverse_Engineering_Study", "UAP research hub", "Хаб исследований НАЯ"),
+    ("ASRP_Hyperbolic_Field_Agricultural_Study", "Hyperbolic-field plant and seed study", "Исследование влияния гиперболических полей на растения и семена"),
+]
+# The "Start here" table: (icon, EN label, EN line, RU label, RU line, EN target, RU target)
+START = [
+    ("publications", "Catalog of all {n} entries", "By date: outlet, link status, what the archive keeps",
+     "Каталог всех записей ({n})", "По датам: издание, состояние ссылки, что хранит архив", "guide/CATALOG.md", "guide/CATALOG.ru.md"),
+    ("registry", "Press mentions registry", "One folder per entry with its <code>meta.yaml</code>; by status, numbered",
+     "Реестр упоминаний", "По папке на запись с её <code>meta.yaml</code>; по состоянию, с номерами", "press-mentions/README.md", "press-mentions/README.ru.md"),
+    ("knowledge", "Knowledge views", "What each piece claims, what that rests on, which corpus claims hold",
+     "Виды уголка знаний", "Что утверждает каждый материал, на что это опирается, какие утверждения о корпусе держатся",
+     "guide/knowledge/README.md", "guide/knowledge/README.ru.md"),
+    ("figures", "Figures", "Every drawn figure and every archived image", "Рисунки", "Каждый нарисованный рисунок и каждое сохранённое изображение",
+     "guide/FIGURES.md", "guide/FIGURES.ru.md"),
+    ("disclaimer", "Rights and NOTICE", "What ASRP licenses and what stays with each outlet; removal requests: <code>SECURITY.md</code>",
+     "Права и NOTICE", "Что лицензирует ASRP и что остаётся у изданий; запросы на удаление: <code>SECURITY.ru.md</code>", "NOTICE.md", "NOTICE.md"),
+    ("sitemap", "Site map and how this page is built", "Every page of the archive; how the pages are generated and checked",
+     "Карта сайта и как собрана эта страница", "Каждая страница архива; как страницы собираются и проверяются", "guide/README.md", "guide/README.ru.md"),
+    ("overview", "For AI agents", "<code>llms.txt</code>, <code>metadata.yaml</code>, <code>data/press.jsonld</code>, <code>press-mentions/index.json</code>; rules in <code>AGENTS.md</code>",
+     "Для ИИ-агентов", "<code>llms.txt</code>, <code>metadata.yaml</code>, <code>data/press.jsonld</code>, <code>press-mentions/index.json</code>; правила в <code>AGENTS.md</code>",
+     "llms.txt", "llms.txt"),
+    ("ecosystem", "ASRP Research Hub", "The registry of ASRP studies, publications and patent applications",
+     "ASRP Research Hub", "Реестр исследований, публикаций и патентных заявок ASRP", f"{ORG_URL}/ASRP_Research_Hub", f"{ORG_URL}/ASRP_Research_Hub"),
 ]
 
 
@@ -291,82 +222,109 @@ def anchors(key):
     return "".join(anchor(a) for a in LEGACY[key])
 
 
+def start_here(lang, f, up=""):
+    """The hub's icon "Start here" table as HTML: a fixed 56-unit icon cell keeps the 44 px icons at phone width."""
+    en = lang == "en"
+    rows = []
+    for icon, l_en, d_en, l_ru, d_ru, t_en, t_ru in START:
+        lab, d, tgt = (l_en, d_en, t_en) if en else (l_ru, d_ru, t_ru)
+        tgt = tgt if tgt.startswith("http") else up + tgt
+        rows.append(f'<tr><td width="56" align="center"><img src="{up}guide/icons/{icon}.svg" width="44" height="44" alt=""></td>'
+                    f'<td><b><a href="{tgt}">{lab.format(n=f["pieces"])}</a></b><br>{d}</td></tr>')
+    return "\n".join(["<table>"] + rows + ["</table>"])
+
+
+def lead_counts(f, lang):
+    st, at = f["status"], f["attribution"]
+    if lang == "en":
+        return (f"It holds {f['pieces']} entries dated {f['date_first']} to {f['date_last']}: {at['third-party']} pieces by other outlets and "
+                f"{at['asrp-publication']} ASRP publications; link to the original as of {f['as_of']}: {st['live']} live, {st['not-found']} not found, "
+                f"{st['unverified']} not checked yet — find any piece in the [catalog of all {f['pieces']} entries](guide/CATALOG.md).")
+    return (f"В нём записей: {f['pieces']}, с {f['date_first']} по {f['date_last']}: материалов других изданий — {at['third-party']}, публикаций ASRP — "
+            f"{at['asrp-publication']}; ссылка на оригинал на {f['as_of']}: жива — {st['live']}, не найдена — {st['not-found']}, ещё не проверена — "
+            f"{st['unverified']}; любой материал — в [каталоге всех записей ({f['pieces']})](guide/CATALOG.ru.md).")
+
+
+GEN_NOTE = f"<!-- generated by {GEN} from the repository files; do not edit by hand -->"
+
+
+def classification(lang):
+    """The previous README's data classification table, collapsed from four columns to two so it fits a phone."""
+    out = []
+    for line in carry(120, 125, lang).split("\n"):
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if re.match(r"^-+$", cells[0]):
+            out.append("|---|---|")
+        else:
+            out.append(f"| {cells[0]} | {' · '.join(cells[1:])} |")
+    return "\n".join(out)
+
+
 def build_readme(lang, f):
     en = lang == "en"
-    st, k = f["status"], f["k"]
+    st, at = f["status"], f["attribution"]
     sfx = "" if en else ".ru"
     T = [t for t, _ in NAV[lang]]
-    p = []
-    p += ["# ASRP press archive" if en else "# Архив прессы ASRP", "", anchors("top"), ""]
-    p += ["English · [Русский](README.ru.md)" if en else "[English](README.md) · Русский", ""]
-    p.append(f"> **Passport:** `{REPO}` · status `active` · classification `PUBLIC` · machine-readable: [`metadata.yaml`](./metadata.yaml)" if en else
-             f"> **Паспорт:** `{REPO}` · статус `active` · классификация `PUBLIC` · машиночитаемо: [`metadata.yaml`](./metadata.yaml)")
-    p.append("")
+    p = ["**English | [Русский](README.ru.md)**" if en else "**[English](README.md) | Русский**", ""]
+    p += ["# ASRP press archive" if en else "# Архив прессы ASRP", "", anchors("top"), "", GEN_NOTE, ""]
     p.append("**Archive of press coverage of ASRP (Advanced Scientific Research Projects) and of publications by ASRP authors, kept for the record.**" if en else
              "**Архив прессы об ASRP (Advanced Scientific Research Projects) и публикаций авторов ASRP, хранимых для архива.**")
-    p.append("")
+    p += [lead_counts(f, lang), ""]
     p.append("> **Third-party material, kept for the record.** Pieces by other outlets are kept as the outlet wrote them: where a piece states a fact about ASRP wrongly, its text is not corrected. Rights in each third-party piece stay with its outlet and author." if en else
              "> **Материал третьего лица, приводится для архива.** Материалы других изданий хранятся так, как их написало издание: если материал неверно излагает факт об ASRP, его текст не исправляется. Права на каждый сторонний материал остаются у издания и автора.")
-    p.append("")
-    p += ['<div align="center">', "",
-          f"[![ASRP](https://img.shields.io/badge/ASRP-Research-blue)]({ORG_URL})",
-          "![Language](https://img.shields.io/badge/Language-EN%2F%2FRU-brightgreen)",
-          "![Mode](https://img.shields.io/badge/Mode-Hub-informational)",
-          "![Status](https://img.shields.io/badge/Status-Active-success)", "", "</div>", "", "---", ""]
-    nav = " · ".join(f"[{t}](#{a})" for t, a in NAV[lang])
-    p.append(("**Navigate:** " if en else "**Навигация:** ") + nav)
-    p.append("")
-    if en:
-        p.append(f"**Guide:** [Catalog of all {f['pieces']} entries](guide/CATALOG.md) · [Figures](guide/FIGURES.md) · [Knowledge views](guide/knowledge/README.md) · [Previous README (archive)]({ARCH})")
-    else:
-        p.append(f"**Путеводитель:** [Каталог всех записей ({f['pieces']})](guide/CATALOG.ru.md) · [Рисунки](guide/FIGURES.ru.md) · [Виды уголка знаний](guide/knowledge/README.ru.md) · [Прежний README (архив)]({ARCH})")
+    p += ["", '<div align="center">', fig("hero-banner", f, lang), "</div>", ""]
+    p += ["<!-- asrp.memory:passport -->",
+          f"> **Passport:** `{REPO}` · status `active` · classification `PUBLIC` · machine-readable: [`metadata.yaml`](./metadata.yaml) · [`data/press.jsonld`](data/press.jsonld)" if en else
+          f"> **Паспорт:** `{REPO}` · статус `active` · классификация `PUBLIC` · машиночитаемо: [`metadata.yaml`](./metadata.yaml) · [`data/press.jsonld`](data/press.jsonld)", ""]
+    p += ["## Start here" if en else "## С чего начать", "", anchor("navigation"), "", start_here(lang, f), ""]
+    p.append(("**On this page:** " if en else "**На этой странице:** ") + " · ".join(f"[{t}](#{a})" for t, a in NAV[lang][:9]))
     p.append("")
 
     # -- what it is
     p += [f"## {T[0]}", "", anchors("what"), ""]
     yo, ud = len(f["year_only"]), len(f["undated"])
     if en:
-        p.append(f"As of {f['as_of']} (the latest link check recorded in the entries) the archive holds **{f['pieces']}** entries dated {f['date_first']} to {f['date_last']}"
-                 + (f" ({yo} give only the year, {ud} has no date)" if (yo or ud) else "")
-                 + f": press pieces that name ASRP, its people or its research (lucid dreaming, sleep science, neurotechnology), from {f['outlets_confirmed']} outlets; for {st['not-found']} pieces the original outlet was not found. "
-                 f"{f['initiated_by_asrp']} entries are ASRP's own columns, interviews and posts (`attribution: asrp-publication`). The archive holds other people's words, not ASRP results. Every number on this page is computed from the files by `{GEN}`.")
+        p.append(f"Pieces that name ASRP, its people or its research (lucid dreaming, sleep science, neurotechnology): {at['third-party']} by other outlets and "
+                 f"{at['asrp-publication']} by ASRP people or on ASRP's own channels (`attribution` in each `meta.yaml`); neither kind is an ASRP research result. "
+                 f"They come from {f['outlets_confirmed']} sites, ASRP's own channels among them; for {st['not-found']} pieces the original outlet was not found. "
+                 + (f"{yo} entries give only the year and {ud} has no date. " if (yo or ud) else "")
+                 + f"Every number on this page is computed from the files by `{GEN}`.")
         p.append("")
-        p.append("**Why it exists.** Press links rot: outlets restructure, articles are taken down, sites disappear. Each entry keeps the piece's metadata, a link to the original and, where the archive has it, the text, whether or not the original still loads. "
-                 "The Russian texts of the first entries come from the database of ASRP's own site asrp.media (2026-07-09); the original links were checked by a web search on 2026-07-10 and by later passes, dated in each entry's `meta.yaml`. "
-                 "The English, Spanish and German texts are machine translations. The archive is plain Markdown and YAML, for people and for AI agents. It is not an experimental study: it has no protocols and no results.")
+        p.append("**Why it exists.** Press links rot. Each entry keeps the piece's metadata, a link to the original and, where the archive has it, the text, "
+                 "whether or not the original still loads. The Russian texts of the first entries come from the database of ASRP's own site asrp.media (2026-07-09); "
+                 "links were checked by web search on 2026-07-10 and by later passes, dated in each `meta.yaml`. English, Spanish and German texts are machine translations. "
+                 "This is an archive, not an experimental study: it has no protocols and no results.")
     else:
-        p.append(f"На {f['as_of']} (последняя проверка ссылок, записанная в записях) в архиве **{f['pieces']}** записей с датами с {f['date_first']} по {f['date_last']}"
-                 + (f" (у {yo} указан только год, у {ud} даты нет)" if (yo or ud) else "")
-                 + f": материалы прессы, где названы ASRP, её люди или её исследования (осознанные сновидения, сомнология, нейротехнологии), из изданий ({f['outlets_confirmed']}); для {st['not-found']} материалов оригинальное издание не найдено. "
-                 f"Записей, которые являются собственными колонками, интервью и постами ASRP (`attribution: asrp-publication`): {f['initiated_by_asrp']}. Здесь чужие слова, а не результаты ASRP. Каждое число на этой странице вычислено по файлам скриптом `{GEN}`.")
+        p.append(f"Материалы, где названы ASRP, её люди или её исследования (осознанные сновидения, сомнология, нейротехнологии): {at['third-party']} — других изданий, "
+                 f"{at['asrp-publication']} — людей ASRP или собственных каналов ASRP (поле `attribution` в каждом `meta.yaml`); ни те, ни другие не являются результатами исследований ASRP. "
+                 f"Они взяты с сайтов ({f['outlets_confirmed']}), среди них и собственные каналы ASRP; для {st['not-found']} материалов оригинальное издание не найдено. "
+                 + (f"У {yo} записей указан только год, у {ud} даты нет. " if (yo or ud) else "")
+                 + f"Каждое число на этой странице вычислено по файлам скриптом `{GEN}`.")
         p.append("")
-        p.append("**Зачем этот архив.** Ссылки в прессе гниют: издания перестраиваются, статьи снимают, сайты исчезают. Каждая запись хранит метаданные материала, ссылку на оригинал и, если он есть в архиве, текст — независимо от того, открывается ли оригинал. "
-                 "Русские тексты первых записей взяты из базы данных собственного сайта ASRP asrp.media (2026-07-09); ссылки на оригиналы проверены веб-поиском 2026-07-10 и последующими проходами, их даты — в `meta.yaml` каждой записи. "
-                 "Тексты на английском, испанском и немецком — машинные переводы. Архив — это обычные Markdown и YAML, для людей и для ИИ-агентов. Это не экспериментальное исследование: протоколов и результатов здесь нет.")
-    p.append("")
-    p.append(f"![{'Every piece on its date and outlet' if en else 'Каждый материал на своей дате и в своём издании'}](guide/figures/clippings-wall.{lang}.svg)")
+        p.append("**Зачем этот архив.** Ссылки в прессе гниют. Каждая запись хранит метаданные материала, ссылку на оригинал и, если он есть в архиве, текст — "
+                 "независимо от того, открывается ли оригинал. Русские тексты первых записей взяты из базы данных собственного сайта ASRP asrp.media (2026-07-09); "
+                 "ссылки проверены веб-поиском 2026-07-10 и последующими проходами, их даты — в каждом `meta.yaml`. Тексты на английском, испанском и немецком — машинные переводы. "
+                 "Это архив, а не экспериментальное исследование: протоколов и результатов здесь нет.")
     p.append("")
 
     # -- find a piece
     p += [f"## {T[1]}", "", anchors("find"), ""]
     if en:
-        p.append(f"- [guide/CATALOG.md](guide/CATALOG.md): all {f['pieces']} entries by date, with outlet, link status and what the archive keeps; built from each entry's `meta.yaml`.")
-        p.append(f"- [`press-mentions/README.md`](press-mentions/README.md): the registry, kept by hand; {f['registered']} entries are listed in its machine-readable twin [`press-mentions/meta.yaml`](press-mentions/meta.yaml). The checked status of each piece is in the piece's own `meta.yaml`.")
-        p.append("- [`press-mentions/`](press-mentions/): one folder per entry. [`press-mentions/index.json`](press-mentions/index.json): machine index written by `scripts/build-index.mjs`; [`metadata.yaml`](metadata.yaml): the repository passport.")
+        p.append(f"- [guide/CATALOG.md](guide/CATALOG.md): all {f['pieces']} entries by date, with outlet, link status and what the archive keeps.")
+        p.append(f"- [`press-mentions/README.md`](press-mentions/README.md): the registry by status and by number; {f['registered']} entries are listed in its machine-readable twin [`press-mentions/meta.yaml`](press-mentions/meta.yaml).")
+        p.append("- [`press-mentions/`](press-mentions/): one folder per entry; [`press-mentions/index.json`](press-mentions/index.json): machine index (`scripts/build-index.mjs`); [`metadata.yaml`](metadata.yaml): the passport.")
         p.append(f"- [`data/press.jsonld`](data/press.jsonld): schema.org JSON-LD (Dataset and ItemList of all {f['pieces']} entries), written by `tools/build_jsonld.py`.")
     else:
-        p.append(f"- [guide/CATALOG.ru.md](guide/CATALOG.ru.md): все записи ({f['pieces']}) по датам, с изданием, состоянием ссылки и тем, что хранит архив; собрано из `meta.yaml` каждой записи.")
-        p.append(f"- [`press-mentions/README.md`](press-mentions/README.md): реестр, который ведётся вручную; в его машиночитаемом двойнике [`press-mentions/meta.yaml`](press-mentions/meta.yaml) записей: {f['registered']}. Проверенное состояние каждого материала — в его собственном `meta.yaml`.")
-        p.append("- [`press-mentions/`](press-mentions/): по папке на запись. [`press-mentions/index.json`](press-mentions/index.json): машинный индекс, его пишет `scripts/build-index.mjs`; [`metadata.yaml`](metadata.yaml): паспорт репозитория.")
+        p.append(f"- [guide/CATALOG.ru.md](guide/CATALOG.ru.md): все записи ({f['pieces']}) по датам, с изданием, состоянием ссылки и тем, что хранит архив.")
+        p.append(f"- [`press-mentions/README.ru.md`](press-mentions/README.ru.md) ([English](press-mentions/README.md)): реестр по состоянию и по номерам; в его машиночитаемом двойнике [`press-mentions/meta.yaml`](press-mentions/meta.yaml) записей: {f['registered']}.")
+        p.append("- [`press-mentions/`](press-mentions/): по папке на запись; [`press-mentions/index.json`](press-mentions/index.json): машинный индекс (`scripts/build-index.mjs`); [`metadata.yaml`](metadata.yaml): паспорт.")
         p.append(f"- [`data/press.jsonld`](data/press.jsonld): JSON-LD schema.org (Dataset и ItemList всех записей, {f['pieces']}), его пишет `tools/build_jsonld.py`.")
-    p.append("")
+    p += ["", fig("outlets-languages", f, lang), ""]
 
     # -- status
     p += [f"## {T[2]}", "", anchors("status"), ""]
     p.append(status_table(f, lang))
-    p.append("")
-    p.append(f"![{'What the archive keeps of each piece' if en else 'Что архив хранит о каждом материале'}](guide/figures/what-is-kept.{lang}.svg)")
-    p.append("")
+    p += ["", fig("what-is-kept", f, lang), ""]
 
     # -- check a claim
     p += [f"## {T[3]}", ""]
@@ -374,64 +332,33 @@ def build_readme(lang, f):
         p.append("The knowledge corner (`knowledge/`) reads the pieces as a body: what each one states, what the statement rests on, and which statements about the whole corpus hold. A finding records what a piece says; it is not an ASRP result and not a verified fact.")
     else:
         p.append("Уголок знаний (`knowledge/`) читает материалы как целое: что утверждает каждый, на что опирается утверждение и какие утверждения о корпусе в целом держатся. Вывод записывает, что говорит материал; это не результат ASRP и не проверенный факт.")
-    p.append("")
-    p.append(knowledge_table(f, lang))
-    p.append("")
-    p.append(f"![{'What the press statements rest on' if en else 'На чём стоят утверждения прессы'}](guide/figures/what-it-rests-on.{lang}.svg)")
-    p.append("")
+    p += ["", knowledge_table(f, lang), "", fig("what-it-rests-on", f, lang), ""]
     if en:
         p.append("Views per piece and per claim: [guide/knowledge/README.md](guide/knowledge/README.md) (built by `tools/build_knowledge_views.py`). Records: [`knowledge/README.md`](knowledge/README.md), [`knowledge/hub.md`](knowledge/hub.md), [`knowledge/claims.yaml`](knowledge/claims.yaml).")
     else:
         p.append("Виды по материалам и утверждениям: [guide/knowledge/README.ru.md](guide/knowledge/README.ru.md) (собирает `tools/build_knowledge_views.py`). Записи: [`knowledge/README.md`](knowledge/README.md), [`knowledge/hub.md`](knowledge/hub.md), [`knowledge/claims.yaml`](knowledge/claims.yaml).")
     p.append("")
 
-    # -- structure
+    # -- structure (the folder tree is on the site map, guide/README.md)
     p += [f"## {T[4]}", "", anchors("structure"), ""]
     c = (f["pieces"], f["full_text"], f["translated_en_es_de"], f["pieces_with_images"], f["images"])
     if en:
-        tree = [f"{REPO}/",
-                "├── README.md, README.ru.md      # this page and its Russian twin (generated)",
-                "├── metadata.yaml                # repository passport (generated)",
-                "├── data/press.jsonld            # schema.org JSON-LD (generated)",
-                "├── press-mentions/",
-                "│   ├── README.md, meta.yaml     # the registry, kept by hand",
-                "│   ├── index.json               # machine index (scripts/build-index.mjs)",
-                f"│   └── <slug>/                  # one folder per entry: {c[0]}",
-                "│       ├── README.md, meta.yaml # summary and structured metadata",
-                f"│       ├── article.ru.md        # Russian text: {c[1]} entries",
-                f"│       ├── article.en|es|de.md  # machine translations: {c[2]} entries",
-                f"│       └── images/image-NN/     # photo + meta.yaml (AI-written description): {c[4]} images, {c[3]} entries",
-                "├── knowledge/                   # knowledge corner: what the pieces claim and what it rests on",
-                "├── guide/                       # catalog, figures, knowledge views (generated)",
-                "├── tools/, tests/               # generators and checks",
-                "└── archive/                     # previous README and passport (private links redacted)"]
-        after = "Images were downloaded from the source articles; each has a `meta.yaml` with an AI-written description."
+        p.append(f"One folder per entry in `press-mentions/<slug>/` ({c[0]}): `README.md` and `meta.yaml`, the Russian text `article.ru.md` ({c[1]} entries), "
+                 f"machine translations `article.en|es|de.md` ({c[2]}) and images with an AI-written `meta.yaml` ({c[4]} images, {c[3]} entries). "
+                 "`knowledge/` records what the pieces claim; `guide/` holds the catalog, figures, icons and views; `tools/` and `tests/` the generators and checks; "
+                 "`archive/` the previous README, passport and registry. Everything outside `press-mentions/<slug>/` and `knowledge/` is generated. "
+                 "Folder tree and every page: [guide/README.md](guide/README.md).")
     else:
-        tree = [f"{REPO}/",
-                "├── README.md, README.ru.md      # эта страница и её английский двойник (генерируются)",
-                "├── metadata.yaml                # паспорт репозитория (генерируется)",
-                "├── data/press.jsonld            # JSON-LD schema.org (генерируется)",
-                "├── press-mentions/",
-                "│   ├── README.md, meta.yaml     # реестр, ведётся вручную",
-                "│   ├── index.json               # машинный индекс (scripts/build-index.mjs)",
-                f"│   └── <slug>/                  # по папке на запись: {c[0]}",
-                "│       ├── README.md, meta.yaml # краткое описание и структурированные метаданные",
-                f"│       ├── article.ru.md        # русский текст: записей {c[1]}",
-                f"│       ├── article.en|es|de.md  # машинные переводы: записей {c[2]}",
-                f"│       └── images/image-NN/     # фото + meta.yaml (описание написано ИИ): изображений {c[4]}, записей {c[3]}",
-                "├── knowledge/                   # уголок знаний: что утверждают материалы и на что это опирается",
-                "├── guide/                       # каталог, рисунки, виды уголка знаний (генерируются)",
-                "├── tools/, tests/               # генераторы и проверки",
-                "└── archive/                     # прежние README и паспорт (ссылки на закрытые репозитории убраны)"]
-        after = "Изображения скачаны со страниц статей-источников; у каждого есть `meta.yaml` с описанием, написанным ИИ."
-    p += ["```"] + tree + ["```", "", after, ""]
+        p.append(f"По папке на запись в `press-mentions/<slug>/` ({c[0]}): `README.md` и `meta.yaml`, русский текст `article.ru.md` (записей {c[1]}), "
+                 f"машинные переводы `article.en|es|de.md` ({c[2]}) и изображения с `meta.yaml`, написанным ИИ (изображений {c[4]}, записей {c[3]}). "
+                 "`knowledge/` записывает, что утверждают материалы; `guide/` — каталог, рисунки, значки и виды; `tools/` и `tests/` — генераторы и проверки; "
+                 "`archive/` — прежние README, паспорт и реестр. Всё вне `press-mentions/<slug>/` и `knowledge/` генерируется. "
+                 "Дерево папок и все страницы: [guide/README.ru.md](guide/README.ru.md).")
+    p.append("")
 
     # -- security
     p += [f"## {T[5]}", "", anchors("security"), ""]
-    p.append(heading(118, lang, 3))
-    p.append("")
-    p.append(carry(120, 125, lang))
-    p.append("")
+    p += [heading(118, lang, 3), "", classification(lang), ""]
     p.append("> **Note:** All content in this archive is **PUBLIC**: it reproduces press that was already published, and pieces ASRP published itself. No private personal contact information of journalists or sources is stored beyond public bylines." if en else
              "> **Примечание:** всё содержимое этого архива относится к уровню **ПУБЛИЧНЫЙ**: он воспроизводит уже опубликованную прессу и материалы, которые опубликовала сама ASRP. Частная контактная информация журналистов или источников не хранится сверх публичных подписей авторов.")
     p.append("")
@@ -441,25 +368,20 @@ def build_readme(lang, f):
     # -- ecosystem
     p += [f"## {T[6]}", "", anchors("ecosystem"), ""]
     p += [heading(136, lang, 3), ""]
-    rel = [(REPO, "Press archive (this repository)", "Архив прессы (этот репозиторий)"),
-           ("ASRP_UAP_Reverse_Engineering_Study", "UAP research hub", "Хаб исследований НАЯ"),
-           ("ASRP_Hyperbolic_Field_Agricultural_Study", "Hyperbolic-field plant and seed study", "Исследование влияния гиперболических полей на растения и семена")]
-    p += [f"- [{r}]({ORG_URL}/{r}): {a if en else b}" for r, a, b in rel]  # a list: the long names do not fit a phone table
+    p += [f"- [{r}]({ORG_URL}/{r}): {a if en else b}" for r, a, b in ECOSYSTEM]  # a list: the long names do not fit a phone table
+    p.append(f"- [{REPO}]({ORG_URL}/{REPO}): {'Press archive (this repository)' if en else 'Архив прессы (этот репозиторий)'}")
     p.append("")
-    p.append(f"Related: [ASRP Research Hub]({ORG_URL}/ASRP_Research_Hub), the registry of ASRP studies. Its JSON-LD and [`data/press.jsonld`](data/press.jsonld) name ASRP by the same ROR id, so the two graphs join." if en else
-             f"Связанный репозиторий: [ASRP Research Hub]({ORG_URL}/ASRP_Research_Hub), реестр исследований ASRP. Его JSON-LD и [`data/press.jsonld`](data/press.jsonld) называют ASRP одним и тем же ROR-идентификатором, поэтому графы связываются.")
-    p.append("")
-    p.append("Other ASRP repositories (research studies, hubs, knowledge bases) exist within the organization; those that are private are not listed here. No private repository is implied to be open." if en else
-             "Внутри организации есть и другие репозитории ASRP (исследования, хабы, базы знаний); приватные здесь не перечислены. Ни один приватный репозиторий не выдаётся за открытый.")
+    p.append(f"All of them belong to the [AdvancedScientificResearchProjects]({ORG_URL}) organization on GitHub. Other ASRP repositories (research studies, hubs, knowledge bases) exist there; those that are private are not listed here. No private repository is implied to be open." if en else
+             f"Все они принадлежат организации [AdvancedScientificResearchProjects]({ORG_URL}) на GitHub. Там есть и другие репозитории ASRP (исследования, хабы, базы знаний); приватные здесь не перечислены. Ни один приватный репозиторий не выдаётся за открытый.")
     p.append("")
     p += ["### Patent applications" if en else "### Патентные заявки", "", anchors("patents"), ""]
     p.append("This press archive is not the subject of any patent application: it is a record of media coverage. The table lists patent applications related to ASRP research, for cross-reference only. The applicants are individuals (the inventors); no assignment to an ASRP company is documented." if en else
              "Этот архив прессы не является предметом патентной заявки: это запись освещения в СМИ. В таблице — патентные заявки, связанные с исследованиями ASRP, только для перекрёстной ссылки. Заявители — физические лица (изобретатели); передача прав компании ASRP документами не оформлена.")
     p.append("")
     p += ["| Subject | Application · repository of the applicant |" if en else "| Предмет | Заявка · репозиторий заявителя |", "|---|---|"]
-    for name, a_en, a_ru, url in PATENTS:
+    for name, short, a_en, a_ru, url in PATENTS:
         a = a_en if en else a_ru
-        link = f"<br>[{'View' if en else 'Просмотр'}]({url})" if url else ""
+        link = f"<br>[{'Applicant’s repository: ' if en else 'Репозиторий заявителя: '}{short}]({url})" if url else ""
         p.append(f"| **{name}** | {a}{link} |")
     p.append("")
     p.append("Status (Kazpatent cabinet snapshot of 2026-07-14): applications at examination stages; no grant is documented. The international application PCT/KZ2026/000010 (ASRP.art) has been deemed withdrawn since 2026-05-12. The reply deadline on the ASRP.drift application passed on 2026-08-18; its current status is not confirmed." if en else
@@ -467,7 +389,6 @@ def build_readme(lang, f):
     p.append("")
 
     # -- licence (files: LICENSE, LICENSE-code; NOTICE.md and the per-entry labels are written by tools/attribution.py)
-    at = f["attribution"]
     p += [f"## {T[7]}", ""]
     if en:
         p.append("ASRP's own texts, metadata, indexes and README files are licensed under [CC BY 4.0](LICENSE); the code (`scripts/`, `tools/`, `tests/`) under [MIT](LICENSE-code). "
@@ -498,28 +419,14 @@ def build_readme(lang, f):
     p.append(f"**{'Last updated' if en else 'Последнее обновление'}:** {f['as_of']}")
     p.append("")
 
-    # -- how built
-    p += [f"## {T[9]}", ""]
+    # -- foot: "How this page is built" and the "Navigation index" live on the site map; their anchors stay here
+    p += ["---", "", "".join(anchor(a) for _, a in NAV[lang][9:]) + anchors("nav"), ""]
     if en:
-        p.append(f"This page, its Russian twin, `metadata.yaml`, `guide/` and the figures are generated by `{GEN}` from the repository files; do not edit them by hand. "
-                 f"`python3 -I tools/showcase/verify_no_loss.py` checks this layer against its base commit `{F.BASE_SHORT}` (main before the layer): every other file outside the content folders `press-mentions/` and `knowledge/` is byte-identical; "
-                 "the previous README and passport are archived byte for byte in [`archive/`](archive/), except that links to private repositories are plain text (listed in `tools/showcase/redactions.json`); every link, every anchor and every English or Russian half of each old line is present on this page or its Russian twin, or is waived with a reason in `tools/showcase/waivers.json`. "
-                 "New entries in the content folders do not trip the check. Build: `python3 tools/showcase/build_pages.py` and `python3 tools/build_knowledge_views.py`. Tests: `python3 -m unittest discover -s tests/showcase`. "
-                 "On a phone each figure shows its portrait twin and a folded text description (`tools/showcase/mobile_pictures.py`); what to check by hand: [guide/qa/PHONE_CHECK.md](guide/qa/PHONE_CHECK.md).")
+        p.append("**How this page is built** and the **navigation index** of the previous README: [guide/README.md](guide/README.md). "
+                 "[↑ Back to top](#asrp-press-archive) · [Catalog](guide/CATALOG.md) · [Русский](README.ru.md)")
     else:
-        p.append(f"Эту страницу, её английский двойник, `metadata.yaml`, `guide/` и рисунки собирает `{GEN}` из файлов репозитория; вручную их не правят. "
-                 f"`python3 -I tools/showcase/verify_no_loss.py` проверяет этот слой относительно базового коммита `{F.BASE_SHORT}` (main до слоя): все прочие файлы вне папок содержимого `press-mentions/` и `knowledge/` совпадают побайтно; "
-                 "прежние README и паспорт лежат в [`archive/`](archive/) без изменений, кроме ссылок на закрытые репозитории: они заменены простым текстом (список в `tools/showcase/redactions.json`); каждая ссылка, каждый якорь и каждая английская или русская половина каждой старой строки есть на этой странице или на её английском двойнике, либо снята с проверки с причиной в `tools/showcase/waivers.json`. "
-                 "Новые записи в папках содержимого проверку не ломают. Сборка: `python3 tools/showcase/build_pages.py` и `python3 tools/build_knowledge_views.py`. Тесты: `python3 -m unittest discover -s tests/showcase`. "
-                 "На телефоне каждый рисунок показывает свой портретный двойник и свёрнутое текстовое описание (`tools/showcase/mobile_pictures.py`); что проверить вручную: [guide/qa/PHONE_CHECK.ru.md](guide/qa/PHONE_CHECK.ru.md).")
-    p.append("")
-
-    # -- navigation index: the previous README's section links, now leading to the matching sections above
-    p += [f"## {T[10]}", "", anchors("nav"), ""]
-    legacy_nav = [(T[0], "overview--обзор"), (T[1], "press-mentions-registry--реестр-упоминаний-прессы"),
-                  (T[2], "status-breakdown--разбивка-по-статусам"), (T[4], "structure--структура"), (T[5], "security--безопасность"),
-                  (T[6], "asrp-ecosystem--экосистема-asrp"), (T[8], "contact--контакты")]
-    p.append(" · ".join(f"[{t}](#{a})" for t, a in legacy_nav))
+        p.append("**Как собрана эта страница** и **навигационный индекс** прежнего README: [guide/README.ru.md](guide/README.ru.md). "
+                 "[↑ Наверх](#архив-прессы-asrp) · [Каталог](guide/CATALOG.ru.md) · [English](README.md)")
     return re.sub(r"\n{3,}", "\n\n", "\n".join(p)).rstrip("\n") + "\n"
 
 
@@ -537,7 +444,7 @@ def status_table(f, lang):
             ("Machine translations EN, ES, DE (`article.en/es/de.md`)", f["translated_en_es_de"], "files present"),
             ("Pieces with images", f"{f['pieces_with_images']} ({f['images']} images)", "`images/image-*` folders"),
             ("Dates", f"{f['date_first']} – {f['date_last']}", f"`date:`; year only: {len(f['year_only'])}, no date: {len(f['undated'])}"),
-            ("Pieces published by ASRP itself", f["initiated_by_asrp"], "`attribution: asrp-publication`"),
+            ("Pieces published by ASRP itself", f["attribution"]["asrp-publication"], "`attribution: asrp-publication`"),
             ("Listed in the registry `press-mentions/meta.yaml`", f["registered"], "`entities` of the registry"),
         ]
         head = "| What · computed from | Value |"
@@ -553,7 +460,7 @@ def status_table(f, lang):
             ("Машинные переводы EN, ES, DE (`article.en/es/de.md`)", f["translated_en_es_de"], "файлы в папке материала"),
             ("Материалы с изображениями", f"{f['pieces_with_images']} ({f['images']} — всего изображений)", "папки `images/image-*`"),
             ("Даты", f"{f['date_first']} – {f['date_last']}", f"`date:`; только год: {len(f['year_only'])}, без даты: {len(f['undated'])}"),
-            ("Материалы, опубликованные самой ASRP", f["initiated_by_asrp"], "`attribution: asrp-publication`"),
+            ("Материалы, опубликованные самой ASRP", f["attribution"]["asrp-publication"], "`attribution: asrp-publication`"),
             ("Перечислены в реестре `press-mentions/meta.yaml`", f["registered"], "`entities` реестра"),
         ]
         head = "| Что · откуда вычислено | Значение |"
@@ -609,31 +516,42 @@ def kept(p, lang):
     return ", ".join(parts)
 
 
+def attribution_tag(p, lang):
+    return ("ASRP publication" if lang == "en" else "публикация ASRP") if p["attribution"] == "asrp-publication" else ""
+
+
+def year_groups(f, lang):
+    en = lang == "en"
+    return [(y, y) for y in sorted(f["by_year"])] + ([(None, "No date" if en else "Без даты")] if f["undated"] else [])
+
+
+def heading_id(h):
+    return re.sub(r"[^\w\- ]", "", h.strip().lower()).replace(" ", "-")
+
+
 def build_catalog(lang, f):
     en = lang == "en"
+    page = "guide/CATALOG.md" if en else "guide/CATALOG.ru.md"
     reg = F.registered()
-    L = []
+    L = N.page_head(page, lang, [], "Catalog of pieces" if en else "Каталог материалов", GEN, "press-mentions/*/meta.yaml")
+    groups = year_groups(f, lang)
     if en:
-        L += ["# Catalog of pieces", "", "[Русская версия](CATALOG.ru.md) · [README](../README.md) · [Figures](FIGURES.md) · [Knowledge views](knowledge/README.md)", "",
-              f"All {f['pieces']} folders of `press-mentions/` with a `meta.yaml`, oldest first. Built by `{GEN}` from each piece's `meta.yaml` and the files in its folder; nothing here is typed by hand. Status is the piece's own `status:` (live: the original page opened at the last check; whether it is the same piece is the entry's `source_confidence`; not found: the original could not be resolved; not checked yet: no original link has been matched). “registry: —” means the folder is not yet listed in `press-mentions/meta.yaml`.", ""]
+        L += [f"All {f['pieces']} folders of `press-mentions/` with a `meta.yaml`, oldest first: {f['attribution']['third-party']} third-party pieces and {f['attribution']['asrp-publication']} ASRP publications. Status is the piece's own `status:` as of {f['as_of']} (live: the original page opened at the last check; not found: the original could not be resolved; not checked yet: no original link has been matched). Nothing here is typed by hand.", ""]
     else:
-        L += ["# Каталог материалов", "", "[English version](CATALOG.md) · [README](../README.ru.md) · [Рисунки](FIGURES.ru.md) · [Виды уголка знаний](knowledge/README.ru.md)", "",
-              f"Все папки `press-mentions/` с `meta.yaml` ({f['pieces']}), от старых к новым. Собрано `{GEN}` из `meta.yaml` каждого материала и файлов в его папке; ничего не набрано вручную. Состояние — собственное поле `status:` материала (живая: страница оригинала открылась при последней проверке; тот ли это материал — поле `source_confidence` записи; не найдена: оригинал не удалось найти; ещё не проверена: ссылка на оригинал не сопоставлена). «реестр: —» значит, что папка ещё не внесена в `press-mentions/meta.yaml`.", ""]
-    groups = [(y, y) for y in sorted(f["by_year"])] + ([(None, "No date" if en else "Без даты")] if f["undated"] else [])
+        L += [f"Все папки `press-mentions/` с `meta.yaml` ({f['pieces']}), от старых к новым: материалов третьих лиц — {f['attribution']['third-party']}, публикаций ASRP — {f['attribution']['asrp-publication']}. Состояние — собственное поле `status:` материала на {f['as_of']} (живая: страница оригинала открылась при последней проверке; не найдена: оригинал не удалось найти; ещё не проверена: ссылка на оригинал не сопоставлена). Ничего не набрано вручную.", ""]
+    L += [("**Years:** " if en else "**Годы:** ") + " · ".join(f"[{h}](#{heading_id(h)})" for _, h in groups), ""]
     for year, head in groups:
         L += [f"## {head}", ""]
-        # two columns so the table fits a phone (390 px): the piece's facts stack in one cell, one per line
-        L += (["| Date | Piece · outlet · original · status · kept · registry |", "|---|---|"] if en else
-              ["| Дата | Материал · издание · оригинал · состояние · что хранится · реестр |", "|---|---|"])
+        # two columns so the table fits a phone: the title, then one short line of facts
+        L += (["| Date | Piece |", "|---|---|"] if en else ["| Дата | Материал |", "|---|---|"])
         for p in F.pieces():
             if (p["date"] or "")[:4] != (year or ""):
                 continue
             title = (p["title_en"] if en else p["title_ru"]).replace("|", "\\|")
             outlet = p["outlet"].replace("|", "\\|") or "—"
-            orig = f"[{'link' if en else 'ссылка'}]({p['url']})" if p["url"] else "—"
-            in_reg = ('yes' if en else 'да') if p['slug'] in reg else '—'
-            facts = (f"Outlet: {outlet}<br>Original: {orig} · status: {fmt_status(p['status'], lang)}<br>Kept: {kept(p, lang)} · registry: {in_reg}" if en else
-                     f"Издание: {outlet}<br>Оригинал: {orig} · состояние: {fmt_status(p['status'], lang)}<br>Хранится: {kept(p, lang)} · реестр: {in_reg}")
+            orig = f"[{'original' if en else 'оригинал'}]({p['url']}): {fmt_status(p['status'], lang)}" if p["url"] else fmt_status(p["status"], lang)
+            extra = [x for x in (attribution_tag(p, lang), ("not in the registry" if en else "нет в реестре") if p["slug"] not in reg else "") if x]
+            facts = f"{outlet} · {orig}<br><sub>{kept(p, lang)}{''.join(' · ' + x for x in extra)}</sub>"
             L.append(f"| {p['date'] or '—'} | **[{title}](../press-mentions/{p['slug']}/)**<br>{facts} |")
         L.append("")
     if f["shared_urls"]:
@@ -642,110 +560,307 @@ def build_catalog(lang, f):
         for u in f["shared_urls"]:
             L.append(f"- <{u}>: " + ", ".join(f"`{p['slug']}`" for p in F.pieces() if p["url"] == u))
         L.append("")
-    return "\n".join(L)
+    return "\n".join(L + N.page_foot(page, lang)) + "\n"
 
 
-FIGS = ["clippings-wall", "what-is-kept", "what-it-rests-on"]
+FIGS = G.FIGS
+FIG_DESC = {
+    "hero-banner": ("The README banner: every entry by year, third-party pieces above the line, ASRP publications below",
+                    "Баннер README: каждая запись по годам, материалы третьих лиц над линией, публикации ASRP под ней"),
+    "outlets-languages": ("Every piece by outlet and language; shape = attribution, fill = link status",
+                          "Каждый материал по изданию и языку; форма — авторство, заливка — состояние ссылки"),
+    "what-is-kept": ("From the original to the archive copy and its translations; the labels counted on the entry pages",
+                     "От оригинала к копии в архиве и её переводам; метки, посчитанные на страницах записей"),
+    "what-it-rests-on": ("The findings by what each rests on; evidence levels; hub claims that hold vs open",
+                         "Выводы по тому, на что опирается каждый; уровни доказательства; утверждения хаба"),
+}
+FIG_SRC = {"hero-banner": "`press-mentions/*/meta.yaml` (date, attribution)", "outlets-languages": "`press-mentions/*/meta.yaml`",
+           "what-is-kept": "piece folders, entry `README.md` labels", "what-it-rests-on": "`knowledge/findings/`, `knowledge/sources.yaml`, `knowledge/claims.yaml`"}
 
 
 def build_figures(lang, f):
     """Lists, not tables, so the page fits a phone; every path stays in backticks (verify_no_loss H13 reads them)."""
     en = lang == "en"
+    page = "guide/FIGURES.md" if en else "guide/FIGURES.ru.md"
     ras = f["raster_files"]
     img_pieces = len({p.split("/")[1] for p in ras})
-    desc = {
-        "clippings-wall": ("Every piece on its date and outlet; mark shape = link status (live, not found, not checked yet)",
-                           "Каждый материал на своей дате и в своём издании; форма отметки — состояние ссылки"),
-        "what-is-kept": ("For all pieces: link status, text kept or metadata only, translations, images, knowledge record",
-                         "Для всех материалов: ссылка, текст или только метаданные, переводы, изображения, запись знаний"),
-        "what-it-rests-on": ("The findings by what each rests on; evidence levels; hub claims that hold vs open",
-                             "Выводы по тому, на что опирается каждый; уровни доказательства; утверждения хаба"),
-    }
-    src = {"clippings-wall": "`press-mentions/*/meta.yaml`", "what-is-kept": "piece folders, `knowledge/documents/`",
-           "what-it-rests-on": "`knowledge/findings/`, `knowledge/sources.yaml`, `knowledge/claims.yaml`"}
-    L = []
+    L = N.page_head(page, lang, [], "Figures" if en else "Рисунки", GEN, "the repository files")
     if en:
-        L += ["# Figures", "", "[Русская версия](FIGURES.ru.md) · [README](../README.md) · [Catalog](CATALOG.md)", "",
-              f"Every image of the repository is reachable from here: the figures drawn for the README and {len(ras)} raster images archived with the pieces (counted on disk). The previous README showed no image except four shields.io badges, which the new README keeps.", "",
+        L += [f"Every image of the repository is reachable from here: the figures drawn for the README, the navigation icons and {len(ras)} raster images archived with the pieces (counted on disk). The previous README showed no image except four shields.io badges; the banner replaces them.", "",
               "## Drawn for the README", "",
-              f"Generated by `{GEN}` from the repository files with the ASRP showcase palette (`tools/showcase/showcase_svg.py`); each passes the ASRP Agents Hierarchy SVG audit (`audit_svg`, 830 px column, text at least 9 px).", ""]
+              f"Drawn by `tools/showcase/figures.py` (called by `{GEN}`) from the same numbers the pages print, in the research hub's visual system: the `asrp-dark` theme (`tools/theme/asrp-dark.json`) and the hub's figure engine. Every text run is measured; the build stops when text would fall below 13 units (11 px in the 846 px column) or leave its box. Each figure is as of {f['as_of']}.", ""]
         for n in FIGS:
-            L += [f"- `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg`: {desc[n][0]}.",
-                  f"  Data: {src[n]}. Shown in: README. Phone twin: `guide/figures/{PHONE_DIR}/{n}-mobile.en.svg · guide/figures/{PHONE_DIR}/{n}-mobile.ru.svg`."]
-        L += ["", "## On a phone", "",
-              f"Each figure above has a portrait twin in `guide/figures/{PHONE_DIR}/`, drawn by the same generator from the same data for a narrow screen (480 units wide, text at least 12 px when shown 390 px wide). Pages show it through `<picture>` on screens up to 600 px wide; under each figure a folded block gives its description as text (`tools/showcase/mobile_pictures.py`). What to check on a real phone: [qa/PHONE_CHECK.md](qa/PHONE_CHECK.md); the automated phone-width audit: [qa/mobile_audit.md](qa/mobile_audit.md).", "",
+            L += [f"- `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg`: {FIG_DESC[n][0]}.",
+                  f"  Data: {FIG_SRC[n]}. Shown in: README. Phone twin: `guide/figures/{PHONE_DIR}/{n}-mobile.en.svg · guide/figures/{PHONE_DIR}/{n}-mobile.ru.svg`."]
+        L += ["- `guide/icons/*.svg`: navigation icons of the README \"Start here\" table (decorative, `alt=\"\"`), after the research hub's icon set.", "",
+              "## On a phone", "",
+              f"Each figure above has a portrait twin in `guide/figures/{PHONE_DIR}/`, drawn by the same code from the same data: 380 units wide, text at least 12 units = 11.3 px in the 358 px phone column. Pages show it through `<picture>` on screens up to 600 px wide; under each figure a folded block gives its description as text (`tools/showcase/mobile_pictures.py`). Every figure is a dark card of its own (asrp-dark), readable on both GitHub themes. What to check on a real phone: [qa/PHONE_CHECK.md](qa/PHONE_CHECK.md); the automated phone-width audit: [qa/mobile_audit.md](qa/mobile_audit.md).", "",
               "## Images archived with the pieces (not redrawn, not embedded)", "",
               "Photos downloaded from the original articles, one folder per image with a `meta.yaml` (AI-written description). They belong to their outlets.", "",
               f"- `press-mentions/*/images/image-*/`: {len(ras)} files, photos from {img_pieces} pieces.", ""]
-        for n in FIGS:
-            L += [f"![{desc[n][0]}](figures/{n}.en.svg)", ""]
     else:
-        L += ["# Рисунки", "", "[English version](FIGURES.md) · [README](../README.ru.md) · [Каталог](CATALOG.ru.md)", "",
-              f"Отсюда доступно каждое изображение репозитория: рисунки, нарисованные для README, и растровые изображения, сохранённые вместе с материалами (посчитаны на диске): {len(ras)}. В прежнем README не было изображений, кроме четырёх значков shields.io; новый README их сохраняет.", "",
+        L += [f"Отсюда доступно каждое изображение репозитория: рисунки, нарисованные для README, значки навигации и растровые изображения, сохранённые вместе с материалами (посчитаны на диске): {len(ras)}. В прежнем README не было изображений, кроме четырёх значков shields.io; их заменил баннер.", "",
               "## Нарисовано для README", "",
-              f"Собирает `{GEN}` из файлов репозитория в палитре витрины ASRP (`tools/showcase/showcase_svg.py`); каждый рисунок проходит SVG-аудит ASRP Agents Hierarchy (`audit_svg`, колонка 830 px, текст не меньше 9 px).", ""]
+              f"Рисует `tools/showcase/figures.py` (его вызывает `{GEN}`) по тем же числам, что печатают страницы, в визуальной системе научного хаба: тема `asrp-dark` (`tools/theme/asrp-dark.json`) и движок рисунков хаба. Каждая строка текста измеряется; сборка останавливается, если текст стал бы меньше 13 единиц (11 px в колонке 846 px) или вышел за свою рамку. Каждый рисунок — на {f['as_of']}.", ""]
         for n in FIGS:
-            L += [f"- `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg`: {desc[n][1]}.",
-                  f"  Данные: {src[n]}. Где: README. Вариант для телефона: `guide/figures/{PHONE_DIR}/{n}-mobile.en.svg · guide/figures/{PHONE_DIR}/{n}-mobile.ru.svg`."]
-        L += ["", "## На телефоне", "",
-              f"У каждого рисунка выше есть портретный двойник в `guide/figures/{PHONE_DIR}/`: его рисует тот же генератор по тем же данным для узкого экрана (ширина 480 единиц, текст не меньше 12 px при показе шириной 390 px). Страницы показывают его через `<picture>` на экранах до 600 px; под каждым рисунком свёрнутый блок даёт его описание текстом (`tools/showcase/mobile_pictures.py`). Что проверить на настоящем телефоне: [qa/PHONE_CHECK.ru.md](qa/PHONE_CHECK.ru.md); автоматический отчёт по ширине телефона: [qa/mobile_audit.md](qa/mobile_audit.md).", "",
+            L += [f"- `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg`: {FIG_DESC[n][1]}.",
+                  f"  Данные: {FIG_SRC[n]}. Где: README. Вариант для телефона: `guide/figures/{PHONE_DIR}/{n}-mobile.en.svg · guide/figures/{PHONE_DIR}/{n}-mobile.ru.svg`."]
+        L += ["- `guide/icons/*.svg`: значки навигации таблицы «С чего начать» в README (декоративные, `alt=\"\"`), по набору значков научного хаба.", "",
+              "## На телефоне", "",
+              f"У каждого рисунка выше есть портретный двойник в `guide/figures/{PHONE_DIR}/`: его рисует тот же код по тем же данным — ширина 380 единиц, текст не меньше 12 единиц = 11,3 px в колонке телефона 358 px. Страницы показывают его через `<picture>` на экранах до 600 px; под каждым рисунком свёрнутый блок даёт его описание текстом (`tools/showcase/mobile_pictures.py`). Каждый рисунок — своя тёмная карточка (asrp-dark), читается в обеих темах GitHub. Что проверить на настоящем телефоне: [qa/PHONE_CHECK.ru.md](qa/PHONE_CHECK.ru.md); автоматический отчёт по ширине телефона: [qa/mobile_audit.md](qa/mobile_audit.md).", "",
               "## Изображения, сохранённые вместе с материалами (не перерисованы, не встроены)", "",
               "Фотографии со страниц оригинальных статей, по папке на изображение с `meta.yaml` (описание написано ИИ). Они принадлежат своим изданиям.", "",
               f"- `press-mentions/*/images/image-*/`: файлов — {len(ras)}, фотографии из материалов ({img_pieces}).", ""]
-        for n in FIGS:
-            L += [f"![{desc[n][1]}](figures/{n}.ru.svg)", ""]
-    return "\n".join(L)
+    for n in FIGS:
+        L += [fig(n, f, lang, "figures/"), ""]
+    return "\n".join(L + N.page_foot(page, lang)) + "\n"
 
 
 def build_phone_check(lang, f):
     """A short list for a person with a phone in hand (after the ecosystem hub's docs/qa/PHONE_CHECK.md)."""
-    if lang == "en":
-        L = ["# Checking on a phone: what to open and what to look at", "", "[Русский](PHONE_CHECK.ru.md) · [Figures](../FIGURES.md) · [README](../../README.md)", "",
-             f"Generated by `{GEN}`. The automated check (`tools/showcase/mobile_audit.py`) draws the pages in a browser at 390 px width with a stylesheet that imitates GitHub; it does not replace a real phone or the GitHub app. This page is a short list for a person with a phone in hand. It takes about 10 minutes.", "",
-             "## Where to look", "", "Check both ways; they show pages differently:", "",
-             "1. The phone's browser, github.com.", "2. The GitHub app.", "", "In each, the light and the dark theme.", "",
-             "## What to open", "",
-             "1. The root `README.md`: the three figures and the two number tables.",
-             f"2. `guide/CATALOG.md`: all {f['pieces']} pieces, one two-column table per year.",
-             "3. `guide/knowledge/README.md`: the longest page; the public brief and the hub claims are lists, the evidence map is two columns.",
-             "4. `guide/FIGURES.md`: the figure list and the three figures again.",
-             "5. Any of them in Russian, for comparison.", "",
-             "## What to look at", "",
-             "- **Figures.** The portrait variant opens, not a shrunken desktop one: on the clippings wall each outlet's name sits above its own time strip. Text reads without zooming. Nothing is cut off at the edges.",
-             "- **Tables.** None of the generated tables runs off the right edge of the screen.",
-             "- **Folded blocks.** The \"Figure description\" line opens on a tap and the text inside gives the figure's numbers.",
-             "- **Links.** The navigation line at the top of the README and the contents line of the knowledge views lead where they should.",
-             "- **Themes.** The figures have a light background of their own; on the dark theme they read as light cards and do not merge with the page.", "",
-             "## Known in advance", "",
-             "- The data classification table, carried over from the previous README as it was, and the folder tree of the README scroll sideways on a phone. The audit lists them.",
-             "- Find-in-page does not find text inside a folded block until the block is opened.", "",
-             "## How to report a problem", "",
-             "A screenshot and three facts: the page, the way of viewing (browser or app), the theme. That is enough to reproduce it.", "",
-             "Automated report: [mobile_audit.md](mobile_audit.md)."]
+    en = lang == "en"
+    page = "guide/qa/PHONE_CHECK.md" if en else "guide/qa/PHONE_CHECK.ru.md"
+    crumbs = [N.link(page, "guide/FIGURES", lang, "Figures" if en else "Рисунки")]
+    if en:
+        L = N.page_head(page, lang, crumbs, "Checking on a phone", GEN, "the repository files")
+        L += [f"What to open and what to look at. The automated check (`tools/showcase/mobile_audit.py`) draws the pages in a browser at 390 px width with a stylesheet that imitates GitHub; it does not replace a real phone or the GitHub app. This page is a short list for a person with a phone in hand. It takes about 10 minutes.", "",
+              "## Where to look", "", "Check both ways; they show pages differently:", "",
+              "1. The phone's browser, github.com.", "2. The GitHub app.", "", "In each, the light and the dark theme.", "",
+              "## What to open", "",
+              "1. The root `README.md`: the banner, the \"Start here\" icons, the figures and the two number tables.",
+              f"2. `guide/CATALOG.md`: all {f['pieces']} pieces, one two-column table per year.",
+              "3. `press-mentions/README.md`: the registry, a list per status and a two-column table.",
+              "4. `guide/knowledge/README.md`: the longest page; the public brief and the hub claims are lists, the evidence map is two columns.",
+              "5. `guide/FIGURES.md`: the figure list and the figures again.",
+              "6. Any of them in Russian, for comparison.", "",
+              "## What to look at", "",
+              "- **Figures.** The portrait variant opens (380 units wide), not a shrunken desktop one. Text reads without zooming. Nothing is cut off at the edges.",
+              "- **Icons.** The \"Start here\" icons stay about 44 px wide next to their links.",
+              "- **Tables.** None of the generated tables runs off the right edge of the screen.",
+              "- **Folded blocks.** The \"Figure description\" line opens on a tap and the text inside gives the figure's numbers.",
+              "- **Links.** The language switch on line 1, the section bar and the breadcrumb trail of every generated page lead where they should.",
+              "- **Themes.** Every figure is a dark card of its own (asrp-dark), readable on both GitHub themes.", "",
+              "## Known in advance", "",
+              "- The folder tree on the site map (`guide/README.md`) scrolls sideways on a phone. The audit lists it.",
+              "- Find-in-page does not find text inside a folded block until the block is opened.", "",
+              "## How to report a problem", "",
+              "A screenshot and three facts: the page, the way of viewing (browser or app), the theme. That is enough to reproduce it.", "",
+              "Automated report: [mobile_audit.md](mobile_audit.md)."]
     else:
-        L = ["# Проверка на телефоне: что открыть и на что смотреть", "", "[English](PHONE_CHECK.md) · [Рисунки](../FIGURES.ru.md) · [README](../../README.ru.md)", "",
-             f"Собрано `{GEN}`. Автоматическая проверка (`tools/showcase/mobile_audit.py`) рисует страницы в браузере шириной 390 px со стилями, похожими на GitHub; она не заменяет настоящий телефон и приложение GitHub. Эта страница — короткий список для человека с телефоном в руках. Около 10 минут.", "",
-             "## Где смотреть", "", "Проверьте обоими способами, они показывают страницы по-разному:", "",
-             "1. Браузер телефона, github.com.", "2. Приложение GitHub.", "", "В каждом — светлая и тёмная тема.", "",
-             "## Что открыть", "",
-             "1. Корневой `README.ru.md`: три рисунка и две таблицы с числами.",
-             f"2. `guide/CATALOG.ru.md`: все материалы ({f['pieces']}), по таблице в два столбца на год.",
-             "3. `guide/knowledge/README.ru.md`: самая длинная страница; публичный бриф и утверждения хаба — списки, карта доказательств — два столбца.",
-             "4. `guide/FIGURES.ru.md`: список рисунков и те же три рисунка.",
-             "5. Любую из них по-английски, для сравнения.", "",
-             "## На что смотреть", "",
-             "- **Рисунки.** Открывается портретный вариант, а не уменьшенный настольный: на стене публикаций название издания стоит над его полосой времени. Текст читается без увеличения. Ничего не обрезано по краям.",
-             "- **Таблицы.** Ни одна сгенерированная таблица не уходит за правый край экрана.",
-             "- **Свёрнутые блоки.** Строка «Описание рисунка» раскрывается касанием, текст внутри даёт числа рисунка.",
-             "- **Ссылки.** Строка навигации вверху README и строка содержания видов знаний ведут куда нужно.",
-             "- **Темы.** У рисунков свой светлый фон; на тёмной теме они выглядят светлыми карточками и не сливаются со страницей.", "",
-             "## Известно заранее", "",
-             "- Таблица классификации данных, перенесённая из прежнего README без изменений, и дерево папок в README на телефоне прокручиваются вбок. Отчёт их перечисляет.",
-             "- Поиск по странице не находит текст внутри свёрнутого блока, пока блок не раскрыт.", "",
-             "## Как сообщить о проблеме", "",
-             "Снимок экрана и три факта: страница, способ просмотра (браузер или приложение), тема. Этого достаточно, чтобы воспроизвести.", "",
-             "Автоматический отчёт: [mobile_audit.md](mobile_audit.md)."]
-    return "\n".join(L) + "\n"
+        L = N.page_head(page, lang, crumbs, "Проверка на телефоне", GEN, "файлов репозитория")
+        L += [f"Что открыть и на что смотреть. Автоматическая проверка (`tools/showcase/mobile_audit.py`) рисует страницы в браузере шириной 390 px со стилями, похожими на GitHub; она не заменяет настоящий телефон и приложение GitHub. Эта страница — короткий список для человека с телефоном в руках. Около 10 минут.", "",
+              "## Где смотреть", "", "Проверьте обоими способами, они показывают страницы по-разному:", "",
+              "1. Браузер телефона, github.com.", "2. Приложение GitHub.", "", "В каждом — светлая и тёмная тема.", "",
+              "## Что открыть", "",
+              "1. Корневой `README.ru.md`: баннер, значки «С чего начать», рисунки и две таблицы с числами.",
+              f"2. `guide/CATALOG.ru.md`: все материалы ({f['pieces']}), по таблице в два столбца на год.",
+              "3. `press-mentions/README.ru.md`: реестр, список по каждому состоянию и таблица в два столбца.",
+              "4. `guide/knowledge/README.ru.md`: самая длинная страница; публичный бриф и утверждения хаба — списки, карта доказательств — два столбца.",
+              "5. `guide/FIGURES.ru.md`: список рисунков и сами рисунки.",
+              "6. Любую из них по-английски, для сравнения.", "",
+              "## На что смотреть", "",
+              "- **Рисунки.** Открывается портретный вариант (ширина 380 единиц), а не уменьшенный настольный. Текст читается без увеличения. Ничего не обрезано по краям.",
+              "- **Значки.** Значки «С чего начать» остаются шириной около 44 px рядом со ссылками.",
+              "- **Таблицы.** Ни одна сгенерированная таблица не уходит за правый край экрана.",
+              "- **Свёрнутые блоки.** Строка «Описание рисунка» раскрывается касанием, текст внутри даёт числа рисунка.",
+              "- **Ссылки.** Переключатель языка в первой строке, строка разделов и цепочка «хлебных крошек» каждой сгенерированной страницы ведут куда нужно.",
+              "- **Темы.** Каждый рисунок — своя тёмная карточка (asrp-dark), читается в обеих темах GitHub.", "",
+              "## Известно заранее", "",
+              "- Дерево папок на карте сайта (`guide/README.ru.md`) на телефоне прокручивается вбок. Отчёт его перечисляет.",
+              "- Поиск по странице не находит текст внутри свёрнутого блока, пока блок не раскрыт.", "",
+              "## Как сообщить о проблеме", "",
+              "Снимок экрана и три факта: страница, способ просмотра (браузер или приложение), тема. Этого достаточно, чтобы воспроизвести.", "",
+              "Автоматический отчёт: [mobile_audit.md](mobile_audit.md)."]
+    return "\n".join(L + N.page_foot(page, lang)) + "\n"
+
+
+def tree(f, lang):
+    c = (f["pieces"], f["full_text"], f["translated_en_es_de"], f["pieces_with_images"], f["images"])
+    if lang == "en":
+        return [f"{REPO}/",
+                "├── README.md, README.ru.md     # front page and its Russian twin",
+                "├── metadata.yaml, data/        # passport and schema.org JSON-LD",
+                "├── press-mentions/",
+                "│   ├── README(.ru).md, meta.yaml  # the registry",
+                "│   ├── index.json              # machine index",
+                f"│   └── <slug>/                 # one folder per entry: {c[0]}",
+                "│       ├── README.md, meta.yaml",
+                f"│       ├── article.ru.md       # Russian text: {c[1]} entries",
+                f"│       ├── article.en|es|de.md # machine translations: {c[2]}",
+                f"│       └── images/image-NN/    # {c[4]} images, {c[3]} entries",
+                "├── knowledge/                  # what the pieces claim",
+                "├── guide/                      # catalog, figures, icons, views",
+                "├── tools/, tests/              # generators and checks",
+                "└── archive/                    # previous README, passport, registry"]
+    return [f"{REPO}/",
+            "├── README.md, README.ru.md     # главная страница и её двойник",
+            "├── metadata.yaml, data/        # паспорт и JSON-LD schema.org",
+            "├── press-mentions/",
+            "│   ├── README(.ru).md, meta.yaml  # реестр",
+            "│   ├── index.json              # машинный индекс",
+            f"│   └── <slug>/                 # по папке на запись: {c[0]}",
+            "│       ├── README.md, meta.yaml",
+            f"│       ├── article.ru.md       # русский текст: записей {c[1]}",
+            f"│       ├── article.en|es|de.md # машинные переводы: {c[2]}",
+            f"│       └── images/image-NN/    # изображений {c[4]}, записей {c[3]}",
+            "├── knowledge/                  # что утверждают материалы",
+            "├── guide/                      # каталог, рисунки, значки, виды",
+            "├── tools/, tests/              # генераторы и проверки",
+            "└── archive/                    # прежние README, паспорт, реестр"]
+
+
+def build_sitemap(lang, f):
+    """guide/README(.ru).md: every page of the archive, how the pages are built and checked (moved from the README),
+    and the previous README's navigation index (its section links, now leading into the README)."""
+    en = lang == "en"
+    page = "guide/README.md" if en else "guide/README.ru.md"
+    T = [t for t, _ in NAV[lang]]
+    L = N.page_head(page, lang, [], "Site map and how the pages are built" if en else "Карта сайта и как собраны страницы", GEN, "the repository files")
+    r = lambda base, label: N.link(page, base, lang, label)  # noqa: E731
+    if en:
+        L += ["## Every page", "",
+              f"- {r('README', 'README')}: the front page; banner, start here, status and the rules of the archive.",
+              f"- {r('guide/CATALOG', 'Catalog')}: all {f['pieces']} entries by year.",
+              f"- {r('press-mentions/README', 'Registry')}: the entries by status and by number; machine-readable [`press-mentions/meta.yaml`](../press-mentions/meta.yaml) and [`press-mentions/index.json`](../press-mentions/index.json).",
+              f"- One page per entry: `press-mentions/<slug>/README.md` with its label, and `article.<lang>.md` where the text is kept.",
+              f"- {r('guide/knowledge/README', 'Knowledge views')} and their [change feed](knowledge/changes.md); the records: [`knowledge/README.md`](../knowledge/README.md), [`knowledge/hub.md`](../knowledge/hub.md).",
+              f"- {r('guide/FIGURES', 'Figures')}, [checking on a phone](qa/PHONE_CHECK.md) and the [phone-width audit](qa/mobile_audit.md).",
+              "- Rights: [LICENSE](../LICENSE) (CC BY 4.0), [LICENSE-code](../LICENSE-code) (MIT), [NOTICE.md](../NOTICE.md); [SECURITY.md](../SECURITY.md), [CONTRIBUTING.md](../CONTRIBUTING.md).",
+              "- For agents: [`llms.txt`](../llms.txt), [`AGENTS.md`](../AGENTS.md), [`metadata.yaml`](../metadata.yaml), [`data/press.jsonld`](../data/press.jsonld), [`CITATION.cff`](../CITATION.cff), [`guide/counts.json`](counts.json).",
+              f"- [`archive/`](../archive/): the previous README ([{ARCH}](../{ARCH})), passport and hand-kept registry.", ""]
+    else:
+        L += ["## Все страницы", "",
+              f"- {r('README', 'README')}: главная страница; баннер, с чего начать, состояние и правила архива.",
+              f"- {r('guide/CATALOG', 'Каталог')}: все записи ({f['pieces']}) по годам.",
+              f"- {r('press-mentions/README', 'Реестр')}: записи по состоянию и по номерам; машиночитаемо: [`press-mentions/meta.yaml`](../press-mentions/meta.yaml) и [`press-mentions/index.json`](../press-mentions/index.json).",
+              f"- Страница каждой записи: `press-mentions/<slug>/README.md` с её меткой и `article.<lang>.md`, где текст сохранён.",
+              f"- {r('guide/knowledge/README', 'Виды уголка знаний')} и их [лента изменений](knowledge/changes.md); записи: [`knowledge/README.md`](../knowledge/README.md), [`knowledge/hub.md`](../knowledge/hub.md).",
+              f"- {r('guide/FIGURES', 'Рисунки')}, [проверка на телефоне](qa/PHONE_CHECK.ru.md) и [отчёт по ширине телефона](qa/mobile_audit.md).",
+              "- Права: [LICENSE](../LICENSE) (CC BY 4.0), [LICENSE-code](../LICENSE-code) (MIT), [NOTICE.md](../NOTICE.md); [SECURITY.ru.md](../SECURITY.ru.md), [CONTRIBUTING.ru.md](../CONTRIBUTING.ru.md).",
+              "- Для агентов: [`llms.txt`](../llms.txt), [`AGENTS.md`](../AGENTS.md), [`metadata.yaml`](../metadata.yaml), [`data/press.jsonld`](../data/press.jsonld), [`CITATION.cff`](../CITATION.cff), [`guide/counts.json`](counts.json).",
+              f"- [`archive/`](../archive/): прежние README ([{ARCH}](../{ARCH})), паспорт и реестр, который вёлся вручную.", ""]
+    L += ["## Folder tree" if en else "## Дерево папок", "", "```"] + tree(f, lang) + ["```", ""]
+    L += [f"## {T[9]}", "", anchor(NAV[lang][9][1]), ""]
+    if en:
+        L.append(f"The README, its Russian twin, the registry pair `press-mentions/README(.ru).md`, `metadata.yaml`, `guide/` and the figures are generated by `{GEN}` from the repository files; do not edit them by hand. "
+                 f"`python3 -I tools/showcase/verify_no_loss.py` checks this layer against its base commit `{F.BASE_SHORT}` (main before the layer): every other file outside the content folders `press-mentions/` and `knowledge/` is byte-identical; "
+                 "the previous README and passport are archived byte for byte in [`archive/`](../archive/), except that links to private repositories are plain text (listed in `tools/showcase/redactions.json`); every link, every anchor and every English or Russian half of each old line is present on the README or its Russian twin, or is waived with a reason in `tools/showcase/waivers.json`. "
+                 "New entries in the content folders do not trip the check. Build: `python3 tools/showcase/build_pages.py` and `python3 tools/build_knowledge_views.py` (each with `--check`). Tests: `python3 -m unittest discover -s tests/showcase`. "
+                 "On a phone each figure shows its portrait twin and a folded text description (`tools/showcase/mobile_pictures.py`); what to check by hand: [qa/PHONE_CHECK.md](qa/PHONE_CHECK.md).")
+    else:
+        L.append(f"README, его английский двойник, пара реестра `press-mentions/README(.ru).md`, `metadata.yaml`, `guide/` и рисунки собирает `{GEN}` из файлов репозитория; вручную их не правят. "
+                 f"`python3 -I tools/showcase/verify_no_loss.py` проверяет этот слой относительно базового коммита `{F.BASE_SHORT}` (main до слоя): все прочие файлы вне папок содержимого `press-mentions/` и `knowledge/` совпадают побайтно; "
+                 "прежние README и паспорт лежат в [`archive/`](../archive/) без изменений, кроме ссылок на закрытые репозитории: они заменены простым текстом (список в `tools/showcase/redactions.json`); каждая ссылка, каждый якорь и каждая английская или русская половина каждой старой строки есть в README или в его английском двойнике, либо снята с проверки с причиной в `tools/showcase/waivers.json`. "
+                 "Новые записи в папках содержимого проверку не ломают. Сборка: `python3 tools/showcase/build_pages.py` и `python3 tools/build_knowledge_views.py` (у каждого есть `--check`). Тесты: `python3 -m unittest discover -s tests/showcase`. "
+                 "На телефоне каждый рисунок показывает свой портретный двойник и свёрнутое текстовое описание (`tools/showcase/mobile_pictures.py`); что проверить вручную: [qa/PHONE_CHECK.ru.md](qa/PHONE_CHECK.ru.md).")
+    L += ["", f"## {T[10]}", "", anchor(NAV[lang][10][1]), ""]
+    L.append("The previous README's section links, now leading into the README:" if en else "Ссылки на разделы прежнего README, теперь ведут в README:")
+    L.append("")
+    readme = "../README.md" if en else "../README.ru.md"
+    legacy_nav = [(T[0], "overview--обзор"), (T[1], "press-mentions-registry--реестр-упоминаний-прессы"),
+                  (T[2], "status-breakdown--разбивка-по-статусам"), (T[4], "structure--структура"), (T[5], "security--безопасность"),
+                  (T[6], "asrp-ecosystem--экосистема-asrp"), (T[8], "contact--контакты")]
+    L.append(" · ".join(f"[{t}]({readme}#{a})" for t, a in legacy_nav))
+    return "\n".join(L + N.page_foot(page, lang)) + "\n"
+
+
+# ---------------------------------------------------------------------------------------------- registry
+REG_IDS = ["press-mentions--упоминания-в-прессе", "note-on-full-text-entries--примечание-о-записях-с-полным-текстом",
+           "by-status--по-статусу", "full-registry--полный-реестр", "confirmed-original-outlets--подтверждённые-оригинальные-издания"]
+REG_GROUPS = [(("live", True), "Live, full text archived", "Живая, полный текст в архиве"),
+              (("live", False), "Live, metadata and link only", "Живая, только метаданные и ссылка"),
+              (("unverified", True), "Not checked yet, Russian text archived", "Ещё не проверена, русский текст в архиве"),
+              (("unverified", False), "Not checked yet, metadata and link only", "Ещё не проверена, только метаданные и ссылка"),
+              (("not-found", True), "Original not found, text archived", "Оригинал не найден, текст в архиве"),
+              (("not-found", False), "Original not found, metadata only", "Оригинал не найден, только метаданные")]
+REG_HAND = "archive/press-mentions_README_hand-kept_6c19bd2.md"
+
+
+def reg_status(p, lang):
+    s = fmt_status(p["status"], lang)
+    return s + ("" if p["full_text"] else (", metadata only" if lang == "en" else ", только метаданные"))
+
+
+def build_registry(lang, f):
+    """press-mentions/README(.ru).md: the registry as a generated EN/RU pair (it was one hand-kept bilingual page with a
+    five-column table; that page is kept in archive/)."""
+    en = lang == "en"
+    page = "press-mentions/README.md" if en else "press-mentions/README.ru.md"
+    st, at = f["status"], f["attribution"]
+    L = N.page_head(page, lang, [], "Press mentions registry" if en else "Реестр упоминаний в прессе", GEN, "press-mentions/*/meta.yaml")
+    L += ["".join(anchor(a) for a in REG_IDS), ""]
+    if en:
+        L += [f"{f['pieces']} entries, {f['date_first']} to {f['date_last']}: {at['third-party']} third-party pieces and {at['asrp-publication']} ASRP publications; link to the original as of {f['as_of']}: "
+              f"{st['live']} live, {st['not-found']} not found, {st['unverified']} not checked yet. Each entry is a folder `press-mentions/<slug>/` with a short `README.md` and a structured `meta.yaml`; "
+              f"the machine-readable lists are [`meta.yaml`](meta.yaml) ({f['registered']} entries) and [`index.json`](index.json). The same entries by year: {N.link(page, 'guide/CATALOG', lang, 'catalog')}.", ""]
+    else:
+        L += [f"Записей: {f['pieces']}, с {f['date_first']} по {f['date_last']}: материалов третьих лиц — {at['third-party']}, публикаций ASRP — {at['asrp-publication']}; ссылка на оригинал на {f['as_of']}: "
+              f"жива — {st['live']}, не найдена — {st['not-found']}, ещё не проверена — {st['unverified']}. Каждая запись — папка `press-mentions/<slug>/` с кратким `README.md` и структурированным `meta.yaml`; "
+              f"машиночитаемые списки — [`meta.yaml`](meta.yaml) (записей: {f['registered']}) и [`index.json`](index.json). Те же записи по годам: {N.link(page, 'guide/CATALOG', lang, 'каталог')}.", ""]
+    pieces = F.pieces()
+    L += ["## By status" if en else "## По состоянию", ""]
+    for key, h_en, h_ru in REG_GROUPS:
+        g = [p for p in pieces if (p["status"], p["full_text"]) == key]
+        if not g:
+            continue
+        L += [f"### {h_en if en else h_ru} ({len(g)})", ""]
+        for p in g:
+            tag = attribution_tag(p, lang)
+            L.append(f"- [{p['title_en'] if en else p['title_ru']}]({p['slug']}/) — {p['outlet'] or '—'} · {p['date'] or ('no date' if en else 'без даты')}" + (f" · {tag}" if tag else ""))
+        L.append("")
+    L += ["## Full registry" if en else "## Полный реестр", ""]
+    L += ["| Piece | Status |" if en else "| Материал | Состояние |", "|---|---|"]
+    for i, p in enumerate(pieces, 1):
+        title = (p["title_en"] if en else p["title_ru"]).replace("|", "\\|")
+        sub = " · ".join(x for x in ((p["outlet"] or "—").replace("|", "\\|"), p["date"] or ("no date" if en else "без даты"), attribution_tag(p, lang)) if x)
+        L.append(f"| {i}. [{title}]({p['slug']}/)<br><sub>{sub}</sub> | {reg_status(p, lang)} |")
+    L.append("")
+    probable = [p["slug"] for p in pieces if p["status"] == "live" and p["confidence"] == "probable"]
+    L += ["## Outlets" if en else "## Издания", ""]
+    per = ", ".join(f"{r} {n}" for r, n in f["by_outlet"].items() if r != "not-found")
+    if en:
+        L += [f"Site of the original, pieces per site ({f['outlets_confirmed']} sites, ASRP's own channels among them): {per}; original not found: {st['not-found']}. "
+              "qje.su (Moscow Economic Journal) is read at its live mirror phasetoday.com. Outlet names and dates are as recorded in each entry's `meta.yaml`"
+              + (f"; {len(probable)} live matches are probable, not confirmed by text: " + ", ".join(f"`{s}`" for s in probable) if probable else "") + ".", ""]
+    else:
+        L += [f"Сайт оригинала, материалов на сайт (сайтов: {f['outlets_confirmed']}, среди них собственные каналы ASRP): {per}; оригинал не найден: {st['not-found']}. "
+              "qje.su (Московский экономический журнал) читается на живом зеркале phasetoday.com. Названия изданий и даты приведены так, как записаны в `meta.yaml` каждой записи"
+              + (f"; совпадения ({len(probable)}) вероятны, но не подтверждены сравнением текста: " + ", ".join(f"`{s}`" for s in probable) if probable else "") + ".", ""]
+    L += ["## Note on full-text entries" if en else "## Примечание о записях с полным текстом", ""]
+    if en:
+        L += ["The Russian text of the first 23 entries came from ASRP's own `asrp.media` publication records, content the organization already held (2026-07-09); "
+              "their EN, ES and DE files are machine translations (2026-07-10). Entries whose original was confirmed only by opening the outlet's page carry metadata, "
+              "status and a link, not the text: archiving freshly fetched third-party journalism in full was out of scope. "
+              f"The hand-kept registry this page replaces is archived as [`{REG_HAND}`](../{REG_HAND}).", ""]
+    else:
+        L += ["Русский текст первых 23 записей взят из собственных записей публикаций `asrp.media` — контента, который уже был у организации (2026-07-09); "
+              "их файлы EN, ES и DE — машинные переводы (2026-07-10). Записи, оригинал которых подтверждён только открытием страницы издания, содержат метаданные, "
+              "состояние и ссылку, а не текст: архивировать заново загруженную стороннюю журналистику целиком было вне задачи. "
+              f"Реестр, который вёлся вручную и который заменила эта страница, лежит в архиве: [`{REG_HAND}`](../{REG_HAND}).", ""]
+    return "\n".join(L + N.page_foot(page, lang)) + "\n"
+
+
+# ---------------------------------------------------------------------------------------------- hand pages: crumb line
+NAV_MARK = "<!-- nav: tools/showcase/build_pages.py -->"
+HAND_CRUMBS = {
+    "knowledge/README.md": "[ASRP press archive](../README.md) › **Knowledge corner (records)** · readable views: [Knowledge views](../guide/knowledge/README.md) · [Виды знаний](../guide/knowledge/README.ru.md)",
+    "knowledge/hub.md": "[ASRP press archive](../README.md) › [Knowledge corner](README.md) › **Hub map (snapshot 2026-12-09)**",
+}
+
+
+def hand_crumbs():
+    """Line 1 of the hand-kept knowledge pages: a way back to the root. Rewritten when it carries NAV_MARK, inserted
+    otherwise; --check then keeps it current if a pipeline rewrites the page."""
+    out = {}
+    for rel, crumb in HAND_CRUMBS.items():
+        p = ROOT / rel
+        if not p.exists():
+            continue
+        text = p.read_text(encoding="utf-8")
+        first, _, rest = text.partition("\n")
+        body = rest.lstrip("\n") if NAV_MARK in first else text
+        out[rel] = f"{crumb} {NAV_MARK}\n\n{body}"
+    return out
 
 
 def build_metadata(f):
@@ -753,6 +868,7 @@ def build_metadata(f):
     st = f["status"]
     q = lambda s: json.dumps(s, ensure_ascii=False)  # noqa: E731  (a JSON string is a valid YAML scalar)
     by_year = "\n".join(f"    {q(y)}: {n}" for y, n in f["by_year"].items())
+    related = "\n".join(f"  - {ORG_URL}/{r}" for r, _, _ in ECOSYSTEM)
     return f"""# Machine-readable passport of ASRP_ASRP.press_Documents.
 # Generated by {GEN} from the repository files; do not edit by hand (fix the generator and rerun it).
 # The previous hand-written passport is kept byte for byte in {ARCHIVE['metadata.yaml']}.
@@ -800,7 +916,8 @@ counts:                       # computed from press-mentions/*/meta.yaml and the
   translated_en_es_de: {f['translated_en_es_de']}
   entries_with_images: {f['pieces_with_images']}
   images: {f['images']}
-  published_by_asrp: {f['initiated_by_asrp']}           # attribution: asrp-publication
+  third_party: {f['attribution']['third-party']}                # attribution: third-party (one source: the attribution field)
+  asrp_publication: {f['attribution']['asrp-publication']}           # attribution: asrp-publication (ASRP's own columns, interviews, posts)
   by_year:
 {by_year}
 
@@ -833,8 +950,12 @@ contact:
   website: "https://asrp.tech"
   email: "info@asrp.tech"
 
+related_repositories:         # public ASRP repositories (gh repo view --json visibility: PUBLIC, 2026-12-19)
+{related}
+
 registry:
   readme: "press-mentions/README.md"
+  readme_ru: "press-mentions/README.ru.md"
   machine_index: "press-mentions/meta.yaml"
   entries_glob: "press-mentions/*/meta.yaml"
 
@@ -856,13 +977,15 @@ def outputs():
     out = {arch: old_bytes(name) for name, arch in ARCHIVE.items()}
     out["metadata.yaml"] = build_metadata(f)
     for name, svg in figure_svgs(f).items():
-        out[f"guide/figures/{name}"] = svg
+        out[f"guide/{name}"] = svg
     out["README.md"] = build_readme("en", f)
     out["README.ru.md"] = build_readme("ru", f)
     for lang, sfx in (("en", ""), ("ru", ".ru")):
+        out[f"guide/README{sfx}.md"] = build_sitemap(lang, f)
         out[f"guide/CATALOG{sfx}.md"] = build_catalog(lang, f)
         out[f"guide/FIGURES{sfx}.md"] = build_figures(lang, f)
         out[f"guide/qa/PHONE_CHECK{sfx}.md"] = build_phone_check(lang, f)
+        out[f"press-mentions/README{sfx}.md"] = build_registry(lang, f)
     out["guide/counts.json"] = counts_json(f)
     # phone layout: figures offer their portrait twin through <picture>, with a folded text equivalent (mobile_pictures)
     M.PENDING.clear()
@@ -870,7 +993,14 @@ def outputs():
     for rel in [r for r in out if r.endswith(".md") and r not in ARCHIVE.values()]:
         out[rel] = M.apply(out[rel], ROOT / rel)
     M.PENDING.clear()
+    out.update(hand_crumbs())
     return out
+
+
+def orphans(outs):
+    """Drawn files under guide/figures/ and guide/icons/ that no generator writes any more (e.g. a retired figure)."""
+    have = [p for d in ("guide/figures", "guide/icons") for p in (ROOT / d).rglob("*.svg")] if (ROOT / "guide").exists() else []
+    return sorted(str(p.relative_to(ROOT)) for p in have if str(p.relative_to(ROOT)) not in outs)
 
 
 def main():
@@ -884,9 +1014,14 @@ def main():
             if "--check" not in sys.argv[1:]:
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_bytes(data)
+    gone = orphans(outs)
     if "--check" in sys.argv[1:]:
+        if gone:
+            print("orphaned (no generator writes them): " + ", ".join(gone))
         print("stale: " + ", ".join(stale) if stale else "showcase pages up to date")
-        return 1 if stale else 0
+        return 1 if stale or gone else 0
+    for rel in gone:
+        (ROOT / rel).unlink()
     print("built" + (": " + ", ".join(stale) if stale else " (no change)"))
     return 0
 

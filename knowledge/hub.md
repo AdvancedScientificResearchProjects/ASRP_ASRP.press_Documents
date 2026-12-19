@@ -1,3 +1,5 @@
+[ASRP press archive](../README.md) › [Knowledge corner](README.md) › **Hub map (snapshot 2026-12-09)** <!-- nav: tools/showcase/build_pages.py -->
+
 # Hub map — press corner / Карта хаба — уголок прессы
 
 What the 28 press pieces about ASRP or its speakers say as a body, what that rests on, and how it meets ASRP research.
