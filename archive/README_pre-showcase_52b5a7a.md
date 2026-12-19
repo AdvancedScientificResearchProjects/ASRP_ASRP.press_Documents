@@ -51,7 +51,7 @@
 
 This repository is a **press archive** — a curated record of third-party press coverage of **ASRP** (Advanced Scientific Research Projects): media mentions of the organization, its people, and its research (lucid dreaming, sleep science, neurotechnology) published by outside outlets between 2021 and 2026.
 
-**Why this repo exists.** Press links rot: outlets restructure, articles get taken down, sites disappear. This repo preserves each mention as full text with structured metadata, independent of whether the original URL still loads. The Russian originals were recovered from an `asrp.media` production database dump (2026-07-09), where the mentions had been cached; a web-search pass (2026-07-10) then resolved and verified the original-source URLs.
+**Why this repo exists.** Press links rot: outlets restructure, articles get taken down, sites disappear. This repo preserves each mention as full text with structured metadata, independent of whether the original URL still loads. The Russian originals were recovered from `asrp.media` publication records (2026-07-09), where the mentions had been cached; a web-search pass (2026-07-10) then resolved and verified the original-source URLs.
 
 The archive is plain Markdown + YAML, designed to be readable by both humans and AI agents (it is consumed as a source by the `asrp.memory` knowledge base). It is **not** an experimental study — there are no protocols, results, or experimental-design sections here; the [`press-mentions/`](press-mentions/) registry is the central index.
 
@@ -59,7 +59,7 @@ The archive is plain Markdown + YAML, designed to be readable by both humans and
 
 Этот репозиторий — **архив прессы**: курируемая подборка стороннего освещения **ASRP** (Advanced Scientific Research Projects) в СМИ — упоминаний организации, её людей и её исследований (осознанные сновидения, сомнология, нейротехнологии), опубликованных во внешних изданиях в период с 2021 по 2026 год.
 
-**Зачем существует этот репозиторий.** Ссылки в прессе гниют: издания реструктурируются, статьи снимают, сайты исчезают. Этот репозиторий сохраняет каждое упоминание полным текстом со структурированными метаданными — независимо от того, доступен ли ещё оригинальный URL. Русские оригиналы были восстановлены из дампа продакшен-БД `asrp.media` (2026-07-09), где упоминания кэшировались; затем проход веб-поиска (2026-07-10) разрешил и проверил URL оригинальных источников.
+**Зачем существует этот репозиторий.** Ссылки в прессе гниют: издания реструктурируются, статьи снимают, сайты исчезают. Этот репозиторий сохраняет каждое упоминание полным текстом со структурированными метаданными — независимо от того, доступен ли ещё оригинальный URL. Русские оригиналы были восстановлены из записей публикаций `asrp.media` (2026-07-09), где упоминания кэшировались; затем проход веб-поиска (2026-07-10) разрешил и проверил URL оригинальных источников.
 
 Архив — это обычный Markdown + YAML, рассчитанный на чтение и людьми, и ИИ-агентами (он используется как источник базой знаний `asrp.memory`). Это **не** экспериментальное исследование — здесь нет протоколов, результатов или разделов по дизайну экспериментов; центральным индексом служит реестр [`press-mentions/`](press-mentions/).
 

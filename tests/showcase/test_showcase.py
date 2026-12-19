@@ -59,7 +59,10 @@ class ShowcaseTests(unittest.TestCase):
             used |= u
             self.assertEqual((ROOT / arch).read_bytes(), arch_bytes)
             self.assertTrue(arch_bytes.decode("utf-8").startswith(V.REDACTIONS["superseded"]["files"][name]["notice"]))
-        self.assertEqual(used, {r["name"] for r in V.REDACTIONS["private_repositories"]} | V.supersede_ids())
+        bad, more = V.in_place_superseded(lambda p: (ROOT / p).read_text(encoding="utf-8") if (ROOT / p).exists() else None)
+        self.assertEqual(bad, [])
+        used |= more
+        self.assertEqual(used, {r["name"] for r in V.REDACTIONS["private_repositories"]} | V.supersede_ids() | V.supersede_ids(True))
 
     def test_new_relative_links_and_anchors_resolve(self):
         tracked = set(F.git("ls-files").splitlines())

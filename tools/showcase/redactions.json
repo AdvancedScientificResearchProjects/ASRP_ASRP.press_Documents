@@ -17,7 +17,7 @@
  ],
  "superseded": {
   "date": "2026-12-19",
-  "rule": "The notice is put on top of the archived copy; each block (whole lines from the line starting with `first` through the next line starting with `last`; `first` must occur once) becomes `replacement`, or `placeholder` when none is given. Every block must match. Applied to the archived copy only: H6, H7 and H12 still compare the new README with the full base README.",
+  "rule": "The notice is put on top of the archived copy; each block (whole lines from the line starting with `first` through the next line starting with `last`; `first` must occur once) becomes `replacement`, or `placeholder` when none is given. Every block must match. Applied to the archived copy only: H6, H7 and H12 still compare the new README with the full base README. A block with `old`/`new` replaces the phrase `old` (exactly once in the file) by `new` and keeps the rest of the line. A file marked `in_place` has no base blob (the hand-kept registry was copied from a commit outside this history): the redaction was applied to the file once, and H5 checks that it starts with its notice, holds every `new` phrase once and no `old` phrase.",
   "placeholder": "[removed: outdated, see README.md]",
   "files": {
    "README.md": {
@@ -32,6 +32,16 @@
       "first": "| **Organization / Организация** | ТОО",
       "last": "| **Country / Страна** |",
       "reason": "Named the Kazakh LLP as the organization; the current README names the organization."
+     },
+     {
+      "old": "recovered from an `asrp.media` production database dump (2026-07-09)",
+      "new": "recovered from `asrp.media` publication records (2026-07-09)",
+      "reason": "Described the text source in internal terms; the entry pages record each source."
+     },
+     {
+      "old": "восстановлены из дампа продакшен-БД `asrp.media` (2026-07-09)",
+      "new": "восстановлены из записей публикаций `asrp.media` (2026-07-09)",
+      "reason": "Described the text source in internal terms; the entry pages record each source."
      }
     ]
    },
@@ -54,6 +64,22 @@
       "last": "  country: \"Republic of Kazakhstan",
       "replacement": "  # [removed: outdated, see README.md]",
       "reason": "Named the Kazakh LLP as the organization; the current passport names the organization."
+     }
+    ]
+   },
+   "archive/press-mentions_README_hand-kept_6c19bd2.md": {
+    "in_place": true,
+    "notice": "> **Superseded on 2026-12-19.** Count and source statements below are outdated; see [press-mentions/README.md](../press-mentions/README.md).\n> **Заменено 2026-12-19.** Сведения о количествах и источниках ниже устарели; см. [press-mentions/README.md](../press-mentions/README.md).\n\n",
+    "blocks": [
+     {
+      "old": "extracted from the asrp.media production DB dump (2026-07-09)",
+      "new": "extracted from asrp.media publication records (2026-07-09)",
+      "reason": "Described the text source in internal terms; the entry pages record each source."
+     },
+     {
+      "old": "извлечённым из дампа продакшен-БД asrp.media (2026-07-09)",
+      "new": "извлечённым из записей публикаций asrp.media (2026-07-09)",
+      "reason": "Described the text source in internal terms; the entry pages record each source."
      }
     ]
    }

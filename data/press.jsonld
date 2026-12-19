@@ -126,7 +126,7 @@
        "name": "Аргументы и факты — Самара",
        "url": "https://samara.aif.ru"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused",
@@ -499,7 +499,7 @@
        "name": "РЖД-Партнер",
        "url": "https://rzd-partner.ru"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay",
@@ -636,7 +636,7 @@
        "name": "Аргументы и факты — Самара",
        "url": "https://samara.aif.ru"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church",

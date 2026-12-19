@@ -29,7 +29,7 @@ Hard checks (exit 1 on any failure):
   H3 the only modified files are README.md, README.ru.md, metadata.yaml and content files; nothing deleted or renamed
   H4 every added path lies under archive/, guide/, tools/, tests/, a content folder or is a standard repository file
   H5 archive/ README and passport are byte-identical to the base blobs after the redactions and the superseded
-     notice (every redaction used)
+     notice (every redaction used); archive files without a base blob (`in_place`) carry their notice and redactions
   H6 every link / image target of the old README is present in the new README.md and README.ru.md
   H7 every segment of the old README is present in the new README of the same language, or waived with a reason
   H8 computed numbers on the pages equal the repository files
@@ -92,16 +92,24 @@ def redact(name, data):
     return text.encode("utf-8"), used
 
 
+def _bid(name, b):
+    return f"{name}:{b['first'] if 'first' in b else b['old']}"
+
+
 def supersede(name, data):
     """Archived copy of `name` (bytes, links already redacted): the superseded notice of tools/showcase/redactions.json
-    on top, each listed block of outdated statements (whole lines from `first` through `last`, matched by line prefix,
-    `first` exactly once) replaced by one line. Returns (bytes, ids of the blocks that matched)."""
+    on top; each listed block of outdated statements replaced: a `first`/`last` block (whole lines from `first` through
+    `last`, matched by line prefix, `first` exactly once) becomes one line; an `old`/`new` block replaces the phrase
+    `old` (exactly once in the file) by `new`, keeping the rest of its line. Returns (bytes, ids of the blocks that
+    matched)."""
     sup = REDACTIONS.get("superseded", {})
     spec = sup.get("files", {}).get(name)
     if not spec:
         return data, set()
     lines, used = data.decode("utf-8").split("\n"), set()
     for b in spec["blocks"]:
+        if "first" not in b:
+            continue
         starts = [i for i, line in enumerate(lines) if line.startswith(b["first"])]
         if len(starts) != 1:
             continue
@@ -110,13 +118,39 @@ def supersede(name, data):
         if not ends:
             continue
         lines[i:ends[0] + 1] = [b.get("replacement", sup["placeholder"])]
-        used.add(f"{name}:{b['first']}")
-    return (spec["notice"] + "\n".join(lines)).encode("utf-8"), used
+        used.add(_bid(name, b))
+    text = "\n".join(lines)
+    for b in spec["blocks"]:
+        if "old" in b and text.count(b["old"]) == 1:
+            text = text.replace(b["old"], b["new"])
+            used.add(_bid(name, b))
+    return (spec["notice"] + text).encode("utf-8"), used
 
 
-def supersede_ids():
+def supersede_ids(in_place=False):
     sup = REDACTIONS.get("superseded", {}).get("files", {})
-    return {f"{n}:{b['first']}" for n, spec in sup.items() for b in spec["blocks"]}
+    return {_bid(n, b) for n, spec in sup.items() if bool(spec.get("in_place")) == in_place for b in spec["blocks"]}
+
+
+def in_place_superseded(read):
+    """Archive files with no base blob (`in_place: true`, e.g. the hand-kept registry, copied from a commit that is not
+    in this history): the redaction was applied to the file itself once. `read(path)` gives its text (or None). Each must
+    start with its notice, hold every `new` phrase and no `old` phrase. Returns (problems, ids satisfied)."""
+    sup = REDACTIONS.get("superseded", {}).get("files", {})
+    bad, used = [], set()
+    for path, spec in sup.items():
+        if not spec.get("in_place"):
+            continue
+        text = read(path)
+        if text is None or not text.startswith(spec["notice"]):
+            bad.append(f"{path}: notice missing")
+            continue
+        for b in spec["blocks"]:
+            if b["old"] in text or text.count(b["new"]) != 1:
+                bad.append(f"{path}: {b['old'][:40]}")
+            else:
+                used.add(_bid(path, b))
+    return bad, used
 
 
 def archived(name, data):
@@ -268,9 +302,11 @@ def main():
         b, u = archived(name, git("cat-file", "blob", f"{base}:{name}", raw=True))
         used |= u
         ok5 &= a == b
-    unused = sorted(({r["name"] for r in REDACTIONS["private_repositories"]} | supersede_ids()) - used)
-    check("H5 archived README and passport byte-identical to base (after redactions.json)", ok5 and not unused,
-          f"unused redactions: {unused}" if unused else "")
+    bad, more = in_place_superseded(lambda p: git("cat-file", "blob", f"{ref}:{p}", raw=True).decode("utf-8") if p in t1 else None)
+    used |= more
+    unused = sorted(({r["name"] for r in REDACTIONS["private_repositories"]} | supersede_ids() | supersede_ids(True)) - used)
+    check("H5 archived README and passport byte-identical to base (after redactions.json); in-place archive redactions applied",
+          ok5 and not unused and not bad, "; ".join(([f"unused redactions: {unused}"] if unused else []) + bad))
 
     waivers = json.loads((HERE / "waivers.json").read_text(encoding="utf-8"))
     new = {n: git("cat-file", "blob", f"{ref}:{n}", raw=True).decode("utf-8") for n in READMES}
