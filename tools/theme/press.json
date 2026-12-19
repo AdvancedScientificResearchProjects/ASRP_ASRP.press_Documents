@@ -1,0 +1,13 @@
+{
+  "name": "asrp-press",
+  "extends": "asrp-dark",
+  "version": 1,
+  "note": "The press archive's own layer over the hub theme (asrp-dark.json stays a byte copy of the hub's). It adds only what a newspaper needs: newsprint white and sepia for mastheads, rules and datelines, and a serif for titles. Venue glyphs: independent press = cyan clipping (a slip of newsprint), ASRP's own channel = solid amber diamond (the hub's own-imprint glyph), ASRP author on a third-party platform = amber diamond inside a grey host frame. ASRP glyphs are always drawn below the fold line, never among the clippings.",
+  "colors": {
+    "paper": "#F2EADB",
+    "sepia": "#D2BF98"
+  },
+  "fonts": {
+    "serif": "Georgia, 'DejaVu Serif', 'Noto Serif', 'Liberation Serif', 'Times New Roman', serif"
+  }
+}

@@ -99,9 +99,11 @@ class ShowcaseTests(unittest.TestCase):
                          ("**Last Updated:** July 2026", "**Последнее обновление:** Июль 2026"))
 
     def test_svgs_are_wellformed_and_follow_the_palette(self):
-        """Every drawn SVG uses only the colours of the vendored hub theme (tools/theme/asrp-dark.json) and its fonts."""
+        """Every drawn SVG uses only the colours and fonts of the vendored hub theme (tools/theme/asrp-dark.json) and of
+        the press layer over it (tools/theme/press.json)."""
         theme = json.loads((ROOT / "tools/theme/asrp-dark.json").read_text(encoding="utf-8"))
-        palette = {c.upper() for c in theme["colors"].values()}
+        press = json.loads((ROOT / "tools/theme/press.json").read_text(encoding="utf-8"))
+        palette = {c.upper() for c in theme["colors"].values()} | {c.upper() for c in press["colors"].values()}
         svgs = sorted((ROOT / "guide/figures").rglob("*.svg")) + sorted((ROOT / "guide/icons").glob("*.svg"))
         self.assertEqual(len(list((ROOT / "guide/figures").glob("*.svg"))), 2 * len(G.FIGS))
         for p in svgs:
@@ -109,13 +111,41 @@ class ShowcaseTests(unittest.TestCase):
             xml.dom.minidom.parseString(text)
             self.assertIn("<title" if "/icons/" not in p.as_posix() else "aria-hidden", text)
             colours = {c.upper() for c in re.findall(r'(?:fill|stroke|stop-color)="(#[0-9a-fA-F]{6})"', text)}
-            self.assertLessEqual(colours, palette, f"{p.name}: colours outside asrp-dark: {colours - palette}")
+            self.assertLessEqual(colours, palette, f"{p.name}: colours outside asrp-dark + press: {colours - palette}")
             for fam in re.findall(r'font-family="([^"]+)"', text):
-                self.assertIn(fam.replace("&#x27;", "'"), (theme["fonts"]["sans"], theme["fonts"]["mono"]), p.name)
+                self.assertIn(fam.replace("&#x27;", "'"), (theme["fonts"]["sans"], theme["fonts"]["mono"], press["fonts"]["serif"]), p.name)
+
+    def test_press_layer_only_adds_and_stays_legible(self):
+        """tools/theme/press.json adds tokens and never redefines a hub token; each of its colours reads at WCAG AA
+        (4.5:1) on every card surface of the hub theme."""
+        hub = json.loads((ROOT / "tools/theme/asrp-dark.json").read_text(encoding="utf-8"))
+        press = json.loads((ROOT / "tools/theme/press.json").read_text(encoding="utf-8"))
+        self.assertFalse(set(press["colors"]) & set(hub["colors"]))
+        self.assertFalse(set(press["fonts"]) & set(hub["fonts"]))
+
+        def lum(h):
+            c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+            c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
+            return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+        for name, fg in press["colors"].items():
+            for surface in ("bg", "bg2", "panel", "panel_hi"):
+                a, b = sorted((lum(fg), lum(hub["colors"][surface])), reverse=True)
+                self.assertGreaterEqual((a + .05) / (b + .05), 4.5, f"{name} on {surface}")
+
+    def test_venues_keep_their_own_glyph(self):
+        """Independent press, ASRP's own channels and ASRP authors on third-party platforms never share a glyph."""
+        C = G.THEME["colors"]
+        shapes = {v: G.glyph(C, v, 10, 10) for v in G.VENUES}
+        self.assertEqual(len(set(shapes.values())), 3)
+        self.assertIn(C["accent"], shapes["third-party"])
+        for v in ("asrp-channel", "asrp-author-platform"):
+            self.assertIn(C["implemented"], shapes[v])
+            self.assertNotIn(C["accent"], shapes[v])
+        self.assertNotIn(C["implemented"], shapes["third-party"])
 
     def test_theme_is_the_hubs(self):
         """tools/theme/asrp-dark.json is vendored byte for byte; figures.py reads it and no colour of its own."""
-        self.assertEqual(G.THEME, json.loads((ROOT / "tools/theme/asrp-dark.json").read_text(encoding="utf-8")))
+        self.assertEqual(G.HUB_THEME, json.loads((ROOT / "tools/theme/asrp-dark.json").read_text(encoding="utf-8")))
         src = (ROOT / "tools/showcase/figures.py").read_text(encoding="utf-8")
         self.assertFalse(re.findall(r'"#[0-9A-Fa-f]{6}"', src), "figures.py hard-codes a colour")
 

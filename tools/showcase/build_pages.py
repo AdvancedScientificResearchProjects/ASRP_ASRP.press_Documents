@@ -136,10 +136,10 @@ def alt(name, f, lang):
     en, at, st = lang == "en", f["attribution"], f["status"]
     k = f["k"]
     return {
-        "hero-banner": (f"ASRP Press Archive: {f['pieces']} entries as of {f['as_of']} — {at['third-party']} third-party pieces and {at['asrp-publication']} ASRP publications, {f['years']}" if en else
-                        f"Архив прессы ASRP: записей {f['pieces']} на {f['as_of']} — материалов третьих лиц {at['third-party']}, публикаций ASRP {at['asrp-publication']}, {f['years']}"),
-        "outlets-languages": (f"Outlets and languages of the {f['pieces']} entries (as of {f['as_of']}): {f['outlets_confirmed']} outlets, {at['third-party']} third-party, {at['asrp-publication']} ASRP publications, {st['not-found']} originals not found" if en else
-                              f"Издания и языки записей ({f['pieces']}) на {f['as_of']}: изданий {f['outlets_confirmed']}, третьих лиц {at['third-party']}, публикаций ASRP {at['asrp-publication']}, оригинал не найден у {st['not-found']}"),
+        "hero-banner": (f"ASRP Press Archive, {f['years']}, as of {f['as_of']}: {f['pieces']} entries drawn as a front page — above the fold {at['third-party']} pieces by other outlets; below it {at['asrp-publication']} ASRP publications, {f['venue']['asrp-channel']} on ASRP's own channels and {f['venue']['asrp-author-platform']} by ASRP authors on third-party platforms" if en else
+                        f"Архив прессы ASRP, {f['years']}, на {f['as_of']}: записей {f['pieces']}, нарисованы как первая полоса — над сгибом материалы других изданий ({at['third-party']}); под ним публикации ASRP ({at['asrp-publication']}): на собственных каналах ASRP {f['venue']['asrp-channel']}, авторов ASRP на сторонних платформах {f['venue']['asrp-author-platform']}"),
+        "outlets-languages": (f"Outlets and languages of the {f['pieces']} entries (as of {f['as_of']}) in three sections: independent press {f['venue']['third-party']}, ASRP's own channels {f['venue']['asrp-channel']}, ASRP authors on third-party platforms {f['venue']['asrp-author-platform']}; {st['not-found']} originals not found" if en else
+                              f"Издания и языки записей ({f['pieces']}) на {f['as_of']} в трёх разделах: независимая пресса {f['venue']['third-party']}, собственные каналы ASRP {f['venue']['asrp-channel']}, авторы ASRP на сторонних платформах {f['venue']['asrp-author-platform']}; оригинал не найден у {st['not-found']}"),
         "what-is-kept": (f"What the archive keeps of each of the {f['pieces']} entries (as of {f['as_of']}): original opens {st['live']}, Russian text {f['full_text']}, machine translations {f['translated_en_es_de']}, labels {f['labels_on_pages']['third-party']} + {f['labels_on_pages']['asrp-publication']}" if en else
                          f"Что архив хранит о записях ({f['pieces']}) на {f['as_of']}: оригинал открывается у {st['live']}, русский текст у {f['full_text']}, машинные переводы у {f['translated_en_es_de']}, метки {f['labels_on_pages']['third-party']} + {f['labels_on_pages']['asrp-publication']}"),
         "what-it-rests-on": (f"What the {k['findings']} press findings rest on (as of {f['as_of']}): own words only {k['rests_on'].get('self', 0)}, evidence E0 {k['evidence_level']['E0']}, hub claims {k['claims_hold']} hold of {k['claims']}" if en else
@@ -590,10 +590,10 @@ def build_catalog(lang, f):
 
 FIGS = G.FIGS
 FIG_DESC = {
-    "hero-banner": ("The README banner: every entry by year, third-party pieces above the line, ASRP publications below",
-                    "Баннер README: каждая запись по годам, материалы третьих лиц над линией, публикации ASRP под ней"),
-    "outlets-languages": ("Every piece by outlet and language; shape = attribution, fill = link status",
-                          "Каждый материал по изданию и языку; форма — авторство, заливка — состояние ссылки"),
+    "hero-banner": ("The README banner, a front page: every entry by year, pieces by other outlets above the fold, ASRP publications below it (own channels and ASRP authors on third-party platforms, each with its own glyph)",
+                    "Баннер README, первая полоса: каждая запись по годам, материалы других изданий над сгибом, публикации ASRP под ним (собственные каналы и авторы ASRP на сторонних платформах, у каждых свой значок)"),
+    "outlets-languages": ("Every piece by outlet and language, in one section per venue; glyph = venue, fill = link status",
+                          "Каждый материал по изданию и языку, раздел на каждый вид площадки; значок — площадка, заливка — состояние ссылки"),
     "what-is-kept": ("From the original to the archive copy and its translations; the labels counted on the entry pages",
                      "От оригинала к копии в архиве и её переводам; метки, посчитанные на страницах записей"),
     "what-it-rests-on": ("The findings by what each rests on; evidence levels; hub claims that hold vs open",
@@ -613,7 +613,7 @@ def build_figures(lang, f):
     if en:
         L += [f"Every image of the repository is reachable from here: the figures drawn for the README, the navigation icons and {len(ras)} raster images archived with the pieces (counted on disk). The previous README showed no image except four shields.io badges; the banner replaces them.", "",
               "## Drawn for the README", "",
-              f"Drawn by `tools/showcase/figures.py` (called by `{GEN}`) from the same numbers the pages print, in the research hub's visual system: the `asrp-dark` theme (`tools/theme/asrp-dark.json`) and the hub's figure engine. Every text run is measured; the build stops when text would fall below 13 units (11 px in the 846 px column) or leave its box. Each figure is as of {f['as_of']}.", ""]
+              f"Drawn by `tools/showcase/figures.py` (called by `{GEN}`) from the same numbers the pages print, on the research hub's figure engine and `asrp-dark` theme (`tools/theme/asrp-dark.json`), with the press archive's own layer over it (`tools/theme/press.json`): a front page with a fold line, a serif masthead, newspaper rules and one glyph per venue — cyan clipping for independent press, amber diamond for ASRP's own channels, amber diamond in a grey frame for ASRP authors on third-party platforms. Every text run is measured; the build stops when text would fall below 13 units (11 px in the 846 px column) or leave its box. Each figure is as of {f['as_of']}.", ""]
         for n in FIGS:
             L += [f"- `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg`: {FIG_DESC[n][0]}.",
                   f"  Data: {FIG_SRC[n]}. Shown in: README. Phone twin: `guide/figures/{PHONE_DIR}/{n}-mobile.en.svg · guide/figures/{PHONE_DIR}/{n}-mobile.ru.svg`."]
@@ -626,7 +626,7 @@ def build_figures(lang, f):
     else:
         L += [f"Отсюда доступно каждое изображение репозитория: рисунки, нарисованные для README, значки навигации и растровые изображения, сохранённые вместе с материалами (посчитаны на диске): {len(ras)}. В прежнем README не было изображений, кроме четырёх значков shields.io; их заменил баннер.", "",
               "## Нарисовано для README", "",
-              f"Рисует `tools/showcase/figures.py` (его вызывает `{GEN}`) по тем же числам, что печатают страницы, в визуальной системе научного хаба: тема `asrp-dark` (`tools/theme/asrp-dark.json`) и движок рисунков хаба. Каждая строка текста измеряется; сборка останавливается, если текст стал бы меньше 13 единиц (11 px в колонке 846 px) или вышел за свою рамку. Каждый рисунок — на {f['as_of']}.", ""]
+              f"Рисует `tools/showcase/figures.py` (его вызывает `{GEN}`) по тем же числам, что печатают страницы, на движке рисунков научного хаба и его теме `asrp-dark` (`tools/theme/asrp-dark.json`), со своим слоем архива прессы поверх неё (`tools/theme/press.json`): первая полоса с линией сгиба, шапка с засечками, газетные линейки и свой значок для каждого вида площадки — голубая вырезка для независимой прессы, янтарный ромб для собственных каналов ASRP, янтарный ромб в серой рамке для авторов ASRP на сторонних платформах. Каждая строка текста измеряется; сборка останавливается, если текст стал бы меньше 13 единиц (11 px в колонке 846 px) или вышел за свою рамку. Каждый рисунок — на {f['as_of']}.", ""]
         for n in FIGS:
             L += [f"- `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg`: {FIG_DESC[n][1]}.",
                   f"  Данные: {FIG_SRC[n]}. Где: README. Вариант для телефона: `guide/figures/{PHONE_DIR}/{n}-mobile.en.svg · guide/figures/{PHONE_DIR}/{n}-mobile.ru.svg`."]

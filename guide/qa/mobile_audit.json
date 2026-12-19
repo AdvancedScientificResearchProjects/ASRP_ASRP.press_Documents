@@ -6,9 +6,8 @@
    844
   ],
   "pages": 11,
-  "pages_with_issues": 3,
+  "pages_with_issues": 2,
   "issues_by_kind": {
-   "table_scroll": 1,
    "code_scroll": 2
   },
   "thresholds": {
@@ -21,8 +20,8 @@
  "pages": [
   {
    "page": "README.md",
-   "screens_tall": 15.9,
-   "screens_tall_open": 18.2,
+   "screens_tall": 16.7,
+   "screens_tall_open": 19.0,
    "folded_blocks": 4,
    "tables": 7,
    "pictures": 12,
@@ -30,25 +29,17 @@
   },
   {
    "page": "README.ru.md",
-   "screens_tall": 17.4,
-   "screens_tall_open": 20.0,
+   "screens_tall": 18.3,
+   "screens_tall_open": 20.9,
    "folded_blocks": 4,
    "tables": 7,
    "pictures": 12,
-   "issues": [
-    {
-     "kind": "table_scroll",
-     "table": 4,
-     "under": "Классификация данных",
-     "columns": 2,
-     "screens": 1.03
-    }
-   ]
+   "issues": []
   },
   {
    "page": "guide/CATALOG.md",
-   "screens_tall": 14.0,
-   "screens_tall_open": 14.0,
+   "screens_tall": 15.6,
+   "screens_tall_open": 15.6,
    "folded_blocks": 0,
    "tables": 7,
    "pictures": 0,
@@ -56,8 +47,8 @@
   },
   {
    "page": "guide/CATALOG.ru.md",
-   "screens_tall": 15.2,
-   "screens_tall_open": 15.2,
+   "screens_tall": 16.8,
+   "screens_tall_open": 16.8,
    "folded_blocks": 0,
    "tables": 7,
    "pictures": 0,
@@ -65,8 +56,8 @@
   },
   {
    "page": "guide/FIGURES.md",
-   "screens_tall": 7.7,
-   "screens_tall_open": 10.0,
+   "screens_tall": 9.0,
+   "screens_tall_open": 11.3,
    "folded_blocks": 4,
    "tables": 0,
    "pictures": 4,
@@ -74,8 +65,8 @@
   },
   {
    "page": "guide/FIGURES.ru.md",
-   "screens_tall": 8.1,
-   "screens_tall_open": 10.6,
+   "screens_tall": 9.5,
+   "screens_tall_open": 12.1,
    "folded_blocks": 4,
    "tables": 0,
    "pictures": 4,
@@ -83,8 +74,8 @@
   },
   {
    "page": "guide/README.md",
-   "screens_tall": 2.8,
-   "screens_tall_open": 2.8,
+   "screens_tall": 2.9,
+   "screens_tall_open": 2.9,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -98,8 +89,8 @@
   },
   {
    "page": "guide/README.ru.md",
-   "screens_tall": 2.8,
-   "screens_tall_open": 2.8,
+   "screens_tall": 3.0,
+   "screens_tall_open": 3.0,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -113,8 +104,8 @@
   },
   {
    "page": "guide/knowledge/README.md",
-   "screens_tall": 62.3,
-   "screens_tall_open": 62.3,
+   "screens_tall": 63.2,
+   "screens_tall_open": 63.2,
    "folded_blocks": 0,
    "tables": 3,
    "pictures": 0,
@@ -122,8 +113,8 @@
   },
   {
    "page": "guide/knowledge/README.ru.md",
-   "screens_tall": 67.5,
-   "screens_tall_open": 67.5,
+   "screens_tall": 68.5,
+   "screens_tall_open": 68.5,
    "folded_blocks": 0,
    "tables": 3,
    "pictures": 0,

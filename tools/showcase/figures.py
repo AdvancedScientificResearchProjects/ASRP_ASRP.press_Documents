@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
-"""Figures of the ASRP press archive in the research hub's visual system (EN + RU, desktop + phone twin).
+"""Figures of the ASRP press archive (EN + RU, desktop + phone twin): the research hub's engine and theme, with the
+press archive's own editorial layer.
 
-One engine for every figure, ported from ASRP_Research_Hub (public):
+Engine, ported from ASRP_Research_Hub (public):
   * tools/build_hub_figures.py: DejaVu advance widths, text_w, wrap, plural_ru, LayoutError and Canvas (the size
     floor, fit and in-canvas guards abort the build instead of clipping), header() / footer();
-  * tools/build_visuals.py: the hero banner card (rx 18, bg gradient), legend chips (30-unit pills) and the
-    navigation icons (_icon / icons, 64x64, no text);
+  * tools/build_visuals.py: the card (rx 18, bg gradient), legend chips and the navigation icons (_icon / icons);
   * the theme tools/theme/asrp-dark.json (a byte copy of the hub's; see tools/theme/README.md).
-The figure bodies follow the press prototypes (outlets-languages, what-is-kept) with the data-honesty changes of the
-design review: every count over outlets or years encodes attribution (third-party = cyan circle, ASRP publication =
-amber diamond, the hub's "ASRP's own imprint" glyph), and the as-of date is the archive's own (latest link check).
+Press layer (tools/theme/press.json, read on top of the hub theme; it adds tokens and never changes the hub's):
+  * concept "the fold": the archive drawn as a broadsheet front page. Masthead with a thick-and-thin rule, a serif
+    title and a mono dateline; under it the fold line, with what other outlets wrote above the fold and what ASRP
+    people wrote below it. Section figures open with the same rule, kicker, serif title and dateline;
+  * one glyph per venue in every figure (glyph()): independent press = cyan clipping, ASRP's own channel = solid amber
+    diamond (the hub's "ASRP's own imprint" glyph), ASRP author on a third-party platform = amber diamond in a grey
+    host frame. Fill = link status (filled: the original opens; outline: not checked yet; crossed: not found).
+    The three groups never share a glyph or a lane, so an ASRP publication cannot read as independent coverage.
 
 Nothing here counts: every number comes from the `f` dict of tools/showcase/showcase_facts.py and the piece list of
 tools/press_data.py, the same data the pages print. tools/showcase/build_pages.py calls build(f, pieces) and writes
@@ -18,6 +23,7 @@ tools/press_data.py, the same data the pages print. tools/showcase/build_pages.p
     guide/figures/phone/NAME-mobile.<lang>.svg    phone twin, 380 units wide (12 units = 11.3 px in a 358 px column)
     guide/icons/NAME.svg                          navigation icons of the README "Start here" table (alt="")
 
+Text is drawn only with glyphs every listed font has (no arrows or check marks as characters: those are paths).
 Stdlib only.
 """
 from __future__ import annotations
@@ -29,7 +35,14 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-THEME = json.loads((ROOT / "tools" / "theme" / "asrp-dark.json").read_text(encoding="utf-8"))
+HUB_THEME = json.loads((ROOT / "tools" / "theme" / "asrp-dark.json").read_text(encoding="utf-8"))
+PRESS = json.loads((ROOT / "tools" / "theme" / "press.json").read_text(encoding="utf-8"))
+if set(PRESS["colors"]) & set(HUB_THEME["colors"]) or set(PRESS["fonts"]) & set(HUB_THEME["fonts"]):
+    raise SystemExit("tools/theme/press.json may add tokens to the hub theme, never redefine one")
+THEME = {**HUB_THEME, "colors": {**HUB_THEME["colors"], **PRESS["colors"]}, "fonts": {**HUB_THEME["fonts"], **PRESS["fonts"]}}
+# Serif titles are measured on DejaVu Sans Bold widths x 1.08: wider than Georgia Bold (the first font of the stack)
+# and than DejaVu Serif Bold (the Linux fallback), so a title that fits here fits in either.
+SERIF_K = 1.08
 GEN = "tools/showcase/figures.py"
 
 # ------------------------------------------------------------------ hub engine (build_hub_figures.py L47-164)
@@ -53,17 +66,22 @@ class LayoutError(SystemExit):
     pass
 
 
-def text_w(s: str, size: float, bold: bool = False, mono: bool = False) -> float:
+def text_w(s: str, size: float, bold: bool = False, mono: bool = False, serif: bool = False) -> float:
+    if serif:
+        return text_w(s, size, True) * SERIF_K
     if mono:
         return len(s) * 0.602 * size * 1.02
     tab = _W_BOLD if bold else _W_REG
     return sum(tab.get(ch, 1000) for ch in s) * size / 1000 * 1.03  # 3 % safety margin
 
 
-def wrap(s: str, size: float, maxw: float, bold: bool = False, mono: bool = False) -> list[str]:
+def wrap(s: str, size: float, maxw: float, bold: bool = False, mono: bool = False, serif: bool = False) -> list[str]:
+    if serif:
+        bold = True
+    tw = (lambda t, z, b=False, m=False: text_w(t, z, b, m, serif)) if serif else text_w  # noqa: E731
     words, lines, cur = [], [], ""
     for w in s.split(" "):  # a word too long for the line may break only after its own hyphen
-        if "-" in w[1:-1] and text_w(w, size, bold, mono) > maxw and not mono:
+        if "-" in w[1:-1] and tw(w, size, bold, mono) > maxw and not mono:
             parts = w.split("-")
             words += [p + "-" for p in parts[:-1]] + [parts[-1]]
             words.append(None)  # marker: glue the hyphen pieces without a space
@@ -72,17 +90,17 @@ def wrap(s: str, size: float, maxw: float, bold: bool = False, mono: bool = Fals
     words = _glue(words)
     for w in words:
         cand = (cur + w if cur.endswith("-") else f"{cur} {w}") if cur else w
-        if text_w(cand, size, bold, mono) <= maxw:
+        if tw(cand, size, bold, mono) <= maxw:
             cur = cand
             continue
         if cur:
             lines.append(cur)
         cur = w
-        if not mono and text_w(cur, size, bold) > maxw:
+        if not mono and tw(cur, size, bold) > maxw:
             raise LayoutError(f"word too long to wrap without breaking it ({maxw:.0f}px): {cur!r}")
-        while text_w(cur, size, bold, mono) > maxw:  # very long mono token (repo name): break by char
+        while tw(cur, size, bold, mono) > maxw:  # very long mono token (repo name): break by char
             k = len(cur)
-            while k > 1 and text_w(cur[:k], size, bold, mono) > maxw:
+            while k > 1 and tw(cur[:k], size, bold, mono) > maxw:
                 k -= 1
             lines.append(cur[:k])
             cur = cur[k:]
@@ -114,16 +132,16 @@ class Canvas:
         self.els.append(s)
 
     def text(self, x, y, s, size, *, weight=400, fill=None, anchor="start", mono=False,
-             maxw=None, spacing=0.0) -> float:
+             maxw=None, spacing=0.0, serif=False) -> float:
         if size < self.floor:
             raise LayoutError(f"font {size}px below floor {self.floor}px: {s!r}")
-        w = text_w(s, size, weight >= 600, mono) + spacing * len(s)
+        w = text_w(s, size, weight >= 600, mono, serif) + spacing * len(s)
         if maxw is not None and w > maxw + 0.01:
             raise LayoutError(f"TEXT DOES NOT FIT ({w:.0f} > {maxw:.0f}px): {s!r}")
         x0 = x if anchor == "start" else x - w / 2 if anchor == "middle" else x - w
         if x0 < 8 or x0 + w > self.w - 8:
             raise LayoutError(f"text leaves canvas ({x0:.0f}..{x0 + w:.0f} of {self.w}): {s!r}")
-        fam = self.F["mono"] if mono else self.F["sans"]
+        fam = self.F["serif"] if serif else self.F["mono"] if mono else self.F["sans"]
         sp = f' letter-spacing="{spacing}"' if spacing else ""
         self.add(f'<text x="{x:.1f}" y="{y:.1f}" font-family="{escape(fam)}" font-size="{size}" '
                  f'font-weight="{weight}" fill="{fill or self.C["text"]}" text-anchor="{anchor}"{sp}>'
@@ -132,10 +150,20 @@ class Canvas:
 
     def para(self, x, y, s, size, maxw, lh, **kw) -> float:
         """Wrapped paragraph; y is the first baseline; returns the baseline after the last line."""
-        for ln in wrap(s, size, maxw, kw.get("weight", 400) >= 600, kw.get("mono", False)):
+        for ln in wrap(s, size, maxw, kw.get("weight", 400) >= 600, kw.get("mono", False), kw.get("serif", False)):
             self.text(x, y, ln, size, maxw=maxw, **kw)
             y += lh
         return y
+
+    def rule(self, y, x0=None, x1=None, heavy=False, col=None):
+        """Newspaper rule: heavy = a 3-unit bar over a hairline (the masthead / section rule), else a hairline."""
+        x0, x1, col = self.pad if x0 is None else x0, self.w - self.pad if x1 is None else x1, col or self.C["paper"]
+        if heavy:
+            self.add(f'<rect x="{x0:.1f}" y="{y:.1f}" width="{x1 - x0:.1f}" height="3" fill="{col}"/>')
+            self.add(f'<rect x="{x0:.1f}" y="{y + 6:.1f}" width="{x1 - x0:.1f}" height="1" fill="{col}"/>')
+            return y + 7
+        self.add(f'<rect x="{x0:.1f}" y="{y:.1f}" width="{x1 - x0:.1f}" height="1" fill="{col}"/>')
+        return y + 1
 
     def rect(self, x, y, w, h, fill, rx=6, stroke=None, dash=None, sw=1.0):
         st = f' stroke="{stroke}" stroke-width="{sw}"' if stroke else ""
@@ -157,13 +185,23 @@ class Canvas:
 
 
 # ------------------------------------------------------------------ vocabulary
+VENUES = ("third-party", "asrp-channel", "asrp-author-platform")  # tools/press_data.py VENUES, in drawing order
 T = {
     "en": {
         "kicker": "ASRP PRESS ARCHIVE",
         "asof": lambda f: f"As of {f['as_of']}: {f['pieces']} entries in the archive",
         "tp": "third-party", "ap": "ASRP publication", "tp_n": lambda n: f"{n} third-party pieces",
         "ap_n": lambda n: f"{n} ASRP publications",
-        "status": {"live": "filled: the original opens", "unverified": "hollow: not checked yet",
+        "venue": {"third-party": "Independent press", "asrp-channel": "ASRP's own channels",
+                  "asrp-author-platform": "ASRP authors on third-party platforms", None: "ASRP publication, site unknown"},
+        "venue_short": {"third-party": "independent press: a piece by another outlet", "asrp-channel": "ASRP's own channel",
+                        "asrp-author-platform": "ASRP author on a third-party platform", None: "ASRP publication, site unknown"},
+        "venue_note": {"third-party": "Written by other outlets about ASRP; kept as they wrote it.",
+                       "asrp-channel": "ASRP's own sites and accounts.",
+                       "asrp-author-platform": "Written by ASRP people on someone else's platform: not independent editorial coverage.",
+                       None: "ASRP publication whose original link names no site."},
+        "status_lead": "Link status:",
+        "status": {"live": "filled: the original opens", "unverified": "outline: not checked yet",
                    "not-found": "crossed: original not found"},
         "src": "Data: press-mentions/*/meta.yaml", "src_k": "Data: knowledge/findings, sources.yaml, claims.yaml",
         "fp": "data fingerprint",
@@ -175,6 +213,15 @@ T = {
         "asof": lambda f: f"На {f['as_of']}: в архиве {f['pieces']} {plural_ru(f['pieces'], 'запись', 'записи', 'записей')}",
         "tp": "третьи лица", "ap": "публикация ASRP", "tp_n": lambda n: f"материалов третьих лиц: {n}",
         "ap_n": lambda n: f"публикаций ASRP: {n}",
+        "venue": {"third-party": "Независимая пресса", "asrp-channel": "Собственные каналы ASRP",
+                  "asrp-author-platform": "Авторы ASRP на сторонних платформах", None: "Публикация ASRP, сайт неизвестен"},
+        "venue_short": {"third-party": "независимая пресса: материал другого издания", "asrp-channel": "собственный канал ASRP",
+                        "asrp-author-platform": "автор ASRP на сторонней платформе", None: "публикация ASRP, сайт неизвестен"},
+        "venue_note": {"third-party": "Написано другими изданиями об ASRP; хранится так, как они написали.",
+                       "asrp-channel": "Собственные сайты и аккаунты ASRP.",
+                       "asrp-author-platform": "Написано людьми ASRP на чужой площадке: не независимая редакционная публикация.",
+                       None: "Публикация ASRP, в ссылке на оригинал которой нет сайта."},
+        "status_lead": "Состояние ссылки:",
         "status": {"live": "залито: оригинал открывается", "unverified": "контур: ещё не проверено",
                    "not-found": "крест: оригинал не найден"},
         "src": "Данные: press-mentions/*/meta.yaml", "src_k": "Данные: knowledge/findings, sources.yaml, claims.yaml",
@@ -191,20 +238,23 @@ def fingerprint(obj) -> str:
 
 
 def header(cv: Canvas, lang: str, f: dict, title: str, sub: str) -> float:
-    """Hub header(): kicker, title, then the gold as-of line and the muted subtitle."""
-    pad, maxw = cv.pad, cv.w - 2 * cv.pad
-    cv.text(pad, 40, T[lang]["kicker"], 13, weight=700, fill=cv.C["accent"], spacing=1.2, maxw=maxw)
-    tsize = 26 if cv.w == DESKTOP_W else 21
-    y = cv.para(pad, 40 + tsize + 10, title, tsize, maxw, tsize + 6, weight=700)
-    a = 15 if cv.w == DESKTOP_W else 13
-    y = cv.para(pad, y + 2, T[lang]["asof"](f), a, maxw, a + 6, weight=700, fill=cv.C["implemented"])
-    return cv.para(pad, y, sub, 14 if cv.w == DESKTOP_W else 13, maxw, 20, fill=cv.C["muted"]) + 4
+    """Section head of the press layer: thick-and-thin rule, sepia kicker, serif title, sepia dateline (the archive's
+    as-of), muted subtitle. Returns the next baseline."""
+    pad, maxw, C = cv.pad, cv.w - 2 * cv.pad, cv.C
+    desktop = cv.w == DESKTOP_W
+    y = cv.rule(22, heavy=True)
+    cv.text(pad, y + 22, T[lang]["kicker"], 13, weight=700, fill=C["sepia"], spacing=1.6, maxw=maxw)
+    tsize = 28 if desktop else 22
+    y = cv.para(pad, y + 22 + tsize + 12, title, tsize, maxw, tsize + 6, weight=700, serif=True, fill=C["paper"])
+    a = 14 if desktop else 13
+    y = cv.para(pad, y + 2, T[lang]["asof"](f), a, maxw, a + 6, weight=700, fill=C["sepia"])
+    return cv.para(pad, y, sub, 14 if desktop else 13, maxw, 20, fill=C["muted"]) + 4
 
 
 def footer(cv: Canvas, lang: str, y: float, fp: str, src: str) -> float:
     pad = cv.pad
     s = f'{src} · {T[lang]["fp"]} {fp} · {GEN}'
-    cv.add(f'<line x1="{pad}" y1="{y:.1f}" x2="{cv.w - pad}" y2="{y:.1f}" stroke="{cv.C["border"]}"/>')
+    cv.rule(y, col=cv.C["border"])
     return cv.para(pad, y + 22, s, 13 if cv.w == DESKTOP_W else 12, cv.w - 2 * pad, 18, mono=True,
                    fill=cv.C["muted"]) + 4
 
@@ -214,77 +264,151 @@ def note(cv: Canvas, y: float, s: str, size=None) -> float:
     return cv.para(cv.pad, y, s, size, cv.w - 2 * cv.pad, size + 6, fill=cv.C["muted"])
 
 
+def _diamond(x, y, k, fill, extra=""):
+    return f'<path d="M{x:.1f} {y - k:.1f}L{x + k:.1f} {y:.1f}L{x:.1f} {y + k:.1f}L{x - k:.1f} {y:.1f}Z" fill="{fill}"{extra}/>'
+
+
+def _cross(C, x, y, d):
+    return (f'<path d="M{x - d:.1f} {y - d:.1f}L{x + d:.1f} {y + d:.1f}M{x + d:.1f} {y - d:.1f}L{x - d:.1f} {y + d:.1f}" '
+            f'stroke="{C["blocked"]}" stroke-width="1.8" stroke-linecap="round"/>')
+
+
+def glyph(C: dict, venue: str | None, x: float, y: float, r: float = 5.0, status: str = "live", bg: str | None = None) -> str:
+    """One piece centred at (x, y); shape and colour = venue, fill = link status.
+    third-party: a cyan clipping (a slip of newsprint, two type lines cut out); asrp-channel: a solid amber diamond;
+    asrp-author-platform: an amber diamond inside a grey host frame (ASRP text on someone else's platform);
+    None (ASRP publication, site unknown): a dashed amber diamond. Outline = not checked yet; red cross = not found."""
+    bg = bg or C["bg"]
+    live = status == "live"
+    if venue == "third-party":
+        w, h = 1.6 * r, 2.1 * r
+        x0, y0, col = x - w / 2, y - h / 2, C["accent"]
+        lw = max(1.0, r * 0.24)
+        body = (f'<rect x="{x0:.1f}" y="{y0:.1f}" width="{w:.1f}" height="{h:.1f}" rx="1" fill="{col}"/>' if live else
+                f'<rect x="{x0 + .7:.1f}" y="{y0 + .7:.1f}" width="{w - 1.4:.1f}" height="{h - 1.4:.1f}" rx="1" fill="{bg}" '
+                f'stroke="{col}" stroke-width="1.4"/>')
+        if status != "not-found":
+            ln = bg if live else col
+            for fy in (.5, .74):
+                body += (f'<path d="M{x0 + w * .22:.1f} {y0 + h * fy:.1f}H{x0 + w * .78:.1f}" stroke="{ln}" '
+                         f'stroke-width="{lw:.1f}"/>')
+        return body + (_cross(C, x, y, r * .62) if status == "not-found" else "")
+    col = C["implemented"]
+    if venue == "asrp-author-platform":
+        s = 2.3 * r
+        frame = (f'<rect x="{x - s / 2:.1f}" y="{y - s / 2:.1f}" width="{s:.1f}" height="{s:.1f}" rx="1.5" fill="{bg}" '
+                 f'stroke="{C["muted"]}" stroke-width="1.3"/>')
+        k = r * .82
+        inner = _diamond(x, y, k, col) if live else _diamond(x, y, k - .5, bg, f' stroke="{col}" stroke-width="1.3"')
+        return frame + inner + (_cross(C, x, y, r * .62) if status == "not-found" else "")
+    k = r * 1.25
+    if venue is None:
+        return _diamond(x, y, k - .6, bg, f' stroke="{col}" stroke-width="1.4" stroke-dasharray="2 1.6"')
+    out = _diamond(x, y, k, col) if live else _diamond(x, y, k - .6, bg, f' stroke="{col}" stroke-width="1.6"')
+    return out + (_cross(C, x, y, r * .62) if status == "not-found" else "")
+
+
 def mark(C: dict, attribution: str, x: float, y: float, r: float = 5.0, status: str = "live", bg: str | None = None) -> str:
-    """One piece centred at (x, y). Shape and colour = attribution (third-party: cyan circle; ASRP publication: amber
-    diamond); fill = link status (filled: the original opens; hollow: not checked yet; crossed: not found)."""
-    col = C["accent"] if attribution == "third-party" else C["implemented"]
-    if attribution == "third-party":
-        shape = lambda fill, extra="": f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{fill}"{extra}/>'  # noqa: E731
-    else:
-        k = r * 1.25
-        shape = lambda fill, extra="": (f'<path d="M{x:.1f} {y - k:.1f}L{x + k:.1f} {y:.1f}L{x:.1f} {y + k:.1f}'  # noqa: E731
-                                        f'L{x - k:.1f} {y:.1f}Z" fill="{fill}"{extra}/>')
-    if status == "live":
-        return shape(col)
-    out = shape(bg or C["bg"], f' stroke="{col}" stroke-width="1.6"')
-    if status == "not-found":
-        d = r * 0.62
-        out += (f'<path d="M{x - d:.1f} {y - d:.1f}L{x + d:.1f} {y + d:.1f}M{x + d:.1f} {y - d:.1f}L{x - d:.1f} {y + d:.1f}" '
-                f'stroke="{C["blocked"]}" stroke-width="1.8"/>')
-    return out
+    """Glyph by attribution only (no venue known): third-party = clipping, ASRP publication = solid amber diamond."""
+    return glyph(C, "third-party" if attribution == "third-party" else "asrp-channel", x, y, r, status, bg)
 
 
-def chip(cv: Canvas, x: float, y: float, label: str, col: str, glyph: str | None = None, size: int = 14) -> float:
+def tick(C: dict, x: float, y: float, col: str) -> str:
+    """A drawn check mark (fonts may lack the character), 11 units wide, baseline-aligned at (x, y)."""
+    return (f'<path d="M{x:.1f} {y - 5:.1f}L{x + 4:.1f} {y - 1:.1f}L{x + 11:.1f} {y - 10:.1f}" fill="none" stroke="{col}" '
+            f'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+def chip(cv: Canvas, x: float, y: float, label: str, col: str, glyph_: str | None = None, size: int = 14) -> float:
     """build_visuals.legend_chips(): a 30-unit pill, rx 15, stroke at .65 opacity, glyph inside. Returns its width."""
-    wc = text_w(label, size, True) + (44 if glyph else 28)
+    wc = text_w(label, size, True) + (44 if glyph_ else 28)
     cv.add(f'<rect x="{x:.0f}" y="{y:.0f}" width="{wc:.0f}" height="30" rx="15" fill="{cv.C["bg"]}" '
            f'stroke="{col}" stroke-opacity=".65" stroke-width="1.4"/>')
-    if glyph:
-        cv.add(mark(cv.C, glyph, x + 17, y + 15, 5))
-    cv.text(x + (30 if glyph else 14), y + 20, label, size, weight=700, fill=col, maxw=wc - 20)
+    if glyph_:
+        cv.add(glyph(cv.C, glyph_, x + 17, y + 15, 5))
+    cv.text(x + (30 if glyph_ else 14), y + 20, label, size, weight=700, fill=col, maxw=wc - 20)
     return wc
 
 
-def legend(cv: Canvas, lang: str, y: float) -> float:
-    """Attribution shapes and status fills, with words; flows onto as many lines as needed. Returns the next baseline."""
-    t, size, x0 = T[lang], 13, cv.pad
+def legend(cv: Canvas, lang: str, y: float, venues=VENUES) -> float:
+    """Venue glyphs on the first line(s); then, on a row of its own led by "Link status:", each status drawn in both
+    glyph families (clipping and framed diamond), since status applies to every venue. Returns the next baseline."""
+    t, size, x0, C = T[lang], 13, cv.pad, cv.C
     maxw, cx = cv.w - 2 * cv.pad, x0
-    items = [("third-party", "live", t["tp"]), ("asrp-publication", "live", t["ap"])] + \
-            [("third-party", s, t["status"][s]) for s in ("live", "unverified", "not-found")]
-    for i, (a, s, lab) in enumerate(items):
-        w = 18 + text_w(lab, size) + 22
+    for v in venues:
+        lab = t["venue"][v]
+        w = 20 + text_w(lab, size, True) + 22
         if cx + w > x0 + maxw and cx > x0:
-            cx, y = x0, y + 22
-        cv.add(mark(cv.C, a, cx + 6, y - 4.5, 5.5, s))
-        cv.text(cx + 18, y, lab, size, fill=cv.C["text"] if i < 2 else cv.C["muted"], weight=700 if i < 2 else 400)
+            cx, y = x0, y + 24
+        cv.add(glyph(C, v, cx + 7, y - 4.5, 5.5))
+        if 20 + text_w(lab, size, True) > maxw:
+            y = cv.para(cx + 20, y, lab, size, maxw - 20, 19, weight=700, fill=C["text"]) - 19
+            cx = x0 + maxw
+            continue
+        cv.text(cx + 20, y, lab, size, weight=700, fill=C["text"], maxw=maxw - (cx - x0) - 20)
         cx += w
-    return y + 26
+    y += 26
+    lead = t["status_lead"]
+    cx = x0 + cv.text(x0, y, lead, size, weight=700, fill=C["muted"]) + 12
+    for st in STATUS_ORDER:
+        lab = t["status"][st]
+        w = 38 + text_w(lab, size) + 22
+        if cx + w > x0 + maxw:
+            cx, y = x0, y + 24
+        cv.add(glyph(C, "third-party", cx + 6, y - 4.5, 5.5, st) + glyph(C, "asrp-author-platform", cx + 22, y - 4.5, 5.5, st))
+        cv.text(cx + 36, y, lab, size, fill=C["muted"], maxw=maxw - (cx - x0) - 36)
+        cx += w
+    return y + 28
 
 
-# ------------------------------------------------------------------ hero banner (build_visuals.hero / hero_mobile)
+# ------------------------------------------------------------------ hero banner: the fold
 HERO = {
     "en": {"kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP", "title": "Press Archive", "mark": "ASRP",
-           "sub": "Press coverage of ASRP and pieces by ASRP authors, kept for the record",
-           "tot": lambda f: f"{f['pieces']} entries · {f['outlets_confirmed']} outlets", "asof": lambda f: f"As of {f['as_of']}",
-           "nodate": "no date", "undated": lambda n: f"{n} {'entry' if n == 1 else 'entries'} without a date",
-           "lane_tp": "third-party ↑", "lane_ap": "ASRP publication ↓",
-           "desc": lambda f, rows, und: (
+           "sub": "What other outlets wrote about ASRP sits above the fold; what ASRP people wrote sits below it. Kept for the record.",
+           "dateline": lambda f: f"{f['pieces']} ENTRIES · {f['outlets_confirmed']} OUTLETS · {f['date_first']} – {f['date_last']}",
+           "dateline_1": lambda f: f"{f['pieces']} ENTRIES · {f['outlets_confirmed']} OUTLETS",
+           "dateline_2": lambda f: f"{f['date_first']} – {f['date_last']}",
+           "asof": lambda f: f"AS OF {f['as_of']}",
+           "above_s": "ABOVE THE FOLD · OTHER OUTLETS", "below_s": "BELOW THE FOLD · ASRP PEOPLE",
+           "index": "IN THIS ARCHIVE", "nodate": "no date",
+           "idx": {"third-party": "pieces by other outlets: independent press", "asrp-channel": "on ASRP's own channels",
+                   "asrp-author-platform": "by ASRP authors on third-party platforms", None: "ASRP publications, site unknown"},
+           "bracket": lambda n: f"{n} ASRP publications: not independent editorial coverage",
+           "undated": lambda n: f"Entries without a date: {n} (independent press); not drawn in this version",
+           "desc": lambda f, rows, und, vrows, vund: (
                f"ASRP Press Archive. As of {f['as_of']} (latest link check recorded in the entries): {f['pieces']} entries from "
-               f"{f['outlets_confirmed']} outlets, {f['date_first']} to {f['date_last']}: {f['attribution']['third-party']} third-party pieces "
-               f"(cyan circles above the line) and {f['attribution']['asrp-publication']} ASRP publications (amber diamonds below it). "
+               f"{f['outlets_confirmed']} outlets, {f['date_first']} to {f['date_last']}, drawn as a front page with a fold line. "
+               f"Above the fold: {f['attribution']['third-party']} third-party pieces by other outlets (cyan clippings). "
+               f"Below it: {f['attribution']['asrp-publication']} ASRP publications, not independent editorial coverage: "
+               f"{f['venue']['asrp-channel']} on ASRP's own channels (solid amber diamonds) and {f['venue']['asrp-author-platform']} "
+               "by ASRP authors on third-party platforms (amber diamonds in a grey frame). "
                "By year, third-party · ASRP publication: " + "; ".join(f"{y}: {a} · {b}" for y, a, b in rows)
-               + (f"; no date: {und[0]} · {und[1]}" if sum(und) else "") + ".")},
+               + (f"; no date: {und[0]} · {und[1]}" if sum(und) else "") + ". "
+               "ASRP publications by year, own channel · ASRP author on a third-party platform: "
+               + "; ".join(f"{y}: {a} · {b}" for y, a, b in vrows) + (f"; no date: {vund[0]} · {vund[1]}" if sum(vund) else "") + ".")},
     "ru": {"kicker": "ПЕРСПЕКТИВНЫЕ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ РАЗРАБОТКИ", "title": "Архив прессы", "mark": "ПНИР",
-           "sub": "Материалы прессы об ASRP и публикации авторов ASRP, сохранённые для архива",
-           "tot": lambda f: f"записей: {f['pieces']} · изданий: {f['outlets_confirmed']}", "asof": lambda f: f"На {f['as_of']}",
-           "nodate": "без даты", "undated": lambda n: f"{n} {plural_ru(n, 'запись', 'записи', 'записей')} без даты",
-           "lane_tp": "третьи лица ↑", "lane_ap": "публикации ASRP ↓",
-           "desc": lambda f, rows, und: (
+           "sub": "Что писали об ASRP другие издания — над сгибом; что писали люди ASRP — под ним. Сохранено для архива.",
+           "dateline": lambda f: f"ЗАПИСЕЙ {f['pieces']} · ИЗДАНИЙ {f['outlets_confirmed']} · {f['date_first']} – {f['date_last']}",
+           "dateline_1": lambda f: f"ЗАПИСЕЙ {f['pieces']} · ИЗДАНИЙ {f['outlets_confirmed']}",
+           "dateline_2": lambda f: f"{f['date_first']} – {f['date_last']}",
+           "asof": lambda f: f"НА {f['as_of']}",
+           "above_s": "НАД СГИБОМ · ДРУГИЕ ИЗДАНИЯ", "below_s": "ПОД СГИБОМ · ЛЮДИ ASRP",
+           "index": "В АРХИВЕ", "nodate": "без даты",
+           "idx": {"third-party": "материалы других изданий: независимая пресса", "asrp-channel": "на собственных каналах ASRP",
+                   "asrp-author-platform": "авторов ASRP на сторонних платформах", None: "публикации ASRP, сайт неизвестен"},
+           "bracket": lambda n: f"Публикации ASRP ({n}): не независимые редакционные публикации",
+           "undated": lambda n: f"Записей без даты: {n} (независимая пресса); в этой версии рисунка их нет",
+           "desc": lambda f, rows, und, vrows, vund: (
                f"Архив прессы ASRP. На {f['as_of']} (последняя проверка ссылок, записанная в записях): записей — {f['pieces']}, "
-               f"изданий — {f['outlets_confirmed']}, с {f['date_first']} по {f['date_last']}: материалов третьих лиц — "
-               f"{f['attribution']['third-party']} (голубые круги над линией), публикаций ASRP — {f['attribution']['asrp-publication']} "
-               "(янтарные ромбы под ней). По годам, третьи лица · публикации ASRP: " + "; ".join(f"{y}: {a} · {b}" for y, a, b in rows)
-               + (f"; без даты: {und[0]} · {und[1]}" if sum(und) else "") + ".")},
+               f"изданий — {f['outlets_confirmed']}, с {f['date_first']} по {f['date_last']}; нарисовано как первая полоса газеты с линией сгиба. "
+               f"Над сгибом: материалы третьих лиц, других изданий — {f['attribution']['third-party']} (голубые вырезки). "
+               f"Под ним: публикации ASRP — {f['attribution']['asrp-publication']}, не независимые редакционные публикации: "
+               f"на собственных каналах ASRP — {f['venue']['asrp-channel']} (залитые янтарные ромбы), авторов ASRP на сторонних "
+               f"платформах — {f['venue']['asrp-author-platform']} (янтарные ромбы в серой рамке). "
+               "По годам, третьи лица · публикации ASRP: " + "; ".join(f"{y}: {a} · {b}" for y, a, b in rows)
+               + (f"; без даты: {und[0]} · {und[1]}" if sum(und) else "") + ". "
+               "Публикации ASRP по годам, собственный канал · автор ASRP на сторонней платформе: "
+               + "; ".join(f"{y}: {a} · {b}" for y, a, b in vrows) + (f"; без даты: {vund[0]} · {vund[1]}" if sum(vund) else "") + ".")},
 }
 
 
@@ -295,235 +419,331 @@ def _years(f):
     return rows, und
 
 
-def _beam(cv, x0, x1, axis_y, slots, pitch, cols, r):
-    """One mark per entry: third-party above the axis, ASRP publications below, `cols` per row. Returns (top, bottom, cw)."""
+def _venue_years(f, pieces):
+    """{year or None: [pieces in drawing order]} over the years of f['attribution_by_year'], and the ASRP split rows."""
+    years = [y for y in f["attribution_by_year"] if y != "none"]
+    slots = {y: [] for y in years}
+    for p in pieces:
+        slots.setdefault(p["date"][:4] if p["date"] else None, []).append(p)
+    if None in slots and not slots[None]:
+        del slots[None]
+    rank = {v: i for i, v in enumerate(VENUES + (None,))}
+    for k in slots:
+        slots[k].sort(key=lambda p: (rank[p["venue"]], p["date"] or "", p["slug"]))
+    cnt = lambda ps, v: sum(p["venue"] == v for p in ps)  # noqa: E731
+    vrows = [(y, cnt(slots[y], "asrp-channel"), cnt(slots[y], "asrp-author-platform")) for y in years]
+    vund = (cnt(slots.get(None, []), "asrp-channel"), cnt(slots.get(None, []), "asrp-author-platform"))
+    return slots, vrows, vund
+
+
+def _fold(cv, x0, x1, label_y, slots, cols, px, py, r, labels, tab_size, nodate):
+    """The fold chart. Third-party clippings stack up from the fold, ASRP diamonds hang below it; one glyph per entry,
+    `cols` per row; the year sits on the fold in a tab; counts over / under each stack. Returns the bottom baseline."""
     C = cv.C
-    cw = (x1 - x0) / len(slots)
-    cv.add(f'<line x1="{x0}" y1="{axis_y:.1f}" x2="{x1}" y2="{axis_y:.1f}" stroke="{C["border"]}" stroke-width="2"/>')
-    top = bot = axis_y
-    for i, (_, n_tp, n_ap, dashed) in enumerate(slots):
+    keys = list(slots)
+    above = {k: [p for p in slots[k] if p["venue"] == "third-party"] for k in keys}
+    below = {k: [p for p in slots[k] if p["venue"] != "third-party"] for k in keys}
+    rows_a = max(math.ceil(len(v) / cols) for v in above.values())
+    rows_b = max(math.ceil(len(v) / cols) for v in below.values())
+    cv.text(x0, label_y, labels[0], tab_size, weight=700, fill=C["accent"], spacing=1.2, maxw=x1 - x0)
+    first = tab_size / 2 + 9 + r * 1.3  # centre of the first row: clear of the year tab
+    fold = label_y + 10 + tab_size + 7 + r * 1.3 + (rows_a - 1) * py + first
+    cw = (x1 - x0) / len(keys)
+    cv.add(f'<path d="M{x0:.1f} {fold:.1f}H{x1:.1f}" stroke="{C["sepia"]}" stroke-width="1.5" stroke-dasharray="7 4"/>')
+    for i, k in enumerate(keys):
         cx = x0 + cw * (i + .5)
-        for a, n, sgn in (("third-party", n_tp, -1), ("asrp-publication", n_ap, 1)):
-            for k in range(n):
-                rr, cc = divmod(k, cols)
-                mx, my = cx + (cc - (cols - 1) / 2) * pitch, axis_y + sgn * (r + 9 + rr * pitch)
-                if dashed:
-                    cv.add(f'<circle cx="{mx:.1f}" cy="{my:.1f}" r="{r - .4:.1f}" fill="none" stroke="{C["accent"]}" '
-                           f'stroke-width="1.6" stroke-dasharray="2.5 2"/>')
-                else:
-                    cv.add(mark(C, a, mx, my, r))
-                top, bot = min(top, my - r * 1.25), max(bot, my + r * 1.25)
-        cv.add(f'<line x1="{cx:.1f}" y1="{axis_y - 4:.1f}" x2="{cx:.1f}" y2="{axis_y + 4:.1f}" stroke="{C["border"]}" stroke-width="2"/>')
-    return top, bot, cw
+        for grp, sgn, col in ((above[k], -1, C["accent"]), (below[k], 1, C["implemented"])):
+            for j, p in enumerate(grp):
+                rr, cc = divmod(j, cols)
+                in_row = min(cols, len(grp) - rr * cols)  # a short row is centred on its column
+                mx, my = cx + (cc - (in_row - 1) / 2) * px, fold + sgn * (first + rr * py)
+                cv.add(glyph(C, p["venue"], mx, my, r, "live", None))
+            if grp:
+                n_rows = math.ceil(len(grp) / cols)
+                edge = fold + sgn * (first + (n_rows - 1) * py + r * 1.3)
+                cv.text(cx, edge - 7 if sgn < 0 else edge + tab_size + 4, str(len(grp)), tab_size, anchor="middle",
+                        weight=700, fill=col)
+        lab = k if k else nodate
+        tw = text_w(lab, tab_size, True, True) + 14
+        cv.rect(cx - tw / 2, fold - tab_size / 2 - 5, tw, tab_size + 10, C["panel"], rx=4, stroke=C["border"])
+        cv.text(cx, fold + tab_size * .36, lab, tab_size, anchor="middle", weight=700, mono=True,
+                fill=C["paper"] if k else C["muted"])
+    depth = lambda k: fold + first + (max(1, math.ceil(len(below[k]) / cols)) - 1) * py + r * 1.3 + tab_size + 4  # noqa: E731
+    bottom = max(depth(k) for k in keys)
+    lw = text_w(labels[1], tab_size, True) + 1.2 * len(labels[1])
+    spanned = [k for i, k in enumerate(keys) if x0 + cw * i < x0 + lw]  # the label sits just under the columns it spans
+    ly = max(depth(k) for k in spanned) + 26
+    cv.text(x0, ly, labels[1], tab_size, weight=700, fill=C["implemented"], spacing=1.2, maxw=x1 - x0)
+    return max(bottom, ly)
 
 
-def banner(f: dict, lang: str, w: int) -> str:
-    t, rows, und = HERO[lang], *_years(f)
+def _index(cv, lang, f, x, y, wbox, num, lab, r, venues):
+    """The index box: one line per venue (glyph, serif count, label), the two ASRP lines under an amber bracket and its
+    caption, a dashed fold between independent and ASRP. Draws its own panel. Returns its bottom."""
+    t, C = HERO[lang], cv.C
+    start = len(cv.els)
+    pad_i = 18 if cv.w == DESKTOP_W else 14
+    yy = y + 28
+    cv.text(x + pad_i, yy, t["index"], 13 if cv.w == DESKTOP_W else 12, weight=700, fill=C["sepia"], spacing=1.4)
+    yy += 16
+    nx = x + pad_i + 2 * r + 12 + text_w("00", num, serif=True)
+    lx, lw = nx + 12, x + wbox - pad_i - (nx + 12)
+    asrp_top = asrp_bot = None
+    lsz = 14 if cv.w == DESKTOP_W else 13
+    for v in venues:
+        if v != "third-party" and asrp_top is None:
+            yy += 4
+            cv.add(f'<path d="M{x + pad_i:.1f} {yy:.1f}H{x + wbox - pad_i:.1f}" stroke="{C["sepia"]}" stroke-width="1.2" '
+                   f'stroke-dasharray="7 4"/>')
+            yy += 6
+            asrp_top = yy
+        n = f["venue"].get(v, 0) if v else 0
+        lines = wrap(t["idx"][v], lsz, lw, True)
+        hh = max(num + 10, len(lines) * (lsz + 5) + 8)
+        base = yy + 10 + num * .8
+        cv.add(glyph(C, v, x + pad_i + r + 4, base - num * .32, r))
+        cv.text(nx, base, str(n), num, weight=700, serif=True, anchor="end", fill=C["paper"])
+        ly = yy + 10 + (hh - 8 - len(lines) * (lsz + 5)) / 2 + lsz
+        for ln in lines:
+            cv.text(lx, ly, ln, lsz, weight=700, fill=C["accent"] if v == "third-party" else C["implemented"], maxw=lw)
+            ly += lsz + 5
+        yy += hh + 4
+        if v != "third-party":
+            asrp_bot = yy
+    if asrp_top is not None:
+        cv.add(f'<path d="M{x + 9:.1f} {asrp_top + 4:.1f}V{asrp_bot - 4:.1f}" stroke="{C["implemented"]}" stroke-width="3" '
+               f'stroke-linecap="round"/>')
+        n_ap = f["attribution"]["asrp-publication"]
+        yy = cv.para(x + pad_i, yy + 12, t["bracket"](n_ap), lsz - 1, wbox - 2 * pad_i, lsz + 4, fill=C["implemented"]) - 4
+    bottom = yy + 14
+    cv.els.insert(start, f'<rect x="{x:.1f}" y="{y:.1f}" width="{wbox:.1f}" height="{bottom - y:.1f}" rx="12" '
+                         f'fill="{C["panel"]}" stroke="{C["border"]}"/>')
+    return bottom
+
+
+def banner(f: dict, pieces: list, lang: str, w: int) -> str:
+    t, (rows, und) = HERO[lang], _years(f)
+    slots, vrows, vund = _venue_years(f, pieces)
+    venues = [v for v in VENUES + (None,) if any(p["venue"] == v for p in pieces)]
     cv = Canvas(w)
-    C = cv.C
+    C, pad = cv.C, cv.pad
     desktop = w == DESKTOP_W
-    rows_tp = max([a for _, a, _ in rows] + [und[0]])
-    rows_ap = max([b for _, _, b in rows] + [und[1]])
+    maxw = w - 2 * pad
     if desktop:
-        slots = [(y, a, b, False) for y, a, b in rows] + ([(None, und[0], und[1], True)] if sum(und) else [])
-        x0, x1, pitch, r, lab = 36, 540, 13, 4.6, 13
-        lane_y = 44
-        axis = lane_y + 12 + math.ceil(rows_tp / 3) * pitch + 4
+        cv.text(pad, 40, t["kicker"], 13, weight=700, fill=C["sepia"], spacing=1.6, maxw=maxw - 80)
+        cv.text(w - pad, 40, t["mark"], 15, anchor="end", weight=700, fill=C["accent"])
+        y = cv.rule(52, heavy=True)
+        tw = cv.text(pad, y + 64, t["title"], 60, weight=700, serif=True, fill=C["paper"])
+        sx = pad + tw + 36
+        cv.para(sx, y + 28, t["sub"], 15, w - pad - sx, 21, fill=C["muted"])
+        y = cv.rule(y + 88)
+        cv.text(pad, y + 19, t["dateline"](f), 13, mono=True, fill=C["text"], maxw=maxw - 190)
+        cv.text(w - pad, y + 19, t["asof"](f), 13, mono=True, weight=700, fill=C["sepia"], anchor="end")
+        y = cv.rule(y + 29)
+        ck = [k for k in slots]
+        chart_bottom = _fold(cv, pad, 622, y + 36, {k: slots[k] for k in ck}, 4, 17, 17, 5.4,
+                             (t["above_s"], t["below_s"]), 13, t["nodate"])
+        box_bottom = _index(cv, lang, f, 652, y + 22, w - pad - 652, 30, 14, 7, venues)
+        h = max(chart_bottom, box_bottom) + 26
     else:
-        slots = [(y, a, b, False) for y, a, b in rows]
-        x0, x1, pitch, r, lab = cv.pad, w - cv.pad, 11, 3.9, 12
-        # head first on the phone: mark, kicker, title, subtitle
-        cv.text(w - cv.pad, 34, t["mark"], 15, anchor="end", weight=700, fill=C["accent"])
+        kl = wrap(t["kicker"], 13, maxw - 60 - 1.2 * 50, True)
         y = 34
-        for ln in wrap(t["kicker"], 13, w - 2 * cv.pad - 60, True):
-            cv.text(cv.pad, y, ln, 13, weight=700, fill=C["accent2"], spacing=1.2, maxw=w - 2 * cv.pad - 50)
+        for ln in kl:
+            cv.text(pad, y, ln, 13, weight=700, fill=C["sepia"], spacing=1.2, maxw=maxw - 50)
             y += 19
-        cv.text(cv.pad, y + 30, t["title"], 34, weight=700)
-        y = cv.para(cv.pad, y + 58, t["sub"], 14, w - 2 * cv.pad, 19, fill=C["muted"])
-        lane_y = y + 12
-        axis = lane_y + 12 + math.ceil(rows_tp / 3) * pitch + 4
-    top, bot, cw = _beam(cv, x0, x1, axis, slots, pitch, 3, r)
-    # lane labels sit just above the tallest stack and just below the deepest one
-    cv.text(x0, top - 6, t["lane_tp"], lab, weight=700, fill=C["accent"])
-    for i, (y_, a, b, _) in enumerate(slots):
-        cx = x0 + cw * (i + .5)
-        cv.text(cx, bot + 18, str(y_) if y_ else t["nodate"], lab, anchor="middle", weight=700 if y_ else 400, fill=C["text"] if y_ else C["muted"])
-        cv.text(cx, bot + 18 + lab + 5, f"{a} · {b}", lab, anchor="middle", fill=C["muted"])
-    yb = bot + 18 + 2 * (lab + 5)
-    cv.text(x0, yb + 4, t["lane_ap"], lab, weight=700, fill=C["implemented"])
-    yb += 4
-    if desktop:
-        xr = 588
-        y = 64
-        for ln in wrap(t["kicker"], 14, w - xr - 24 - 70, True):
-            cv.text(xr, y, ln, 14, weight=700, fill=C["accent2"], spacing=1.5)
-            y += 20
-        cv.text(xr, y + 34, t["title"], 44, weight=700)
-        y += 64
-        y = cv.para(xr, y, t["sub"], 16, w - xr - 28, 21, fill=C["muted"])
-        y += 6
-        x = xr
-        items = [(T[lang]["tp_n"](f["attribution"]["third-party"]), C["accent"], "third-party"),
-                 (T[lang]["ap_n"](f["attribution"]["asrp-publication"]), C["implemented"], "asrp-publication"),
-                 (t["tot"](f), C["text"], None), (t["asof"](f), C["muted"], None)]
-        for label, col, g in items:
-            wc = text_w(label, 14, True) + (44 if g else 28)
-            if x > xr and x + wc > w - 24:
-                x, y = xr, y + 40
-            x += chip(cv, x, y, label, col, g) + 10
-        cv.text(w - 28, 40, t["mark"], 15, anchor="end", weight=700, fill=C["accent"])
-        h = max(340, yb + 26, y + 30 + 26)
-    else:
-        y = yb + 14
-        if sum(und):
-            y = cv.para(cv.pad, y + 6, t["undated"](sum(und)), 12, w - 2 * cv.pad, 18, fill=C["muted"]) - 4
-        y += 4
-        for label, col, g in ((T[lang]["tp_n"](f["attribution"]["third-party"]), C["accent"], "third-party"),
-                              (T[lang]["ap_n"](f["attribution"]["asrp-publication"]), C["implemented"], "asrp-publication")):
-            chip(cv, cv.pad, y, label, col, g)
-            y += 38
-        y = cv.para(cv.pad, y + 14, f"{t['tot'](f)} · {t['asof'](f)}", 13, w - 2 * cv.pad, 19, weight=700, fill=C["muted"])
-        h = y + 4
-    return cv.svg(h, f"ASRP {t['title']}" if lang == "en" else f"{t['title']} ASRP", t["desc"](f, rows, und), lang)
+        cv.text(w - pad, 34, t["mark"], 15, anchor="end", weight=700, fill=C["accent"])
+        y = cv.rule(y - 6, heavy=True)
+        cv.text(pad, y + 48, t["title"], 37, weight=700, serif=True, fill=C["paper"], maxw=maxw)
+        y = cv.para(pad, y + 76, t["sub"], 14, maxw, 20, fill=C["muted"]) - 6
+        y = cv.rule(y + 8)
+        cv.text(pad, y + 19, t["dateline_1"](f), 12, mono=True, fill=C["text"], maxw=maxw)
+        cv.text(pad, y + 37, t["dateline_2"](f), 12, mono=True, fill=C["text"], maxw=maxw)
+        cv.text(w - pad, y + 37, t["asof"](f), 12, mono=True, weight=700, fill=C["sepia"], anchor="end")
+        y = cv.rule(y + 47)
+        dated = {k: v for k, v in slots.items() if k}
+        y = _fold(cv, pad, w - pad, y + 32, dated, 3, 13, 14, 4.2, (t["above_s"], t["below_s"]), 12, t["nodate"])
+        n_und = sum(und)
+        if n_und:
+            y = cv.para(pad, y + 22, t["undated"](n_und), 12, maxw, 17, fill=C["muted"]) - 17
+        y = _index(cv, lang, f, pad, y + 20, maxw, 26, 13, 6, venues)
+        h = y + 20
+    title = f"ASRP {t['title']}" if lang == "en" else f"{t['title']} ASRP"
+    return cv.svg(h, title, t["desc"](f, rows, und, vrows, vund), lang)
 
 
-# ------------------------------------------------------------------ outlets x languages (prototype, M5.1)
+# ------------------------------------------------------------------ outlets x languages, one section per venue
 OL = {
     "en": {"title": "Which outlets the pieces come from, and in which language",
-           "sub": "One row per outlet (the site of the original). One mark per piece.",
+           "sub": "One section per kind of venue, one row per outlet (the site of the original), one glyph per piece.",
            "col_outlet": "Outlet", "lang": {"ru": "In Russian", "en": "In English"}, "col_n": "Pieces",
-           "col_ap": "ASRP publication", "notfound": "outlet of the original not found",
+           "notfound": "outlet of the original not found",
+           "n": lambda n: f"{n} {'piece' if n == 1 else 'pieces'}",
            "one_each": lambda k: f"One piece each ({k} outlets)", "total": lambda f: (
-               f"Third-party {f['attribution']['third-party']} · ASRP publication {f['attribution']['asrp-publication']}"),
+               f"Independent press {f['venue']['third-party']} · ASRP's own channels {f['venue']['asrp-channel']} · "
+               f"ASRP authors on third-party platforms {f['venue']['asrp-author-platform']}"),
+           "two_sections": lambda lst: f"An outlet can sit in two sections: {lst}.",
            "platform_note": lambda lst: f"Platforms where many authors publish, one row each: {lst}.",
            "mirror_note": "qje.su: the original is read at its mirror phasetoday.com.",
            "short": {"ru": "RU", "en": "EN"}},
     "ru": {"title": "Из каких изданий материалы и на каком языке",
-           "sub": "Одна строка — одно издание (сайт оригинала). Одна отметка — один материал.",
+           "sub": "Раздел — вид площадки, строка — издание (сайт оригинала), значок — материал.",
            "col_outlet": "Издание", "lang": {"ru": "На русском", "en": "На английском"}, "col_n": "Всего",
-           "col_ap": "Публикация ASRP", "notfound": "издание оригинала не найдено",
+           "notfound": "издание оригинала не найдено",
+           "n": lambda n: f"{n} {plural_ru(n, 'материал', 'материала', 'материалов')}",
            "one_each": lambda k: f"По одному материалу ({k} {plural_ru(k, 'издание', 'издания', 'изданий')})", "total": lambda f: (
-               f"Третьи лица {f['attribution']['third-party']} · публикация ASRP {f['attribution']['asrp-publication']}"),
+               f"Независимая пресса {f['venue']['third-party']} · собственные каналы ASRP {f['venue']['asrp-channel']} · "
+               f"авторы ASRP на сторонних платформах {f['venue']['asrp-author-platform']}"),
+           "two_sections": lambda lst: f"Одно издание может стоять в двух разделах: {lst}.",
            "platform_note": lambda lst: f"Площадки, где публикуется много авторов, — одной строкой каждая: {lst}.",
            "mirror_note": "qje.su: оригинал читается на зеркале phasetoday.com.",
            "short": {"ru": "RU", "en": "EN"}},
 }
 PLATFORMS = {"habr.com", "youtube.com", "dzen.ru", "linkedin.com", "astanahub.com"}
 SAME_NAME = "same-name-check"
+STATUS_ORDER = ("live", "unverified", "not-found")
 
 
 def _order(ps):
-    return sorted(ps, key=lambda p: (ATTR.index(p["attribution"]), ("live", "unverified", "not-found").index(p["status"]),
-                                     p["date"] or "", p["slug"]))
+    return sorted(ps, key=lambda p: (STATUS_ORDER.index(p["status"]), p["date"] or "", p["slug"]))
 
 
-def outlet_groups(f, pieces):
-    """[(row, pieces)] in the order of f['by_outlet'] (most pieces first; the not-found row last)."""
+def outlet_groups(f, pieces, venue="all"):
+    """[(row, pieces)] in the order of f['by_outlet'] (most pieces first; the not-found row last); with a venue, only
+    that venue's pieces."""
     g = {}
     for p in pieces:
-        g.setdefault(p["row"] or "not-found", []).append(p)
-    order = [r for r in f["by_outlet"] if r != "not-found"] + (["not-found"] if "not-found" in g else [])
-    return [(r, _order(g[r])) for r in order]
+        if venue == "all" or p["venue"] == venue:
+            g.setdefault(p["row"] or "not-found", []).append(p)
+    order = sorted((r for r in g if r != "not-found"), key=lambda r: (-len(g[r]), list(f["by_outlet"]).index(r)
+                                                                       if r in f["by_outlet"] else 999, r))
+    return [(r, _order(g[r])) for r in order + (["not-found"] if "not-found" in g else [])]
+
+
+def _section_head(cv, lang, y, v, n):
+    """Section rule, glyph, serif section title, count at the right, the venue's one-line note. Returns the next y."""
+    t, C = T[lang], cv.C
+    desktop = cv.w == DESKTOP_W
+    col = C["accent"] if v == "third-party" else C["implemented"]
+    y = cv.rule(y, heavy=True, col=col)
+    tz = 19 if desktop else 16
+    right = OL[lang]["n"](n)
+    rw = text_w(right, 14 if desktop else 13, True)
+    base = y + 13 + tz * .35 + 6
+    cv.add(glyph(C, v, cv.pad + 7, base - tz * .35, 6 if desktop else 5.5))
+    cv.text(cv.w - cv.pad, base, right, 14 if desktop else 13, weight=700, fill=col, anchor="end")
+    base = cv.para(cv.pad + 22, base, t["venue"][v], tz, cv.w - 2 * cv.pad - rw - 34, tz + 5, weight=700, serif=True,
+                   fill=C["paper"]) - tz - 5
+    y = base + (22 if desktop else 20)
+    return cv.para(cv.pad, y, t["venue_note"][v], 13 if desktop else 12, cv.w - 2 * cv.pad, 18, fill=C["muted"]) - 6
 
 
 def outlets(f: dict, pieces: list, lang: str, w: int) -> str:
     t, cv = OL[lang], Canvas(w)
     C = cv.C
+    desktop = w == DESKTOP_W
     langs = [l for l in ("ru", "en") if any(p["language"] == l for p in pieces)]
     if any(p["language"] not in ("ru", "en") for p in pieces):
         raise LayoutError("a piece language has no column: " + ", ".join(sorted({p["language"] for p in pieces} - {"ru", "en"})))
-    groups = outlet_groups(f, pieces)
-    sn = {r for r, g in groups if any(SAME_NAME in (p.get("tags") or []) for p in g)}
+    venues = [v for v in VENUES + (None,) if any(p["venue"] == v for p in pieces)]
+    sections = [(v, outlet_groups(f, pieces, v)) for v in venues]
+    sn = {r for _, gs in sections for r, g in gs if any(SAME_NAME in (p.get("tags") or []) for p in g)}
     name = lambda r: (t["notfound"] if r == "not-found" else r + (" *" if r in sn else ""))  # noqa: E731
     y = header(cv, lang, f, t["title"], t["sub"])
-    y = legend(cv, lang, y + 8)
-    desc, rowdesc = [T[lang]["asof"](f) + ".", t["sub"]], []
-    for r, g in groups:
-        bl = {l: sum(p["language"] == l for p in g) for l in langs}
-        ap = sum(p["attribution"] == "asrp-publication" for p in g)
-        rowdesc.append(f"{name(r)}: {len(g)} (" + ", ".join(f"{t['short'][l]} {bl[l]}" for l in langs if bl[l]) + f"; {t['col_ap']} {ap})")
-    desc.append("; ".join(rowdesc) + ".")
-    s = 5.2 if w == DESKTOP_W else 4.8
-    pitch = 2 * s + 5
-    if w == DESKTOP_W:
-        xs = {"name": cv.pad + 10, "ru": 330, "en": 600, "n": 830, "ap": cv.w - cv.pad - 10}
-        y += 6
+    y = legend(cv, lang, y + 10, venues)
+    desc = [T[lang]["asof"](f) + ".", t["sub"]]
+    for v, gs in sections:
+        rowdesc = [f"{name(r)}: {len(g)} (" + ", ".join(f"{t['short'][l]} {sum(p['language'] == l for p in g)}" for l in langs
+                                                       if any(p["language"] == l for p in g)) + ")" for r, g in gs]
+        desc.append(f"{T[lang]['venue'][v]}, {sum(len(g) for _, g in gs)}: " + "; ".join(rowdesc) + ".")
+    s = 5.4 if desktop else 4.8
+    pitch = 2 * s + 6
+    if desktop:
+        xs = {"name": cv.pad + 10, "ru": 330, "en": 640, "n": cv.w - cv.pad - 10}
+        y += 4
         cv.text(xs["name"], y, t["col_outlet"], 13, weight=700, fill=C["muted"])
         for l in langs:
             cv.text(xs[l], y, t["lang"][l], 13, weight=700, fill=C["muted"])
         cv.text(xs["n"], y, t["col_n"], 13, weight=700, fill=C["muted"], anchor="end")
-        cv.text(xs["ap"], y, t["col_ap"], 13, weight=700, fill=C["muted"], anchor="end")
-        y += 10
+        y += 18
         rh = 26
-        for i, (r, g) in enumerate(groups):
-            bg = C["panel"] if i % 2 == 0 else None
-            if bg:
-                cv.rect(cv.pad, y, cv.w - 2 * cv.pad, rh, bg, rx=4)
-            cv.text(xs["name"], y + 18, name(r), 14, maxw=xs["ru"] - xs["name"] - 12, fill=C["muted"] if r == "not-found" else None)
-            for l in langs:
-                for j, p in enumerate(q for q in g if q["language"] == l):
-                    cv.add(mark(C, p["attribution"], xs[l] + s + j * pitch, y + rh / 2, s, p["status"], bg or C["bg"]))
-            ap = sum(p["attribution"] == "asrp-publication" for p in g)
-            cv.text(xs["n"], y + 18, str(len(g)), 14, weight=700, anchor="end")
-            cv.text(xs["ap"], y + 18, str(ap), 14, anchor="end", weight=700 if ap else 400,
-                    fill=C["implemented"] if ap else C["muted"])
-            y += rh
-        cv.add(f'<line x1="{cv.pad}" y1="{y + 4:.1f}" x2="{cv.w - cv.pad}" y2="{y + 4:.1f}" stroke="{C["border"]}"/>')
-        cv.text(xs["n"], y + 24, str(f["pieces"]), 14, weight=700, anchor="end")
-        cv.text(xs["ap"], y + 24, str(f["attribution"]["asrp-publication"]), 14, weight=700, anchor="end", fill=C["implemented"])
-        cv.text(xs["name"], y + 24, t["total"](f), 14, weight=700)
-        y += 52
+        for v, gs in sections:
+            y = _section_head(cv, lang, y, v, sum(len(g) for _, g in gs)) + 4
+            for i, (r, g) in enumerate(gs):
+                bg = C["panel"] if i % 2 == 0 else None
+                if bg:
+                    cv.rect(cv.pad, y, cv.w - 2 * cv.pad, rh, bg, rx=4)
+                cv.text(xs["name"], y + 18, name(r), 14, maxw=xs["ru"] - xs["name"] - 12, fill=C["muted"] if r == "not-found" else None)
+                for l in langs:
+                    for j, p in enumerate(q for q in g if q["language"] == l):
+                        cv.add(glyph(C, p["venue"], xs[l] + s + 2 + j * pitch, y + rh / 2, s, p["status"], bg or C["bg"]))
+                cv.text(xs["n"], y + 18, str(len(g)), 14, weight=700, anchor="end")
+                y += rh
+            y += 22
+        cv.rule(y - 4, col=C["border"])
+        cv.text(xs["n"], y + 18, str(f["pieces"]), 14, weight=700, anchor="end")
+        cv.text(xs["name"], y + 18, t["total"](f), 14, weight=700, maxw=xs["n"] - xs["name"] - 40)
+        y += 46
     else:
-        multi = [(r, g) for r, g in groups if len(g) > 1 or r == "not-found"]
-        single = [(r, g) for r, g in groups if len(g) == 1 and r != "not-found"]
-        rh = 46
-        for i, (r, g) in enumerate(multi):
-            bg = C["panel"] if i % 2 == 0 else None
-            if bg:
-                cv.rect(cv.pad - 6, y, cv.w - 2 * cv.pad + 12, rh, bg, rx=4)
-            ap = sum(p["attribution"] == "asrp-publication" for p in g)
-            right = f"{len(g)}" + (f" · ASRP {ap}" if ap else "")
-            cv.text(cv.w - cv.pad, y + 18, right, 12, fill=C["muted"], anchor="end")
-            cv.text(cv.pad, y + 18, name(r), 13, weight=700, fill=C["muted"] if r == "not-found" else None,
-                    maxw=cv.w - 2 * cv.pad - text_w(right, 12) - 10)
-            x = cv.pad
-            for l in langs:
-                items = [p for p in g if p["language"] == l]
-                if not items:
-                    continue
-                cv.text(x, y + 37, t["short"][l], 12, weight=700, fill=C["muted"])
-                x += 24
-                for j, p in enumerate(items):
-                    cv.add(mark(C, p["attribution"], x + s + j * pitch, y + 33, s, p["status"], bg or C["bg"]))
-                x += len(items) * pitch + 14
-            y += rh
-        y += 24
-        cv.text(cv.pad, y, t["one_each"](len(single)), 14, weight=700)
-        y += 8
-        colw = (cv.w - 2 * cv.pad) / 2
-        for i, (r, g) in enumerate(single):
-            p = g[0]
-            cx, yy = cv.pad + (i % 2) * colw, y + (i // 2) * 24
-            cv.add(mark(C, p["attribution"], cx + s, yy + 14, s, p["status"]))
-            cv.text(cx + 2 * s + 6, yy + 19, f"{name(r)} · {t['short'][p['language']]}", 12, maxw=colw - 2 * s - 10)
-        y += ((len(single) + 1) // 2) * 24 + 24
-        y = cv.para(cv.pad, y, t["total"](f), 13, cv.w - 2 * cv.pad, 19, weight=700) + 6
+        for v, gs in sections:
+            y = _section_head(cv, lang, y, v, sum(len(g) for _, g in gs)) + 6
+            multi = [(r, g) for r, g in gs if len(g) > 1 or r == "not-found"]
+            single = [(r, g) for r, g in gs if len(g) == 1 and r != "not-found"]
+            rh = 46
+            for i, (r, g) in enumerate(multi):
+                bg = C["panel"] if i % 2 == 0 else None
+                if bg:
+                    cv.rect(cv.pad - 6, y, cv.w - 2 * cv.pad + 12, rh, bg, rx=4)
+                right = str(len(g))
+                cv.text(cv.w - cv.pad, y + 18, right, 13, weight=700, anchor="end")
+                cv.text(cv.pad, y + 18, name(r), 13, weight=700, fill=C["muted"] if r == "not-found" else None,
+                        maxw=cv.w - 2 * cv.pad - text_w(right, 13, True) - 10)
+                x = cv.pad
+                for l in langs:
+                    items = [p for p in g if p["language"] == l]
+                    if not items:
+                        continue
+                    cv.text(x, y + 37, t["short"][l], 12, weight=700, fill=C["muted"])
+                    x += 24
+                    for j, p in enumerate(items):
+                        cv.add(glyph(C, p["venue"], x + s + j * pitch, y + 33, s, p["status"], bg or C["bg"]))
+                    x += len(items) * pitch + 14
+                y += rh
+            if single:
+                y += 22 if multi else 8
+                cv.text(cv.pad, y, t["one_each"](len(single)), 13, weight=700, fill=C["muted"])
+                y += 6
+                colw = (cv.w - 2 * cv.pad) / 2
+                for i, (r, g) in enumerate(single):
+                    p = g[0]
+                    cx, yy = cv.pad + (i % 2) * colw, y + (i // 2) * 24
+                    cv.add(glyph(C, p["venue"], cx + s + 1, yy + 14, s, p["status"]))
+                    cv.text(cx + 2 * s + 9, yy + 19, f"{name(r)} · {t['short'][p['language']]}", 12, maxw=colw - 2 * s - 12)
+                y += ((len(single) + 1) // 2) * 24
+            y += 26
+        cv.rule(y - 8, col=C["border"])
+        y = cv.para(cv.pad, y + 14, t["total"](f), 13, cv.w - 2 * cv.pad, 19, weight=700) + 6
     desc.append(t["total"](f) + ".")
+    twice = sorted({r for r in (r for _, gs in sections for r, _ in gs) if r != "not-found"
+                    and sum(any(r == q for q, _ in gs) for _, gs in sections) > 1})
+    if twice:
+        line = t["two_sections"](", ".join(twice))
+        y = note(cv, y, line) + 2
+        desc.append(line)
     if sn:
         line = "* " + ", ".join(sorted(sn)) + ": " + T[lang]["same_name"] + "."
         y = note(cv, y, line) + 2
         desc.append(line)
-    if any(r == "qje.su" for r, _ in groups):
+    if any(r == "qje.su" for _, gs in sections for r, _ in gs):
         y = note(cv, y, t["mirror_note"]) + 2
         desc.append(t["mirror_note"])
-    pl = sorted(r for r, _ in groups if r in PLATFORMS)
+    pl = sorted({r for _, gs in sections for r, _ in gs if r in PLATFORMS})
     if pl:
         line = t["platform_note"](", ".join(pl))
         y = note(cv, y, line) + 2
         desc.append(line)
     y = note(cv, y, T[lang]["opens_note"]) + 2
     desc.append(T[lang]["opens_note"])
-    fp = fingerprint([(p["slug"], p["row"], p["language"], p["attribution"], p["status"]) for p in pieces])
+    fp = fingerprint([(p["slug"], p["row"], p["language"], p["attribution"], p["venue"], p["status"]) for p in pieces])
     y = footer(cv, lang, y + 10, fp, T[lang]["src"])
     return cv.svg(y, f'{T[lang]["kicker"]} — {t["title"]}', " ".join(desc), lang)
 
@@ -539,7 +759,7 @@ KP = {
                                   f"original not found: {f['status']['not-found']}",
                                   f"web.archive.org copy linked: {f['archive_copy_linked']}"],
            "b2_lines": lambda f: [f"entry page + metadata (outlet, date, link, status): {f['pieces']}",
-                                  f"Russian text kept (article.ru.md): {f['full_text']}",
+                                  f"Russian text kept: {f['full_text']} (article.ru.md)",
                                   f"metadata and link only: {f['metadata_only']}",
                                   f"pieces with images from the original page: {f['pieces_with_images']} ({f['images']} images)"],
            "b3_lines": lambda f: [f"EN + ES + DE: {f['translated_en_es_de']}", f"Russian text only: {f['russian_only']}",
@@ -559,7 +779,7 @@ KP = {
                                   f"оригинал не найден: {f['status']['not-found']}",
                                   f"есть копия web.archive.org: {f['archive_copy_linked']}"],
            "b2_lines": lambda f: [f"страница записи + метаданные (издание, дата, ссылка, статус): {f['pieces']}",
-                                  f"русский текст сохранён (article.ru.md): {f['full_text']}",
+                                  f"русский текст сохранён: {f['full_text']} (article.ru.md)",
                                   f"только метаданные и ссылка: {f['metadata_only']}",
                                   f"материалы с изображениями со страницы оригинала: {f['pieces_with_images']} (изображений: {f['images']})"],
            "b3_lines": lambda f: [f"EN + ES + DE: {f['translated_en_es_de']}", f"только русский текст: {f['russian_only']}",
@@ -629,19 +849,29 @@ def kept(f: dict, lang: str, w: int) -> str:
                 arrow(cv.w / 2, y + 4, cv.w / 2, y + 28)
                 y += 34
         y += 22
-    # the label band: two measured lines (green ✓ only when both are complete)
+    # the label band: two measured lines (green tick only when both are complete)
     at, lab = f["attribution"], f["labels_on_pages"]
     complete = all(lab[a] == at[a] for a in ATTR)
     inner = cv.w - 2 * cv.pad - 32
-    lines = [(t["label_h"], 15 if w == DESKTOP_W else 14, 700, C["implemented"]),
-             ("✓ " + t["label_tp"](lab["third-party"], at["third-party"]), sz, 700, C["verified"] if complete else C["text"]),
-             ("✓ " + t["label_ap"](lab["asrp-publication"], at["asrp-publication"]), sz, 700, C["verified"] if complete else C["text"]),
-             (t["label_err"], sz, 400, C["muted"])]
-    hh = 20 + sum(len(wrap(s, z, inner, wt >= 600)) * lh + 4 for s, z, wt, _ in lines) + 10
-    cv.rect(cv.pad, y, cv.w - 2 * cv.pad, hh, C["panel_hi"], rx=12, stroke=C["implemented"], dash="7 5", sw=1.5)
+    # each count line opens with the glyph of its group (clipping / diamond) and a drawn check mark when complete
+    lines = [(t["label_h"], 15 if w == DESKTOP_W else 14, 700, C["paper"], None),
+             (t["label_tp"](lab["third-party"], at["third-party"]), sz, 700, C["verified"] if complete else C["text"], "third-party"),
+             (t["label_ap"](lab["asrp-publication"], at["asrp-publication"]), sz, 700, C["verified"] if complete else C["text"], "asrp"),
+             (t["label_err"], sz, 400, C["muted"], None)]
+    ind = 54
+    hh = 20 + sum(len(wrap(s_, z, inner - (ind if g else 0), wt >= 600)) * lh + 4 for s_, z, wt, _, g in lines) + 10
+    cv.rect(cv.pad, y, cv.w - 2 * cv.pad, hh, C["panel_hi"], rx=12, stroke=C["sepia"], dash="7 5", sw=1.5)
     yy = y + 30
-    for s, z, wt, col in lines:
-        yy = cv.para(cv.pad + 16, yy, s, z, inner, lh, weight=wt, fill=col) + 4
+    for s_, z, wt, col, g in lines:
+        x = cv.pad + 16
+        if g:
+            if g == "asrp":  # the ASRP label covers both ASRP venues: diamond and framed diamond
+                cv.add(glyph(C, "asrp-channel", x + 6, yy - 5, 5.5) + glyph(C, "asrp-author-platform", x + 22, yy - 5, 5.5))
+            else:
+                cv.add(glyph(C, g, x + 6, yy - 5, 5.5))
+            if complete:
+                cv.add(tick(C, x + 34, yy, C["verified"]))
+        yy = cv.para(x + (ind if g else 0), yy, s_, z, inner - (ind if g else 0), lh, weight=wt, fill=col) + 4
     desc += [t["label_h"] + ": " + t["label_tp"](lab["third-party"], at["third-party"]) + "; "
              + t["label_ap"](lab["asrp-publication"], at["asrp-publication"]) + ".", t["label_err"]]
     y += hh + 26
@@ -791,7 +1021,7 @@ def build(f: dict, pieces: list) -> dict[str, str]:
     out = {}
     for lang in ("en", "ru"):
         for w, fmt in ((DESKTOP_W, "figures/{n}.{l}.svg"), (PHONE_W, "figures/phone/{n}-mobile.{l}.svg")):
-            out[fmt.format(n="hero-banner", l=lang)] = banner(f, lang, w)
+            out[fmt.format(n="hero-banner", l=lang)] = banner(f, pieces, lang, w)
             out[fmt.format(n="outlets-languages", l=lang)] = outlets(f, pieces, lang, w)
             out[fmt.format(n="what-is-kept", l=lang)] = kept(f, lang, w)
             out[fmt.format(n="what-it-rests-on", l=lang)] = rests(f, lang, w)
