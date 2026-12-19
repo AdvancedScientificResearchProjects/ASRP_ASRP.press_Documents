@@ -20,18 +20,18 @@
  "pages": [
   {
    "page": "README.md",
-   "screens_tall": 16.7,
-   "screens_tall_open": 19.0,
-   "folded_blocks": 4,
+   "screens_tall": 15.2,
+   "screens_tall_open": 19.8,
+   "folded_blocks": 5,
    "tables": 7,
    "pictures": 12,
    "issues": []
   },
   {
    "page": "README.ru.md",
-   "screens_tall": 18.3,
-   "screens_tall_open": 20.9,
-   "folded_blocks": 4,
+   "screens_tall": 16.4,
+   "screens_tall_open": 21.5,
+   "folded_blocks": 5,
    "tables": 7,
    "pictures": 12,
    "issues": []
@@ -57,7 +57,7 @@
   {
    "page": "guide/FIGURES.md",
    "screens_tall": 9.0,
-   "screens_tall_open": 11.3,
+   "screens_tall_open": 11.4,
    "folded_blocks": 4,
    "tables": 0,
    "pictures": 4,
@@ -65,8 +65,8 @@
   },
   {
    "page": "guide/FIGURES.ru.md",
-   "screens_tall": 9.5,
-   "screens_tall_open": 12.1,
+   "screens_tall": 9.6,
+   "screens_tall_open": 12.3,
    "folded_blocks": 4,
    "tables": 0,
    "pictures": 4,
