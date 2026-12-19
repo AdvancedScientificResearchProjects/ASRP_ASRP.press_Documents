@@ -191,7 +191,7 @@ def counts() -> dict:
         "undated": sorted(p["slug"] for p in pieces if p["date_kind"] == "none"),
         "by_year": dict(sorted(years.items())),
         "as_of": max(filter(None, (p["checked"] for p in pieces)), default=None),
-        "initiated_by_asrp": sum(p["initiated_by"] == "asrp" for p in pieces),
+        "initiated_by_asrp": sum(p["attribution"] == "asrp-publication" for p in pieces),  # one source: attribution
         "attribution": {k: sum(p["attribution"] == k for p in pieces) for k in ("third-party", "asrp-publication")},
         # of the pieces whose original page opened at the check (status live): is it the same piece?
         "live_match": {"confirmed": sum(p["status"] == "live" and p["confidence"] == "confirmed" for p in pieces),
