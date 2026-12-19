@@ -3,7 +3,7 @@
 > Archive of press coverage of Advanced Scientific Research Projects LLC (ASRP) and of publications by
 > ASRP authors, kept for the record: 61 entries, 2021-2026. Each entry has a
 > structured meta.yaml; 28 also carry the archived text and 33 are metadata and a link only.
-> Machine-readable index: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/index.json.
+> Machine-readable index: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/index.json; schema.org JSON-LD: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/data/press.jsonld.
 
 ## Read first
 - [README](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/README.md): overview and status of the archive (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/README.ru.md))
@@ -11,6 +11,10 @@
 - [Knowledge corner](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/knowledge/README.md): what the press says about ASRP research, checked claim by claim
 - [Passport](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/metadata.yaml): machine-readable summary, generated from the repository files
 - [LICENSE](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/LICENSE) and [NOTICE](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/NOTICE.md): terms, and what the licence does not cover
+- [JSON-LD](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/data/press.jsonld): schema.org Dataset and ItemList of all 61 entries (written by tools/build_jsonld.py)
+
+## Related
+- [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP studies; its JSON-LD names ASRP by the same ROR id (https://ror.org/03v7hjb52)
 
 ## Caveats
 - The press texts are third-party works kept for the record. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.
