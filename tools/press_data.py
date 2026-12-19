@@ -18,6 +18,24 @@ KNOW = ROOT / "knowledge"
 
 STATUSES = ("live", "not-found", "unverified")  # order used everywhere
 ATTRIBUTIONS = ("third-party", "asrp-publication")
+# Where a piece sits, computed from `attribution` and the host of `original_source_url` in meta.yaml (no other source):
+#   third-party           independent press (attribution: third-party)
+#   asrp-channel          an ASRP publication on a domain ASRP runs (ASRP_HOSTS)
+#   asrp-author-platform  an ASRP publication hosted by someone else (Habr, Astana Hub, LinkedIn, Dzen, tproger, ...)
+VENUES = ("third-party", "asrp-channel", "asrp-author-platform")
+ASRP_HOSTS = ("asrp.media", "asrp.tech")
+# ASRP's own accounts on other platforms, matched by account, not by platform (an ASRP author's personal profile on
+# the same platform stays asrp-author-platform): (host, URL path prefix of the account) or (host, recorded `author`)
+# where the URL does not name the account (a YouTube watch?v= link).
+ASRP_ACCOUNT_PATHS = (("linkedin.com", "/posts/asrptech_"), ("linkedin.com", "/company/asrptech"))
+ASRP_ACCOUNT_AUTHORS = (("youtube.com", "ASRPmedia (channel)"),)
+VENUE_LABEL = {
+    "asrp-channel": ("ASRP publication (ASRP's own channel)", "публикация ASRP (собственный канал ASRP)"),
+    "asrp-author-platform": ("By an ASRP author on a third-party platform (not independent editorial coverage)",
+                             "Автор ASRP на сторонней платформе (не независимая редакционная публикация)"),
+}
+# Shown instead of the outlet for pieces whose original was not found and whose outlet is "not found (self-hosted only)".
+NO_PUBLISHER_LABEL = ("Archived text — no publisher page found", "Архивный текст — страница издателя не найдена")
 
 
 def read_yaml(p: Path):
@@ -36,6 +54,29 @@ def _host(url: str | None) -> str | None:
 
 
 _DOMAIN_IN_NAME = re.compile(r"\(([a-z0-9.-]+\.[a-z]{2,})\)")
+
+
+def venue(attribution, url, author=None) -> str | None:
+    """VENUES key of a piece; None for an ASRP publication with no original link (host unknown, not guessed)."""
+    if attribution == "third-party":
+        return "third-party"
+    if attribution != "asrp-publication":
+        return None
+    h = _host(url)
+    if not h:
+        return None
+    if any(h == d or h.endswith("." + d) for d in ASRP_HOSTS):
+        return "asrp-channel"
+    path = urlparse(url).path
+    if any(h == ah and path.startswith(ap) for ah, ap in ASRP_ACCOUNT_PATHS) or \
+            any(h == ah and str(author or "").strip() == aa for ah, aa in ASRP_ACCOUNT_AUTHORS):
+        return "asrp-channel"
+    return "asrp-author-platform"
+
+
+def no_publisher_page(status, outlet) -> bool:
+    """True when the original was not found and meta.yaml records no outlet ("not found (self-hosted only)")."""
+    return status == "not-found" and (not outlet or str(outlet).strip().lower().startswith("not found"))
 
 
 def _base_name(outlet: str) -> str:
@@ -106,6 +147,8 @@ def load_pieces() -> list[dict]:
             "status": str(m.get("status")),
             "uuid": m.get("uuid"),
             "attribution": m.get("attribution"),  # third-party | asrp-publication (label and NOTICE.md: tools/attribution.py)
+            "venue": venue(m.get("attribution"), m.get("original_source_url"), m.get("author")),  # VENUES key, computed
+            "no_publisher_page": no_publisher_page(str(m.get("status")), m.get("outlet")),
             "confidence": str(m.get("source_confidence")),  # does the opened page match the archived piece
             "date_differs": date_differs(date, m.get("status_note")),
             "full_text": (d / "article.ru.md").exists(),
@@ -206,6 +249,10 @@ def counts() -> dict:
         "as_of": max(filter(None, (p["checked"] for p in pieces)), default=None),
         # one source for "ASRP publication" everywhere: the `attribution` field (the retired `initiated_by` is not counted)
         "attribution": {k: sum(p["attribution"] == k for p in pieces) for k in ATTRIBUTIONS},
+        "venue": {k: sum(p["venue"] == k for p in pieces) for k in VENUES},
+        "venue_hosts": {k: dict(sorted(collections.Counter(_host(p["url"]) for p in pieces if p["venue"] == k).items()))
+                        for k in VENUES[1:]},
+        "no_publisher_page": sum(p["no_publisher_page"] for p in pieces),
         "attribution_by_year": {y: {k: sum((p["date"] or "")[:4] == ("" if y == "none" else y) and p["attribution"] == k for p in pieces)
                                     for k in ATTRIBUTIONS} for y in sorted(years) + (["none"] if any(not p["date"] for p in pieces) else [])},
         "labels_on_pages": {k: sum(p["attribution"] == k and p["label_on_page"] for p in pieces) for k in ATTRIBUTIONS},

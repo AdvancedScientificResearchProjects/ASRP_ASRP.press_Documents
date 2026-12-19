@@ -10,7 +10,7 @@
 
 <a id="press-mentions--упоминания-в-прессе"></a><a id="note-on-full-text-entries--примечание-о-записях-с-полным-текстом"></a><a id="by-status--по-статусу"></a><a id="full-registry--полный-реестр"></a><a id="confirmed-original-outlets--подтверждённые-оригинальные-издания"></a>
 
-61 entries, 2021-08-10 to 2026-09-10: 36 third-party pieces and 25 ASRP publications; link to the original as of 2026-12-14: 51 live, 5 not found, 5 not checked yet. Each entry is a folder `press-mentions/<slug>/` with a short `README.md` and a structured `meta.yaml`; the machine-readable lists are [`meta.yaml`](meta.yaml) (61 entries) and [`index.json`](index.json). The same entries by year: [catalog](../guide/CATALOG.md).
+61 entries, 2021-08-10 to 2026-09-10: 36 third-party pieces and 25 ASRP publications (4 on ASRP's own channels, 21 by ASRP authors on third-party platforms, not independent editorial coverage); link to the original as of 2026-12-14: 51 live, 5 not found, 5 not checked yet. Each entry is a folder `press-mentions/<slug>/` with a short `README.md` and a structured `meta.yaml`; the machine-readable lists are [`meta.yaml`](meta.yaml) (61 entries) and [`index.json`](index.json). The same entries by year: [catalog](../guide/CATALOG.md).
 
 ## By status
 
@@ -20,16 +20,16 @@
 - [Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help](postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/) — Аргументы недели (argumenti.ru) · 2021-10-27
 - [Keys to the Subconscious. What are Lucid Dreams and What Are They For?](keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/) — Аргументы и факты — Самара · 2021-11-17
 - [Lucid Dreams Will Be Studied in Russia](study-of-clear-dreams-in-russia/) — Аргументы и факты — Самара · 2022-01-18
-- [What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?](what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/) — Digital Report (digital-report.ru) · 2022-01-25 · ASRP publication
+- [What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?](what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/) — Digital Report (digital-report.ru) · 2022-01-25 · By an ASRP author on a third-party platform (not independent editorial coverage)
 - [Sleep in a Winter Night, or How to Beat Insomnia](alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/) — Московская правда (mospravda.ru) · 2022-12-21
 - [Expert Reveals What Helps to Fall Asleep on a Polar Day](khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/) — СеверПост (severpost.ru) · 2023-04-27
 - [Why is the IQ Level Decreasing?](why-does-the-intelligence-iq-level-decrease/) — Московская правда (mospravda.ru) · 2023-05-17
-- [How AI Helps to Study Lucid Dreaming](how-does-artificial-intelligence-help-in-studying-lucid-dreams/) — Типичный программист (tproger.ru) · 2023-06-16 · ASRP publication
+- [How AI Helps to Study Lucid Dreaming](how-does-artificial-intelligence-help-in-studying-lucid-dreams/) — Типичный программист (tproger.ru) · 2023-06-16 · By an ASRP author on a third-party platform (not independent editorial coverage)
 - [Exchange: What Is It, Types of Trading Platforms, How to Make Money on Them](al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/) — РИА Новости / ПРАЙМ (1prime.ru) · 2023-08-18
-- [Dream and Code: How Vivid Dreams Inspire Programmers](al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/) — Типичный программист (tproger.ru) · 2023-09-02 · ASRP publication
-- [4 Future Technologies That Will Change the World](4-future-technologies-that-will-change-the-world/) — Типичный программист (tproger.ru) · 2023-09-03 · ASRP publication
-- [From Pet Project to Scientific Research: The Path to Real Innovation](from-side-project-to-scientific-research-the-road-to-real-innovation/) — Типичный программист (tproger.ru) · 2023-09-05 · ASRP publication
-- [Two Real Cases of Unsuccessful Investment Searches](halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/) — get-investor.ru · 2023-09-15 · ASRP publication
+- [Dream and Code: How Vivid Dreams Inspire Programmers](al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/) — Типичный программист (tproger.ru) · 2023-09-02 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [4 Future Technologies That Will Change the World](4-future-technologies-that-will-change-the-world/) — Типичный программист (tproger.ru) · 2023-09-03 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [From Pet Project to Scientific Research: The Path to Real Innovation](from-side-project-to-scientific-research-the-road-to-real-innovation/) — Типичный программист (tproger.ru) · 2023-09-05 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [Two Real Cases of Unsuccessful Investment Searches](halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/) — get-investor.ru · 2023-09-15 · By an ASRP author on a third-party platform (not independent editorial coverage)
 - [Goods and Services on the Lucid Dream Market](al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/) — Московский экономический журнал (qje.su) — mirrored live at phasetoday.com · 2023-09-22
 - [Investor: What is the Nature of the Activity, How to Invest Capital to Make a Profit?](al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/) — РИА Новости / ПРАЙМ (1prime.ru) · 2023-10-01
 - [How Sleep Quality Affects Health](how-does-sleep-quality-affect-health/) — postnews.ru · 2024-01-10
@@ -38,12 +38,12 @@
 ### Live, metadata and link only (33)
 
 - [Is the Moon Not Ours? Yenisei Rocket Development Paused at Progress](is-the-moon-not-ours-yenisei-rocket-development-paused/) — Аргументы и факты — Самара (samara.aif.ru) · 2021-09-21
-- ["Havana Syndrome" or the Dark Side of Technology](havana-syndrome-or-the-dark-side-of-technology/) — Digital Report (digital-report.ru) · 2021-10-02 · ASRP publication
+- ["Havana Syndrome" or the Dark Side of Technology](havana-syndrome-or-the-dark-side-of-technology/) — Digital Report (digital-report.ru) · 2021-10-02 · By an ASRP author on a third-party platform (not independent editorial coverage)
 - ["A Living Person Is Needed for the Ritual": Teenager's Murder in Ryazan Region May Have Been Ritualistic](a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/) — Комсомольская правда (kp.ru) · 2021-10-14
 - [The Future Belongs to Dreams: Why the World's Intelligence Services Study Lucid Dreaming](the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/) — Аргументы и факты — Самара (samara.aif.ru) · 2022-02-22
 - [Chipping Postponed: Moscow Metro Switches to FacePay](chipping-postponed-moscow-metro-switches-to-facepay/) — РЖД-Партнер (rzd-partner.ru) · 2022-03-22
 - [The Word of God on a Smartphone. Will IT Help Believers Get Closer to the Church?](the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/) — Аргументы и факты — Самара (samara.aif.ru) · 2023-02-08
-- [Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"](research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm/) — oatext.com (OAText; журнал Brain and Nerves) · 2023-03-24 · ASRP publication
+- [Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"](research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm/) — oatext.com (OAText; журнал Brain and Nerves) · 2023-03-24 · By an ASRP author on a third-party platform (not independent editorial coverage)
 - [Frequent Interior Design Mistakes](frequent-interior-design-mistakes/) — decornews.ru (DecorNews, раздел «Полезные статьи») · 2023-07-25
 - [Awakening of Art: Creativity through Lucid Dreams and New Technologies](awakening-art-through-lucid-dreams-and-new-technologies/) — panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама») · 2024
 - [Creative Awakening: Art through Lucid Dreams and New Technologies](creative-awakening-art-through-lucid-dreams-new-technologies-en/) — panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама»), английская версия страницы · 2024
@@ -51,23 +51,23 @@
 - [Psychokinetic Banchenko: Cherry Helps Normalize Sleep Schedule](psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav/) — medzdrav.info (Medzdrav.info) · 2024-09-04
 - [Psychokinetic Banchenko: Cherry Affects Sleep Normalization](psychokinetic-banchenko-cherry-affects-sleep-normalization-osn/) — osnmedia.ru (Общественная служба новостей, ОСН) · 2024-09-05
 - [Psychokinetic Banchenko: Quitting Sugar Improves Sleep Quality](psychokinetic-banchenko-quitting-sugar-improves-sleep-quality/) — medzdrav.info (Medzdrav.info) · 2024-10-22
-- [#ASRPmedia Lucid Dreams, Induction Methods, Effectiveness, Recommendations (video)](asrpmedia-lucid-dreaming-induction-video/) — youtube.com — канал ASRPmedia · 2025-02-05 · ASRP publication
-- [Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations](lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/) — asrp.media (собственное издание ASRP) · 2025-03-06 · ASRP publication
+- [#ASRPmedia Lucid Dreams, Induction Methods, Effectiveness, Recommendations (video)](asrpmedia-lucid-dreaming-induction-video/) — youtube.com — канал ASRPmedia · 2025-02-05 · ASRP publication (ASRP's own channel)
+- [Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations](lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/) — asrp.media (собственное издание ASRP) · 2025-03-06 · ASRP publication (ASRP's own channel)
 - [First Public Lecture in Cyprus: Lucid Dreams, Out-of-Body Experiences and Denis Banchenko's Secret Methods](first-public-lecture-cyprus-lucid-dreams-banchenko-methods/) — youtube.com — канал «Altai Dreamer: АлтайскаЯсновидящая» (третье лицо) · 2025-03-28
-- [How Scientific Research on Lucid Dreams Shapes Ideas about Consciousness](how-lucid-dream-research-shapes-ideas-of-consciousness/) — dzen.ru — авторский канал «Денис Банченко» (5 подписчиков) · 2025-05-07 · ASRP publication
-- [How to integrate Google ADK with a custom interface: step-by-step guide with examples](how-to-integrate-google-adk-with-custom-interface/) — habr.com (Хабр) · 2025-08-04 · ASRP publication
-- [Docling in working with texts, languages, and knowledge](docling-in-working-with-texts-languages-and-knowledge/) — habr.com · 2025-08-09 · ASRP publication
-- [From the "Dark Side of the Force" to the Light of Knowledge of the New Era: Interview with Denis Banchenko](from-dark-side-of-the-force-to-light-of-new-knowledge-banchenko/) — asrp.media (собственное издание ASRP) · 2025-08-10 · ASRP publication
-- [My personal exam: how I built an MVP LLM agent on Google ADK](my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/) — habr.com · 2025-09-01 · ASRP publication
-- [ASRP at the Theta Network European Conference & Hackathon, Berlin 2025](asrp-gfs-theta-network-hackathon-linkedin/) — linkedin.com (страница ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC) · 2025-09-14 · ASRP publication
-- [My first AI & blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin](my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon/) — habr.com · 2025-09-17 · ASRP publication
-- [Voice AI systems powered by Jambonz: from telephony to human-machine dialogue](voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue/) — habr.com · 2025-10-21 · ASRP publication
-- [Building AI agent infrastructure: three paths from chaos to scalable systems](building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/) — habr.com · 2025-10-26 · ASRP publication
-- [How AI helps study lucid dreams](how-ai-helps-study-lucid-dreams/) — astanahub.com (Astana Hub, блог участника) · 2025-10-29 · ASRP publication
-- [My AI & Blockchain Berlin Hackathon: Building the Global Forecasting System](my-ai-blockchain-berlin-hackathon-global-forecasting-system/) — astanahub.com (Astana Hub, блог) · 2025-10-29 · ASRP publication
+- [How Scientific Research on Lucid Dreams Shapes Ideas about Consciousness](how-lucid-dream-research-shapes-ideas-of-consciousness/) — dzen.ru — авторский канал «Денис Банченко» (5 подписчиков) · 2025-05-07 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [How to integrate Google ADK with a custom interface: step-by-step guide with examples](how-to-integrate-google-adk-with-custom-interface/) — habr.com (Хабр) · 2025-08-04 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [Docling in working with texts, languages, and knowledge](docling-in-working-with-texts-languages-and-knowledge/) — habr.com · 2025-08-09 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [From the "Dark Side of the Force" to the Light of Knowledge of the New Era: Interview with Denis Banchenko](from-dark-side-of-the-force-to-light-of-new-knowledge-banchenko/) — asrp.media (собственное издание ASRP) · 2025-08-10 · ASRP publication (ASRP's own channel)
+- [My personal exam: how I built an MVP LLM agent on Google ADK](my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/) — habr.com · 2025-09-01 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [ASRP at the Theta Network European Conference & Hackathon, Berlin 2025](asrp-gfs-theta-network-hackathon-linkedin/) — linkedin.com (страница ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC) · 2025-09-14 · ASRP publication (ASRP's own channel)
+- [My first AI & blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin](my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon/) — habr.com · 2025-09-17 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [Voice AI systems powered by Jambonz: from telephony to human-machine dialogue](voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue/) — habr.com · 2025-10-21 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [Building AI agent infrastructure: three paths from chaos to scalable systems](building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/) — habr.com · 2025-10-26 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [How AI helps study lucid dreams](how-ai-helps-study-lucid-dreams/) — astanahub.com (Astana Hub, блог участника) · 2025-10-29 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [My AI & Blockchain Berlin Hackathon: Building the Global Forecasting System](my-ai-blockchain-berlin-hackathon-global-forecasting-system/) — astanahub.com (Astana Hub, блог) · 2025-10-29 · By an ASRP author on a third-party platform (not independent editorial coverage)
 - [Overcoming social jetlag: what Formula 1 experience can teach us about managing sleep](overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/) — forbes.ru · 2026-02-26
-- [How to run LLMs locally with LM Studio: complete guide 2026](how-to-run-llms-locally-with-lm-studio-complete-guide-2026/) — habr.com · 2026-02-28 · ASRP publication
-- [How to run LLMs locally with LM Studio: complete guide 2026 (reprint)](how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/) — braintools.ru · 2026-02-28 · ASRP publication
+- [How to run LLMs locally with LM Studio: complete guide 2026](how-to-run-llms-locally-with-lm-studio-complete-guide-2026/) — habr.com · 2026-02-28 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [How to run LLMs locally with LM Studio: complete guide 2026 (reprint)](how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/) — braintools.ru · 2026-02-28 · By an ASRP author on a third-party platform (not independent editorial coverage)
 - [How to arrange a veranda or terrace in a private house: design ideas with photos](how-to-arrange-a-veranda-or-terrace-in-a-private-house/) — hoff.ru · 2026-09-10
 - [CAMERTON](camerton-wikipedia/) — en.wikipedia.org · no date
 
@@ -75,17 +75,17 @@
 
 - [ChatGPT Neural Network: A Convenient Tool or a Threat to Humanity?](mospravda-chatgpt-2023-02-08/) — Московская правда · 2023-02-08
 - [Pet Projects That Will Shoot in 2025: Ideas and Advice](tproger-pet-projects-2024-03-25/) — Типичный программист (tproger.ru) · 2024-03-25
-- [Neurointerfaces in HR: How Technology Is Changing Recruitment](tproger-neurointerfaces-hr-2024-12-05/) — Типичный программист (tproger.ru) · 2024-12-05 · ASRP publication
-- [Lucid Dreams and VR: Swiss Olympic Team Training in Sleep](tproger-vr-lucid-dreams-2024-12-09/) — Типичный программист (tproger.ru) · 2024-12-09 · ASRP publication
+- [Neurointerfaces in HR: How Technology Is Changing Recruitment](tproger-neurointerfaces-hr-2024-12-05/) — Типичный программист (tproger.ru) · 2024-12-05 · By an ASRP author on a third-party platform (not independent editorial coverage)
+- [Lucid Dreams and VR: Swiss Olympic Team Training in Sleep](tproger-vr-lucid-dreams-2024-12-09/) — Типичный программист (tproger.ru) · 2024-12-09 · By an ASRP author on a third-party platform (not independent editorial coverage)
 - [Moon Phases: What They Are, How to Tell Them, Effect on People](ria-fazy-luny-2025-06-20/) — РИА Новости · 2025-06-20
 
 ### Original not found, text archived (5)
 
-- [Nutrition Based on Genetic Code](alimentation-based-on-genetic-code/) — not found (self-hosted only) · 2021-10-07
-- [How to Learn Lucid Dreaming](how-to-learn-lucid-dreaming/) — not found (self-hosted only) · 2022-01-24
-- [Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?](return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/) — not found (self-hosted only) · 2022-09-23
-- [Insomnia is not a sentence. What to do if you can't fall asleep?](al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/) — not found (self-hosted only) · 2023-02-28
-- [Will synchronizing brain biorhythms allow for entering a shared dream?](will-brainwave-synchronization-allow-for-shared-dreaming/) — not found (self-hosted only) · 2024-01-18
+- [Nutrition Based on Genetic Code](alimentation-based-on-genetic-code/) — **Archived text — no publisher page found** · 2021-10-07
+- [How to Learn Lucid Dreaming](how-to-learn-lucid-dreaming/) — **Archived text — no publisher page found** · 2022-01-24
+- [Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?](return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/) — **Archived text — no publisher page found** · 2022-09-23
+- [Insomnia is not a sentence. What to do if you can't fall asleep?](al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/) — **Archived text — no publisher page found** · 2023-02-28
+- [Will synchronizing brain biorhythms allow for entering a shared dream?](will-brainwave-synchronization-allow-for-shared-dreaming/) — **Archived text — no publisher page found** · 2024-01-18
 
 ## Full registry
 
@@ -93,63 +93,63 @@
 |---|---|
 | 1. [Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis](who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/)<br><sub>Аргументы и факты — Самара · 2021-08-10</sub> | live |
 | 2. [Is the Moon Not Ours? Yenisei Rocket Development Paused at Progress](is-the-moon-not-ours-yenisei-rocket-development-paused/)<br><sub>Аргументы и факты — Самара (samara.aif.ru) · 2021-09-21</sub> | live, metadata only |
-| 3. ["Havana Syndrome" or the Dark Side of Technology](havana-syndrome-or-the-dark-side-of-technology/)<br><sub>Digital Report (digital-report.ru) · 2021-10-02 · ASRP publication</sub> | live, metadata only |
-| 4. [Nutrition Based on Genetic Code](alimentation-based-on-genetic-code/)<br><sub>not found (self-hosted only) · 2021-10-07</sub> | not found |
+| 3. ["Havana Syndrome" or the Dark Side of Technology](havana-syndrome-or-the-dark-side-of-technology/)<br><sub>Digital Report (digital-report.ru) · 2021-10-02 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
+| 4. [Nutrition Based on Genetic Code](alimentation-based-on-genetic-code/)<br><sub>**Archived text — no publisher page found** · 2021-10-07</sub> | not found |
 | 5. ["A Living Person Is Needed for the Ritual": Teenager's Murder in Ryazan Region May Have Been Ritualistic](a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/)<br><sub>Комсомольская правда (kp.ru) · 2021-10-14</sub> | live, metadata only |
 | 6. [Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help](postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/)<br><sub>Аргументы недели (argumenti.ru) · 2021-10-27</sub> | live |
 | 7. [Keys to the Subconscious. What are Lucid Dreams and What Are They For?](keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/)<br><sub>Аргументы и факты — Самара · 2021-11-17</sub> | live |
 | 8. [Lucid Dreams Will Be Studied in Russia](study-of-clear-dreams-in-russia/)<br><sub>Аргументы и факты — Самара · 2022-01-18</sub> | live |
-| 9. [How to Learn Lucid Dreaming](how-to-learn-lucid-dreaming/)<br><sub>not found (self-hosted only) · 2022-01-24</sub> | not found |
-| 10. [What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?](what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/)<br><sub>Digital Report (digital-report.ru) · 2022-01-25 · ASRP publication</sub> | live |
+| 9. [How to Learn Lucid Dreaming](how-to-learn-lucid-dreaming/)<br><sub>**Archived text — no publisher page found** · 2022-01-24</sub> | not found |
+| 10. [What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?](what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/)<br><sub>Digital Report (digital-report.ru) · 2022-01-25 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live |
 | 11. [The Future Belongs to Dreams: Why the World's Intelligence Services Study Lucid Dreaming](the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/)<br><sub>Аргументы и факты — Самара (samara.aif.ru) · 2022-02-22</sub> | live, metadata only |
 | 12. [Chipping Postponed: Moscow Metro Switches to FacePay](chipping-postponed-moscow-metro-switches-to-facepay/)<br><sub>РЖД-Партнер (rzd-partner.ru) · 2022-03-22</sub> | live, metadata only |
-| 13. [Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?](return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/)<br><sub>not found (self-hosted only) · 2022-09-23</sub> | not found |
+| 13. [Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?](return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/)<br><sub>**Archived text — no publisher page found** · 2022-09-23</sub> | not found |
 | 14. [Sleep in a Winter Night, or How to Beat Insomnia](alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/)<br><sub>Московская правда (mospravda.ru) · 2022-12-21</sub> | live |
 | 15. [ChatGPT Neural Network: A Convenient Tool or a Threat to Humanity?](mospravda-chatgpt-2023-02-08/)<br><sub>Московская правда · 2023-02-08</sub> | not checked yet |
 | 16. [The Word of God on a Smartphone. Will IT Help Believers Get Closer to the Church?](the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/)<br><sub>Аргументы и факты — Самара (samara.aif.ru) · 2023-02-08</sub> | live, metadata only |
-| 17. [Insomnia is not a sentence. What to do if you can't fall asleep?](al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/)<br><sub>not found (self-hosted only) · 2023-02-28</sub> | not found |
-| 18. [Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"](research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm/)<br><sub>oatext.com (OAText; журнал Brain and Nerves) · 2023-03-24 · ASRP publication</sub> | live, metadata only |
+| 17. [Insomnia is not a sentence. What to do if you can't fall asleep?](al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/)<br><sub>**Archived text — no publisher page found** · 2023-02-28</sub> | not found |
+| 18. [Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"](research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm/)<br><sub>oatext.com (OAText; журнал Brain and Nerves) · 2023-03-24 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
 | 19. [Expert Reveals What Helps to Fall Asleep on a Polar Day](khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/)<br><sub>СеверПост (severpost.ru) · 2023-04-27</sub> | live |
 | 20. [Why is the IQ Level Decreasing?](why-does-the-intelligence-iq-level-decrease/)<br><sub>Московская правда (mospravda.ru) · 2023-05-17</sub> | live |
-| 21. [How AI Helps to Study Lucid Dreaming](how-does-artificial-intelligence-help-in-studying-lucid-dreams/)<br><sub>Типичный программист (tproger.ru) · 2023-06-16 · ASRP publication</sub> | live |
+| 21. [How AI Helps to Study Lucid Dreaming](how-does-artificial-intelligence-help-in-studying-lucid-dreams/)<br><sub>Типичный программист (tproger.ru) · 2023-06-16 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live |
 | 22. [Frequent Interior Design Mistakes](frequent-interior-design-mistakes/)<br><sub>decornews.ru (DecorNews, раздел «Полезные статьи») · 2023-07-25</sub> | live, metadata only |
 | 23. [Exchange: What Is It, Types of Trading Platforms, How to Make Money on Them](al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/)<br><sub>РИА Новости / ПРАЙМ (1prime.ru) · 2023-08-18</sub> | live |
-| 24. [Dream and Code: How Vivid Dreams Inspire Programmers](al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/)<br><sub>Типичный программист (tproger.ru) · 2023-09-02 · ASRP publication</sub> | live |
-| 25. [4 Future Technologies That Will Change the World](4-future-technologies-that-will-change-the-world/)<br><sub>Типичный программист (tproger.ru) · 2023-09-03 · ASRP publication</sub> | live |
-| 26. [From Pet Project to Scientific Research: The Path to Real Innovation](from-side-project-to-scientific-research-the-road-to-real-innovation/)<br><sub>Типичный программист (tproger.ru) · 2023-09-05 · ASRP publication</sub> | live |
-| 27. [Two Real Cases of Unsuccessful Investment Searches](halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/)<br><sub>get-investor.ru · 2023-09-15 · ASRP publication</sub> | live |
+| 24. [Dream and Code: How Vivid Dreams Inspire Programmers](al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/)<br><sub>Типичный программист (tproger.ru) · 2023-09-02 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live |
+| 25. [4 Future Technologies That Will Change the World](4-future-technologies-that-will-change-the-world/)<br><sub>Типичный программист (tproger.ru) · 2023-09-03 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live |
+| 26. [From Pet Project to Scientific Research: The Path to Real Innovation](from-side-project-to-scientific-research-the-road-to-real-innovation/)<br><sub>Типичный программист (tproger.ru) · 2023-09-05 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live |
+| 27. [Two Real Cases of Unsuccessful Investment Searches](halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/)<br><sub>get-investor.ru · 2023-09-15 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live |
 | 28. [Goods and Services on the Lucid Dream Market](al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/)<br><sub>Московский экономический журнал (qje.su) — mirrored live at phasetoday.com · 2023-09-22</sub> | live |
 | 29. [Investor: What is the Nature of the Activity, How to Invest Capital to Make a Profit?](al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/)<br><sub>РИА Новости / ПРАЙМ (1prime.ru) · 2023-10-01</sub> | live |
 | 30. [Awakening of Art: Creativity through Lucid Dreams and New Technologies](awakening-art-through-lucid-dreams-and-new-technologies/)<br><sub>panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама») · 2024</sub> | live, metadata only |
 | 31. [Creative Awakening: Art through Lucid Dreams and New Technologies](creative-awakening-art-through-lucid-dreams-new-technologies-en/)<br><sub>panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама»), английская версия страницы · 2024</sub> | live, metadata only |
 | 32. [How Sleep Quality Affects Health](how-does-sleep-quality-affect-health/)<br><sub>postnews.ru · 2024-01-10</sub> | live |
-| 33. [Will synchronizing brain biorhythms allow for entering a shared dream?](will-brainwave-synchronization-allow-for-shared-dreaming/)<br><sub>not found (self-hosted only) · 2024-01-18</sub> | not found |
+| 33. [Will synchronizing brain biorhythms allow for entering a shared dream?](will-brainwave-synchronization-allow-for-shared-dreaming/)<br><sub>**Archived text — no publisher page found** · 2024-01-18</sub> | not found |
 | 34. [Pet Projects That Will Shoot in 2025: Ideas and Advice](tproger-pet-projects-2024-03-25/)<br><sub>Типичный программист (tproger.ru) · 2024-03-25</sub> | not checked yet |
 | 35. [The Economy of Dreams. How do our dreams influence global markets?](economy-of-dreams-how-do-our-dreams-affect-the-global-markets/)<br><sub>Аргументы и факты — Самара · 2024-06-10</sub> | live |
 | 36. [Magnetic Storms of September 2024: Terrible Days for Weather-Sensitive People](magnetic-storms-september-2024-izvestia/)<br><sub>iz.ru (Известия) · 2024-09-04</sub> | live, metadata only |
 | 37. [Psychokinetic Banchenko: Cherry Helps Normalize Sleep Schedule](psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav/)<br><sub>medzdrav.info (Medzdrav.info) · 2024-09-04</sub> | live, metadata only |
 | 38. [Psychokinetic Banchenko: Cherry Affects Sleep Normalization](psychokinetic-banchenko-cherry-affects-sleep-normalization-osn/)<br><sub>osnmedia.ru (Общественная служба новостей, ОСН) · 2024-09-05</sub> | live, metadata only |
 | 39. [Psychokinetic Banchenko: Quitting Sugar Improves Sleep Quality](psychokinetic-banchenko-quitting-sugar-improves-sleep-quality/)<br><sub>medzdrav.info (Medzdrav.info) · 2024-10-22</sub> | live, metadata only |
-| 40. [Neurointerfaces in HR: How Technology Is Changing Recruitment](tproger-neurointerfaces-hr-2024-12-05/)<br><sub>Типичный программист (tproger.ru) · 2024-12-05 · ASRP publication</sub> | not checked yet |
-| 41. [Lucid Dreams and VR: Swiss Olympic Team Training in Sleep](tproger-vr-lucid-dreams-2024-12-09/)<br><sub>Типичный программист (tproger.ru) · 2024-12-09 · ASRP publication</sub> | not checked yet |
-| 42. [#ASRPmedia Lucid Dreams, Induction Methods, Effectiveness, Recommendations (video)](asrpmedia-lucid-dreaming-induction-video/)<br><sub>youtube.com — канал ASRPmedia · 2025-02-05 · ASRP publication</sub> | live, metadata only |
-| 43. [Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations](lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/)<br><sub>asrp.media (собственное издание ASRP) · 2025-03-06 · ASRP publication</sub> | live, metadata only |
+| 40. [Neurointerfaces in HR: How Technology Is Changing Recruitment](tproger-neurointerfaces-hr-2024-12-05/)<br><sub>Типичный программист (tproger.ru) · 2024-12-05 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | not checked yet |
+| 41. [Lucid Dreams and VR: Swiss Olympic Team Training in Sleep](tproger-vr-lucid-dreams-2024-12-09/)<br><sub>Типичный программист (tproger.ru) · 2024-12-09 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | not checked yet |
+| 42. [#ASRPmedia Lucid Dreams, Induction Methods, Effectiveness, Recommendations (video)](asrpmedia-lucid-dreaming-induction-video/)<br><sub>youtube.com — канал ASRPmedia · 2025-02-05 · ASRP publication (ASRP's own channel)</sub> | live, metadata only |
+| 43. [Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations](lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/)<br><sub>asrp.media (собственное издание ASRP) · 2025-03-06 · ASRP publication (ASRP's own channel)</sub> | live, metadata only |
 | 44. [First Public Lecture in Cyprus: Lucid Dreams, Out-of-Body Experiences and Denis Banchenko's Secret Methods](first-public-lecture-cyprus-lucid-dreams-banchenko-methods/)<br><sub>youtube.com — канал «Altai Dreamer: АлтайскаЯсновидящая» (третье лицо) · 2025-03-28</sub> | live, metadata only |
-| 45. [How Scientific Research on Lucid Dreams Shapes Ideas about Consciousness](how-lucid-dream-research-shapes-ideas-of-consciousness/)<br><sub>dzen.ru — авторский канал «Денис Банченко» (5 подписчиков) · 2025-05-07 · ASRP publication</sub> | live, metadata only |
+| 45. [How Scientific Research on Lucid Dreams Shapes Ideas about Consciousness](how-lucid-dream-research-shapes-ideas-of-consciousness/)<br><sub>dzen.ru — авторский канал «Денис Банченко» (5 подписчиков) · 2025-05-07 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
 | 46. [Moon Phases: What They Are, How to Tell Them, Effect on People](ria-fazy-luny-2025-06-20/)<br><sub>РИА Новости · 2025-06-20</sub> | not checked yet |
-| 47. [How to integrate Google ADK with a custom interface: step-by-step guide with examples](how-to-integrate-google-adk-with-custom-interface/)<br><sub>habr.com (Хабр) · 2025-08-04 · ASRP publication</sub> | live, metadata only |
-| 48. [Docling in working with texts, languages, and knowledge](docling-in-working-with-texts-languages-and-knowledge/)<br><sub>habr.com · 2025-08-09 · ASRP publication</sub> | live, metadata only |
-| 49. [From the "Dark Side of the Force" to the Light of Knowledge of the New Era: Interview with Denis Banchenko](from-dark-side-of-the-force-to-light-of-new-knowledge-banchenko/)<br><sub>asrp.media (собственное издание ASRP) · 2025-08-10 · ASRP publication</sub> | live, metadata only |
-| 50. [My personal exam: how I built an MVP LLM agent on Google ADK](my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/)<br><sub>habr.com · 2025-09-01 · ASRP publication</sub> | live, metadata only |
-| 51. [ASRP at the Theta Network European Conference & Hackathon, Berlin 2025](asrp-gfs-theta-network-hackathon-linkedin/)<br><sub>linkedin.com (страница ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC) · 2025-09-14 · ASRP publication</sub> | live, metadata only |
-| 52. [My first AI & blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin](my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon/)<br><sub>habr.com · 2025-09-17 · ASRP publication</sub> | live, metadata only |
-| 53. [Voice AI systems powered by Jambonz: from telephony to human-machine dialogue](voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue/)<br><sub>habr.com · 2025-10-21 · ASRP publication</sub> | live, metadata only |
-| 54. [Building AI agent infrastructure: three paths from chaos to scalable systems](building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/)<br><sub>habr.com · 2025-10-26 · ASRP publication</sub> | live, metadata only |
-| 55. [How AI helps study lucid dreams](how-ai-helps-study-lucid-dreams/)<br><sub>astanahub.com (Astana Hub, блог участника) · 2025-10-29 · ASRP publication</sub> | live, metadata only |
-| 56. [My AI & Blockchain Berlin Hackathon: Building the Global Forecasting System](my-ai-blockchain-berlin-hackathon-global-forecasting-system/)<br><sub>astanahub.com (Astana Hub, блог) · 2025-10-29 · ASRP publication</sub> | live, metadata only |
+| 47. [How to integrate Google ADK with a custom interface: step-by-step guide with examples](how-to-integrate-google-adk-with-custom-interface/)<br><sub>habr.com (Хабр) · 2025-08-04 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
+| 48. [Docling in working with texts, languages, and knowledge](docling-in-working-with-texts-languages-and-knowledge/)<br><sub>habr.com · 2025-08-09 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
+| 49. [From the "Dark Side of the Force" to the Light of Knowledge of the New Era: Interview with Denis Banchenko](from-dark-side-of-the-force-to-light-of-new-knowledge-banchenko/)<br><sub>asrp.media (собственное издание ASRP) · 2025-08-10 · ASRP publication (ASRP's own channel)</sub> | live, metadata only |
+| 50. [My personal exam: how I built an MVP LLM agent on Google ADK](my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/)<br><sub>habr.com · 2025-09-01 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
+| 51. [ASRP at the Theta Network European Conference & Hackathon, Berlin 2025](asrp-gfs-theta-network-hackathon-linkedin/)<br><sub>linkedin.com (страница ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC) · 2025-09-14 · ASRP publication (ASRP's own channel)</sub> | live, metadata only |
+| 52. [My first AI & blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin](my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon/)<br><sub>habr.com · 2025-09-17 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
+| 53. [Voice AI systems powered by Jambonz: from telephony to human-machine dialogue](voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue/)<br><sub>habr.com · 2025-10-21 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
+| 54. [Building AI agent infrastructure: three paths from chaos to scalable systems](building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/)<br><sub>habr.com · 2025-10-26 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
+| 55. [How AI helps study lucid dreams](how-ai-helps-study-lucid-dreams/)<br><sub>astanahub.com (Astana Hub, блог участника) · 2025-10-29 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
+| 56. [My AI & Blockchain Berlin Hackathon: Building the Global Forecasting System](my-ai-blockchain-berlin-hackathon-global-forecasting-system/)<br><sub>astanahub.com (Astana Hub, блог) · 2025-10-29 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
 | 57. [Overcoming social jetlag: what Formula 1 experience can teach us about managing sleep](overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/)<br><sub>forbes.ru · 2026-02-26</sub> | live, metadata only |
-| 58. [How to run LLMs locally with LM Studio: complete guide 2026](how-to-run-llms-locally-with-lm-studio-complete-guide-2026/)<br><sub>habr.com · 2026-02-28 · ASRP publication</sub> | live, metadata only |
-| 59. [How to run LLMs locally with LM Studio: complete guide 2026 (reprint)](how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/)<br><sub>braintools.ru · 2026-02-28 · ASRP publication</sub> | live, metadata only |
+| 58. [How to run LLMs locally with LM Studio: complete guide 2026](how-to-run-llms-locally-with-lm-studio-complete-guide-2026/)<br><sub>habr.com · 2026-02-28 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
+| 59. [How to run LLMs locally with LM Studio: complete guide 2026 (reprint)](how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/)<br><sub>braintools.ru · 2026-02-28 · By an ASRP author on a third-party platform (not independent editorial coverage)</sub> | live, metadata only |
 | 60. [How to arrange a veranda or terrace in a private house: design ideas with photos](how-to-arrange-a-veranda-or-terrace-in-a-private-house/)<br><sub>hoff.ru · 2026-09-10</sub> | live, metadata only |
 | 61. [CAMERTON](camerton-wikipedia/)<br><sub>en.wikipedia.org · no date</sub> | live, metadata only |
 

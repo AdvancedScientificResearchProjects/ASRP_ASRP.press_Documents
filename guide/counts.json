@@ -141,6 +141,7 @@
   "probable": 2
  },
  "metadata_only": 33,
+ "no_publisher_page": 5,
  "not_registered": [],
  "original_link_recorded": 56,
  "outlets_confirmed": 29,
@@ -161,6 +162,28 @@
  "undated": [
   "camerton-wikipedia"
  ],
+ "venue": {
+  "asrp-author-platform": 21,
+  "asrp-channel": 4,
+  "third-party": 36
+ },
+ "venue_hosts": {
+  "asrp-author-platform": {
+   "astanahub.com": 2,
+   "braintools.ru": 1,
+   "digital-report.ru": 2,
+   "dzen.ru": 1,
+   "get-investor.ru": 1,
+   "habr.com": 7,
+   "oatext.com": 1,
+   "tproger.ru": 6
+  },
+  "asrp-channel": {
+   "asrp.media": 2,
+   "linkedin.com": 1,
+   "youtube.com": 1
+  }
+ },
  "year_only": [
   "awakening-art-through-lucid-dreams-and-new-technologies",
   "creative-awakening-art-through-lucid-dreams-new-technologies-en"

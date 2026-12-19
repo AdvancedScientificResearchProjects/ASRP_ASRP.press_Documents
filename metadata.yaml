@@ -13,13 +13,13 @@ status: active
 data_classification: PUBLIC
 
 description: >-
-  Archive of press coverage of ASRP (Advanced Scientific Research Projects) and
-  of publications by ASRP authors, kept for the record: media pieces that name
+  Archive of third-party press coverage of ASRP (Advanced Scientific Research
+  Projects) and of publications by ASRP authors, kept for the record: media pieces that name
   the organization, its people or its research (lucid dreaming, sleep science,
   neurotechnology), 2021–2026.
 description_ru: >-
-  Архив прессы об ASRP (Advanced Scientific Research Projects) и публикаций
-  авторов ASRP, хранимых для архива: материалы СМИ, где названы организация,
+  Архив сторонней прессы об ASRP (Advanced Scientific Research Projects) и
+  публикаций авторов ASRP, хранимых для архива: материалы СМИ, где названы организация,
   её люди или её исследования (осознанные сновидения, сомнология,
   нейротехнологии), 2021–2026.
 third_party_label: "Third-party material, kept for the record"
@@ -47,6 +47,9 @@ counts:                       # computed from press-mentions/*/meta.yaml and the
   images: 24
   third_party: 36                # attribution: third-party (one source: the attribution field)
   asrp_publication: 25           # attribution: asrp-publication (ASRP's own columns, interviews, posts)
+  asrp_own_channel: 4            # of them on ASRP's own sites or accounts (asrp.media, linkedin.com, youtube.com)
+  asrp_author_third_party_platform: 21  # of them by ASRP authors on third-party platforms (not independent editorial coverage)
+  archived_text_no_publisher_page: 5   # status not-found, outlet "not found (self-hosted only)"
   by_year:
     "2021": 7
     "2022": 7

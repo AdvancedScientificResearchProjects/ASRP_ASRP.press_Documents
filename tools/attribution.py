@@ -10,6 +10,8 @@ What it owns (nothing else in the piece folders is touched):
   * line 4 of every press-mentions/<slug>/README.md: the label, chosen by the `attribution:` field of meta.yaml
       third-party       "Third-party material, kept for the record / Материал третьего лица, приводится для архива"
       asrp-publication  "ASRP publication / Публикация ASRP" (columns by ASRP people, ASRP's own channels and papers)
+      plus, computed by tools/press_data.py, the venue line for ASRP publications hosted outside ASRP domains and the
+      "Archived text — no publisher page found" line for not-found pieces with no known outlet
     with outlet, author (only if recorded), date, original link and archive link (only if recorded), one fact per
     rendered line (<br>) but on one physical line; links show the host name. The label
     replaces the former "*date — outlet*" line, so no other line moves: knowledge/ locators (README.md:N) stay valid.
@@ -24,6 +26,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import press_data as P  # noqa: E402  (venue and the "no publisher page" label: one definition)
 
 ROOT = Path(__file__).resolve().parents[1]
 PRESS = ROOT / "press-mentions"
@@ -62,7 +67,13 @@ def label(m):
     tp = m.get("attribution") == "third-party"
     head = ("**Third-party material, kept for the record / Материал третьего лица, приводится для архива.**" if tp else
             "**ASRP publication / Публикация ASRP.**")
-    parts = [f"Outlet / Издание: {esc(m.get('outlet') or 'not found / не найдено')}"]
+    parts = []
+    v = P.venue(m.get("attribution"), m.get("original_source_url"), m.get("author"))
+    if v in P.VENUE_LABEL:
+        parts.append("**" + " / ".join(P.VENUE_LABEL[v]) + ".**")
+    if P.no_publisher_page(str(m.get("status")), m.get("outlet")):
+        parts.append("**" + " / ".join(P.NO_PUBLISHER_LABEL) + ".**")
+    parts.append(f"Outlet / Издание: {esc(m.get('outlet') or 'not found / не найдено')}")
     if m.get("author"):
         parts.append(f"Author / Автор: {esc(m['author'])}")
     parts.append(f"Published / Дата: {m.get('date') or 'undated / без даты'}")
