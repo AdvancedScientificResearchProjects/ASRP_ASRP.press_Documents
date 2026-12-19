@@ -1,0 +1,58 @@
+[← ASRP_ASRP.press_Documents](README.md)
+
+# AGENTS.md — rules for AI agents working in ASRP_ASRP.press_Documents
+
+This repository is an archive of press pieces about ASRP and of pieces ASRP published itself, kept with outlet, date
+and link status, plus a knowledge corner that records what the pieces claim. Machine-readable project record:
+[`.asrp/project.yaml`](.asrp/project.yaml). It follows the ASRP repository, documentation, visual and quality
+standards and the ASRP knowledge standard 1.2; those documents live in private ASRP repositories and are not needed
+to work here: every check below runs from this repository alone.
+
+## Never
+- Never invent an outlet, date, byline, link or status. Unknown stays unknown: `not-found`, `unverified`, `null`.
+- Never present a press statement as an ASRP result or as true. A finding records what a piece says; `proven` means
+  only that a second agent confirmed the piece says it.
+- Never correct a third-party text; it is kept as the outlet wrote it ("Third-party material, kept for the record").
+- Never call a patent application a patent, never write "the company's patent". Applicants are individuals.
+  The rights holder and organization is Advanced Scientific Research Projects LLC (Florida); the Kazakh LLP is only
+  the address for patent correspondence.
+- Never add personal data (private contacts, home addresses, health of named people), secrets, prices or e-mail
+  addresses other than info@asrp.tech.
+- Never link a private repository or use a path that leads outside this repository in a public file.
+- Never hand-edit a generated file (list below); fix its generator and rerun it.
+- Never rename a piece folder: folder names are ids used by `knowledge/`, `index.json` and the company knowledge base.
+
+## Generated files and their generators
+| File | Generator |
+|---|---|
+| `README.md`, `README.ru.md`, `metadata.yaml`, `guide/CATALOG*.md`, `guide/FIGURES*.md`, `guide/figures/**/*.svg`, `guide/counts.json`, `guide/qa/PHONE_CHECK*.md`, `archive/*_pre-showcase_*` | `python3 tools/showcase/build_pages.py` |
+| `guide/knowledge/*` | `python3 tools/build_knowledge_views.py` |
+| `guide/qa/mobile_audit.*` | `python3 tools/showcase/mobile_audit.py` (needs playwright and markdown-it-py) |
+| `press-mentions/index.json` | `node scripts/build-index.mjs` (after `npm ci`) |
+
+`press-mentions/README.md` and `press-mentions/meta.yaml` (the registry) are kept by hand.
+
+## Showcase layer
+The README twins, `metadata.yaml` and `guide/` are built from the files. `python3 -I tools/showcase/verify_no_loss.py`
+must print `RESULT PASS`: every file of the base commit (`BASE_SHA` in `tools/showcase/showcase_facts.py`) outside the
+content folders `press-mentions/` and `knowledge/` unchanged, the old README and passport archived byte-identical,
+every old link, anchor and English / Russian half of each old line present in `README.md` / `README.ru.md` (or waived
+with a reason in `tools/showcase/waivers.json`). New entries do not fail it. Never edit the gate or the waivers to
+make it pass. Figures are drawn with `tools/showcase/showcase_svg.py`.
+
+## Before you finish
+```
+python3 -m pip install -r tools/requirements.txt
+python3 tools/showcase/build_pages.py && python3 tools/build_knowledge_views.py
+npm ci && node scripts/build-index.mjs
+python3 -m unittest discover -s tests/showcase
+python3 -I tools/showcase/verify_no_loss.py
+```
+CI runs the same checks read-only (`.github/workflows/checks.yml`). The knowledge corner is also checked with the
+ASRP knowledge checker (standard 1.2) where that private tool is available: 0 errors.
+
+## Language
+English pages have a Russian twin (`X.md` / `X.ru.md`) with the same content; no mixed-language cells. Product names
+(ASRP.art, ASRP.drift, Body Food System, …) are never translated. Knowledge records: English is the canon, Russian goes
+in the `*_ru` fields and is written, not machine-generated. Russian article texts are the originals;
+`article.en/es/de.md` are machine translations and are labelled so.

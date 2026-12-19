@@ -1,0 +1,997 @@
+{
+ "base": "7bfc845",
+ "links": [
+  {
+   "file": "README.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study",
+   "reason": "Old name; replaced by ASRP_Hyperbolic_Field_Agricultural_Study."
+  },
+  {
+   "file": "README.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study",
+   "reason": "Old name; replaced by ASRP_UAP_Reverse_Engineering_Study."
+  },
+  {
+   "file": "README.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public",
+   "reason": "Private repository; a public page links no private repository."
+  },
+  {
+   "file": "README.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/asrp.memory",
+   "reason": "Private repository (the company knowledge base); a public page links no private repository."
+  },
+  {
+   "file": "README.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/asrp.press",
+   "reason": "Old name of this repository; replaced by https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents."
+  },
+  {
+   "file": "README.md",
+   "text": "https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent",
+   "reason": "No Body Food System patent application is documented; the repository lists unexplained patent numbers, so it is not linked as patent evidence."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study",
+   "reason": "Старое имя; заменено на ASRP_Hyperbolic_Field_Agricultural_Study."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study",
+   "reason": "Старое имя; заменено на ASRP_UAP_Reverse_Engineering_Study."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public",
+   "reason": "Приватный репозиторий; публичная страница не ссылается на приватные репозитории."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/asrp.memory",
+   "reason": "Приватный репозиторий (база знаний компании); публичная страница не ссылается на приватные репозитории."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/asrp.press",
+   "reason": "Старое имя этого репозитория; заменено на https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents."
+  },
+  {
+   "file": "README.ru.md",
+   "text": "https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent",
+   "reason": "Заявка Body Food System не подтверждена документами; репозиторий перечисляет необъяснённые номера патентов, поэтому как свидетельство патента не приводится."
+  }
+ ],
+ "segments": [
+  {
+   "file": "README.md",
+   "line": 1,
+   "text": "ASRP PRESS ARCHIVE",
+   "reason": "Title in sentence case, one language per page. Passport line rewritten: the repository is now named ASRP_ASRP.press_Documents and the public page links no private repository (the old line linked the private company knowledge base)."
+  },
+  {
+   "file": "README.md",
+   "line": 3,
+   "text": "<!-- asrp.memory:passport -->",
+   "reason": "Title in sentence case, one language per page. Passport line rewritten: the repository is now named ASRP_ASRP.press_Documents and the public page links no private repository (the old line linked the private company knowledge base)."
+  },
+  {
+   "file": "README.md",
+   "line": 4,
+   "text": "Passport: `asrp.press` · status `active` · classification `PUBLIC` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/press` · machine-readable: [`metadata.yaml`](./metadata.yaml)",
+   "reason": "Title in sentence case, one language per page. Passport line rewritten: the repository is now named ASRP_ASRP.press_Documents and the public page links no private repository (the old line linked the private company knowledge base)."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 4,
+   "text": "Паспорт: `asrp.press` · status `active` · classification `PUBLIC` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/press` · machine-readable: [`metadata.yaml`](./metadata.yaml)",
+   "reason": "Заголовок в обычном регистре, один язык на страницу. Строка паспорта переписана: репозиторий теперь называется ASRP_ASRP.press_Documents, а публичная страница не ссылается на приватные репозитории (старая строка вела в приватную базу знаний компании)."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 5,
+   "text": "АРХИВ ПРЕССЫ ASRP",
+   "reason": "Заголовок в обычном регистре, один язык на страницу. Строка паспорта переписана: репозиторий теперь называется ASRP_ASRP.press_Documents, а публичная страница не ссылается на приватные репозитории (старая строка вела в приватную базу знаний компании)."
+  },
+  {
+   "file": "README.md",
+   "line": 7,
+   "text": "Archive of third-party press coverage of ASRP (Advanced Scientific Research Projects)",
+   "reason": "Tagline corrected: 18 entries are ASRP's own publications (initiated_by: asrp), so 'third-party press coverage' alone is not true; new tagline plus the third-party label."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 8,
+   "text": "Архив стороннего освещения ASRP (Advanced Scientific Research Projects) в прессе",
+   "reason": "Подзаголовок исправлен: 18 записей — собственные публикации ASRP (initiated_by: asrp), поэтому «стороннее освещение» само по себе неверно; новый подзаголовок и метка материала третьего лица."
+  },
+  {
+   "file": "README.md",
+   "line": 4,
+   "text": "`asrp.press`",
+   "reason": "Title in sentence case, one language per page. Passport line rewritten: the repository is now named ASRP_ASRP.press_Documents and the public page links no private repository (the old line linked the private company knowledge base)."
+  },
+  {
+   "file": "README.md",
+   "line": 18,
+   "text": "Organization: Advanced Scientific Research Projects (ASRP)",
+   "reason": "Header block: old repository name replaced by ASRP_ASRP.press_Documents; the organization is named as the legal entity (Advanced Scientific Research Projects LLC, Florida) in Contact; badges kept without their empty links."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 18,
+   "text": "Организация: Advanced Scientific Research Projects (ASRP)",
+   "reason": "Шапка: старое имя репозитория заменено на ASRP_ASRP.press_Documents; организация названа юрлицом (Advanced Scientific Research Projects LLC, Флорида) в разделе «Контакты»; значки сохранены без пустых ссылок."
+  },
+  {
+   "file": "README.md",
+   "line": 21,
+   "text": "[![Language](https://img.shields.io/badge/Language-EN%2F%2FRU-brightgreen)]()",
+   "reason": "Header block: old repository name replaced by ASRP_ASRP.press_Documents; the organization is named as the legal entity (Advanced Scientific Research Projects LLC, Florida) in Contact; badges kept without their empty links."
+  },
+  {
+   "file": "README.md",
+   "line": 22,
+   "text": "[![Mode](https://img.shields.io/badge/Mode-Hub-informational)]()",
+   "reason": "Header block: old repository name replaced by ASRP_ASRP.press_Documents; the organization is named as the legal entity (Advanced Scientific Research Projects LLC, Florida) in Contact; badges kept without their empty links."
+  },
+  {
+   "file": "README.md",
+   "line": 23,
+   "text": "[![Status](https://img.shields.io/badge/Status-Active-success)]()",
+   "reason": "Header block: old repository name replaced by ASRP_ASRP.press_Documents; the organization is named as the legal entity (Advanced Scientific Research Projects LLC, Florida) in Contact; badges kept without their empty links."
+  },
+  {
+   "file": "README.md",
+   "line": 25,
+   "text": "Part of Advanced Scientific Research Projects (ASRP) Ecosystem",
+   "reason": "Header block: old repository name replaced by ASRP_ASRP.press_Documents; the organization is named as the legal entity (Advanced Scientific Research Projects LLC, Florida) in Contact; badges kept without their empty links."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 25,
+   "text": "Часть Экосистемы Advanced Scientific Research Projects (ASRP)",
+   "reason": "Шапка: старое имя репозитория заменено на ASRP_ASRP.press_Documents; организация названа юрлицом (Advanced Scientific Research Projects LLC, Флорида) в разделе «Контакты»; значки сохранены без пустых ссылок."
+  },
+  {
+   "file": "README.md",
+   "line": 31,
+   "text": "QUICK NAVIGATION",
+   "reason": "Old section table: its hand-typed counts (24 live / 27 link only) disagree with the entries' status fields; the sections and their anchors are kept, the counts are computed in Status, the links are in the Navigation index."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 31,
+   "text": "БЫСТРАЯ НАВИГАЦИЯ",
+   "reason": "Старая таблица разделов: набранные вручную числа (24 живых / 27 только ссылка) расходятся с полями status записей; разделы и их якоря сохранены, числа вычисляются в «Состоянии», ссылки — в «Навигационном индексе»."
+  },
+  {
+   "file": "README.md",
+   "line": 35,
+   "text": "[Overview](#overview--обзор)",
+   "reason": "Old section table: its hand-typed counts (24 live / 27 link only) disagree with the entries' status fields; the sections and their anchors are kept, the counts are computed in Status, the links are in the Navigation index."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 35,
+   "text": "[Обзор](#overview--обзор)",
+   "reason": "Старая таблица разделов: набранные вручную числа (24 живых / 27 только ссылка) расходятся с полями status записей; разделы и их якоря сохранены, числа вычисляются в «Состоянии», ссылки — в «Навигационном индексе»."
+  },
+  {
+   "file": "README.md",
+   "line": 35,
+   "text": "What this archive is and why it exists",
+   "reason": "Old section table: its hand-typed counts (24 live / 27 link only) disagree with the entries' status fields; the sections and their anchors are kept, the counts are computed in Status, the links are in the Navigation index."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 35,
+   "text": "Что это за архив и зачем он нужен",
+   "reason": "Старая таблица разделов: набранные вручную числа (24 живых / 27 только ссылка) расходятся с полями status записей; разделы и их якоря сохранены, числа вычисляются в «Состоянии», ссылки — в «Навигационном индексе»."
+  },
+  {
+   "file": "README.md",
+   "line": 36,
+   "text": "[Press Mentions Registry](#press-mentions-registry--реестр-упоминаний-прессы)",
+   "reason": "Old section table: its hand-typed counts (24 live / 27 link only) disagree with the entries' status fields; the sections and their anchors are kept, the counts are computed in Status, the links are in the Navigation index."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 36,
+   "text": "[Реестр упоминаний](#press-mentions-registry--реестр-упоминаний-прессы)",
+   "reason": "Старая таблица разделов: набранные вручную числа (24 живых / 27 только ссылка) расходятся с полями status записей; разделы и их якоря сохранены, числа вычисляются в «Состоянии», ссылки — в «Навигационном индексе»."
+  },
+  {
+   "file": "README.md",
+   "line": 36,
+   "text": "Central index of all 61 entries",
+   "reason": "Old section table: its hand-typed counts (24 live / 27 link only) disagree with the entries' status fields; the sections and their anchors are kept, the counts are computed in Status, the links are in the Navigation index."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 36,
+   "text": "Центральный индекс всех 61 записи",
+   "reason": "Старая таблица разделов: набранные вручную числа (24 живых / 27 только ссылка) расходятся с полями status записей; разделы и их якоря сохранены, числа вычисляются в «Состоянии», ссылки — в «Навигационном индексе»."
+  },
+  {
+   "file": "README.md",
+   "line": 37,
+   "text": "[Status Breakdown](#status-breakdown--разбивка-по-статусам)",
+   "reason": "Old section table: its hand-typed counts (24 live / 27 link only) disagree with the entries' status fields; the sections and their anchors are kept, the counts are computed in Status, the links are in the Navigation index."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 37,
+   "text": "[Разбивка по статусам](#status-breakdown--разбивка-по-статусам)",
+   "reason": "Старая таблица разделов: набранные вручную числа (24 живых / 27 только ссылка) расходятся с полями status записей; разделы и их якоря сохранены, числа вычисляются в «Состоянии», ссылки — в «Навигационном индексе»."
+  },
+  {
+   "file": "README.md",
+   "line": 37,
+   "text": "61 entries: 24 live / 5 not found / 5 unverified / 27 link only",
+   "reason": "Old section table: its hand-typed counts (24 live / 27 link only) disagree with the entries' status fields; the sections and their anchors are kept, the counts are computed in Status, the links are in the Navigation index."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 37,
+   "text": "61 запись: 24 живых / 5 не найдено / 5 не подтверждено / 27 только ссылка",
+   "reason": "Старая таблица разделов: набранные вручную числа (24 живых / 27 только ссылка) расходятся с полями status записей; разделы и их якоря сохранены, числа вычисляются в «Состоянии», ссылки — в «Навигационном индексе»."
+  },
+  {
+   "file": "README.md",
+   "line": 38,
+   "text": "Folder layout of the archive",
+   "reason": "Old section table: its hand-typed counts (24 live / 27 link only) disagree with the entries' status fields; the sections and their anchors are kept, the counts are computed in Status, the links are in the Navigation index."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 38,
+   "text": "Структура папок архива",
+   "reason": "Старая таблица разделов: набранные вручную числа (24 живых / 27 только ссылка) расходятся с полями status записей; разделы и их якоря сохранены, числа вычисляются в «Состоянии», ссылки — в «Навигационном индексе»."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 38,
+   "text": "Синхронизировано",
+   "reason": "Старая таблица разделов: набранные вручную числа (24 живых / 27 только ссылка) расходятся с полями status записей; разделы и их якоря сохранены, числа вычисляются в «Состоянии», ссылки — в «Навигационном индексе»."
+  },
+  {
+   "file": "README.md",
+   "line": 39,
+   "text": "Data classification",
+   "reason": "Old section table: its hand-typed counts (24 live / 27 link only) disagree with the entries' status fields; the sections and their anchors are kept, the counts are computed in Status, the links are in the Navigation index."
+  },
+  {
+   "file": "README.md",
+   "line": 40,
+   "text": "[ASRP Ecosystem](#asrp-ecosystem--экосистема-asrp)",
+   "reason": "Old section table: its hand-typed counts (24 live / 27 link only) disagree with the entries' status fields; the sections and their anchors are kept, the counts are computed in Status, the links are in the Navigation index."
+  },
+  {
+   "file": "README.md",
+   "line": 40,
+   "text": "Related repos + patent portfolio",
+   "reason": "Old section table: its hand-typed counts (24 live / 27 link only) disagree with the entries' status fields; the sections and their anchors are kept, the counts are computed in Status, the links are in the Navigation index."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 40,
+   "text": "Связанные репозитории + патентный портфель",
+   "reason": "Старая таблица разделов: набранные вручную числа (24 живых / 27 только ссылка) расходятся с полями status записей; разделы и их якоря сохранены, числа вычисляются в «Состоянии», ссылки — в «Навигационном индексе»."
+  },
+  {
+   "file": "README.md",
+   "line": 49,
+   "text": "This repository is a press archive — a curated record of third-party press coverage of ASRP (Advanced Scientific Research Projects): media mentions of the organization, its people, and its research (lucid dreaming, sleep science, neurotechnology) published by outside outlets between 2021 and 2026.",
+   "reason": "Overview rewritten from the data: 'preserves each mention as full text' is not true for the 33 link-only entries; the name of the private knowledge base is dropped; the provenance dates (2026-07-09, 2026-07-10) are kept."
+  },
+  {
+   "file": "README.md",
+   "line": 51,
+   "text": "Why this repo exists. Press links rot: outlets restructure, articles get taken down, sites disappear.",
+   "reason": "Overview rewritten from the data: 'preserves each mention as full text' is not true for the 33 link-only entries; the name of the private knowledge base is dropped; the provenance dates (2026-07-09, 2026-07-10) are kept."
+  },
+  {
+   "file": "README.md",
+   "line": 51,
+   "text": "This repo preserves each mention as full text with structured metadata, independent of whether the original URL still loads.",
+   "reason": "Overview rewritten from the data: 'preserves each mention as full text' is not true for the 33 link-only entries; the name of the private knowledge base is dropped; the provenance dates (2026-07-09, 2026-07-10) are kept."
+  },
+  {
+   "file": "README.md",
+   "line": 51,
+   "text": "The Russian originals were recovered from an `asrp.media` production database dump (2026-07-09), where the mentions had been cached; a web-search pass (2026-07-10) then resolved and verified the original-source URLs.",
+   "reason": "Overview rewritten from the data: 'preserves each mention as full text' is not true for the 33 link-only entries; the name of the private knowledge base is dropped; the provenance dates (2026-07-09, 2026-07-10) are kept."
+  },
+  {
+   "file": "README.md",
+   "line": 53,
+   "text": "The archive is plain Markdown + YAML, designed to be readable by both humans and AI agents (it is consumed as a source by the `asrp.memory` knowledge base).",
+   "reason": "Overview rewritten from the data: 'preserves each mention as full text' is not true for the 33 link-only entries; the name of the private knowledge base is dropped; the provenance dates (2026-07-09, 2026-07-10) are kept."
+  },
+  {
+   "file": "README.md",
+   "line": 53,
+   "text": "It is not an experimental study — there are no protocols, results, or experimental-design sections here; the [`press-mentions/`](press-mentions/) registry is the central index.",
+   "reason": "Overview rewritten from the data: 'preserves each mention as full text' is not true for the 33 link-only entries; the name of the private knowledge base is dropped; the provenance dates (2026-07-09, 2026-07-10) are kept."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 57,
+   "text": "Этот репозиторий — архив прессы: курируемая подборка стороннего освещения ASRP (Advanced Scientific Research Projects) в СМИ — упоминаний организации, её людей и её исследований (осознанные сновидения, сомнология, нейротехнологии), опубликованных во внешних изданиях в период с 2021 по 2026 год.",
+   "reason": "Обзор переписан по данным: «сохраняет каждое упоминание полным текстом» неверно для 33 записей «только ссылка»; имя приватной базы знаний убрано; даты происхождения (2026-07-09, 2026-07-10) сохранены."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 59,
+   "text": "Зачем существует этот репозиторий. Ссылки в прессе гниют: издания реструктурируются, статьи снимают, сайты исчезают.",
+   "reason": "Обзор переписан по данным: «сохраняет каждое упоминание полным текстом» неверно для 33 записей «только ссылка»; имя приватной базы знаний убрано; даты происхождения (2026-07-09, 2026-07-10) сохранены."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 59,
+   "text": "Этот репозиторий сохраняет каждое упоминание полным текстом со структурированными метаданными — независимо от того, доступен ли ещё оригинальный URL.",
+   "reason": "Обзор переписан по данным: «сохраняет каждое упоминание полным текстом» неверно для 33 записей «только ссылка»; имя приватной базы знаний убрано; даты происхождения (2026-07-09, 2026-07-10) сохранены."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 59,
+   "text": "Русские оригиналы были восстановлены из дампа продакшен-БД `asrp.media` (2026-07-09), где упоминания кэшировались; затем проход веб-поиска (2026-07-10) разрешил и проверил URL оригинальных источников.",
+   "reason": "Обзор переписан по данным: «сохраняет каждое упоминание полным текстом» неверно для 33 записей «только ссылка»; имя приватной базы знаний убрано; даты происхождения (2026-07-09, 2026-07-10) сохранены."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 61,
+   "text": "Архив — это обычный Markdown + YAML, рассчитанный на чтение и людьми, и ИИ-агентами (он используется как источник базой знаний `asrp.memory`).",
+   "reason": "Обзор переписан по данным: «сохраняет каждое упоминание полным текстом» неверно для 33 записей «только ссылка»; имя приватной базы знаний убрано; даты происхождения (2026-07-09, 2026-07-10) сохранены."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 61,
+   "text": "Это не экспериментальное исследование — здесь нет протоколов, результатов или разделов по дизайну экспериментов; центральным индексом служит реестр [`press-mentions/`](press-mentions/).",
+   "reason": "Обзор переписан по данным: «сохраняет каждое упоминание полным текстом» неверно для 33 записей «только ссылка»; имя приватной базы знаний убрано; даты происхождения (2026-07-09, 2026-07-10) сохранены."
+  },
+  {
+   "file": "README.md",
+   "line": 65,
+   "text": "PRESS MENTIONS REGISTRY",
+   "reason": "Registry paragraph: the EN / RU markers are dropped (one language per page); the same links and meaning are in 'Find a piece'."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 65,
+   "text": "РЕЕСТР УПОМИНАНИЙ ПРЕССЫ",
+   "reason": "Абзац о реестре: маркеры EN / RU убраны (один язык на страницу); те же ссылки и смысл — в разделе «Найти материал»."
+  },
+  {
+   "file": "README.md",
+   "line": 67,
+   "text": "EN / RU: The full registry — every entry with its title, date, original outlet, status, and links — lives in [`press-mentions/README.md`](press-mentions/README.md).",
+   "reason": "Registry paragraph: the EN / RU markers are dropped (one language per page); the same links and meaning are in 'Find a piece'."
+  },
+  {
+   "file": "README.md",
+   "line": 67,
+   "text": "That file is the central index for this archive.",
+   "reason": "Registry paragraph: the EN / RU markers are dropped (one language per page); the same links and meaning are in 'Find a piece'."
+  },
+  {
+   "file": "README.md",
+   "line": 67,
+   "text": "The machine-readable index is [`press-mentions/meta.yaml`](press-mentions/meta.yaml).",
+   "reason": "Registry paragraph: the EN / RU markers are dropped (one language per page); the same links and meaning are in 'Find a piece'."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 69,
+   "text": "Полный реестр — каждая запись с названием, датой, оригинальным изданием, статусом и ссылками — находится в [`press-mentions/README.md`](press-mentions/README.md).",
+   "reason": "Абзац о реестре: маркеры EN / RU убраны (один язык на страницу); те же ссылки и смысл — в разделе «Найти материал»."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 69,
+   "text": "Этот файл — центральный индекс архива.",
+   "reason": "Абзац о реестре: маркеры EN / RU убраны (один язык на страницу); те же ссылки и смысл — в разделе «Найти материал»."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 69,
+   "text": "Машиночитаемый индекс — [`press-mentions/meta.yaml`](press-mentions/meta.yaml).",
+   "reason": "Абзац о реестре: маркеры EN / RU убраны (один язык на страницу); те же ссылки и смысл — в разделе «Найти материал»."
+  },
+  {
+   "file": "README.md",
+   "line": 73,
+   "text": "STATUS BREAKDOWN",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 73,
+   "text": "РАЗБИВКА ПО СТАТУСАМ",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.md",
+   "line": 77,
+   "text": "Live — full text archived",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 77,
+   "text": "Живая — архивирована полным текстом",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.md",
+   "line": 77,
+   "text": "Original outlet found and loads; full text + translations preserved",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 77,
+   "text": "Оригинальное издание найдено и доступно; полный текст и переводы сохранены",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.md",
+   "line": 78,
+   "text": "Live — metadata only",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 78,
+   "text": "Живая — только метаданные",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.md",
+   "line": 78,
+   "text": "Confirmed live via user-supplied URL, archived as metadata + link (added 2026-07-10)",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 78,
+   "text": "Подтверждена живой через URL от пользователя, архивирована как метаданные + ссылка (добавлено 2026-07-10)",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.md",
+   "line": 79,
+   "text": "Not found by web search",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 79,
+   "text": "Не найдено веб-поиском",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.md",
+   "line": 79,
+   "text": "Original could not be resolved by the 2026-07-10 web-search pass; kept honest",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 79,
+   "text": "Оригинал не удалось разрешить проходом веб-поиска 2026-07-10; статус оставлен честным",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.md",
+   "line": 80,
+   "text": "Unverified — Russian text only",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 80,
+   "text": "Не подтверждена — только русский текст",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.md",
+   "line": 80,
+   "text": "Added 2026-12-11; text archived, original page not matched by a text comparison",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 80,
+   "text": "Добавлено 2026-12-11; текст в архиве, оригинальная страница не сверена по тексту",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 81,
+   "text": "Только ссылка",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.md",
+   "line": 81,
+   "text": "Added 2026-12-14; title, date, outlet, links and short quotes, no full text; 18 are ASRP's own publications, 6 could not be re-fetched by the second check",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 81,
+   "text": "Добавлено 2026-12-14; заголовок, дата, издание, ссылки и короткие цитаты, без полного текста; 18 — собственные публикации ASRP, 6 не удалось повторно скачать при второй проверке",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.md",
+   "line": 82,
+   "text": "2021–2026 / 2021–2026",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.md",
+   "line": 84,
+   "text": "EN: Of the original 29: 24 confirmed live (18 with full text, 6 metadata-only) · 5 not found.",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.md",
+   "line": 84,
+   "text": "Outlet names and dates are taken from the original articles; none are invented.",
+   "reason": "Status breakdown: hand-typed counts (24 live, 18 / 6, 27 link only) disagree with the entries' status fields (live / not-found / unverified); replaced by the table computed from the files."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 85,
+   "text": "RU: Из исходных 29: 24 подтверждено живых (18 с полным текстом, 6 — только метаданные) · 5 не найдено.",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 85,
+   "text": "Названия изданий и даты взяты из оригинальных статей; ничего не выдумано.",
+   "reason": "Разбивка по статусам: набранные вручную числа (24 живых, 18 / 6, 27 только ссылка) расходятся с полями status записей; заменены таблицей, вычисленной по файлам."
+  },
+  {
+   "file": "README.md",
+   "line": 93,
+   "text": "├── README.md # this file — archive overview (EN/RU)",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 94,
+   "text": "├── metadata.yaml # machine-readable point of truth",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 95,
+   "text": "└── press-mentions/",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 96,
+   "text": "├── README.md # full registry: 61 entries, status breakdown, outlets",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 97,
+   "text": "├── meta.yaml # machine-readable index",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 98,
+   "text": "└── <slug>/ # one folder per mention (61 total)",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 99,
+   "text": "├── README.md # short summary: title, date/outlet, source link, status, excerpt",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 100,
+   "text": "├── meta.yaml # structured metadata (title, date, outlet, url, status, tags, ...)",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 101,
+   "text": "├── article.ru.md # original article text (Russian) — 28 entries",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 102,
+   "text": "├── article.en.md # LLM translation — 23 entries",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 103,
+   "text": "├── article.es.md # LLM translation — 23 entries",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 104,
+   "text": "├── article.de.md # LLM translation — 23 entries",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 105,
+   "text": "└── images/ # article images, where present (8 of 23 full-text entries)",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 106,
+   "text": "└── image-NN/",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 107,
+   "text": "├── photo.<ext> # downloaded image",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 108,
+   "text": "└── meta.yaml # image metadata incl. AI-written description",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 111,
+   "text": "EN: 23 entries carry full text in 4 languages (the Russian body is the original; EN/ES/DE are LLM translations dated 2026-07-10); the other 6 (metadata-only) carry `README.md` + `meta.yaml` only.",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.md",
+   "line": 111,
+   "text": "Images were downloaded from the source articles and archived with AI-described metadata per image.",
+   "reason": "Structure: the tree carried hand-typed counts (23 entries with translations, 6 metadata-only, 8 of 23); replaced by a generated tree with computed counts."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 112,
+   "text": "RU: 23 записи содержат полный текст на 4 языках (русская версия — оригинал; EN/ES/DE — машинный перевод от 2026-07-10); остальные 6 (только метаданные) содержат только `README.md` + `meta.yaml`.",
+   "reason": "Структура: дерево содержало набранные вручную числа (23 записи с переводами, 6 только метаданные, 8 из 23); заменено сгенерированным деревом с вычисленными числами."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 112,
+   "text": "Изображения скачаны из статей-источников и архивированы с ИИ-описанием метаданных для каждого изображения.",
+   "reason": "Структура: дерево содержало набранные вручную числа (23 записи с переводами, 6 только метаданные, 8 из 23); заменено сгенерированным деревом с вычисленными числами."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 116,
+   "text": "БЕЗОПАСНОСТЬ",
+   "reason": "Безопасность: заголовок в обычном регистре; примечание переписано, потому что архив хранит и материалы, опубликованные самой ASRP; фраза о подписях сохранена."
+  },
+  {
+   "file": "README.md",
+   "line": 127,
+   "text": "Note: All content in this archive is PUBLIC — it reproduces already-published third-party press.",
+   "reason": "Security: heading in sentence case; the note is rewritten because the archive also holds pieces ASRP published itself; the bylines sentence is kept."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 127,
+   "text": "Примечание: All content in this archive is PUBLIC — it reproduces already-published third-party press.",
+   "reason": "Безопасность: заголовок в обычном регистре; примечание переписано, потому что архив хранит и материалы, опубликованные самой ASRP; фраза о подписях сохранена."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 128,
+   "text": "Всё содержимое этого архива относится к уровню ПУБЛИЧНЫЙ — он воспроизводит уже опубликованную стороннюю прессу.",
+   "reason": "Безопасность: заголовок в обычном регистре; примечание переписано, потому что архив хранит и материалы, опубликованные самой ASRP; фраза о подписях сохранена."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 128,
+   "text": "Частная контактная информация журналистов или источников не хранится сверх публичных подписей (bylines).",
+   "reason": "Безопасность: заголовок в обычном регистре; примечание переписано, потому что архив хранит и материалы, опубликованные самой ASRP; фраза о подписях сохранена."
+  },
+  {
+   "file": "README.md",
+   "line": 132,
+   "text": "ASRP ECOSYSTEM",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 132,
+   "text": "ЭКОСИСТЕМА ASRP",
+   "reason": "Связанные репозитории: старые имена заменены текущими ASRP_* (проверено gh repo view); приватный репозиторий asrp-portfolio-public больше не указан; маркеры EN / RU убраны."
+  },
+  {
+   "file": "README.md",
+   "line": 142,
+   "text": "Press archive (this repo)",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.md",
+   "line": 142,
+   "text": "[View](https://github.com/AdvancedScientificResearchProjects/asrp.press)",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 142,
+   "text": "[Просмотр](https://github.com/AdvancedScientificResearchProjects/asrp.press)",
+   "reason": "Связанные репозитории: старые имена заменены текущими ASRP_* (проверено gh repo view); приватный репозиторий asrp-portfolio-public больше не указан; маркеры EN / RU убраны."
+  },
+  {
+   "file": "README.md",
+   "line": 143,
+   "text": "UAP Reverse Engineering Study",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 143,
+   "text": "Исследование НАЯ",
+   "reason": "Связанные репозитории: старые имена заменены текущими ASRP_* (проверено gh repo view); приватный репозиторий asrp-portfolio-public больше не указан; маркеры EN / RU убраны."
+  },
+  {
+   "file": "README.md",
+   "line": 142,
+   "text": "[View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study)",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 142,
+   "text": "[Просмотр](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study)",
+   "reason": "Связанные репозитории: старые имена заменены текущими ASRP_* (проверено gh repo view); приватный репозиторий asrp-portfolio-public больше не указан; маркеры EN / RU убраны."
+  },
+  {
+   "file": "README.md",
+   "line": 144,
+   "text": "Hyperbolic Field Agricultural Study",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 144,
+   "text": "Гиперболическое полевое с.-х. исследование",
+   "reason": "Связанные репозитории: старые имена заменены текущими ASRP_* (проверено gh repo view); приватный репозиторий asrp-portfolio-public больше не указан; маркеры EN / RU убраны."
+  },
+  {
+   "file": "README.md",
+   "line": 144,
+   "text": "Hyperbolic-field plant & seed study",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.md",
+   "line": 142,
+   "text": "[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 142,
+   "text": "[Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)",
+   "reason": "Связанные репозитории: старые имена заменены текущими ASRP_* (проверено gh repo view); приватный репозиторий asrp-portfolio-public больше не указан; маркеры EN / RU убраны."
+  },
+  {
+   "file": "README.md",
+   "line": 145,
+   "text": "ASRP Portfolio (Public)",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 145,
+   "text": "Портфолио ASRP (публичное)",
+   "reason": "Связанные репозитории: старые имена заменены текущими ASRP_* (проверено gh repo view); приватный репозиторий asrp-portfolio-public больше не указан; маркеры EN / RU убраны."
+  },
+  {
+   "file": "README.md",
+   "line": 145,
+   "text": "Engineering portfolio",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 145,
+   "text": "Инженерное портфолио",
+   "reason": "Связанные репозитории: старые имена заменены текущими ASRP_* (проверено gh repo view); приватный репозиторий asrp-portfolio-public больше не указан; маркеры EN / RU убраны."
+  },
+  {
+   "file": "README.md",
+   "line": 142,
+   "text": "[View](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public)",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 142,
+   "text": "[Просмотр](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public)",
+   "reason": "Связанные репозитории: старые имена заменены текущими ASRP_* (проверено gh repo view); приватный репозиторий asrp-portfolio-public больше не указан; маркеры EN / RU убраны."
+  },
+  {
+   "file": "README.md",
+   "line": 147,
+   "text": "EN: Additional ASRP repositories (research studies, hubs, second-brain knowledge bases) exist within the organization; several are still private and are not listed here.",
+   "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 148,
+   "text": "RU: Внутри организации существуют и другие репозитории ASRP (исследования, хабы, базы знаний «второго мозга»); некоторые из них пока приватны и здесь не перечислены.",
+   "reason": "Связанные репозитории: старые имена заменены текущими ASRP_* (проверено gh repo view); приватный репозиторий asrp-portfolio-public больше не указан; маркеры EN / RU убраны."
+  },
+  {
+   "file": "README.md",
+   "line": 152,
+   "text": "Patent Portfolio",
+   "reason": "Patent block corrected to the documented facts: these are patent applications filed by individuals, not patents of the organization; ASRP.drift is application KZ 2026/0347.1 (413554 was its incoming number); the ASRP.art PCT application is deemed withdrawn, so no '+ PCT'; no Body Food System application is documented (US Copyright TXu002116250 only, not a patent); product names are not translated."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 152,
+   "text": "Патентный портфель",
+   "reason": "Патентный блок исправлен по документам: это патентные заявки физических лиц, а не патенты организации; ASRP.drift — заявка KZ 2026/0347.1 (413554 — её входящий номер); PCT-заявка ASRP.art считается изъятой, поэтому без «+ PCT»; заявка Body Food System не подтверждена (только US Copyright TXu002116250, это не патент); названия продуктов не переводятся."
+  },
+  {
+   "file": "README.md",
+   "line": 156,
+   "text": "EN / RU: This press archive is not the subject of any patent filing — it is a record of media coverage, not intellectual property.",
+   "reason": "Patent block corrected to the documented facts: these are patent applications filed by individuals, not patents of the organization; ASRP.drift is application KZ 2026/0347.1 (413554 was its incoming number); the ASRP.art PCT application is deemed withdrawn, so no '+ PCT'; no Body Food System application is documented (US Copyright TXu002116250 only, not a patent); product names are not translated."
+  },
+  {
+   "file": "README.md",
+   "line": 156,
+   "text": "The table below lists the ASRP organization's grounding patents for cross-reference only.",
+   "reason": "Patent block corrected to the documented facts: these are patent applications filed by individuals, not patents of the organization; ASRP.drift is application KZ 2026/0347.1 (413554 was its incoming number); the ASRP.art PCT application is deemed withdrawn, so no '+ PCT'; no Body Food System application is documented (US Copyright TXu002116250 only, not a patent); product names are not translated."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 157,
+   "text": "Этот пресс-архив не является объектом патентной заявки — это запись медийного освещения, а не интеллектуальная собственность.",
+   "reason": "Патентный блок исправлен по документам: это патентные заявки физических лиц, а не патенты организации; ASRP.drift — заявка KZ 2026/0347.1 (413554 — её входящий номер); PCT-заявка ASRP.art считается изъятой, поэтому без «+ PCT»; заявка Body Food System не подтверждена (только US Copyright TXu002116250, это не патент); названия продуктов не переводятся."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 157,
+   "text": "Таблица ниже приводит патенты-основания организации ASRP только для перекрёстной ссылки.",
+   "reason": "Патентный блок исправлен по документам: это патентные заявки физических лиц, а не патенты организации; ASRP.drift — заявка KZ 2026/0347.1 (413554 — её входящий номер); PCT-заявка ASRP.art считается изъятой, поэтому без «+ PCT»; заявка Body Food System не подтверждена (только US Copyright TXu002116250, это не патент); названия продуктов не переводятся."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 161,
+   "text": "Фрактальная биомедицинская система",
+   "reason": "Патентный блок исправлен по документам: это патентные заявки физических лиц, а не патенты организации; ASRP.drift — заявка KZ 2026/0347.1 (413554 — её входящий номер); PCT-заявка ASRP.art считается изъятой, поэтому без «+ PCT»; заявка Body Food System не подтверждена (только US Copyright TXu002116250, это не патент); названия продуктов не переводятся."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 162,
+   "text": "ПНИР.искусство",
+   "reason": "Патентный блок исправлен по документам: это патентные заявки физических лиц, а не патенты организации; ASRP.drift — заявка KZ 2026/0347.1 (413554 — её входящий номер); PCT-заявка ASRP.art считается изъятой, поэтому без «+ PCT»; заявка Body Food System не подтверждена (только US Copyright TXu002116250, это не патент); названия продуктов не переводятся."
+  },
+  {
+   "file": "README.md",
+   "line": 162,
+   "text": "KZ 2025/0592.1 + PCT",
+   "reason": "Patent block corrected to the documented facts: these are patent applications filed by individuals, not patents of the organization; ASRP.drift is application KZ 2026/0347.1 (413554 was its incoming number); the ASRP.art PCT application is deemed withdrawn, so no '+ PCT'; no Body Food System application is documented (US Copyright TXu002116250 only, not a patent); product names are not translated."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 165,
+   "text": "Биофотонная нейродиагностика",
+   "reason": "Патентный блок исправлен по документам: это патентные заявки физических лиц, а не патенты организации; ASRP.drift — заявка KZ 2026/0347.1 (413554 — её входящий номер); PCT-заявка ASRP.art считается изъятой, поэтому без «+ PCT»; заявка Body Food System не подтверждена (только US Copyright TXu002116250, это не патент); названия продуктов не переводятся."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 167,
+   "text": "Система питания организма",
+   "reason": "Патентный блок исправлен по документам: это патентные заявки физических лиц, а не патенты организации; ASRP.drift — заявка KZ 2026/0347.1 (413554 — её входящий номер); PCT-заявка ASRP.art считается изъятой, поэтому без «+ PCT»; заявка Body Food System не подтверждена (только US Copyright TXu002116250, это не патент); названия продуктов не переводятся."
+  },
+  {
+   "file": "README.md",
+   "line": 161,
+   "text": "[View](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent)",
+   "reason": "Patent block corrected to the documented facts: these are patent applications filed by individuals, not patents of the organization; ASRP.drift is application KZ 2026/0347.1 (413554 was its incoming number); the ASRP.art PCT application is deemed withdrawn, so no '+ PCT'; no Body Food System application is documented (US Copyright TXu002116250 only, not a patent); product names are not translated."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 161,
+   "text": "[Просмотр](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent)",
+   "reason": "Патентный блок исправлен по документам: это патентные заявки физических лиц, а не патенты организации; ASRP.drift — заявка KZ 2026/0347.1 (413554 — её входящий номер); PCT-заявка ASRP.art считается изъятой, поэтому без «+ PCT»; заявка Body Food System не подтверждена (только US Copyright TXu002116250, это не патент); названия продуктов не переводятся."
+  },
+  {
+   "file": "README.md",
+   "line": 169,
+   "text": "Patent status note: applications are provisional/pending unless granted; patent status is not asserted as confirmed.",
+   "reason": "Patent block corrected to the documented facts: these are patent applications filed by individuals, not patents of the organization; ASRP.drift is application KZ 2026/0347.1 (413554 was its incoming number); the ASRP.art PCT application is deemed withdrawn, so no '+ PCT'; no Body Food System application is documented (US Copyright TXu002116250 only, not a patent); product names are not translated."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 169,
+   "text": "Примечание о статусе патентов: Заявки являются предварительными/на рассмотрении, пока не выдан патент; статус патента не утверждается как подтверждённый.",
+   "reason": "Патентный блок исправлен по документам: это патентные заявки физических лиц, а не патенты организации; ASRP.drift — заявка KZ 2026/0347.1 (413554 — её входящий номер); PCT-заявка ASRP.art считается изъятой, поэтому без «+ PCT»; заявка Body Food System не подтверждена (только US Copyright TXu002116250, это не патент); названия продуктов не переводятся."
+  },
+  {
+   "file": "README.md",
+   "line": 177,
+   "text": "Corporate Contact",
+   "reason": "Contact: the organization is Advanced Scientific Research Projects LLC (Florida, USA); the Kazakh LLP is only the address for patent correspondence and its invented English name is dropped. 'Last updated' and the status line carried hand-typed counts; the date is now the latest recorded check and the counts are computed."
+  },
+  {
+   "file": "README.md",
+   "line": 183,
+   "text": "Advanced Scientific Research Projects LLP",
+   "reason": "Contact: the organization is Advanced Scientific Research Projects LLC (Florida, USA); the Kazakh LLP is only the address for patent correspondence and its invented English name is dropped. 'Last updated' and the status line carried hand-typed counts; the date is now the latest recorded check and the counts are computed."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 183,
+   "text": "ТОО \"Перспективные Научно-Исследовательские Разработки\"",
+   "reason": "Контакты: организация — Advanced Scientific Research Projects LLC (Флорида, США); казахстанское ТОО — только адрес для патентной корреспонденции, его выдуманное английское название убрано. «Последнее обновление» и строка статуса содержали набранные вручную числа; дата теперь — последняя записанная проверка, числа вычисляются."
+  },
+  {
+   "file": "README.md",
+   "line": 198,
+   "text": "Last Updated: December 2026",
+   "reason": "Contact: the organization is Advanced Scientific Research Projects LLC (Florida, USA); the Kazakh LLP is only the address for patent correspondence and its invented English name is dropped. 'Last updated' and the status line carried hand-typed counts; the date is now the latest recorded check and the counts are computed."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 198,
+   "text": "Последнее обновление: Декабрь 2026",
+   "reason": "Контакты: организация — Advanced Scientific Research Projects LLC (Флорида, США); казахстанское ТОО — только адрес для патентной корреспонденции, его выдуманное английское название убрано. «Последнее обновление» и строка статуса содержали набранные вручную числа; дата теперь — последняя записанная проверка, числа вычисляются."
+  },
+  {
+   "file": "README.md",
+   "line": 199,
+   "text": "Status: The archive holds 61 entries (2021–2026): 24 confirmed live, 5 not found by web search, 5 with archived text whose original and web-archive links were checked but whose text was not compared with the live page, and 27 link-only entries added 2026-12-14 (18 of them ASRP's own publications); no invented outlets or dates.",
+   "reason": "Contact: the organization is Advanced Scientific Research Projects LLC (Florida, USA); the Kazakh LLP is only the address for patent correspondence and its invented English name is dropped. 'Last updated' and the status line carried hand-typed counts; the date is now the latest recorded check and the counts are computed."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 199,
+   "text": "Статус: В архиве 61 запись (2021–2026): 24 подтверждены как живые, 5 не найдены веб-поиском, 5 с текстом в архиве (ссылки на оригинал и веб-архив проверены, текст с живой страницей не сверен), и 27 записей «только ссылка», добавленных 2026-12-14 (из них 18 — собственные публикации ASRP); названия изданий и даты не выдуманы.",
+   "reason": "Контакты: организация — Advanced Scientific Research Projects LLC (Флорида, США); казахстанское ТОО — только адрес для патентной корреспонденции, его выдуманное английское название убрано. «Последнее обновление» и строка статуса содержали набранные вручную числа; дата теперь — последняя записанная проверка, числа вычисляются."
+  },
+  {
+   "file": "README.md",
+   "line": 203,
+   "text": "NAVIGATION INDEX",
+   "reason": "Navigation index: the old links are kept with the new section names (one language per page); every old anchor leads to its section."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 203,
+   "text": "НАВИГАЦИОННЫЙ ИНДЕКС",
+   "reason": "Навигационный индекс: старые ссылки сохранены с новыми названиями разделов (один язык на страницу); каждый старый якорь ведёт в свой раздел."
+  },
+  {
+   "file": "README.md",
+   "line": 205,
+   "text": "[Overview](#overview--обзор) · [Press Mentions Registry](#press-mentions-registry--реестр-упоминаний-прессы) · [Status Breakdown](#status-breakdown--разбивка-по-статусам) · [Structure](#structure--структура) · [Security](#security--безопасность) · [ASRP Ecosystem](#asrp-ecosystem--экосистема-asrp) · [Contact](#contact--контакты)",
+   "reason": "Navigation index: the old links are kept with the new section names (one language per page); every old anchor leads to its section."
+  },
+  {
+   "file": "README.ru.md",
+   "line": 205,
+   "text": "[Обзор](#overview--обзор) · [Реестр упоминаний](#press-mentions-registry--реестр-упоминаний-прессы) · [Разбивка по статусам](#status-breakdown--разбивка-по-статусам) · [Структура](#structure--структура) · [Безопасность](#security--безопасность) · [Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) · [Контакты](#contact--контакты)",
+   "reason": "Навигационный индекс: старые ссылки сохранены с новыми названиями разделов (один язык на страницу); каждый старый якорь ведёт в свой раздел."
+  }
+ ]
+}

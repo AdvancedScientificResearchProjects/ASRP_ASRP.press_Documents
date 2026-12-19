@@ -1,0 +1,204 @@
+"""Read the press archive and its knowledge corner from repository files. No numbers live anywhere else.
+
+Used by tools/showcase/build_pages.py (README, guide pages, counts, figures) and tools/build_knowledge_views.py (knowledge views).
+Needs PyYAML.
+"""
+from __future__ import annotations
+
+import collections
+import re
+from pathlib import Path
+from urllib.parse import urlparse
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+PRESS = ROOT / "press-mentions"
+KNOW = ROOT / "knowledge"
+
+STATUSES = ("live", "not-found", "unverified")  # order used everywhere
+
+
+def read_yaml(p: Path):
+    with p.open(encoding="utf-8") as fh:
+        return yaml.safe_load(fh)
+
+
+def _host(url: str | None) -> str | None:
+    if not url:
+        return None
+    h = urlparse(url).netloc.lower()
+    for pre in ("www.", "m."):
+        if h.startswith(pre):
+            h = h[len(pre):]
+    return h or None
+
+
+_DOMAIN_IN_NAME = re.compile(r"\(([a-z0-9.-]+\.[a-z]{2,})\)")
+
+
+def _base_name(outlet: str) -> str:
+    return outlet.split(" (")[0].split(" — mirrored")[0].strip()
+
+
+_DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+_YEAR = re.compile(r"^\d{4}$")
+_ISO = re.compile(r"\b(20\d\d-\d\d-\d\d)\b")
+
+
+def date_kind(date: str | None) -> str:
+    """'day' (YYYY-MM-DD), 'year' (the source gives the year only) or 'none' (no date recorded)."""
+    if date and _DAY.match(date):
+        return "day"
+    if date and _YEAR.match(date):
+        return "year"
+    if date is None:
+        return "none"
+    raise ValueError(f"unexpected date format: {date!r}")
+
+
+def last_check(note) -> str | None:
+    """The latest ISO date written in a piece's status_note (the day its link was last checked), or None."""
+    found = _ISO.findall(str(note or ""))
+    return max(found) if found else None
+
+
+def load_pieces() -> list[dict]:
+    """One dict per press-mentions/<slug>/ folder that has a meta.yaml, sorted by date then slug."""
+    pieces = []
+    for d in sorted(p for p in PRESS.iterdir() if p.is_dir()):
+        mp = d / "meta.yaml"
+        if not mp.exists():
+            continue
+        m = read_yaml(mp)
+        images = sorted(x for x in (d / "images").glob("image-*") if x.is_dir()) if (d / "images").is_dir() else []
+        date = m.get("date")
+        date = None if date in (None, "") else str(date)
+        pieces.append({
+            "slug": d.name,
+            "title_en": str(m.get("title") or d.name),
+            "title_ru": str(m.get("title_ru") or m.get("title") or d.name),
+            "date": date,  # "YYYY-MM-DD", "YYYY" (the source gives the year only) or None (no date on the page)
+            "date_kind": date_kind(date),
+            "checked": last_check(m.get("status_note")),
+            "outlet": str(m.get("outlet") or ""),
+            "url": m.get("original_source_url") or None,
+            "status": str(m.get("status")),
+            "uuid": m.get("uuid"),
+            "initiated_by": m.get("initiated_by"),
+            "full_text": (d / "article.ru.md").exists(),
+            "translated": all((d / f"article.{lang}.md").exists() for lang in ("en", "es", "de")),
+            "images": len(images),
+            "record": (KNOW / "documents" / f"{d.name}.yaml").exists(),
+        })
+    pieces.sort(key=lambda p: (p["date"] or "9999", p["slug"]))  # undated pieces last
+    # outlet row: domain printed in the outlet name, else the URL host, else the domain another piece of the same
+    # outlet carries, else the outlet name itself (a proper noun). Pieces whose original was not found share one row.
+    known = {}
+    for p in pieces:
+        m = _DOMAIN_IN_NAME.search(p["outlet"])
+        dom = m.group(1) if m else _host(p["url"])
+        if dom and p["status"] != "not-found":
+            known.setdefault(_base_name(p["outlet"]), dom)
+    for p in pieces:
+        if p["status"] == "not-found":
+            p["row"] = None
+            continue
+        m = _DOMAIN_IN_NAME.search(p["outlet"])
+        p["row"] = (m.group(1) if m else None) or _host(p["url"]) or known.get(_base_name(p["outlet"])) or p["outlet"]
+    return pieces
+
+
+def load_corner() -> dict:
+    sources = {s["id"]: s for s in (read_yaml(KNOW / "sources.yaml") or {}).get("sources", [])}
+    manifest = read_yaml(KNOW / "manifest.yaml") or {}
+    aliases = {}
+    for m in (manifest.get("source_aliases") or {}).values():
+        aliases.update(m or {})
+    findings, by_doc = [], {}
+    for f in sorted((KNOW / "findings").glob("*.yaml")):
+        rows = (read_yaml(f) or {}).get("findings") or []
+        for x in rows:
+            x["_doc_slug"] = f.stem
+        by_doc[f.stem] = rows
+        findings.extend(rows)
+    documents = {}
+    for f in sorted((KNOW / "documents").glob("*.yaml")):
+        documents[f.stem] = (read_yaml(f) or {}).get("document") or {}
+    claims = (read_yaml(KNOW / "claims.yaml") or {}).get("claims") or []
+    runs = [read_yaml(f) for f in sorted((KNOW / "runs").glob("*.yaml"))]
+    return {"sources": sources, "aliases": aliases, "findings": findings, "by_doc": by_doc,
+            "documents": documents, "claims": claims, "runs": runs, "manifest": manifest}
+
+
+def rests_on(f: dict, corner: dict) -> str:
+    """What a finding rests on: 'self' (the piece's own words only), or the attribution of its other sources
+    (implicit, named, explicit, speaker, none), or 'mixed' when they differ."""
+    atts = set()
+    for e in f.get("evidence") or []:
+        s = e.get("source")
+        if s in (None, "self"):
+            continue
+        s = corner["aliases"].get(s, s)
+        atts.add((corner["sources"].get(s) or {}).get("attribution") or "unknown")
+    if not atts:
+        return "self"
+    return atts.pop() if len(atts) == 1 else "mixed"
+
+
+def claim_kind(c: dict) -> str:
+    m = re.search(r"kind: ([\w-]+)", c.get("notes_en") or "")
+    return m.group(1) if m else "unspecified"
+
+
+def counts() -> dict:
+    """Every number the hub shows. Written to guide/counts.json by tools/showcase/build_pages.py."""
+    pieces = load_pieces()
+    corner = load_corner()
+    st = collections.Counter(p["status"] for p in pieces)
+    dated = [p for p in pieces if p["date_kind"] == "day"]
+    years = collections.Counter(p["date"][:4] for p in pieces if p["date"])
+    rows = collections.Counter(p["row"] or "" for p in pieces)
+    fnd = corner["findings"]
+    claims = corner["claims"]
+    rel = collections.Counter(lr.get("relation") for d in corner["documents"].values() for lr in d.get("links_research") or [])
+    return {
+        "pieces": len(pieces),
+        "registered_before_2026_12": sum(1 for p in pieces if p["uuid"]),
+        "status": {s: st.get(s, 0) for s in STATUSES},
+        "full_text": sum(p["full_text"] for p in pieces),
+        "metadata_only": sum(not p["full_text"] for p in pieces),
+        "translated_en_es_de": sum(p["translated"] for p in pieces),
+        "russian_only": sum(p["full_text"] and not p["translated"] for p in pieces),
+        "pieces_with_images": sum(p["images"] > 0 for p in pieces),
+        "images": sum(p["images"] for p in pieces),
+        "date_first": min(p["date"] for p in dated),
+        "date_last": max(p["date"] for p in dated),
+        "year_only": sorted(p["slug"] for p in pieces if p["date_kind"] == "year"),
+        "undated": sorted(p["slug"] for p in pieces if p["date_kind"] == "none"),
+        "by_year": dict(sorted(years.items())),
+        "as_of": max(filter(None, (p["checked"] for p in pieces)), default=None),
+        "initiated_by_asrp": sum(p["initiated_by"] == "asrp" for p in pieces),
+        "outlets_confirmed": len([r for r in rows if r]),
+        "by_outlet": dict(sorted(((r or "not-found", n) for r, n in rows.items()), key=lambda kv: (-kv[1], kv[0]))),
+        "shared_urls": sorted({p["url"] for p in pieces if p["url"] and sum(q["url"] == p["url"] for q in pieces) > 1}),
+        "knowledge": {
+            "documents": len(corner["documents"]),
+            "pieces_without_record": sum(not p["record"] for p in pieces),
+            "findings": len(fnd),
+            "core": sum(f.get("tier") == "core" for f in fnd),
+            "record_status": dict(sorted(collections.Counter(f.get("record_status") for f in fnd).items())),
+            "evidence_level": {lvl: sum(f.get("evidence_level") == lvl for f in fnd) for lvl in ("E0", "E1", "E2", "E3", "E4")},
+            "basis": dict(sorted(collections.Counter(f.get("basis") for f in fnd).items())),
+            "rests_on": dict(sorted(collections.Counter(rests_on(f, corner) for f in fnd).items(), key=lambda kv: -kv[1])),
+            "sources": len(corner["sources"]),
+            "source_resolution": dict(sorted(collections.Counter(s.get("resolution") for s in corner["sources"].values()).items())),
+            "claims": len(claims),
+            "claims_hold": sum((c.get("verification") or {}).get("semantic") == "pass" for c in claims),
+            "claims_open": sum((c.get("verification") or {}).get("semantic") != "pass" for c in claims),
+            "links_research": sum(rel.values()),
+            "links_research_by_relation": dict(sorted(rel.items(), key=lambda kv: (-kv[1], kv[0]))),
+            "runs": len(corner["runs"]),
+            "data_as_of": max(str(x.get("checked") or x.get("as_of") or "") for x in fnd) if fnd else None,
+        },
+    }

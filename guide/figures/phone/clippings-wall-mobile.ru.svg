@@ -1,0 +1,418 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2422" width="480" height="2422" role="img" aria-labelledby="t d">
+<title id="t">Кто писал об ASRP и жива ли ссылка</title><desc id="d">На 2026-12-14: записей 61, с 2021-08-10 по 2026-09-10. Одна отметка — один материал, одна строка — одно издание. Отметка стоит на дате материала, её форма — состояние ссылки. Материалов по изданиям: habr.com 7, samara.aif.ru 7, tproger.ru 7, mospravda.ru 3, 1prime.ru 2, asrp.media 2, astanahub.com 2, digital-report.ru 2, medzdrav.info 2, panor.ru 2, youtube.com 2, argumenti.ru 1, braintools.ru 1, decornews.ru 1, dzen.ru 1, en.wikipedia.org 1, forbes.ru 1, get-investor.ru 1, hoff.ru 1, iz.ru 1, kp.ru 1, linkedin.com 1, oatext.com 1, osnmedia.ru 1, postnews.ru 1, qje.su 1, ria.ru 1, rzd-partner.ru 1, severpost.ru 1, издание не подтверждено 5. Материалов по годам: 2021 7, 2022 7, 2023 15, 2024 12, 2025 15, 2026 4, без даты 1. Ссылка на оригинал: жива: оригинал найден и открывается (51); оригинал не найден (5); ещё не проверена (5).</desc>
+<rect x="0.0" y="0.0" width="480.0" height="2422.0" rx="0" fill="#f7f9fc"/>
+<text x="24.0" y="44.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b2638" text-anchor="start" font-weight="700">Кто писал об ASRP и жива ли</text>
+<text x="24.0" y="75.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#1b2638" text-anchor="start" font-weight="700">ссылка</text>
+<text x="24.0" y="108.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="start">На 2026-12-14: записей 61, с 2021-08-10 по</text>
+<text x="24.0" y="130.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="start">2026-09-10. Одна отметка — один материал, одна</text>
+<text x="24.0" y="152.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="start">строка — одно издание.</text>
+<circle cx="32.0" cy="177.0" r="7" fill="#1b2638"/>
+<text x="48.0" y="182.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b2638" text-anchor="start">жива: оригинал найден и открывается (51)</text>
+<circle cx="32.0" cy="203.0" r="7" fill="#ffffff" stroke="#1b2638" stroke-width="2"/><path d="M27.8 198.8L36.2 207.2M27.8 207.2L36.2 198.8" stroke="#1b2638" stroke-width="2"/>
+<text x="48.0" y="208.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b2638" text-anchor="start">оригинал не найден (5)</text>
+<path d="M32.0 221.0L40.0 229.0L32.0 237.0L24.0 229.0z" fill="#ffffff" stroke="#4f6482" stroke-width="2.5"/>
+<text x="48.0" y="234.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1b2638" text-anchor="start">ещё не проверена (5)</text>
+<text x="34.0" y="268.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2021</text>
+<text x="102.6" y="268.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2022</text>
+<text x="171.3" y="268.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2023</text>
+<text x="239.9" y="268.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2024</text>
+<text x="308.7" y="268.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2025</text>
+<text x="377.4" y="268.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2026</text>
+<text x="446.0" y="268.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2027</text>
+<text x="24.0" y="296.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">habr.com</text>
+<text x="456.0" y="296.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">7</text>
+<rect x="24.0" y="304.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="354.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">samara.aif.ru</text>
+<text x="456.0" y="354.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">7</text>
+<rect x="24.0" y="362.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="412.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">tproger.ru</text>
+<text x="456.0" y="412.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">7</text>
+<rect x="24.0" y="420.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="470.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">mospravda.ru</text>
+<text x="456.0" y="470.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">3</text>
+<rect x="24.0" y="478.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="528.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">1prime.ru</text>
+<text x="456.0" y="528.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">2</text>
+<rect x="24.0" y="536.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="586.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">asrp.media</text>
+<text x="456.0" y="586.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">2</text>
+<rect x="24.0" y="594.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="644.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">astanahub.com</text>
+<text x="456.0" y="644.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">2</text>
+<rect x="24.0" y="652.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="702.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">digital-report.ru</text>
+<text x="456.0" y="702.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">2</text>
+<rect x="24.0" y="710.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="760.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">medzdrav.info</text>
+<text x="456.0" y="760.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">2</text>
+<rect x="24.0" y="768.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="818.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">panor.ru</text>
+<text x="456.0" y="818.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">2</text>
+<rect x="24.0" y="826.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="876.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">youtube.com</text>
+<text x="456.0" y="876.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">2</text>
+<rect x="24.0" y="884.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="934.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">argumenti.ru</text>
+<text x="456.0" y="934.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="942.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="992.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">braintools.ru</text>
+<text x="456.0" y="992.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1000.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="1050.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">decornews.ru</text>
+<text x="456.0" y="1050.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1058.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="1108.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">dzen.ru</text>
+<text x="456.0" y="1108.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1116.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="1166.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">en.wikipedia.org</text>
+<text x="456.0" y="1166.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1174.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="1224.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">forbes.ru</text>
+<text x="456.0" y="1224.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1232.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="1282.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">get-investor.ru</text>
+<text x="456.0" y="1282.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1290.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="1340.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">hoff.ru</text>
+<text x="456.0" y="1340.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1348.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="1398.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">iz.ru</text>
+<text x="456.0" y="1398.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1406.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="1456.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">kp.ru</text>
+<text x="456.0" y="1456.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1464.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="1514.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">linkedin.com</text>
+<text x="456.0" y="1514.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1522.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="1572.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">oatext.com</text>
+<text x="456.0" y="1572.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1580.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="1630.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">osnmedia.ru</text>
+<text x="456.0" y="1630.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1638.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="1688.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">postnews.ru</text>
+<text x="456.0" y="1688.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1696.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="1746.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">qje.su</text>
+<text x="456.0" y="1746.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1754.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="1804.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">ria.ru</text>
+<text x="456.0" y="1804.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1812.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="1862.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">rzd-partner.ru</text>
+<text x="456.0" y="1862.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1870.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<text x="24.0" y="1920.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">severpost.ru</text>
+<text x="456.0" y="1920.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">1</text>
+<rect x="24.0" y="1928.0" width="432.0" height="26.0" rx="6" fill="#dce9fb"/>
+<text x="24.0" y="1978.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#1b2638" text-anchor="start">издание не подтверждено</text>
+<text x="456.0" y="1978.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#4a5a73" text-anchor="end" font-weight="700">5</text>
+<rect x="24.0" y="1986.0" width="432.0" height="26.0" rx="6" fill="#e9edf2"/>
+<line x1="34.0" y1="306" x2="34.0" y2="328" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="306" x2="102.6" y2="328" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="306" x2="171.3" y2="328" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="306" x2="239.9" y2="328" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="306" x2="308.7" y2="328" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="306" x2="377.4" y2="328" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="306" x2="446.0" y2="328" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="364" x2="34.0" y2="386" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="364" x2="102.6" y2="386" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="364" x2="171.3" y2="386" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="364" x2="239.9" y2="386" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="364" x2="308.7" y2="386" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="364" x2="377.4" y2="386" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="364" x2="446.0" y2="386" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="422" x2="34.0" y2="444" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="422" x2="102.6" y2="444" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="422" x2="171.3" y2="444" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="422" x2="239.9" y2="444" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="422" x2="308.7" y2="444" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="422" x2="377.4" y2="444" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="422" x2="446.0" y2="444" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="480" x2="34.0" y2="502" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="480" x2="102.6" y2="502" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="480" x2="171.3" y2="502" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="480" x2="239.9" y2="502" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="480" x2="308.7" y2="502" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="480" x2="377.4" y2="502" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="480" x2="446.0" y2="502" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="538" x2="34.0" y2="560" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="538" x2="102.6" y2="560" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="538" x2="171.3" y2="560" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="538" x2="239.9" y2="560" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="538" x2="308.7" y2="560" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="538" x2="377.4" y2="560" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="538" x2="446.0" y2="560" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="596" x2="34.0" y2="618" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="596" x2="102.6" y2="618" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="596" x2="171.3" y2="618" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="596" x2="239.9" y2="618" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="596" x2="308.7" y2="618" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="596" x2="377.4" y2="618" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="596" x2="446.0" y2="618" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="654" x2="34.0" y2="676" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="654" x2="102.6" y2="676" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="654" x2="171.3" y2="676" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="654" x2="239.9" y2="676" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="654" x2="308.7" y2="676" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="654" x2="377.4" y2="676" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="654" x2="446.0" y2="676" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="712" x2="34.0" y2="734" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="712" x2="102.6" y2="734" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="712" x2="171.3" y2="734" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="712" x2="239.9" y2="734" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="712" x2="308.7" y2="734" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="712" x2="377.4" y2="734" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="712" x2="446.0" y2="734" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="770" x2="34.0" y2="792" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="770" x2="102.6" y2="792" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="770" x2="171.3" y2="792" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="770" x2="239.9" y2="792" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="770" x2="308.7" y2="792" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="770" x2="377.4" y2="792" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="770" x2="446.0" y2="792" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="828" x2="34.0" y2="850" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="828" x2="102.6" y2="850" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="828" x2="171.3" y2="850" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="828" x2="239.9" y2="850" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="828" x2="308.7" y2="850" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="828" x2="377.4" y2="850" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="828" x2="446.0" y2="850" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="886" x2="34.0" y2="908" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="886" x2="102.6" y2="908" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="886" x2="171.3" y2="908" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="886" x2="239.9" y2="908" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="886" x2="308.7" y2="908" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="886" x2="377.4" y2="908" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="886" x2="446.0" y2="908" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="944" x2="34.0" y2="966" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="944" x2="102.6" y2="966" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="944" x2="171.3" y2="966" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="944" x2="239.9" y2="966" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="944" x2="308.7" y2="966" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="944" x2="377.4" y2="966" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="944" x2="446.0" y2="966" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1002" x2="34.0" y2="1024" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1002" x2="102.6" y2="1024" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1002" x2="171.3" y2="1024" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1002" x2="239.9" y2="1024" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1002" x2="308.7" y2="1024" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1002" x2="377.4" y2="1024" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1002" x2="446.0" y2="1024" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1060" x2="34.0" y2="1082" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1060" x2="102.6" y2="1082" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1060" x2="171.3" y2="1082" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1060" x2="239.9" y2="1082" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1060" x2="308.7" y2="1082" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1060" x2="377.4" y2="1082" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1060" x2="446.0" y2="1082" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1118" x2="34.0" y2="1140" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1118" x2="102.6" y2="1140" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1118" x2="171.3" y2="1140" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1118" x2="239.9" y2="1140" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1118" x2="308.7" y2="1140" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1118" x2="377.4" y2="1140" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1118" x2="446.0" y2="1140" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1176" x2="34.0" y2="1198" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1176" x2="102.6" y2="1198" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1176" x2="171.3" y2="1198" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1176" x2="239.9" y2="1198" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1176" x2="308.7" y2="1198" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1176" x2="377.4" y2="1198" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1176" x2="446.0" y2="1198" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1234" x2="34.0" y2="1256" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1234" x2="102.6" y2="1256" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1234" x2="171.3" y2="1256" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1234" x2="239.9" y2="1256" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1234" x2="308.7" y2="1256" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1234" x2="377.4" y2="1256" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1234" x2="446.0" y2="1256" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1292" x2="34.0" y2="1314" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1292" x2="102.6" y2="1314" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1292" x2="171.3" y2="1314" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1292" x2="239.9" y2="1314" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1292" x2="308.7" y2="1314" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1292" x2="377.4" y2="1314" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1292" x2="446.0" y2="1314" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1350" x2="34.0" y2="1372" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1350" x2="102.6" y2="1372" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1350" x2="171.3" y2="1372" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1350" x2="239.9" y2="1372" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1350" x2="308.7" y2="1372" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1350" x2="377.4" y2="1372" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1350" x2="446.0" y2="1372" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1408" x2="34.0" y2="1430" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1408" x2="102.6" y2="1430" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1408" x2="171.3" y2="1430" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1408" x2="239.9" y2="1430" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1408" x2="308.7" y2="1430" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1408" x2="377.4" y2="1430" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1408" x2="446.0" y2="1430" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1466" x2="34.0" y2="1488" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1466" x2="102.6" y2="1488" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1466" x2="171.3" y2="1488" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1466" x2="239.9" y2="1488" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1466" x2="308.7" y2="1488" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1466" x2="377.4" y2="1488" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1466" x2="446.0" y2="1488" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1524" x2="34.0" y2="1546" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1524" x2="102.6" y2="1546" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1524" x2="171.3" y2="1546" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1524" x2="239.9" y2="1546" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1524" x2="308.7" y2="1546" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1524" x2="377.4" y2="1546" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1524" x2="446.0" y2="1546" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1582" x2="34.0" y2="1604" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1582" x2="102.6" y2="1604" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1582" x2="171.3" y2="1604" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1582" x2="239.9" y2="1604" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1582" x2="308.7" y2="1604" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1582" x2="377.4" y2="1604" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1582" x2="446.0" y2="1604" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1640" x2="34.0" y2="1662" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1640" x2="102.6" y2="1662" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1640" x2="171.3" y2="1662" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1640" x2="239.9" y2="1662" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1640" x2="308.7" y2="1662" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1640" x2="377.4" y2="1662" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1640" x2="446.0" y2="1662" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1698" x2="34.0" y2="1720" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1698" x2="102.6" y2="1720" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1698" x2="171.3" y2="1720" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1698" x2="239.9" y2="1720" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1698" x2="308.7" y2="1720" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1698" x2="377.4" y2="1720" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1698" x2="446.0" y2="1720" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1756" x2="34.0" y2="1778" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1756" x2="102.6" y2="1778" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1756" x2="171.3" y2="1778" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1756" x2="239.9" y2="1778" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1756" x2="308.7" y2="1778" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1756" x2="377.4" y2="1778" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1756" x2="446.0" y2="1778" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1814" x2="34.0" y2="1836" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1814" x2="102.6" y2="1836" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1814" x2="171.3" y2="1836" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1814" x2="239.9" y2="1836" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1814" x2="308.7" y2="1836" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1814" x2="377.4" y2="1836" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1814" x2="446.0" y2="1836" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1872" x2="34.0" y2="1894" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1872" x2="102.6" y2="1894" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1872" x2="171.3" y2="1894" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1872" x2="239.9" y2="1894" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1872" x2="308.7" y2="1894" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1872" x2="377.4" y2="1894" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1872" x2="446.0" y2="1894" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1930" x2="34.0" y2="1952" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1930" x2="102.6" y2="1952" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1930" x2="171.3" y2="1952" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1930" x2="239.9" y2="1952" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1930" x2="308.7" y2="1952" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1930" x2="377.4" y2="1952" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1930" x2="446.0" y2="1952" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="34.0" y1="1988" x2="34.0" y2="2010" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="102.6" y1="1988" x2="102.6" y2="2010" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="171.3" y1="1988" x2="171.3" y2="2010" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="239.9" y1="1988" x2="239.9" y2="2010" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="308.7" y1="1988" x2="308.7" y2="2010" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="377.4" y1="1988" x2="377.4" y2="2010" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="446.0" y1="1988" x2="446.0" y2="2010" stroke="#a3b0c4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="319.5" cy="317.0" r="6" fill="#1b2638"/>
+<circle cx="334.4" cy="317.0" r="6" fill="#1b2638"/>
+<circle cx="349.2" cy="317.0" r="6" fill="#1b2638"/>
+<circle cx="364.0" cy="317.0" r="6" fill="#1b2638"/>
+<circle cx="378.9" cy="317.0" r="6" fill="#1b2638"/>
+<circle cx="393.7" cy="317.0" r="6" fill="#1b2638"/>
+<circle cx="388.3" cy="317.0" r="6" fill="#1b2638"/>
+<circle cx="64.6" cy="375.0" r="6" fill="#1b2638"/>
+<circle cx="79.5" cy="375.0" r="6" fill="#1b2638"/>
+<circle cx="94.3" cy="375.0" r="6" fill="#1b2638"/>
+<circle cx="109.1" cy="375.0" r="6" fill="#1b2638"/>
+<circle cx="124.0" cy="375.0" r="6" fill="#1b2638"/>
+<circle cx="178.4" cy="375.0" r="6" fill="#1b2638"/>
+<circle cx="270.2" cy="375.0" r="6" fill="#1b2638"/>
+<circle cx="191.4" cy="433.0" r="6" fill="#1b2638"/>
+<circle cx="206.3" cy="433.0" r="6" fill="#1b2638"/>
+<circle cx="221.1" cy="433.0" r="6" fill="#1b2638"/>
+<circle cx="235.9" cy="433.0" r="6" fill="#1b2638"/>
+<path d="M255.7 426.0L262.7 433.0L255.7 440.0L248.7 433.0z" fill="#ffffff" stroke="#4f6482" stroke-width="2.5"/>
+<path d="M296.6 426.0L303.6 433.0L296.6 440.0L289.6 433.0z" fill="#ffffff" stroke="#4f6482" stroke-width="2.5"/>
+<path d="M311.4 426.0L318.4 433.0L311.4 440.0L304.4 433.0z" fill="#ffffff" stroke="#4f6482" stroke-width="2.5"/>
+<circle cx="166.4" cy="491.0" r="6" fill="#1b2638"/>
+<path d="M181.2 484.0L188.2 491.0L181.2 498.0L174.2 491.0z" fill="#ffffff" stroke="#4f6482" stroke-width="2.5"/>
+<circle cx="196.8" cy="491.0" r="6" fill="#1b2638"/>
+<circle cx="211.1" cy="549.0" r="6" fill="#1b2638"/>
+<circle cx="225.9" cy="549.0" r="6" fill="#1b2638"/>
+<circle cx="320.8" cy="607.0" r="6" fill="#1b2638"/>
+<circle cx="350.3" cy="607.0" r="6" fill="#1b2638"/>
+<circle cx="357.9" cy="665.0" r="6" fill="#1b2638"/>
+<circle cx="372.7" cy="665.0" r="6" fill="#1b2638"/>
+<circle cx="85.5" cy="723.0" r="6" fill="#1b2638"/>
+<circle cx="107.1" cy="723.0" r="6" fill="#1b2638"/>
+<circle cx="283.4" cy="781.0" r="6" fill="#1b2638"/>
+<circle cx="298.3" cy="781.0" r="6" fill="#1b2638"/>
+<circle cx="266.9" cy="839.0" r="6" fill="#1b2638"/>
+<circle cx="281.7" cy="839.0" r="6" fill="#1b2638"/>
+<circle cx="312.7" cy="897.0" r="6" fill="#1b2638"/>
+<circle cx="327.5" cy="897.0" r="6" fill="#1b2638"/>
+<circle cx="90.2" cy="955.0" r="6" fill="#1b2638"/>
+<circle cx="388.3" cy="1013.0" r="6" fill="#1b2638"/>
+<circle cx="209.8" cy="1071.0" r="6" fill="#1b2638"/>
+<circle cx="332.4" cy="1129.0" r="6" fill="#1b2638"/>
+<circle cx="387.9" cy="1245.0" r="6" fill="#1b2638"/>
+<circle cx="219.6" cy="1303.0" r="6" fill="#1b2638"/>
+<circle cx="424.8" cy="1361.0" r="6" fill="#1b2638"/>
+<circle cx="286.4" cy="1419.0" r="6" fill="#1b2638"/>
+<circle cx="87.8" cy="1477.0" r="6" fill="#1b2638"/>
+<circle cx="356.9" cy="1535.0" r="6" fill="#1b2638"/>
+<circle cx="186.7" cy="1593.0" r="6" fill="#1b2638"/>
+<circle cx="286.5" cy="1651.0" r="6" fill="#1b2638"/>
+<circle cx="241.6" cy="1709.0" r="6" fill="#1b2638"/>
+<circle cx="220.9" cy="1767.0" r="6" fill="#1b2638"/>
+<path d="M340.7 1818.0L347.7 1825.0L340.7 1832.0L333.7 1825.0z" fill="#ffffff" stroke="#4f6482" stroke-width="2.5"/>
+<circle cx="117.7" cy="1883.0" r="6" fill="#1b2638"/>
+<circle cx="193.1" cy="1941.0" r="6" fill="#1b2638"/>
+<circle cx="86.5" cy="1999.0" r="6" fill="#ffffff" stroke="#1b2638" stroke-width="2"/><path d="M82.9 1995.4L90.1 2002.6M82.9 2002.6L90.1 1995.4" stroke="#1b2638" stroke-width="2"/>
+<circle cx="107.0" cy="1999.0" r="6" fill="#ffffff" stroke="#1b2638" stroke-width="2"/><path d="M103.4 1995.4L110.6 2002.6M103.4 2002.6L110.6 1995.4" stroke="#1b2638" stroke-width="2"/>
+<circle cx="152.5" cy="1999.0" r="6" fill="#ffffff" stroke="#1b2638" stroke-width="2"/><path d="M148.9 1995.4L156.1 2002.6M148.9 2002.6L156.1 1995.4" stroke="#1b2638" stroke-width="2"/>
+<circle cx="182.2" cy="1999.0" r="6" fill="#ffffff" stroke="#1b2638" stroke-width="2"/><path d="M178.6 1995.4L185.8 2002.6M178.6 2002.6L185.8 1995.4" stroke="#1b2638" stroke-width="2"/>
+<circle cx="243.1" cy="1999.0" r="6" fill="#ffffff" stroke="#1b2638" stroke-width="2"/><path d="M239.5 1995.4L246.7 2002.6M239.5 2002.6L246.7 1995.4" stroke="#1b2638" stroke-width="2"/>
+<text x="34.0" y="2038.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2021</text>
+<text x="102.6" y="2038.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2022</text>
+<text x="171.3" y="2038.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2023</text>
+<text x="239.9" y="2038.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2024</text>
+<text x="308.7" y="2038.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2025</text>
+<text x="377.4" y="2038.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2026</text>
+<text x="446.0" y="2038.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2027</text>
+<text x="24.0" y="2078.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#1b2638" text-anchor="start" font-weight="700">Материалов по годам</text>
+<rect x="24.0" y="2094.0" width="65.3" height="62.0" rx="8" fill="#e1f1f6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="56.7" y="2118.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2021</text>
+<text x="56.7" y="2144.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#1b2638" text-anchor="middle" font-weight="700">7</text>
+<rect x="97.3" y="2094.0" width="65.3" height="62.0" rx="8" fill="#e1f1f6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="130.0" y="2118.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2022</text>
+<text x="130.0" y="2144.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#1b2638" text-anchor="middle" font-weight="700">7</text>
+<rect x="170.7" y="2094.0" width="65.3" height="62.0" rx="8" fill="#e1f1f6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="203.3" y="2118.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2023</text>
+<text x="203.3" y="2144.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#1b2638" text-anchor="middle" font-weight="700">15</text>
+<rect x="244.0" y="2094.0" width="65.3" height="62.0" rx="8" fill="#e1f1f6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="276.7" y="2118.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2024</text>
+<text x="276.7" y="2144.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#1b2638" text-anchor="middle" font-weight="700">12</text>
+<rect x="317.3" y="2094.0" width="65.3" height="62.0" rx="8" fill="#e1f1f6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="350.0" y="2118.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2025</text>
+<text x="350.0" y="2144.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#1b2638" text-anchor="middle" font-weight="700">15</text>
+<rect x="390.7" y="2094.0" width="65.3" height="62.0" rx="8" fill="#e1f1f6" stroke="#a3b0c4" stroke-width="2"/>
+<text x="423.3" y="2118.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="middle">2026</text>
+<text x="423.3" y="2144.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#1b2638" text-anchor="middle" font-weight="700">4</text>
+<text x="24.0" y="2194.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">Строка — домен издания по его названию или ссылке</text>
+<text x="24.0" y="2214.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">на оригинал. Отметки с разницей в несколько дней</text>
+<text x="24.0" y="2234.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">стоят рядом.</text>
+<text x="24.0" y="2258.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">Для материалов (2) источник даёт только год; их</text>
+<text x="24.0" y="2278.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">отметки стоят в середине года.</text>
+<text x="24.0" y="2302.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">Дата не записана, поэтому нет на оси времени, но</text>
+<text x="24.0" y="2322.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">учтено в строке: camerton-wikipedia.</text>
+<text x="24.0" y="2346.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">Источник: press-mentions/*/meta.yaml (date, outlet,</text>
+<text x="24.0" y="2366.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">original_source_url, status). Собрано</text>
+<text x="24.0" y="2386.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4a5a73" text-anchor="start">tools/showcase/build_pages.py.</text>
+</svg>

@@ -1,0 +1,197 @@
+"""Showcase layer tests (port of ASRP_Agents_Hierarchy tests/showcase/test_showcase.py).
+
+    python3 -m unittest discover -s tests/showcase
+Needs PyYAML (tools/requirements.txt). The SVG audit test runs only when ASRP_HIERARCHY points at a checkout of the
+private ASRP agent hierarchy (its instrument is used in place, never copied).
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import unittest
+import xml.dom.minidom
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools" / "showcase"))
+import build_pages as B  # noqa: E402
+import showcase_facts as F  # noqa: E402
+import verify_no_loss as V  # noqa: E402
+
+# The ASRP agent hierarchy (private) provides audit_svg; set ASRP_HIERARCHY to a checkout of it to run those tests.
+HIERARCHY = Path(os.environ.get("ASRP_HIERARCHY") or "/nonexistent")
+
+
+@unittest.skipUnless(F.has_base(), "base commit of the showcase layer not present in this clone (fetch-depth 0)")
+class ShowcaseTests(unittest.TestCase):
+    def test_verify_no_loss_passes(self):
+        r = subprocess.run([sys.executable, "-I", str(ROOT / "tools/showcase/verify_no_loss.py")], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout[-3000:])
+        self.assertIn("RESULT PASS", r.stdout)
+
+    def test_pages_are_regenerable(self):
+        for rel, content in B.outputs().items():
+            data = content if isinstance(content, bytes) else content.encode("utf-8")
+            self.assertEqual((ROOT / rel).read_bytes(), data, f"{rel} is stale: run python3 tools/showcase/build_pages.py")
+
+    def test_numbers_match_files(self):
+        f = F.facts()
+        folders = [d for d in (ROOT / "press-mentions").iterdir() if (d / "meta.yaml").exists()]
+        self.assertEqual(f["pieces"], len(folders))
+        self.assertEqual(f["full_text"], sum((d / "article.ru.md").exists() for d in folders))
+        self.assertEqual(sum(f["status"].values()), f["pieces"])
+        for name in ("README.md", "README.ru.md"):
+            text = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn(f"| {f['pieces']} |", text)
+            self.assertIn(f"| {f['k']['findings']} |", text)
+
+    def test_archive_is_byte_identical(self):
+        for name, arch in V.ARCHIVE.items():
+            old = subprocess.run(["git", "-C", str(ROOT), "show", f"{F.base_ref()}:{name}"], capture_output=True, check=True).stdout
+            self.assertEqual((ROOT / arch).read_bytes(), old)
+
+    def test_new_relative_links_and_anchors_resolve(self):
+        tracked = set(F.git("ls-files").splitlines())
+        dirs = {p.rsplit("/", i)[0] for p in tracked for i in range(1, p.count("/") + 1)}
+        pages = ["README.md", "README.ru.md"] + sorted(p for p in tracked if p.startswith("guide/") and p.endswith(".md"))
+
+        def ids(page):
+            text = (ROOT / page).read_text(encoding="utf-8")
+            out = set(re.findall(r'<a id="([^"]+)"', text))
+            for h in re.findall(r"^#{1,6} (.+)$", text, re.M):
+                out.add(re.sub(r"[^\w\- ]", "", h.strip().lower()).replace(" ", "-"))
+            return out
+
+        for page in pages:
+            base = Path(page).parent
+            text = (ROOT / page).read_text(encoding="utf-8")
+            for target in re.findall(r"\]\(([^)\s]*)\)", text) + re.findall(r'(?:src|srcset)="([^"]+)"', text):
+                if not target or re.match(r"^[a-z]+:", target):
+                    continue
+                path, _, frag = target.partition("#")
+                rel = os.path.normpath(str(base / path)).rstrip("/") if path else page
+                self.assertTrue(rel in tracked or rel in dirs, f"{page}: {target}")
+                if frag and rel.endswith(".md") and rel in tracked:
+                    self.assertIn(frag, ids(rel), f"{page}: anchor {target}")
+
+    def test_split_text_halves(self):
+        self.assertEqual(V.split_text("[View / Просмотр](https://x)"), ("[View](https://x)", "[Просмотр](https://x)"))
+        self.assertEqual(V.split_text("**Live — metadata only / Живая — только метаданные**"),
+                         ("**Live — metadata only**", "**Живая — только метаданные**"))
+        self.assertEqual(V.split_text("**Last Updated / Последнее обновление:** July 2026 / Июль 2026"),
+                         ("**Last Updated:** July 2026", "**Последнее обновление:** Июль 2026"))
+
+    def test_svgs_are_wellformed_and_follow_the_palette(self):
+        svgs = sorted((ROOT / "guide/figures").glob("*.svg"))
+        self.assertEqual(len(svgs), 6)
+        for p in svgs:
+            text = p.read_text(encoding="utf-8")
+            xml.dom.minidom.parseString(text)
+            self.assertIn("<title", text)
+            self.assertNotIn('font-family="Helvetica', text)
+            fills = set(re.findall(r'fill="(#[0-9a-fA-F]{6})"', text))
+            self.assertGreaterEqual(len(fills), 3, p.name)
+
+    @unittest.skipUnless((HIERARCHY / "src/asrp_hierarchy/actions/design_media.py").exists(), "ASRP_HIERARCHY not set (private agent hierarchy, audit_svg)")
+    def test_svgs_pass_the_hierarchy_audit(self):
+        code = ("import json,sys; from pathlib import Path; from asrp_hierarchy.actions.design_media import audit_svg; "
+                "print(json.dumps([audit_svg(Path(a), display_width=830, min_px=9) for a in sys.argv[1:]]))")
+        svgs = [str(p) for p in sorted((ROOT / "guide/figures").glob("*.svg"))]
+        r = subprocess.run([sys.executable, "-c", code, *svgs], capture_output=True, text=True, cwd=str(HIERARCHY),
+                           env={**os.environ, "PYTHONPATH": str(HIERARCHY / "src")})
+        if r.returncode != 0 and "ModuleNotFoundError" in r.stderr:
+            self.skipTest(r.stderr.strip().splitlines()[-1])
+        self.assertEqual(r.returncode, 0, r.stderr[-2000:])
+        for res in json.loads(r.stdout):
+            self.assertEqual(res["verdict"], "PASS", f"{res['file']}: {res['findings']}")
+
+    def test_knowledge_views_up_to_date(self):
+        r = subprocess.run([sys.executable, str(ROOT / "tools/build_knowledge_views.py"), "--check"], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
+    def test_no_pyc_tracked(self):
+        self.assertFalse([p for p in F.git("ls-files").splitlines() if p.endswith(".pyc")])
+
+    def test_no_new_email_addresses(self):
+        allowed = {"info@asrp.tech"}
+        for page in ["README.md", "README.ru.md"] + [p for p in F.git("ls-files").splitlines() if p.startswith("guide/")]:
+            text = (ROOT / page).read_text(encoding="utf-8", errors="ignore")
+            found = set(re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text)) - allowed
+            self.assertFalse(found, page)
+
+
+class PublicTextTests(unittest.TestCase):
+    """What a public reader sees: no private repository links, no sibling paths, the facts as documented."""
+    PRIVATE = ("asrp.memory", "ASRP_All_Memory", "asrp-portfolio-public", "ASRP_Agents_Hierarchy", "Model_Vault",
+               "Models_Vault", "ASRP_Research_Hub", "asrp.research-hub", "Banchenko_Dream_Research_Study")
+
+    def public_files(self):
+        out = ["README.md", "README.ru.md", "metadata.yaml", "AGENTS.md", "CLAUDE.md", "SECURITY.md", "SECURITY.ru.md",
+               "CONTRIBUTING.md", "CONTRIBUTING.ru.md", ".asrp/project.yaml", ".asrp/knowledge-views.yaml"]
+        return out + sorted(str(p.relative_to(ROOT)) for p in (ROOT / "guide").rglob("*") if p.suffix in (".md", ".json", ".svg"))
+
+    def test_no_private_repository_links_or_sibling_paths(self):
+        for rel in self.public_files():
+            text = (ROOT / rel).read_text(encoding="utf-8")
+            for name in self.PRIVATE:
+                self.assertNotRegex(text, r"github\.com/[\w.-]+/" + re.escape(name), f"{rel}: link to private {name}")
+            if not rel.startswith("guide/"):  # guide pages link back up the tree (../README.md), which is fine
+                self.assertNotRegex(text, r"(?<![\w.])\.\./(?!README|press-mentions|knowledge|guide)", f"{rel}: sibling path")
+
+    def test_documented_facts(self):
+        for rel in ("README.md", "README.ru.md", "metadata.yaml"):
+            text = (ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn("Advanced Scientific Research Projects LLC", text, rel)
+            self.assertNotIn("LLP", text.replace("limited liability partnership", ""), rel)
+            self.assertNotIn("+ PCT", text, rel)
+            self.assertNotIn("KZ 413554", text, rel)
+        for rel in ("README.md", "README.ru.md"):
+            text = (ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn("KZ 2026/0347.1", text)
+            self.assertIn("TXu002116250", text)
+            for wrong in ("ПНИР.", "ГСП", "Система питания организма", "grounding patents", "патенты-основания"):
+                self.assertNotIn(wrong, text, rel)
+
+    def test_russian_page_has_no_english_sentences(self):
+        text = (ROOT / "README.ru.md").read_text(encoding="utf-8")
+        text = re.sub(r"```.*?```", "", text, flags=re.S)
+        text = re.sub(r"`[^`]*`|\([^)]*\)|<[^>]+>|\[[^\]]*\]\([^)]*\)", " ", text)
+        for sent in re.split(r"(?<=[.!?])\s+", text):
+            words = re.findall(r"[A-Za-z]{3,}", sent)
+            cyr = re.findall(r"[А-Яа-яЁё]{3,}", sent)
+            self.assertFalse(len(words) >= 6 and not cyr, f"English sentence on the Russian page: {sent[:120]}")
+
+    def test_old_anchors_kept(self):
+        old = (ROOT / V.ARCHIVE["README.md"]).read_text(encoding="utf-8")
+        for name in ("README.md", "README.ru.md"):
+            new = (ROOT / name).read_text(encoding="utf-8")
+            have = V.heading_ids(new) | V.explicit_ids(new)
+            self.assertFalse(V.heading_ids(old) - have, name)
+
+    def test_knowledge_views_hide_private_research(self):
+        cfg = (ROOT / ".asrp/knowledge-views.yaml").read_text(encoding="utf-8")
+        self.assertIn("hub_public: true", cfg)
+        for p in sorted((ROOT / "guide/knowledge").glob("*")):
+            text = p.read_text(encoding="utf-8")
+            for m in re.finditer(r"\b(research-hub|banchenko-dream-research|[a-z0-9-]+-study):(\S+)", text):
+                self.assertTrue(m.group(2).startswith("(private") or m.group(2).startswith("not"), f"{p.name}: {m.group(0)}")
+
+
+class DateHandlingTests(unittest.TestCase):
+    def test_year_only_and_undated_entries(self):
+        sys.path.insert(0, str(ROOT / "tools"))
+        import press_data as P
+        self.assertEqual(P.date_kind("2024"), "year")
+        self.assertEqual(P.date_kind(None), "none")
+        self.assertEqual(P.date_kind("2024-03-01"), "day")
+        f = F.facts()
+        self.assertEqual(sum(f["by_year"].values()) + len(f["undated"]), f["pieces"])
+        self.assertNotIn("None", f["by_year"])
+        lo, hi = B.axis(f)
+        self.assertEqual((str(lo), str(hi)), (f["date_first"][:4], max(f["by_year"])))
+        self.assertTrue(all(0 <= B._frac(p["date"], (lo, hi)) <= 1 for p in F.pieces() if p["date"]))
+
+
+if __name__ == "__main__":
+    unittest.main()
