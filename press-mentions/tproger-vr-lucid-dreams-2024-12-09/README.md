@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Lucid Dreams and VR: Swiss Olympic Team Training in Sleep
-*2024-12-09 — Типичный программист (tproger.ru)*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: Типичный программист (tproger.ru) · Author / Автор: Mykhailo Kapustin · Published / Дата: 2024-12-09 · Original / Оригинал: [https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne](https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne) · Archived copy / Архивная копия: [https://web.archive.org/web/20260716102646/https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne](https://web.archive.org/web/20260716102646/https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne](https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne)
 

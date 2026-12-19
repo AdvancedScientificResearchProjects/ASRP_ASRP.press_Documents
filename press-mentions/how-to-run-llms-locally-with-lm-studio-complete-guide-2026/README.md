@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # How to run LLMs locally with LM Studio: complete guide 2026
-*2026-02-28 — habr.com*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: habr.com · Author / Автор: Mikhail Kapustin · Published / Дата: 2026-02-28 · Original / Оригинал: [https://habr.com/ru/articles/1005054/](https://habr.com/ru/articles/1005054/) · Archived copy / Архивная копия: [https://web.archive.org/web/20260301221242/https://habr.com/ru/articles/1005054/](https://web.archive.org/web/20260301221242/https://habr.com/ru/articles/1005054/). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://habr.com/ru/articles/1005054/](https://habr.com/ru/articles/1005054/) (live)
 

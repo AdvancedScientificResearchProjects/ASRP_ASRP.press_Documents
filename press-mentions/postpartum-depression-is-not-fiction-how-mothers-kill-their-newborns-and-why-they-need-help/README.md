@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help
-*2021-10-27 — Аргументы недели (argumenti.ru)*
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Аргументы недели (argumenti.ru) · Published / Дата: 2021-10-27 · Original / Оригинал: [https://argumenti.ru/opinion/2021/10/744387](https://argumenti.ru/opinion/2021/10/744387) · Archived copy / Архивная копия: [https://web.archive.org/web/20260123050653/https://argumenti.ru/opinion/2021/10/744387](https://web.archive.org/web/20260123050653/https://argumenti.ru/opinion/2021/10/744387). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 **Original source:** [https://argumenti.ru/opinion/2021/10/744387](https://argumenti.ru/opinion/2021/10/744387) (confirmed)
 

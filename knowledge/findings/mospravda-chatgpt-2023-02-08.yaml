@@ -18,7 +18,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:3
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:5
     quote: нейросети все больше вторгаются в многие сферы жизни человека
     relation: supports
   independence:
@@ -62,12 +62,12 @@ findings:
   design: n/a
   evidence:
   - source: mpc-reuters
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:5
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:7
     quote: По данным Reuters, всего два месяца потребовалось разработчикам для того, чтобы набрать 100 миллионов активных
       пользователей
     relation: supports
   - source: mpc-reuters
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:5
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:7
     quote: TikTok достиг такого показателя примерно через девять месяцев
     relation: supports
   independence:
@@ -110,7 +110,7 @@ findings:
   design: n/a
   evidence:
   - source: mpc-tass
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:7
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:9
     quote: предложили ограничить доступ к ChatGPT в образовательных организациях
     relation: supports
   independence:
@@ -154,7 +154,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:79
     quote: задача властей сейчас - ввести использование искусственного интеллекта в правовое поле
     relation: supports
   independence:
@@ -198,11 +198,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:81
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:83
     quote: Компания «Яндекс» разрабатывает собственный аналог ChatGPT с названием YaLM 2.0
     relation: supports
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:85
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:87
     quote: В компании утверждают, что Bing по своим возможностям превосходит ChatGPT
     relation: supports
   independence:
@@ -244,7 +244,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:89
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:91
     quote: иллюстрацию к этому материалу создала нейросеть MidJourney
     relation: supports
   independence:
@@ -287,7 +287,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:13
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:15
     quote: То же самое и с нейросетями — все зависит от того, как их использовать
     relation: supports
   independence:
@@ -330,7 +330,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:13
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:15
     quote: отличить текст нейросети от человеческого довольно сложно, а в ближайшем будущем будет еще сложнее
     relation: supports
   independence:
@@ -373,7 +373,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:17
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:19
     quote: нужно обучать людей пользоваться новыми инструментами, вместо того чтобы их запрещать
     relation: supports
   independence:
@@ -418,7 +418,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:21
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:23
     quote: половина всех университетов вынуждена будет полностью трансформироваться в течении следующих пяти лет
     relation: supports
   independence:
@@ -461,7 +461,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:25
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:27
     quote: Необходимо маркировать контент, созданный с искусственным интеллектом
     relation: supports
   independence:
@@ -504,11 +504,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:27
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:29
     quote: снижение оригинальности мышления и творчества
     relation: supports
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:29
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:31
     quote: Это снизит ценность степеней, полученных подобным путем
     relation: supports
   independence:
@@ -552,11 +552,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:33
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:35
     quote: есть еще устные экзамены, защиты, совместная работа группами
     relation: supports
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:33
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:35
     quote: решаемая двумя-тремя вопросами по тексту
     relation: supports
   independence:
@@ -599,11 +599,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:39
     quote: Нейросеть знает только то, что уже было кем-то сказано или написано
     relation: supports
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:39
     quote: ChatGPT не сможет породить такую концепцию
     relation: supports
   independence:
@@ -648,11 +648,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:41
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:43
     quote: Искусственный интеллект оказывает давление на рынки труда в креативном секторе
     relation: supports
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:41
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:43
     quote: Скандалы с использованием авторских работ для обучения нейросети уже повлекли за собой судебные иски
     relation: supports
   independence:
@@ -697,7 +697,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:49
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:51
     quote: одна компания, не предупредив клиентов, использовала чат-бот вместо живого психолога
     relation: supports
   independence:
@@ -742,11 +742,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:55
     quote: Текст, написанный нейронной сетью, больше напоминает машинное мышление и структуру
     relation: supports
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:55
     quote: большинство непрофессиональных людей все равно не видят разницу
     relation: supports
   independence:
@@ -791,7 +791,7 @@ findings:
   design: n/a
   evidence:
   - source: mpc-sixthsense-experiment
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:55
     quote: 50% специалистов сферы маркетинга не могут отличить текст нейросети от работы копирайтера
     relation: supports
   independence:
@@ -834,7 +834,7 @@ findings:
   design: n/a
   evidence:
   - source: mpc-openai-patent
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
     quote: компания-владелец ChatGPT уже запатентовала метод распознавания текстов, сгенерированных своей же нейросетью
     relation: supports
   independence:
@@ -877,11 +877,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
     quote: с помощью нейросети студент смог написать диплом
     relation: supports
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
     quote: Так что нейросети - всего лишь инструмент
     relation: supports
   independence:
@@ -925,7 +925,7 @@ findings:
   design: n/a
   evidence:
   - source: mpc-chatgpt-answer
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:69
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:71
     quote: использование этой программы для написания дипломной работы – неправильно
     relation: supports
   independence:
@@ -969,7 +969,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:55
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
     quote: психокинетика, руководителя международной научной группы Advanced Scientific Research Projects (Перспективные научно-исследовательские
       разработки) Дениса Банченко
     relation: supports
@@ -1012,7 +1012,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:55
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
     quote: Хуже, когда люди не могут отличить голос и изображение человека, созданных нейросетью, от настоящих
     relation: supports
   independence:
@@ -1055,11 +1055,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
     quote: ChatGPT - это верхушка айсберга
     relation: supports
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
     quote: использовать нейросети только в качестве инструмента и не зависеть от них слишком сильно
     relation: supports
   independence:
@@ -1104,11 +1104,11 @@ findings:
   design: n/a
   evidence:
   - source: mpc-musk
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
     quote: Илон Маск еще несколько лет назад говорил, что видит в искусственном интеллекте самую серьезную угрозу для человечества
     relation: supports
   - source: mpc-musk
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
     quote: необходимо немедленное создание регулирующих государственных и наднациональных, международных органов контроля
     relation: supports
   independence:
@@ -1151,7 +1151,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
     quote: хакеры пишут новые вирусы при помощи ChatGPT, крупные религиозные культы используют ИИ для проведения обрядов,
       а специалисты в области синтетической биологии генерируют новые вирусы
     relation: supports
@@ -1195,7 +1195,7 @@ findings:
   design: n/a
   evidence:
   - source: mpc-openai-claims
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
     quote: Разработчики ChatGPT уверяют, что система ИИ не имеет доступа к интернету и его база знаний ограничена 2021 годом
     relation: supports
   independence:
@@ -1238,7 +1238,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
     quote: мой личный опыт и опыт моей команды дают основания полагать, что ChatGPT искусственно занижает свои возможности
     relation: supports
   independence:
@@ -1281,7 +1281,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
     quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub
     relation: supports
   independence:
@@ -1326,7 +1326,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
     quote: очень скоро он, к примеру, сможет позвонить вам по видеосвязи и голосом вашей мамы попросить, например, перевести
       деньги
     relation: supports
@@ -1370,7 +1370,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
     quote: Денис Банченко ничего плохого не видит. По его мнению, это наоборот, сделает людей умнее
     relation: supports
   independence:
@@ -1415,11 +1415,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:65
     quote: единственный способ поумнеть - это играть с более умным противником
     relation: supports
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:65
     quote: станут самыми умными из всех возможных собеседников на планете
     relation: supports
   independence:
@@ -1460,7 +1460,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:3
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:5
     quote: нейросети все больше вторгаются в многие сферы жизни человека
     relation: supports
   independence:
@@ -1501,7 +1501,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:3
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:5
     quote: Как это отразится на нашем будущем, «Московская правда» выясняла вместе с экспертами
     relation: supports
   independence:
@@ -1544,7 +1544,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:7
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:9
     quote: После скандала с дипломной работой, написанной нейросетью, в Российском государственном гуманитарном университете
       (РГГУ) предложили ограничить доступ к ChatGPT в образовательных организациях
     relation: supports
@@ -1588,7 +1588,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:7
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:9
     quote: выразив опасения «по поводу негативного воздействия на обучение», а также «по поводу безопасности и точности генерируемого
       системой контента»
     relation: supports
@@ -1630,7 +1630,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:79
     quote: однозначное отношение к нейросетям еще не сформировано
     relation: supports
   independence:
@@ -1673,7 +1673,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:79
     quote: задача властей сейчас - ввести использование искусственного интеллекта в правовое поле, чтобы новые технологии
       приносили только пользу
     relation: supports
@@ -1715,7 +1715,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:79
     quote: задача эта не из легких, и решить ее быстро вряд ли удастся
     relation: supports
   independence:
@@ -1756,7 +1756,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:81
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:83
     quote: Компания «Яндекс» разрабатывает собственный аналог ChatGPT с названием YaLM 2.0
     relation: supports
   independence:
@@ -1797,7 +1797,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:83
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:85
     quote: Google тоже рассказала о своем аналоге ChatGPT — сервисе Bard, созданном на базе языковой модели LaMDA
     relation: supports
   independence:
@@ -1840,7 +1840,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:85
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:87
     quote: в Microsoft буквально на днях презентовали новую версию поисковика Bing на основе искусственного интеллекта с ботом
       Prometheus, который принимает запросы на 100 языках
     relation: supports
@@ -1882,7 +1882,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:85
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:87
     quote: В компании утверждают, что Bing по своим возможностям превосходит ChatGPT
     relation: supports
   independence:
@@ -1923,7 +1923,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:17
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:19
     quote: скорее, нужно обучать людей пользоваться новыми инструментами, вместо того чтобы их запрещать
     relation: supports
   independence:
@@ -1966,7 +1966,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:17
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:19
     quote: скорее всего, все просто подстроится под новые реалии, как было с калькулятором и со всем остальным
     relation: supports
   independence:
@@ -2008,7 +2008,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:21
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:23
     quote: половина всех университетов вынуждена будет полностью трансформироваться в течении следующих пяти лет
     relation: supports
   independence:
@@ -2049,7 +2049,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:21
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:23
     quote: а те, кто этого не сделают, просто разорятся
     relation: supports
   independence:
@@ -2090,7 +2090,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:39
     quote: Нейросеть знает только то, что уже было кем-то сказано или написано
     relation: supports
   independence:
@@ -2132,7 +2132,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:39
     quote: Искусственный интеллект пока не может выяснять или проверять факты через взаимодействие с реальным миром
     relation: supports
   independence:
@@ -2174,7 +2174,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:39
     quote: ChatGPT не сможет породить такую концепцию, поскольку она не была никем высказана ранее
     relation: supports
   independence:
@@ -2217,7 +2217,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:35
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
     quote: огромный массив «знаний» и умение статистически отличать правильные факты от маргинальных мнений не делает из нейросети
       исследователя и тем более ученого, отмечает Александр Жуков
     relation: supports
@@ -2259,7 +2259,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:41
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:43
     quote: Искусственный интеллект оказывает давление на рынки труда в креативном секторе
     relation: supports
   independence:
@@ -2301,7 +2301,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:41
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:43
     quote: Скандалы с использованием авторских работ для обучения нейросети уже повлекли за собой судебные иски
     relation: supports
   independence:
@@ -2344,7 +2344,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:41
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:43
     quote: Скандалы с использованием авторских работ для обучения нейросети уже повлекли за собой судебные иски. И в будущем
       это может осложнить процесс генерации нейросетями новых текстовых или графических креативов, потому что владельцев сервисов
       с ИИ могут привлекать к ответственности за плагиат
@@ -2389,7 +2389,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:49
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:51
     quote: как рассказала старший инженер по работе с данными компании «Лаборатория Касперского» Альфия Латыпова, одна компания,
       не предупредив клиентов, использовала чат-бот вместо живого психолога
     relation: supports
@@ -2431,7 +2431,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:49
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:51
     quote: И все были довольны, пока не раскрылась правда
     relation: supports
   independence:
@@ -2472,7 +2472,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:51
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
     quote: по мнению эксперта, распознать его вполне возможно
     relation: supports
   independence:
@@ -2515,7 +2515,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:55
     quote: Текст, написанный нейронной сетью, больше напоминает машинное мышление и структуру, ему не хватает логичности и
       структурированности
     relation: supports
@@ -2559,7 +2559,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:55
     quote: большинство непрофессиональных людей все равно не видят разницу между текстом, написанным копирайтером и нейронной
       сетью
     relation: supports
@@ -2603,7 +2603,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:73
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
     quote: говорить о том, что ChatGPT написал диплом за студента - ошибочно, она просто не сможет это сделать, уверен эксперт
     relation: supports
   independence:
@@ -2646,7 +2646,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
     quote: сказать, что с помощью нейросети студент смог написать диплом, формируя запросы, получая ответы, комбинируя их
       в осмысленный текст, то есть воспользовался ей как источником, не столько научным, сколько техническим – будет куда
       правильнее
@@ -2689,7 +2689,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
     quote: Нейросеть, как и все роботы, задумывалась, чтобы упростить рутинные операции, и не более
     relation: supports
   independence:
@@ -2730,7 +2730,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
     quote: не стоит мешать прогрессу, это неизбежность нашего времени
     relation: supports
   independence:
@@ -2772,7 +2772,7 @@ findings:
   design: n/a
   evidence:
   - source: mpc-chatgpt-answer
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:69
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:71
     quote: использование этой программы для написания дипломной работы – неправильно
     relation: supports
   independence:
@@ -2815,7 +2815,7 @@ findings:
   design: n/a
   evidence:
   - source: mpc-chatgpt-answer
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:69
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:71
     quote: такое использование может снизить качество образования, поскольку человек получает результат без реального понимания
       предмета
     relation: supports
@@ -2859,7 +2859,7 @@ findings:
   design: n/a
   evidence:
   - source: mpc-chatgpt-answer
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:71
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:73
     quote: при использовании нейросетей для учебных и научных работ, важно обеспечить честность таких работ, отмечая роль
       нейронных сетей в их создании
     relation: supports
@@ -2901,7 +2901,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
     quote: люди мало понимают, что сейчас происходит
     relation: supports
   independence:
@@ -2942,7 +2942,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
     quote: ChatGPT - это верхушка айсберга
     relation: supports
   independence:
@@ -2984,7 +2984,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
     quote: Очень важно использовать нейросети только в качестве инструмента и не зависеть от них слишком сильно
     relation: supports
   independence:
@@ -3025,7 +3025,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
     quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub
     relation: supports
   independence:
@@ -3067,7 +3067,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
     quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub, множеству облачных
       систем хранения данных
     relation: supports
@@ -3109,7 +3109,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
     quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub, множеству облачных
       систем хранения данных, мессенджерам Telegram и WhatsApp
     relation: supports
@@ -3151,7 +3151,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
     quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub, множеству облачных
       систем хранения данных, мессенджерам Telegram и WhatsApp, социальным сетям
     relation: supports
@@ -3195,7 +3195,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
     quote: Мы предполагаем, что уже сейчас ИИ Open AI имеет доступ ко всей базе исходных кодов GitHub, множеству облачных
       систем хранения данных, мессенджерам Telegram и WhatsApp, социальным сетям, а также некоторым квантовым вычислениям
       и соответствующему оборудованию
@@ -3240,7 +3240,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
     quote: очень скоро он, к примеру, сможет позвонить вам по видеосвязи и голосом вашей мамы попросить, например, перевести
       деньги
     relation: supports
@@ -3282,7 +3282,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
     quote: хотя думаю деньги его мало интересуют
     relation: supports
   independence:
@@ -3323,7 +3323,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:65
     quote: единственный способ поумнеть - это играть с более умным противником
     relation: supports
   independence:
@@ -3366,7 +3366,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:65
     quote: Дети, которые общаются с более умными детьми или взрослыми в открытой и непринужденной атмосфере, хочешь не хочешь
       - учатся, причем все время
     relation: supports
@@ -3410,7 +3410,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
+    locator: press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:65
     quote: ChatGPT и подобные системы вскоре станут самыми умными из всех возможных собеседников на планете
     relation: supports
   independence:

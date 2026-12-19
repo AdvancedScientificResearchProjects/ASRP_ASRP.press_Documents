@@ -23,7 +23,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:9
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:11
     quote: новую рубрику — «библиотеку ошибок»
     relation: supports
   independence:
@@ -67,7 +67,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:20
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:22
     quote: эффективность работы напрямую зависела от того
     relation: supports
   independence:
@@ -109,7 +109,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:20
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:22
     quote: предложил реализовать проект электронного меню для своей сети
     relation: supports
   independence:
@@ -153,7 +153,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: finland-diet-studies
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:22
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:24
     quote: изменив его, ученым удалось значительно увеличить продолжительность жизни людей
     relation: supports
   independence:
@@ -197,7 +197,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:24
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:26
     quote: Так родилась концепция BFS (Body Food System) от международного холдинга Advanced Scientific Research Projects
     relation: supports
   independence:
@@ -241,11 +241,11 @@ findings:
   assumptions_ru: []
   evidence:
   - source: asrp-body-food-system-record
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:24
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:26
     quote: зарегистрировал его в
     relation: supports
   - source: asrp-body-food-system-record
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:26
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:28
     quote: https://publicrecords.copyright.gov/detailed-record/30445851
     relation: supports
   independence:
@@ -289,7 +289,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:32
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:34
     quote: ключевых моментов я в документе не отразил, чтобы защитить ноу-хау
     relation: supports
   independence:
@@ -333,7 +333,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:30
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:32
     quote: в течение года я рассылал «документ виденья» всем, кому только мог
     relation: supports
   independence:
@@ -377,7 +377,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:34
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:36
     quote: менялись как
     relation: supports
   independence:
@@ -417,7 +417,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:34
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:36
     quote: третья попытка будет успешной
     relation: supports
   independence:
@@ -459,7 +459,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:15
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:17
     quote: Ошибочная ставка на «сарафанное радио»
     relation: supports
   independence:
@@ -503,7 +503,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:38
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:40
     quote: Основателями стартапа выступили два бывших руководителя
     relation: supports
   independence:
@@ -547,11 +547,11 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:42
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:44
     quote: основатели ориентировались только на один зарубежный рынок
     relation: supports
   - source: self
-    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:42
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:44
     quote: около трех
     relation: supports
   independence:

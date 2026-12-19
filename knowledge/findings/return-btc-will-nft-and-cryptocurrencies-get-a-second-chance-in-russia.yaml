@@ -23,7 +23,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:3
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:5
     quote: изобретателем и инжинером-программистом
     relation: supports
   independence:
@@ -66,7 +66,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: btc-nft-experts-implicit
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:3
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:5
     quote: С начала года эксперты отмечают, что интерес к криптовалютам вырос на 20 %, а к NFT — на 40%.
     relation: supports
   independence:
@@ -107,7 +107,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:7
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:9
     quote: NFT или токен - это цифровая регистрация прав на интеллектуальную собственность.
     relation: supports
   independence:
@@ -157,7 +157,7 @@ findings:
   - Регистрация токеном имеет юридическую силу, равную формальной регистрации.
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:9
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:11
     quote: NFT позволяет быстро, оперативно, без участия третьих организаций
     relation: supports
   independence:
@@ -208,7 +208,7 @@ findings:
   - Массовое внедрение — условие ценности.
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:9
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:11
     quote: Однако полноценно это заработает только тогда, когда в эту среду должно быть вовлечено как можно больше людей
     relation: supports
   independence:
@@ -251,7 +251,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:11
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:13
     quote: Очень часто NFT используют как платёжные средства на «серых» и «чёрных» рынках.
     relation: supports
   independence:
@@ -298,7 +298,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:15
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:17
     quote: Сначала нужно завести кошелек в любой криптовалюте, например распространенные эфир, биткойн, тезер.
     relation: supports
   independence:
@@ -342,7 +342,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: opensea-rarible-btc-nft
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:17
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:19
     quote: Чаще всего используют OpenSea, Rarible.
     relation: supports
   independence:
@@ -385,7 +385,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:21
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:23
     quote: Сама идея криптовалют и того же биткойна - это альтернатива любой финансовой государственной системе.
     relation: supports
   independence:
@@ -428,7 +428,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:21
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:23
     quote: Совершенно невозможно определить, кто является владельцем, ведь у многих указаны псевдонимы
     relation: supports
   independence:
@@ -471,7 +471,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: binance-btc-nft
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:23
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:25
     quote: Государства через биржи стремятся контролировать этот процесс, например биржа Binance.
     relation: supports
   independence:
@@ -516,7 +516,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: bestchange-btc-nft
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:25
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:27
     quote: По его словам, в России работает сервис BestChange.ru
     relation: supports
   independence:
@@ -561,7 +561,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:29
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:31
     quote: Это выгодно, потому что такие операции трудно фиксируемы фискальными органами
     relation: supports
   independence:
@@ -606,7 +606,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:31
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:33
     quote: Определяют «ценность» криптовалюты по большей мере так называемые «киты»
     relation: supports
   independence:
@@ -649,7 +649,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:33
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:35
     quote: Для его генерации требуется много электроэнергии, что делает его весьма неэкологичной валютой.
     relation: supports
   independence:
@@ -690,7 +690,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:35
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:37
     quote: В противостоянии с фиатными деньгами криптовалюта победит в том случае, если её будут использовать повсеместно.
     relation: supports
   independence:
@@ -733,7 +733,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: btc-nft-experts-implicit
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:39
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:41
     quote: Эксперты прогнозируют, что к концу текущего года стоимость биткоина может ещё больше уйти вниз.
     relation: supports
   independence:
@@ -778,7 +778,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:41
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:43
     quote: Начинающим инвесторам я бы не рекомендовал в настоящее время заходить на этот рынок.
     relation: supports
   independence:
@@ -823,7 +823,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:43
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:45
     quote: Криптовалюты относятся к новому технологическому укладу. Непонятно пока, кто одержит победу.
     relation: supports
   independence:
@@ -867,7 +867,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:43
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:45
     quote: Лучше инвестировать во что-то материальное, например, еду - консервы и гречку
     relation: supports
   independence:
@@ -911,7 +911,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: aksakov-media-btc-nft
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:47
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:49
     quote: Банк России и Минфин согласовали позицию по регулированию майнинга криптовалют.
     relation: supports
   independence:
@@ -957,7 +957,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: aksakov-media-btc-nft
-    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:49
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:51
     quote: Премьер-министр Михаил Мишустин поручил к 19 декабря профильным ведомствам и ЦБ согласовать позицию по законодательному
       регулированию майнинга криптовалют.
     relation: supports

@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Building AI agent infrastructure: three paths from chaos to scalable systems
-*2025-10-26 — habr.com*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: habr.com · Author / Автор: Mykhailo Kapustin; thanks to Kyryl Zmiienko, Senior AI Engineer · Published / Дата: 2025-10-26 · Original / Оригинал: [https://habr.com/ru/articles/960154/](https://habr.com/ru/articles/960154/) · Archived copy / Архивная копия: [https://web.archive.org/web/20251026004547/https://habr.com/ru/articles/960154/](https://web.archive.org/web/20251026004547/https://habr.com/ru/articles/960154/). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://habr.com/ru/articles/960154/](https://habr.com/ru/articles/960154/) (live)
 

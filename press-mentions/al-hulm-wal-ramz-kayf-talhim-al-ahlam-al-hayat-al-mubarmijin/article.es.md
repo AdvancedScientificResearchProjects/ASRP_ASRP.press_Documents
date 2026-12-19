@@ -1,5 +1,9 @@
 # Sueño y Código: Cómo los Sueños Vívidos Inspiran a los Programadores
 
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: Типичный программист (tproger.ru) · Author / Автор: Капустин Михаил · Published / Дата: 2023-09-02 · Original / Оригинал: [https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov](https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+
+> **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
+
 En el mundo de la programación, hay algo mágico en su diligencia y la capacidad excepcional para resolver problemas complejos. Pero ¿y si te dijera que el secreto de su genialidad podría ser… el sueño? Sí, exactamente así, el sueño dulce y completo puede ser la clave del éxito y el potencial creativo infinito de los programadores.
 
 Autor: Mikhail Kapustin, CTO que representa a la empresa ASRP (Advanced Scientific Research Projects & Association of Sleep Research Projects).

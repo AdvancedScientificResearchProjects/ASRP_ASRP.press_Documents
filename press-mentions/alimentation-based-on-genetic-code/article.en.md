@@ -1,5 +1,9 @@
 # Nutrition Based on Genetic Code
 
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: not found (self-hosted only) · Published / Дата: 2021-10-07 · Original / Оригинал: not found / не найден. Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+
+> **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
+
 The value of an individual human life in modern history and in the world, against the backdrop of mass deaths during the pandemic and before it—during various wars and disasters—has been steadily growing. We are beginning to understand: in order to have time to understand and learn something about how our world works, a single individual person rather than all of humanity as a whole, the average lifespan of 50 years as in Russia, 70 years as in Europe, or 80 years as in Japan is not enough. Moreover, lifespan is far from everything: throughout all these years we must be, so to speak, fully functional, vigorous and in our right mind. Yet in reality our efficiency already begins to drop sharply after age 30.
 
 ### How long do you live?

@@ -21,3 +21,4 @@ source_confidence: unverified
 translations:
 - ru
 author: Алёна Бодриенко
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

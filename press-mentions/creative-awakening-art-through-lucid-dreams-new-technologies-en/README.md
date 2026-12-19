@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Creative Awakening: Art through Lucid Dreams and New Technologies
-*2024 — panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама»), английская версия страницы*
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама»), английская версия страницы · Published / Дата: 2024 · Original / Оригинал: [https://panor.ru/en/articles/creative-awakening-art-through-lucid-dreams-and-new-technologies/108111.html](https://panor.ru/en/articles/creative-awakening-art-through-lucid-dreams-and-new-technologies/108111.html). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 **Original source:** [https://panor.ru/en/articles/creative-awakening-art-through-lucid-dreams-and-new-technologies/108111.html](https://panor.ru/en/articles/creative-awakening-art-through-lucid-dreams-and-new-technologies/108111.html) (live)
 

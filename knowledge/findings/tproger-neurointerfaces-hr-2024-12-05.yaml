@@ -18,11 +18,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:4
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:6
     quote: Mykhailo Kapustin
     relation: supports
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:6
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:8
     quote: CTO, Advanced Scientific Research Projects & Association of Sleep Research Projects
     relation: supports
   independence:
@@ -64,11 +64,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:10
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:12
     quote: Гендиректор в ООО РЕБИС и ООО Нейроспутник. Доцент МИСиС и старший научный сотрудник в ВШЭ и МГУ
     relation: supports
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:21
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:23
     quote: Кандидат медицинских наук
     relation: supports
   independence:
@@ -112,7 +112,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:21
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:23
     quote: Под её руководством были разработаны технологии управления роботизированными устройствами, диагностики, реабилитации
       и когнитивной тренировки
     relation: supports
@@ -159,7 +159,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:25
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:27
     quote: Основатель и руководитель независимой международной научно-исследовательской группы ASRP, исследователь в области
       метапсихологии и нейрофизиологии
     relation: supports
@@ -204,7 +204,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:25
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:27
     quote: Денис разрабатывает инновационные методы анализа состояний сознания и их трансплантации с использованием нейроинтерфейсов
       и других технологий
     relation: supports
@@ -247,7 +247,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:25
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:27
     quote: разработкой систем прогнозирования, которые находят применение в HR, военной сфере, психологии и исследованиях
       сознания
     relation: supports
@@ -290,7 +290,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:25
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:27
     quote: технологии объективной оценки ценности произведений искусства на основе анализа нейроактивности
     relation: supports
   independence:
@@ -332,7 +332,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:17
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:19
     quote: один из таких инструментов разрабатывает Международная научно-исследовательская группа «Перспективные Научно-Исследовательские
       Разработки» (ASRP)
     relation: supports
@@ -377,7 +377,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-interview
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:17
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:19
     quote: Вдохновением для этой статьи стало интервью “У Вас – match!” Будущее HR и синхронизация состояний
     relation: supports
   independence:
@@ -424,7 +424,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-interview
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:17
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:19
     quote: когнитивная синхронизация — способность мозга участников команды работать в согласии — становится основой для гармоничного
       взаимодействия и эффективной работы
     relation: supports
@@ -481,7 +481,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:29
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:31
     quote: Эти методы подвержены субъективности и не дают возможности заранее предсказать командную динамику
     relation: supports
   independence:
@@ -526,7 +526,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:34
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:36
     quote: затратам на онбординг, которые могут составлять до 2 миллионов рублей на одного сотрудника
     relation: supports
   independence:
@@ -571,7 +571,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:34
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:36
     quote: мы преодолели реакцию социальной адаптации и перешли на уровень отсутствия социальной адаптации
     relation: supports
   independence:
@@ -613,7 +613,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:44
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:46
     quote: Звучит нереально, но будущее уже здесь
     relation: supports
   independence:
@@ -657,12 +657,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:44
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:46
     quote: компании начинают использовать нейросети, анализ данных и нейроинтерфейсы, чтобы объективно оценить совместимость
       кандидатов с коллективом
     relation: supports
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:44
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:46
     quote: Такие подходы минимизируют ошибки, экономят время и создают более гармоничные команды
     relation: supports
   independence:
@@ -716,7 +716,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-birezka
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:46
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:48
     quote: проект "бИИрёзка" (проект компании ООО РЕБИС) использует нейроинтерфейсы для анализа мозговых сигналов кандидатов
     relation: supports
   independence:
@@ -761,11 +761,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:52
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:54
     quote: После проверки hard skills кандидат играет в бИИрёзку
     relation: supports
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:52
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:54
     quote: Если синхронизации не происходит, и он не подходит, то, соответственно, получает отказ по офферу
     relation: supports
   independence:
@@ -807,7 +807,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:56
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:58
     quote: Кандидат и члены команды надевают нейроинтерфейсы и участвуют в совместной игре
     relation: supports
   independence:
@@ -851,7 +851,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:58
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:60
     quote: собрать огромный объём данных о когнитивной активности и реакциях кандидатов
     relation: supports
   independence:
@@ -895,7 +895,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:66
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
     quote: данные, собранные однажды, могут использоваться для анализа совместимости с другими коллективами без необходимости
       повторного тестирования
     relation: supports
@@ -942,11 +942,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:70
     quote: в случае контракта с Google, у которого есть несколько команд и множество кандидатов
     relation: supports
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:70
     quote: он идеально впишется, например, в Apple или Starlink
     relation: supports
   independence:
@@ -992,12 +992,12 @@ findings:
   design: n/a
   evidence:
   - source: tnh-gms-gfs
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:72
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:74
     quote: исследование ResearchGate под названием "Technological transformations, formation of GMS (Global Mental System)
       and GFS (Global Forecasting System)"
     relation: supports
   - source: tnh-gms-gfs
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:72
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:74
     quote: Global Mental System (GMS) позволяет не только сохранять профили кандидатов и их реакции
     relation: supports
   independence:
@@ -1043,7 +1043,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-gms-gfs
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:81
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:83
     quote: Создание баз данных когнитивных паттернов, подобных Global Mental System, открывает двери к автоматизации найма
       и прогнозированию успеха коллективов
     relation: supports
@@ -1088,7 +1088,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:83
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:85
     quote: компании, которые первыми интегрируют такие подходы, получат не только конкурентное преимущество
     relation: supports
   independence:
@@ -1131,7 +1131,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:21
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:23
     quote: Александра активно развивает область математического моделирования сигналов мозга и создания нейроинтерфейсов для
       интеллектуальных систем
     relation: supports
@@ -1175,7 +1175,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:21
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:23
     quote: Под её руководством были разработаны технологии управления роботизированными устройствами, диагностики, реабилитации
       и когнитивной тренировки
     relation: supports
@@ -1219,7 +1219,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:25
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:27
     quote: Основатель и руководитель независимой международной научно-исследовательской группы ASRP, исследователь в области
       метапсихологии и нейрофизиологии
     relation: supports
@@ -1263,7 +1263,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:25
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:27
     quote: Он изучает трансцендентные и метакогнитивные состояния сознания и их влияние на поведение человека
     relation: supports
   independence:
@@ -1306,7 +1306,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-interview
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:17
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:19
     quote: Вдохновением для этой статьи стало интервью “У Вас – match!” Будущее HR и синхронизация состояний с двумя ключевыми
       учёными
     relation: supports
@@ -1353,7 +1353,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-interview
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:17
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:19
     quote: Они рассказали, как когнитивная синхронизация — способность мозга участников команды работать в согласии — становится
       основой для гармоничного взаимодействия и эффективной работы
     relation: supports
@@ -1401,7 +1401,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:29
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:31
     quote: 'Традиционные подходы к подбору персонала — анализ резюме, собеседования и рекомендации — часто не позволяют увидеть
       главное: как человек впишется в коллектив'
     relation: supports
@@ -1444,7 +1444,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:29
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:31
     quote: Эти методы подвержены субъективности и не дают возможности заранее предсказать командную динамику
     relation: supports
   independence:
@@ -1486,7 +1486,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:34
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:36
     quote: Это приводит к затратам на онбординг, которые могут составлять до 2 миллионов рублей на одного сотрудника
     relation: supports
   independence:
@@ -1529,7 +1529,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:34
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:36
     quote: хотелось бы найти что-то такое, что позволило нам не ошибиться или ошибиться гораздо меньше
     relation: supports
   independence:
@@ -1572,7 +1572,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:34
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:36
     quote: И хотелось бы, чтобы мы преодолели реакцию социальной адаптации и перешли на уровень отсутствия социальной адаптации,
       на уровень, когда человек перестает себя так сильно контролировать
     relation: supports
@@ -1615,7 +1615,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:34
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:36
     quote: переходя на этот уровень, мы на самом деле делаем хорошо не только самому коллективу, куда человек встраивается,
       но и самому человеку
     relation: supports
@@ -1659,7 +1659,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-birezka
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:46
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:48
     quote: проект "бИИрёзка" (проект компании ООО РЕБИС) использует нейроинтерфейсы для анализа мозговых сигналов кандидатов,
       чтобы оценить их когнитивную совместимость с командой
     relation: supports
@@ -1703,7 +1703,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-birezka
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:46
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:48
     quote: Вместо стандартного собеседования участники проходят игровые тесты, во время которых фиксируются их реакции на
       задачи, шутки и стрессовые ситуации
     relation: supports
@@ -1745,7 +1745,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:56
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:58
     quote: вы проводите собеседование не в офисе, а в игровой комнате
     relation: supports
   independence:
@@ -1786,7 +1786,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:56
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:58
     quote: Кандидат и члены команды надевают нейроинтерфейсы и участвуют в совместной игре
     relation: supports
   independence:
@@ -1829,7 +1829,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:58
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:60
     quote: Использование нейроинтерфейсов в найме позволяет собрать огромный объём данных о когнитивной активности и реакциях
       кандидатов
     relation: supports
@@ -1873,7 +1873,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:58
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:60
     quote: Эти данные не только помогают принять моментальные решения, но и открывают возможности для долгосрочного анализа
       и прогнозирования поведения
     relation: supports
@@ -1917,7 +1917,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:66
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
     quote: База данных хранящая профили кандидатов и когнитивные паттерны команд. Это позволяет компаниям автоматизировать
       подбор
     relation: supports
@@ -1961,7 +1961,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:66
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
     quote: данные, собранные однажды, могут использоваться для анализа совместимости с другими коллективами без необходимости
       повторного тестирования
     relation: supports
@@ -2006,7 +2006,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:70
     quote: В будущем, когда у нас уже есть большая база данных, например, в случае контракта с Google, у которого есть несколько
       команд и множество кандидатов, поступает заявка. И мы можем автоматически, без необходимости приглашать соискателя снова
       играть с коллективом
@@ -2050,7 +2050,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:70
     quote: сопоставить его ритмы с имеющимися в базе данных с помощью искусственного интеллекта или нейросети
     relation: supports
   independence:
@@ -2093,7 +2093,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:70
     quote: Тогда мы можем определить, что, хотя этот кандидат не подошел Google, он идеально впишется, например, в Apple или
       Starlink
     relation: supports
@@ -2137,7 +2137,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-gms-gfs
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:72
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:74
     quote: Сегодня уже есть исследование ResearchGate под названием "Technological transformations, formation of GMS (Global
       Mental System) and GFS (Global Forecasting System)"
     relation: supports
@@ -2179,7 +2179,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-gms-gfs
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:72
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:74
     quote: Сегодня уже есть исследование ResearchGate под названием "Technological transformations, formation of GMS (Global
       Mental System) and GFS (Global Forecasting System)", описывающее концепцию хранения и работы с когнитивными данными
     relation: supports
@@ -2223,7 +2223,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-gms-gfs
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:72
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:74
     quote: Global Mental System (GMS) позволяет не только сохранять профили кандидатов и их реакции, но и интегрировать их
       в более крупные процессы анализа и подбора
     relation: supports
@@ -2267,7 +2267,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:76
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:78
     quote: Интеграция нейросетей и нейроинтерфейсов в процессы подбора персонала — это больше, чем просто технологическое
       новшество. Это шаг к созданию гармоничных и продуктивных команд
     relation: supports
@@ -2311,7 +2311,7 @@ findings:
   design: n/a
   evidence:
   - source: tnh-gms-gfs
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:81
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:83
     quote: Создание баз данных когнитивных паттернов, подобных Global Mental System, открывает двери к автоматизации найма
       и прогнозированию успеха коллективов
     relation: supports
@@ -2353,7 +2353,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:83
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:85
     quote: компании, которые первыми интегрируют такие подходы, получат не только конкурентное преимущество
     relation: supports
   independence:
@@ -2394,7 +2394,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:83
+    locator: press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:85
     quote: получат не только конкурентное преимущество, но и заложат основу для новых стандартов взаимодействия в командах
     relation: supports
   independence:

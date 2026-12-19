@@ -14,3 +14,5 @@ cluster_ids: [consciousness]
 company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
+archive_url: "https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki"
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

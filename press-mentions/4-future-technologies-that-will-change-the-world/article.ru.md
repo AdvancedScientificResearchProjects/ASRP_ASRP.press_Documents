@@ -1,5 +1,7 @@
 # 4 технологии будущего, которые изменят мир
 
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: Типичный программист (tproger.ru) · Author / Автор: Капустин Михаил · Published / Дата: 2023-09-03 · Original / Оригинал: [https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij](https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij) · Archived copy / Архивная копия: [https://web.archive.org/web/20260715041657/https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij](https://web.archive.org/web/20260715041657/https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+
 [
 
 [

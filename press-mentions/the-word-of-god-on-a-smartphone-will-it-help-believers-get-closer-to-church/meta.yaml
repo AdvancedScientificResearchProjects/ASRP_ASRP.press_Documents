@@ -14,3 +14,5 @@ cluster_ids: [rnd]
 company: asrp
 source_confidence: confirmed
 translations: []
+archive_url: "https://web.archive.org/web/20260516142032/https://samara.aif.ru/society/slovo_bozhe_v_smartfone_it_pomozhet_veruyushchim_byt_blizhe_k_cerkvi"
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

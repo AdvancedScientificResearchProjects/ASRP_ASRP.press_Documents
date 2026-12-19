@@ -21,7 +21,7 @@ English · [Русский](README.ru.md)
 
 ---
 
-**Navigate:** [What it is](#what-it-is) · [Find a piece](#find-a-piece) · [Status](#status) · [Check a claim](#check-a-claim) · [Structure](#structure) · [Security](#security) · [ASRP ecosystem](#asrp-ecosystem) · [Contact](#contact) · [How this page is built](#how-this-page-is-built) · [Navigation index](#navigation-index)
+**Navigate:** [What it is](#what-it-is) · [Find a piece](#find-a-piece) · [Status](#status) · [Check a claim](#check-a-claim) · [Structure](#structure) · [Security](#security) · [ASRP ecosystem](#asrp-ecosystem) · [Licence](#licence) · [Contact](#contact) · [How this page is built](#how-this-page-is-built) · [Navigation index](#navigation-index)
 
 **Guide:** [Catalog of all 61 entries](guide/CATALOG.md) · [Figures](guide/FIGURES.md) · [Knowledge views](guide/knowledge/README.md) · [Previous README (archive)](archive/README_pre-showcase_7bfc845.md)
 
@@ -37,7 +37,7 @@ As of 2026-12-14 (the latest link check recorded in the entries) the archive hol
 
 <details><summary>Figure description</summary>
 
-As of 2026-12-14: 61 entries, 2021-08-10 to 2026-09-10. One mark is one piece; one row is one outlet. Each mark sits on the piece's date; its shape gives the link status. Pieces per outlet: habr.com 7, samara.aif.ru 7, tproger.ru 7, mospravda.ru 3, 1prime.ru 2, asrp.media 2, astanahub.com 2, digital-report.ru 2, medzdrav.info 2, panor.ru 2, youtube.com 2, argumenti.ru 1, braintools.ru 1, decornews.ru 1, dzen.ru 1, en.wikipedia.org 1, forbes.ru 1, get-investor.ru 1, hoff.ru 1, iz.ru 1, kp.ru 1, linkedin.com 1, oatext.com 1, osnmedia.ru 1, postnews.ru 1, qje.su 1, ria.ru 1, rzd-partner.ru 1, severpost.ru 1, outlet not confirmed 5. Pieces per year: 2021 7, 2022 7, 2023 15, 2024 12, 2025 15, 2026 4, no date 1. Link to the original: live: original found and loads (51); original not found (5); not checked yet (5).
+As of 2026-12-14: 61 entries, 2021-08-10 to 2026-09-10. One mark is one piece; one row is one outlet. Each mark sits on the piece's date; its shape gives the link status. Pieces per outlet: habr.com 7, samara.aif.ru 7, tproger.ru 7, mospravda.ru 3, 1prime.ru 2, asrp.media 2, astanahub.com 2, digital-report.ru 2, medzdrav.info 2, panor.ru 2, youtube.com 2, argumenti.ru 1, braintools.ru 1, decornews.ru 1, dzen.ru 1, en.wikipedia.org 1, forbes.ru 1, get-investor.ru 1, hoff.ru 1, iz.ru 1, kp.ru 1, linkedin.com 1, oatext.com 1, osnmedia.ru 1, postnews.ru 1, qje.su 1, ria.ru 1, rzd-partner.ru 1, severpost.ru 1, outlet not confirmed 5. Pieces per year: 2021 7, 2022 7, 2023 15, 2024 12, 2025 15, 2026 4, no date 1. Link to the original: live: page opened at check (51); original not found (5); not checked yet (5).
 
 </details>
 
@@ -56,7 +56,9 @@ As of 2026-12-14: 61 entries, 2021-08-10 to 2026-09-10. One mark is one piece; o
 | What · computed from | Value |
 |---|---:|
 | Pieces (folders in `press-mentions/` with a `meta.yaml`)<br><sub>`press-mentions/*/meta.yaml`</sub> | 61 |
-| Original link: live / not found / not checked yet<br><sub>`status:` in each piece's `meta.yaml`</sub> | 51 / 5 / 5 |
+| Original link: page opened at check / not found / not checked yet<br><sub>`status:` in each piece's `meta.yaml`</sub> | 51 / 5 / 5 |
+| Of the opened pages, same piece: confirmed / probable / not verified<br><sub>`source_confidence:` of the `live` pieces</sub> | 41 / 2 / 8 |
+| Dates that differ from the live page<br><sub>publication date in `status_note:` vs `date:`: `al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them`, `al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh`, `study-of-clear-dreams-in-russia`</sub> | 3 |
 | Russian text kept (`article.ru.md`)<br><sub>files present in each piece folder</sub> | 28 |
 | Metadata and link only<br><sub>pieces without `article.ru.md`</sub> | 33 |
 | Machine translations EN, ES, DE (`article.en/es/de.md`)<br><sub>files present</sub> | 23 |
@@ -168,6 +170,10 @@ This press archive is not the subject of any patent application: it is a record 
 | **Body Food System** | no patent application documented; US Copyright registration TXu002116250, a copyright record, not a patent |
 
 Status (Kazpatent cabinet snapshot of 2026-07-14): applications at examination stages; no grant is documented. The international application PCT/KZ2026/000010 (ASRP.art) has been deemed withdrawn since 2026-05-12. The reply deadline on the ASRP.drift application passed on 2026-08-18; its current status is not confirmed.
+
+## Licence
+
+ASRP's own texts, metadata, indexes and README files are licensed under [CC BY 4.0](LICENSE); the code (`scripts/`, `tools/`, `tests/`) under [MIT](LICENSE-code). Third-party press material is not licensed by ASRP: rights stay with each author and outlet. [NOTICE.md](NOTICE.md) lists the 36 third-party entries and the 25 ASRP publications. Each entry page and each article file opens with its label, “Third-party material, kept for the record” or “ASRP publication”, with outlet, author where recorded, date, original link and archived copy where recorded; every machine translation is labelled as such. Copyright (c) 2021-2026 Advanced Scientific Research Projects LLC. Rights holders: write to info@asrp.tech (see NOTICE.md).
 
 ## Contact
 

@@ -4,7 +4,7 @@ title: 'My first AI & blockchain hackathon: building the Global Forecasting Syst
 title_ru: 'Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине'
 date: '2025-09-17'
 original_source_url: https://habr.com/ru/articles/947040/
-archive_url: null
+archive_url: "https://web.archive.org/web/20251008213233/https://habr.com/ru/articles/947040/"
 outlet: habr.com
 language: ru
 uuid: 707b896a-a60d-48c9-9e26-6673ceab0e42
@@ -23,3 +23,4 @@ translations: []
 kind: column-by-asrp
 author: Mykhailo Kapustin
 initiated_by: asrp
+attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)

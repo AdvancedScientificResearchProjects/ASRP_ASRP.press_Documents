@@ -29,7 +29,7 @@
 
 <details><summary>Описание рисунка</summary>
 
-На 2026-12-14: записей 61, с 2021-08-10 по 2026-09-10. Одна отметка — один материал, одна строка — одно издание. Отметка стоит на дате материала, её форма — состояние ссылки. Материалов по изданиям: habr.com 7, samara.aif.ru 7, tproger.ru 7, mospravda.ru 3, 1prime.ru 2, asrp.media 2, astanahub.com 2, digital-report.ru 2, medzdrav.info 2, panor.ru 2, youtube.com 2, argumenti.ru 1, braintools.ru 1, decornews.ru 1, dzen.ru 1, en.wikipedia.org 1, forbes.ru 1, get-investor.ru 1, hoff.ru 1, iz.ru 1, kp.ru 1, linkedin.com 1, oatext.com 1, osnmedia.ru 1, postnews.ru 1, qje.su 1, ria.ru 1, rzd-partner.ru 1, severpost.ru 1, издание не подтверждено 5. Материалов по годам: 2021 7, 2022 7, 2023 15, 2024 12, 2025 15, 2026 4, без даты 1. Ссылка на оригинал: жива: оригинал найден и открывается (51); оригинал не найден (5); ещё не проверена (5).
+На 2026-12-14: записей 61, с 2021-08-10 по 2026-09-10. Одна отметка — один материал, одна строка — одно издание. Отметка стоит на дате материала, её форма — состояние ссылки. Материалов по изданиям: habr.com 7, samara.aif.ru 7, tproger.ru 7, mospravda.ru 3, 1prime.ru 2, asrp.media 2, astanahub.com 2, digital-report.ru 2, medzdrav.info 2, panor.ru 2, youtube.com 2, argumenti.ru 1, braintools.ru 1, decornews.ru 1, dzen.ru 1, en.wikipedia.org 1, forbes.ru 1, get-investor.ru 1, hoff.ru 1, iz.ru 1, kp.ru 1, linkedin.com 1, oatext.com 1, osnmedia.ru 1, postnews.ru 1, qje.su 1, ria.ru 1, rzd-partner.ru 1, severpost.ru 1, издание не подтверждено 5. Материалов по годам: 2021 7, 2022 7, 2023 15, 2024 12, 2025 15, 2026 4, без даты 1. Ссылка на оригинал: жива: открылась при проверке (51); оригинал не найден (5); ещё не проверена (5).
 
 </details>
 

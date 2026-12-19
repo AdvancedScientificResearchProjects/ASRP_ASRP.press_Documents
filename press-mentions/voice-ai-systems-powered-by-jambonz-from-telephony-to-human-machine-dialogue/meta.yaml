@@ -4,7 +4,7 @@ title: 'Voice AI systems powered by Jambonz: from telephony to human-machine dia
 title_ru: 'Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины'
 date: '2025-10-21'
 original_source_url: https://habr.com/ru/articles/958670/
-archive_url: null
+archive_url: "https://web.archive.org/web/20251126190923/https://habr.com/ru/articles/958670/"
 outlet: habr.com
 language: ru
 uuid: 0e5e434f-3f71-4455-ae37-cb8c185365f2
@@ -23,3 +23,4 @@ translations: []
 kind: column-by-asrp
 author: Mykhailo Kapustin
 initiated_by: asrp
+attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)

@@ -1,5 +1,9 @@
 # Warum sinkt der IQ-Wert?
 
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Московская правда (mospravda.ru) · Published / Дата: 2023-05-17 · Original / Оригинал: [https://mospravda.ru/2023/05/17/686367/](https://mospravda.ru/2023/05/17/686367/). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+
+> **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
+
 ***Wissenschaftler schlagen Alarm: Der durchschnittliche IQ-Wert der Menschheit sinkt schnell. Aber ist das wirklich wahr, warum sinkt der durchschnittliche Intelligenzquotient Jahr für Jahr und kann man die Situation beheben? Moscow Pravda erfuhr dies von Experten.***
 
 ![Intelligenz, Verwirrung, Verstand, Foto wayhomestudio / Freepik](images/image-01/photo.png)

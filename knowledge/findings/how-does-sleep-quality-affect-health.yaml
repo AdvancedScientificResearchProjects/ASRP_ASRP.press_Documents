@@ -16,11 +16,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:39
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:41
     quote: 'Автор материала: Денис Банченко'
     relation: supports
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:41
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:43
     quote: 'Перевод и редактирование: Mykhailo Kapustin'
     relation: supports
   independence:
@@ -62,11 +62,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:3
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:5
     quote: Узнали у эксперта
     relation: supports
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:9
     quote: руководителя научной группы «Перспективные научно-исследовательские разработки» и ассоциации «Исследовательских
       проектов в области сна» Дениса Банченко
     relation: supports
@@ -109,7 +109,7 @@ findings:
   design: n/a
   evidence:
   - source: pn-literature-implicit
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:9
     quote: Рекомендация спать 7-8 часов в сутки основана на исследованиях и общепринятых медицинских рекомендациях, но это
       число не является универсальным для всех
     relation: supports
@@ -154,7 +154,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:9
     quote: оно базируется на среднем времени, которое большинству людей требуется для восстановления и поддержания здоровья
     relation: supports
   independence:
@@ -196,11 +196,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:9
     quote: индивидуальные потребности могут различаться из-за генетики, возраста, образа жизни и здоровья
     relation: supports
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:9
     quote: Некоторым людям действительно хватает 5-6 часов сна
     relation: supports
   independence:
@@ -240,7 +240,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
     quote: до 70% мелатонина синтезируется во время сна
     relation: supports
   independence:
@@ -283,12 +283,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
     quote: регулирует уровень соматотропного гормона, который замедляет старение, улучшает память и предупреждает раковые
       заболевания
     relation: supports
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
     quote: худеющим в первую очередь надо наладить ночной сон
     relation: supports
   independence:
@@ -331,11 +331,11 @@ findings:
   design: n/a
   evidence:
   - source: pn-team-study
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
     quote: дефицит сна может оказывать серьезное влияние на организм человека
     relation: supports
   - source: pn-team-study
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
     quote: ухудшить память, концентрацию внимания и реакции, а еще повысить уровень стресса и понизить настроение
     relation: supports
   independence:
@@ -390,7 +390,7 @@ findings:
   design: n/a
   evidence:
   - source: pn-team-study
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
     quote: дефицит сна способен привести к развитию различных заболеваний, таких как ожирение, диабет, сердечно-сосудистые
       заболевания и даже рак
     relation: supports
@@ -445,7 +445,7 @@ findings:
   design: n/a
   evidence:
   - source: pn-team-study
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
     quote: Исследование показало возможность снижения иммунитета
     relation: supports
   independence:
@@ -496,7 +496,7 @@ findings:
   design: n/a
   evidence:
   - source: pn-literature-implicit
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:15
     quote: Данные результаты подтверждают и другие исследования
     relation: supports
   independence:
@@ -540,11 +540,11 @@ findings:
   design: cohort
   evidence:
   - source: pn-rhinovirus-study
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:15
     quote: наблюдали за качеством сна 153 добровольцев от 21 до 55 лет
     relation: supports
   - source: pn-rhinovirus-study
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:15
     quote: те, кто спали менее 7 часов имели риск развития простуды в 2,9 раза выше, чем любители поспать более 8 часов
     relation: supports
   independence:
@@ -605,7 +605,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:15
     quote: наблюдали за качеством сна 153 добровольцев от 21 до 55 лет
     relation: supports
   - source: pn-rhinovirus-study
@@ -669,7 +669,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:15
     quote: наблюдали за качеством сна 153 добровольцев от 21 до 55 лет
     relation: supports
   - source: pn-rhinovirus-study
@@ -729,7 +729,7 @@ findings:
   design: n/a
   evidence:
   - source: pn-literature-implicit
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:15
     quote: длительность сна менее 5 часов повышает риск артериальной гипертензии на 60%
     relation: supports
   independence:
@@ -784,7 +784,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:15
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:17
     quote: недостаток сна запускает целый каскад реакций, которые образуют порочный круг
     relation: supports
   independence:
@@ -826,7 +826,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:17
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:19
     quote: Хронический недостаток сна может снизить работоспособность и привести к ошибкам или несчастным случаям на работе
     relation: supports
   independence:
@@ -868,11 +868,11 @@ findings:
   design: n/a
   evidence:
   - source: pn-literature-implicit
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:21
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
     quote: Исследования говорят, что нельзя отоспаться на неделю вперед
     relation: supports
   - source: pn-literature-implicit
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:21
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
     quote: попытки компенсировать ночной сон в выходные плохо влияют на здоровье
     relation: supports
   independence:
@@ -919,7 +919,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:21
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
     quote: может нарушить внутренний цикл
     relation: supports
   independence:
@@ -972,7 +972,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:21
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
     quote: 'злоупотребление таким допингом окажет обратный эффект: бессонницу, психические расстройства, повышенное артериальное
       давление и даже сердечные проблемы'
     relation: supports
@@ -1016,7 +1016,7 @@ findings:
   design: n/a
   evidence:
   - source: pn-literature-implicit
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:25
     quote: последние научные данные говорят о зависимости дневного освещения и качества ночного сна
     relation: supports
   independence:
@@ -1059,7 +1059,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:25
     quote: предлагает использовать красные лампы
     relation: supports
   independence:
@@ -1102,11 +1102,11 @@ findings:
   design: n/a
   evidence:
   - source: pn-light-study
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:25
     quote: они отметили преимущества лампы накаливания с вольфрамовой нитью
     relation: supports
   - source: pn-light-study
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:25
     quote: этот вариант имеет плавный спектр близкий к солнечному излучению
     relation: supports
   independence:
@@ -1146,7 +1146,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:29
     quote: нужно обращаться к врачу
     relation: supports
   independence:
@@ -1189,7 +1189,7 @@ findings:
   design: n/a
   evidence:
   - source: banchenko-algorithm-paper
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:29
     quote: для нашей исследовательской группы стал тот факт, что основная причина нарушения сна у относительно здоровых пожилых
       людей является кальцификация эпифиза
     relation: supports
@@ -1241,7 +1241,7 @@ findings:
   design: n/a
   evidence:
   - source: pn-pubmed-9690142
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:29
     quote: Этот факт подтверждают и
     relation: supports
   independence:
@@ -1284,7 +1284,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:29
     quote: отвечает за выработку мелатонина, серотонина и диметилтриптамина
     relation: supports
   independence:
@@ -1326,11 +1326,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:31
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:33
     quote: соблюдение регулярного режима сна
     relation: supports
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:34
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:36
     quote: избегание тяжелой еды, алкоголя, никотина и кофеиновых напитков перед сном
     relation: supports
   independence:
@@ -1372,11 +1372,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:35
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:37
     quote: установление ритуалов перед сном
     relation: supports
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:36
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:38
     quote: сохранение высокой физической активности в первой половине дня
     relation: supports
   independence:
@@ -1416,7 +1416,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:37
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:39
     quote: свет может замедлить выработку мелатонина
     relation: supports
   independence:

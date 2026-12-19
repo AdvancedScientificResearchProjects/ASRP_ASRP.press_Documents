@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # #ASRPmedia Lucid Dreams, Induction Methods, Effectiveness, Recommendations (video)
-*2025-02-05 — youtube.com — канал ASRPmedia*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: youtube.com — канал ASRPmedia · Author / Автор: ASRPmedia (channel) · Published / Дата: 2025-02-05 · Original / Оригинал: [https://www.youtube.com/watch?v=MoAdXQxly0k](https://www.youtube.com/watch?v=MoAdXQxly0k). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://www.youtube.com/watch?v=MoAdXQxly0k](https://www.youtube.com/watch?v=MoAdXQxly0k) (live)
 

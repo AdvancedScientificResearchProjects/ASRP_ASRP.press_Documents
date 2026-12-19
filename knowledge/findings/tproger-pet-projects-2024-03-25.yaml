@@ -22,7 +22,7 @@ findings:
     quote: Пет-проекты, которые выстрелят в 2025 году
     relation: supports
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:5
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:7
     quote: какие пет-проекты могут выстрелить в 2024 году
     relation: supports
   independence:
@@ -64,7 +64,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:9
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:11
     quote: Пет-проекты — не цель для «выстрела», а инструмент прокачки навыков
     relation: supports
   independence:
@@ -106,7 +106,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:11
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:13
     quote: 'Самые перспективные направления: ИИ-инструменты для персонализации (здоровье, созвоны, управление проектами),
       AR/VR-приложения и децентрализованные DApps'
     relation: supports
@@ -147,7 +147,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:13
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:15
     quote: Идею для пет-проекта ищите в реальных болях
     relation: supports
   independence:
@@ -189,7 +189,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:17
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:19
     quote: Скорость разработки критична для мотивации
     relation: supports
   independence:
@@ -234,7 +234,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:25
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:27
     quote: CEO независимой научно-исследовательской группы, холдинга и ассоциации ASRP (Advanced Scientific Research Projects
       & Association of Sleep Research Projects)
     relation: supports
@@ -279,11 +279,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:27
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:29
     quote: на большой выборке людей, такой интересный эффект
     relation: supports
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:27
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:29
     quote: так называемые вещие сны, совместные сны
     relation: supports
   independence:
@@ -329,7 +329,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:32
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:34
     quote: Мы решили исследовать сон, его "Предсказательную силы" (это пожалуй основное в проекте)
     relation: supports
   independence:
@@ -372,7 +372,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:34
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:36
     quote: Выдвигаемые гипотезы были слишком революционными, даже для самых смелых новаторов от науки
     relation: supports
   independence:
@@ -415,7 +415,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:44
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:46
     quote: Исследование начиналось совместно с Российской Академией Наук (РАН), конкретно с Институтом Высшей Нервной Деятельности
       и Нейрофизиологии РАН г. Москва
     relation: supports
@@ -460,7 +460,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:36
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:38
     quote: Конкретно Мы исследовали парадоксальный сон
     relation: supports
   independence:
@@ -507,15 +507,15 @@ findings:
   design: n/a
   evidence:
   - source: tpp-media-winter-night
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:38
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:40
     quote: Сон в зимнюю ночь, или Как победить инсомнию
     relation: supports
   - source: tpp-media-aif-insomnia
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:39
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:41
     quote: Аргументы и Факты - Бессонница не приговор. Что делать, если не получается заснуть?
     relation: supports
   - source: tpp-media-severpost
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:41
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:43
     quote: СеверПост Мурманск — Эксперт рассказал, что поможет уснуть в полярный день
     relation: supports
   independence:
@@ -559,7 +559,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-lit-implicit
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:46
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:48
     quote: основной причиной нарушения сна у относительно здоровых пожилых людей является кальсификация эпифиза
     relation: supports
   independence:
@@ -604,11 +604,11 @@ findings:
   design: n/a
   evidence:
   - source: tpp-lit-implicit
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:48
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:50
     quote: практически у всех пожилых людей после вскрытия был обнаружен фальсифицированный эпифиз
     relation: supports
   - source: tpp-lit-implicit
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:48
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:50
     quote: выработку эндогенного ДМТ- который отвечает за яркость наших снов
     relation: supports
   independence:
@@ -655,7 +655,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:50
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:52
     quote: использование теории мемов и тег-мемов в сочетании с механизмами синхронизации ритмов мозга может привести к синхронизации
       сновидений у участников
     relation: supports
@@ -701,7 +701,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:54
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
     quote: Для большинства людей из нашего коллектива идеи тестируемые нами, казались всем любительским интересом
     relation: supports
   independence:
@@ -746,15 +746,15 @@ findings:
   design: n/a
   evidence:
   - source: tpp-mnemonic
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
     quote: Banchenko's Mnemonic Dream Synchronization Method
     relation: supports
   - source: tpp-dreaming-cell
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
     quote: Blokhin's Dreaming Cell Concept
     relation: supports
   - source: tpp-kapustin-model
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
     quote: Kapustin's AI Dream Matching Model
     relation: supports
   independence:
@@ -799,7 +799,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-kapustin-model
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:60
     quote: с помощью первых двух мы настраиваем сновиденье, а с помощью последней занимаемся поиском соответствий между снами
       на основе искусственного интеллекта
     relation: supports
@@ -845,7 +845,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-sync-study
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:66
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:68
     quote: синхронизация сновидений через общие синхронные действия и нейропроцессы приведет к более высокой степени идентичности
       в контенте индивидуальных сновидений
     relation: supports
@@ -893,7 +893,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-sync-study
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:68
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:70
     quote: сон с синхронизированным содержанием будет демонстрировать более высокое количество взаимосвязанных тем, символов
       и переживаний между участниками
     relation: supports
@@ -941,7 +941,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-sync-study
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:72
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
     quote: Первая гипотеза подтвердилась – сон действительно синхронизировался между участниками, включая случаи осознанных
       сновидений
     relation: supports
@@ -989,11 +989,11 @@ findings:
   design: n/a
   evidence:
   - source: tpp-kapustin-model
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
     quote: она продемонстрировала статистически значимое увеличение точности
     relation: supports
   - source: tpp-sync-study
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
     quote: искусственный интеллект способен распознавать совпадения между снами с высокой точностью
     relation: supports
   independence:
@@ -1040,7 +1040,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:78
     quote: они могут перерасти в научные исследования и привести к инновациям, которые меняют наше представление о мире
     relation: supports
   independence:
@@ -1085,7 +1085,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:82
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:84
     quote: выстреливать — не цель пет-проектов, это не стартапы
     relation: supports
   independence:
@@ -1130,11 +1130,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:125
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:127
     quote: AI для персонализированного здравоохранения
     relation: supports
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:127
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:129
     quote: DApps (блокчейн-проекты)
     relation: supports
   independence:
@@ -1178,7 +1178,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:133
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:135
     quote: Если приложением, которое вы написали, не будете пользоваться даже вы сами, то смысла от него не очень много
     relation: supports
   independence:
@@ -1220,7 +1220,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:17
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:19
     quote: Скорость разработки критична для мотивации
     relation: supports
   independence:
@@ -1261,7 +1261,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:17
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:19
     quote: чат-боты для Telegram/VK дают быстрый старт и результат, который можно сразу показать
     relation: supports
   independence:
@@ -1302,7 +1302,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:27
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:29
     quote: Наша история началась с пет-проекта
     relation: supports
   independence:
@@ -1345,7 +1345,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:27
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:29
     quote: идея которого заключалась в том, что стаистически, мы имеем, на большой выборке людей, такой интересный эффект,
       как бы тривиально это не звучало, так называемые вещие сны, совместные сны (когда люди встречаются во сне с другими
       людьми), и осознанные сновидения
@@ -1390,7 +1390,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:32
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:34
     quote: Мы решили исследовать сон, его "Предсказательную силы" (это пожалуй основное в проекте)
     relation: supports
   independence:
@@ -1431,7 +1431,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:32
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:34
     quote: Мы решили исследовать сон, его "Предсказательную силы" (это пожалуй основное в проекте), возможность синхронизации
       сновидений между разными людьми
     relation: supports
@@ -1474,7 +1474,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:32
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:34
     quote: Мы решили исследовать сон, его "Предсказательную силы" (это пожалуй основное в проекте), возможность синхронизации
       сновидений между разными людьми, и осознанные сновидения, как инструмент влияния на различные системы организма
     relation: supports
@@ -1518,7 +1518,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:44
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:46
     quote: Исследование начиналось совместно с Российской Академией Наук (РАН), конкретно с Институтом Высшей Нервной Деятельности
       и Нейрофизиологии РАН г. Москва
     relation: supports
@@ -1561,7 +1561,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:36
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:38
     quote: Изначально считая себя не достаточно компетентными мы начинали исследование совместно с РАН
     relation: supports
   independence:
@@ -1602,7 +1602,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:36
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:38
     quote: Конкретно Мы исследовали парадоксальный сон
     relation: supports
   independence:
@@ -1645,7 +1645,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:36
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:38
     quote: для того, что бы до него добраться нам пришлось изучить всё фазы и аномалии сновидений которые есть и могли бы
       возникнуть гипотетически
     relation: supports
@@ -1689,7 +1689,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:36
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:38
     quote: нам пришлось изучить всё фазы и аномалии сновидений которые есть и могли бы возникнуть гипотетически. В частности
       расстройства сна и такое распространённое явление как бессонница
     relation: supports
@@ -1731,7 +1731,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-media-winter-night
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:36
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:38
     quote: Об этом в СМИ вышел ряд публикаций, публикаций о нашем исследовании
     relation: supports
   independence:
@@ -1774,15 +1774,15 @@ findings:
   design: n/a
   evidence:
   - source: tpp-media-winter-night
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:38
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:40
     quote: Сон в зимнюю ночь, или Как победить инсомнию
     relation: supports
   - source: tpp-media-aif-insomnia
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:39
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:41
     quote: Аргументы и Факты - Бессонница не приговор. Что делать, если не получается заснуть?
     relation: supports
   - source: tpp-media-severpost
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:41
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:43
     quote: СеверПост Мурманск — Эксперт рассказал, что поможет уснуть в полярный день
     relation: supports
   independence:
@@ -1826,7 +1826,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-lit-implicit
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:48
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:50
     quote: 'Было одно интересное исследование, которое показало этот факт: практически у всех пожилых людей после вскрытия
       был обнаружен фальсифицированный эпифиз'
     relation: supports
@@ -1868,7 +1868,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-lit-implicit
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:48
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:50
     quote: а он как раз ответственен за выработку эндогенного мелатонина за серотонин — мелатониновый синтез
     relation: supports
   independence:
@@ -1911,7 +1911,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-lit-implicit
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:48
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:50
     quote: а он как раз ответственен за выработку эндогенного мелатонина за серотонин — мелатониновый синтез, за выработку
       эндогенного ДМТ- который отвечает за яркость наших снов
     relation: supports
@@ -1955,7 +1955,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:50
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:52
     quote: Мы предположили, что использование теории мемов и тег-мемов в сочетании с механизмами синхронизации ритмов мозга
       может привести к синхронизации сновидений у участников, включая случаи осознанных сновидений
     relation: supports
@@ -1999,7 +1999,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:50
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:52
     quote: а информация получаемая внутри этих синхронизированных сновидений определённым образом может иметь ту самую “Предсказательную
       силу”
     relation: supports
@@ -2041,7 +2041,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:54
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
     quote: Для большинства людей из нашего коллектива идеи тестируемые нами, казались всем любительским интересом
     relation: supports
   independence:
@@ -2082,7 +2082,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:54
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
     quote: Но я надеялся развить их до серьезного научного исследования и мои надежды оправдались
     relation: supports
   independence:
@@ -2125,17 +2125,17 @@ findings:
   design: n/a
   evidence:
   - source: tpp-mnemonic
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
     quote: В самом начале мы использовали три основные технологии, “Banchenko's Mnemonic Dream Synchronization Method”, “Blokhin's
       Dreaming Cell Concept” и “Kapustin's AI Dream Matching Model”
     relation: supports
   - source: tpp-dreaming-cell
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
     quote: В самом начале мы использовали три основные технологии, “Banchenko's Mnemonic Dream Synchronization Method”, “Blokhin's
       Dreaming Cell Concept” и “Kapustin's AI Dream Matching Model”
     relation: supports
   - source: tpp-kapustin-model
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
     quote: В самом начале мы использовали три основные технологии, “Banchenko's Mnemonic Dream Synchronization Method”, “Blokhin's
       Dreaming Cell Concept” и “Kapustin's AI Dream Matching Model”
     relation: supports
@@ -2177,7 +2177,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-kapustin-model
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:60
     quote: Все эти подели мы продолжаем модернизировать и совершенствовать
     relation: supports
   independence:
@@ -2220,7 +2220,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-kapustin-model
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:60
     quote: с помощью первых двух мы настраиваем сновиденье, а с помощью последней занимаемся поиском соответствий между снами
       на основе искусственного интеллекта
     relation: supports
@@ -2266,7 +2266,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-sync-study
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:66
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:68
     quote: Первая предполагала, что синхронизация сновидений через общие синхронные действия и нейропроцессы приведет к более
       высокой степени идентичности в контенте индивидуальных сновидений по сравнению с случайными совпадениями без синхронизации
     relation: supports
@@ -2311,7 +2311,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-sync-study
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:68
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:70
     quote: Вторая гипотеза предполагала, что сон с синхронизированным содержанием будет демонстрировать более высокое количество
       взаимосвязанных тем, символов и переживаний между участниками, что указывает на уровень взаимосвязи выше случайных паттернов
     relation: supports
@@ -2355,7 +2355,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-sync-study
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:68
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:70
     quote: образуе некое подобие колективно безсознательно проявится корреляция с объектами, людьми, субъектами, а главное
       с ситуациями и событиями реального мира бодрствования
     relation: supports
@@ -2398,7 +2398,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-sync-study
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:72
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
     quote: участники совершали синхронные действия, а их сновидения ежедневно анализировались
     relation: supports
   independence:
@@ -2441,7 +2441,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-sync-study
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:72
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
     quote: Первая гипотеза подтвердилась – сон действительно синхронизировался между участниками, включая случаи осознанных
       сновидений
     relation: supports
@@ -2485,7 +2485,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-kapustin-model
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
     quote: Когда компьютерная модель была применена к анализу синхронизированных сновидений, она продемонстрировала статистически
       значимое увеличение точности
     relation: supports
@@ -2529,7 +2529,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-sync-study
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
     quote: искусственный интеллект способен распознавать совпадения между снами с высокой точностью, который мы не были способны
       обнаружить никаким иным способом
     relation: supports
@@ -2571,7 +2571,7 @@ findings:
   design: n/a
   evidence:
   - source: tpp-sync-study
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
     quote: То где мы и предположить не могли есть корреляция она там была
     relation: supports
   independence:
@@ -2613,7 +2613,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:78
     quote: Данного исследования отражает важность пет-проектов и стартапов для программистов и других IT специалистов
     relation: supports
   independence:
@@ -2656,7 +2656,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:78
     quote: Можно начинать с маленьких идей, но, как видно из этой истории, они могут перерасти в научные исследования и привести
       к инновациям, которые меняют наше представление о мире
     relation: supports
@@ -2700,7 +2700,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:78
     quote: Программисты, увлеченные научной любознательностью и страстью к исследованиям, могут стать истинными первооткрывателями,
       как когда то мореходы
     relation: supports
@@ -2742,7 +2742,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:82
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:84
     quote: выстреливать — не цель пет-проектов, это не стартапы
     relation: supports
   independence:
@@ -2785,7 +2785,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:82
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:84
     quote: Пет-проект помогает разработчику освоить технологии, с которыми он не успевает знакомиться в рамках основной работы
     relation: supports
   independence:
@@ -2826,7 +2826,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:125
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:127
     quote: В первую очередь, это AI для персонализированного здравоохранения
     relation: supports
   independence:
@@ -2867,7 +2867,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:125
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:127
     quote: Вариант, связанный с AI, попроще – AI-ассистент для проведения созвонов
     relation: supports
   independence:
@@ -2908,7 +2908,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:127
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:129
     quote: И третий перспективный пет проект – DApps (блокчейн-проекты)
     relation: supports
   independence:
@@ -2949,7 +2949,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:133
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:135
     quote: Главное — чтобы пет проект был актуальным и приносил пользу
     relation: supports
   independence:
@@ -2992,7 +2992,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:133
+    locator: press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:135
     quote: Если приложением, которое вы написали, не будете пользоваться даже вы сами, то смысла от него не очень много и
       мотивации его писать тоже будет маловато
     relation: supports

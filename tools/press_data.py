@@ -63,6 +63,16 @@ def last_check(note) -> str | None:
     return max(found) if found else None
 
 
+def date_differs(date, note) -> bool:
+    """True when the status_note records a publication date (day precision, before 2026) other than `date:`, i.e. the
+    live page prints a different date than the archive."""
+    if not date or len(date) != 10:
+        return False
+    note = str(note or "")
+    found = _ISO.findall(note) + ["%s-%s-%s" % (y, mo, d) for d, mo, y in re.findall(r"\b(\d{2})\.(\d{2})\.(\d{4})\b", note)]
+    return any(x < "2026-01-01" and x != date for x in found)
+
+
 def load_pieces() -> list[dict]:
     """One dict per press-mentions/<slug>/ folder that has a meta.yaml, sorted by date then slug."""
     pieces = []
@@ -86,6 +96,9 @@ def load_pieces() -> list[dict]:
             "status": str(m.get("status")),
             "uuid": m.get("uuid"),
             "initiated_by": m.get("initiated_by"),
+            "attribution": m.get("attribution"),  # third-party | asrp-publication (label and NOTICE.md: tools/attribution.py)
+            "confidence": str(m.get("source_confidence")),  # does the opened page match the archived piece
+            "date_differs": date_differs(date, m.get("status_note")),
             "full_text": (d / "article.ru.md").exists(),
             "translated": all((d / f"article.{lang}.md").exists() for lang in ("en", "es", "de")),
             "images": len(images),
@@ -179,6 +192,12 @@ def counts() -> dict:
         "by_year": dict(sorted(years.items())),
         "as_of": max(filter(None, (p["checked"] for p in pieces)), default=None),
         "initiated_by_asrp": sum(p["initiated_by"] == "asrp" for p in pieces),
+        "attribution": {k: sum(p["attribution"] == k for p in pieces) for k in ("third-party", "asrp-publication")},
+        # of the pieces whose original page opened at the check (status live): is it the same piece?
+        "live_match": {"confirmed": sum(p["status"] == "live" and p["confidence"] == "confirmed" for p in pieces),
+                       "probable": sum(p["status"] == "live" and p["confidence"] == "probable" for p in pieces),
+                       "not_verified": sum(p["status"] == "live" and p["confidence"] not in ("confirmed", "probable") for p in pieces)},
+        "date_differs": sorted(p["slug"] for p in pieces if p["date_differs"]),
         "outlets_confirmed": len([r for r in rows if r]),
         "by_outlet": dict(sorted(((r or "not-found", n) for r, n in rows.items()), key=lambda kv: (-kv[1], kv[0]))),
         "shared_urls": sorted({p["url"] for p in pieces if p["url"] and sum(q["url"] == p["url"] for q in pieces) > 1}),

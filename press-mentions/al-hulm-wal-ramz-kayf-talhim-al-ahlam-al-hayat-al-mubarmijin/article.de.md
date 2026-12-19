@@ -1,5 +1,9 @@
 # Traum und Code: Wie lebhafte Träume Programmierer inspirieren
 
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: Типичный программист (tproger.ru) · Author / Автор: Капустин Михаил · Published / Дата: 2023-09-02 · Original / Оригинал: [https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov](https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+
+> **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
+
 In der Welt der Programmierung gibt es etwas Magisches in ihrer Fleiß und außergewöhnlichen Fähigkeit, komplexe Probleme zu lösen. Aber was würde ich dir sagen, wenn das Geheimnis ihres Genies… Schlaf sein könnte? Ja, genau so, süßer und voller Schlaf kann der Schlüssel zu Erfolg und endlosem kreativem Potenzial für Programmierer sein.
 
 Autor: Mikhail Kapustin, CTO, der das Unternehmen ASRP (Advanced Scientific Research Projects & Association of Sleep Research Projects) vertritt.

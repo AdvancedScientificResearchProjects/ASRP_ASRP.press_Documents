@@ -4,7 +4,7 @@ title: 'How to run LLMs locally with LM Studio: complete guide 2026'
 title_ru: 'Как запускать LLM локально с LM Studio: Полное руководство 2026'
 date: '2026-02-28'
 original_source_url: https://habr.com/ru/articles/1005054/
-archive_url: null
+archive_url: "https://web.archive.org/web/20260301221242/https://habr.com/ru/articles/1005054/"
 outlet: habr.com
 language: ru
 uuid: ce8d83de-1808-4220-964c-898471072ea2
@@ -22,3 +22,4 @@ translations: []
 kind: column-by-asrp
 author: Mikhail Kapustin
 initiated_by: asrp
+attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)

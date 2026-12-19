@@ -14,3 +14,5 @@ cluster_ids: [commerce]
 company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
+archive_url: "https://web.archive.org/web/20231213154448/https://1prime.ru/articles/20230731/841226220.html"
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

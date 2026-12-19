@@ -22,3 +22,4 @@ translations: []
 kind: other
 author: null
 initiated_by: asrp
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

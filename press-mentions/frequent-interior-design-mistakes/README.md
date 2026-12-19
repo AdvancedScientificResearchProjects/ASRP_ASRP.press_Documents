@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Frequent Interior Design Mistakes
-*2023-07-25 — decornews.ru (DecorNews, раздел «Полезные статьи»)*
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: decornews.ru (DecorNews, раздел «Полезные статьи») · Published / Дата: 2023-07-25 · Original / Оригинал: [https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/](https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/) · Archived copy / Архивная копия: [https://web.archive.org/web/20260511001531/https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/](https://web.archive.org/web/20260511001531/https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 **Original source:** [https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/](https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/) (live)
 

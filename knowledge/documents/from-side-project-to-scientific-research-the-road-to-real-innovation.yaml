@@ -54,7 +54,7 @@ document:
     relation: cites
     note_en: Line 67 links this earlier tproger article for how the model works.
     note_ru: В строке 67 дана ссылка на эту более раннюю статью tproger о работе модели.
-    evidence: article.ru.md:67
+    evidence: article.ru.md:69
   - document: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
     relation: related
     note_en: Both retell the dream-synchronisation study and the Kapustin AI model.

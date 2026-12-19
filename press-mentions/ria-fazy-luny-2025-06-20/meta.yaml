@@ -20,3 +20,4 @@ company: asrp
 source_confidence: unverified
 translations:
 - ru
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
