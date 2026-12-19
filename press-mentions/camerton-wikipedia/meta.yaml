@@ -4,7 +4,7 @@ title: CAMERTON
 title_ru: CAMERTON (Википедия)
 date: null
 original_source_url: https://en.wikipedia.org/wiki/CAMERTON
-archive_url: null
+archive_url: "https://web.archive.org/web/20260708200617/https://en.wikipedia.org/wiki/CAMERTON"
 outlet: en.wikipedia.org
 language: en
 uuid: c167104e-1f26-4381-84f2-760a21a6da5f
@@ -23,3 +23,4 @@ translations: []
 kind: other
 author: null
 initiated_by: unknown
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

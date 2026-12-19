@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Magnetic Storms of September 2024: Terrible Days for Weather-Sensitive People
-*2024-09-04 — iz.ru (Известия)*
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: iz.ru (Известия) · Author / Автор: Naina Kurbanova · Published / Дата: 2024-09-04 · Original / Оригинал: [https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh](https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh) · Archived copy / Архивная копия: [https://web.archive.org/web/20251109111837/https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh](https://web.archive.org/web/20251109111837/https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 **Original source:** [https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh](https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh) (live)
 

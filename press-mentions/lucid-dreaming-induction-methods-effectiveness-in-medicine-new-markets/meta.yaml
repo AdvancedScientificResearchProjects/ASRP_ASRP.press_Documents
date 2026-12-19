@@ -25,3 +25,4 @@ translations: []
 kind: interview
 author: Oksana Golovina (ASRP.media)
 initiated_by: asrp
+attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)

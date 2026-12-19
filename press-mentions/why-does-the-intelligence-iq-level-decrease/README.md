@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Why is the IQ Level Decreasing?
-*2023-05-17 — Московская правда (mospravda.ru)*
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Московская правда (mospravda.ru) · Published / Дата: 2023-05-17 · Original / Оригинал: [https://mospravda.ru/2023/05/17/686367/](https://mospravda.ru/2023/05/17/686367/). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 **Original source:** [https://mospravda.ru/2023/05/17/686367/](https://mospravda.ru/2023/05/17/686367/) (confirmed)
 

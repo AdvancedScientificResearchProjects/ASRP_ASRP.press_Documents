@@ -16,7 +16,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:3
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:5
     quote: Разбираемся в этом важном вопросе с психокинетиком Денисом Банченко.
     relation: supports
   independence:
@@ -56,11 +56,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:74
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:76
     quote: 'Автор материала: Денис Банченко'
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:76
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:78
     quote: 'Перевод и редактирование: Mykhailo Kapustin'
     relation: supports
   independence:
@@ -103,7 +103,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:5
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:7
     quote: «Вообще сон настолько важная и недооцененная человечеством вещь, что о нём надо говорить постоянно и везде!»
     relation: supports
   independence:
@@ -145,7 +145,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:3
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:5
     quote: Человеческий организм обладает невидимыми внутренними часами, которые чётко формируют режим дня
     relation: supports
   independence:
@@ -186,7 +186,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:9
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:11
     quote: бессонница (или научным языком инсомния) – это состояние, когда человек испытывает трудности с засыпанием, продолжительностью
       сна или его качеством
     relation: supports
@@ -230,11 +230,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:11
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:13
     quote: 'Бессонницу можно разделить на три типа: *кратковременная*, *хроническая* и *присоединенная к другому заболеванию*.'
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:11
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:13
     quote: Кратковременная бессонница возникает в результате стресса или небольшого изменения в режиме дня.
     relation: supports
   independence:
@@ -282,7 +282,7 @@ findings:
   design: n/a
   evidence:
   - source: insomnia-literature-implicit
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:15
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:17
     quote: В ходе исследований было доказано, что некоторые генетические факторы могут влиять на способность к получению качественного
       сна.
     relation: supports
@@ -329,7 +329,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:17
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:19
     quote: Среди основных причин бессонницы выделяют стресс, депрессию, перенесенные травмы и заболевания, неправильный график
       сна, употребление алкоголя и других запрещённых веществ, а также использование некоторых медикаментов.
     relation: supports
@@ -372,7 +372,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:17
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:19
     quote: свет от электронных устройств, громкая музыка, ультрафиолетовый свет, неудобные постель и подушка
     relation: supports
   independence:
@@ -416,12 +416,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:19
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:21
     quote: жалобы на плохой сон характерны для пациентов с инсультом, деменцией, болезнью Паркинсона, Альцгеймера, а также
       депрессией, шизофренией и тревожно-маниакальным состоянием
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:19
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:21
     quote: может сказываться и наличие у человека сахарного диабета
     relation: supports
   independence:
@@ -465,11 +465,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:23
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:25
     quote: Главной чертой бессонницы является отсутствие восстановительной стадии
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:23
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:25
     quote: человек чувствуют себя уставшим даже после ночи полноценного сна
     relation: supports
   independence:
@@ -519,15 +519,15 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:25
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:27
     quote: трудное засыпание – вечный поиск удобной позы
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:26
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:28
     quote: внезапное пробуждение среди ночи и последующее отсутствие сна
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:28
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:30
     quote: к моменту пробуждения она не превышает 6,5 часа
     relation: supports
   independence:
@@ -569,12 +569,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:32
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:34
     quote: старшее поколение (60+), женщин во время беременности или менопаузы, людей с заболеваниями нервной системы, а также
       тех, кто работает в ночные смены
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:34
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:36
     quote: при смене часовых поясов
     relation: supports
   independence:
@@ -618,11 +618,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:38
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:40
     quote: обычный храп не представляет никакой опасности для здоровья
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:40
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:42
     quote: в редких случаях, особенно если синдром остается не диагностированным или нелеченым, даже к смерти
     relation: supports
   independence:
@@ -662,7 +662,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:44
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:46
     quote: Не старайтесь изо всех сил снова погрузиться в сон и не ругайте себя за то, что проснулись
     relation: supports
   independence:
@@ -704,11 +704,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:46
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:48
     quote: Первое, что стоит попробовать – встать и сходить в туалет, даже если не хочется.
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:46
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:48
     quote: Такие простые махинации могут помочь обмануть мозг
     relation: supports
   independence:
@@ -750,7 +750,7 @@ findings:
   design: n/a
   evidence:
   - source: anapanasati-yoga-tradition
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:48
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:50
     quote: можно помедитировать, сконцентрировавшись на своём дыхании – этот приём широко применяется в йоге и называется
       анапанасати
     relation: supports
@@ -793,11 +793,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:50
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:52
     quote: Сразу вставать с постели утром после будильника
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:50
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:52
     quote: Таким образом можно приучить организм к тому, что у него есть только одно время для сна – ночь.
     relation: supports
   independence:
@@ -839,11 +839,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:54
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:56
     quote: использовать их без назначения врача или без надлежащего медицинского обследования может быть опасно
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:54
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:56
     quote: длительное использование снотворных может привести к рецидиву бессонницы
     relation: supports
   independence:
@@ -891,7 +891,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:56
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:58
     quote: витамины и натуральные средства могут помочь некоторым людям с бессонницей
     relation: supports
   independence:
@@ -933,12 +933,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:58
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:60
     quote: Самым безобидным, а самое главное доступным всем способом лечения бессонницы служат изменения в поведении и образе
       жизни.
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:58
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:60
     quote: соблюдение правил гигиены сна и отказ от кофеина могут улучшить сон и уменьшить симптомы бессонницы
     relation: supports
   independence:
@@ -989,12 +989,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:62
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:64
     quote: Здоровый образ жизни, правильное питание и регулярный режим отхода ко сну/подъема могут помочь улучшить качество
       сна
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:64
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:66
     quote: то обращаться нужно к узконаправленным специалистам
     relation: supports
   independence:
@@ -1042,11 +1042,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:68
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:70
     quote: Психологические потрясения, события произошедшие днём или страх темноты оказывают серьёзное влияние на сон ребёнка.
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:68
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:70
     quote: рекомендуется ограничить использование телефонов/планшетов/компьютеров и просмотр телевизора минимум за 2 часа
       до отхода ко сну
     relation: supports
@@ -1089,7 +1089,7 @@ findings:
   design: n/a
   evidence:
   - source: insomnia-literature-implicit
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:72
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:74
     quote: Качество ночного сна напрямую зависит от дневного естественного освещения и продолжительности нахождения под воздействием
       этого освещения
     relation: supports
@@ -1144,12 +1144,12 @@ findings:
   design: n/a
   evidence:
   - source: insomnia-literature-implicit
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:72
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:74
     quote: на сетчатке глаз есть специальные области, которые реагируют на ближний инфракрасный и ближний ультрафиолетовый
       спектр
     relation: supports
   - source: insomnia-literature-implicit
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:72
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:74
     quote: чем дольше Вы находитесь в условиях естественного освещения в течение дня, особенно в осенне-зимний период, тем
       больше у вас вырабатывается серотонина, который синтезируется в мелатонин
     relation: supports
@@ -1204,11 +1204,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:17
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:19
     quote: ультрафиолетовый свет
     relation: supports
   - source: self
-    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:72
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:74
     quote: реагируют на ближний инфракрасный и ближний ультрафиолетовый спектр
     relation: supports
   independence:

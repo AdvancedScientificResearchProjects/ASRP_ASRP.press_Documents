@@ -1,5 +1,9 @@
 # Wird die Synchronisierung der Gehirnbiorhythmen dazu führen, dass man einen gemeinsamen Schlaf erreicht?
 
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: not found (self-hosted only) · Published / Дата: 2024-01-18 · Original / Оригинал: not found / не найден. Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+
+> **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
+
 Die Idee gemeinsamer Träume ist unter Träumern beliebt. Eine Gruppe von Autoren unter der Leitung von Denis Banchenko vermutete, dass es eine biologische Umgebung gibt, eine Art Feld, in dem Menschen mental Informationen untereinander übertragen und ein kollektives Bewusstsein bilden. Und während gemeinsamer oder synchronisierter Aktivitäten (zum Beispiel Textlesen, Filmschauen, Chats-Diskussionen) sind gegenseitige Abstimmung und Synchronisierung möglich – das Ergebnis ist, dass Menschen identische Träume oder Träume mit gemeinsamen Elementen sehen werden.
 
 Um die Hypothese zu testen, wurde ein Experiment durchgeführt. Die Autoren gingen von der Idee aus, dass eine Gruppe von Teilnehmern aus mindestens sieben Personen bestehen sollte (nach einer Hypothese sollten sechs im Zustand des normalen Schlafes sein, und einer – im luziden Traum). Die Forscher wollten herausfinden: würden tagsüber diskutierte gemeinsame Themen in den Träumen der Gruppenmitglieder erscheinen, und würde die Anzahl der luziden Träume zunehmen?

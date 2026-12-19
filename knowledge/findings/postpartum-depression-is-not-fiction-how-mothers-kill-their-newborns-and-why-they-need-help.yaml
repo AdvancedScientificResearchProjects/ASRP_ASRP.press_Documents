@@ -25,7 +25,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:5
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:7
     quote: В большинстве случаев у нее развилось серьезное заболевание, которое без вовремя оказанной помощи, скорее всего,
       закончится трагично.
     relation: supports
@@ -69,7 +69,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: ppd-arg-literature-implicit
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:7
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:9
     quote: По разным статистическим данным, послеродовая депрессия затрагивает от 10% до 20% недавно родивших женщин во всем
       мире.
     relation: supports
@@ -116,7 +116,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:11
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:13
     quote: 'Послеродовая депрессия возникает, как правило, спустя 3-5 недель после родов и длится довольно долго: от 3-х недель
       до 6-ти месяцев.'
     relation: supports
@@ -165,7 +165,7 @@ findings:
   - Риск повышает сама депрессия, а не иные обстоятельства.
   evidence:
   - source: self
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:38
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:40
     quote: Послеродовая депрессия повышает риск суицида в 20 раз
     relation: supports
   independence:
@@ -208,7 +208,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: edinburgh-scale-ppd-arg
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:40
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:42
     quote: Специалисты часто используют Эдинбургскую шкалу послеродовой (постнатальной) депрессии
     relation: supports
   independence:
@@ -251,7 +251,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:21
     quote: исследователь, психокинетик и автор курсов по саморазвитию
     relation: supports
   independence:
@@ -294,7 +294,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: ppd-arg-literature-implicit
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:21
     quote: Удивительный факт, но послеродовая депрессия встречается даже у мужчин, несмотря на то что на эту тему проводится
       очень мало исследований
     relation: supports
@@ -339,7 +339,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:21
     quote: Тем не менее женщину заболевание затрагивает куда чаще и сильнее.
     relation: supports
   independence:
@@ -380,7 +380,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:21
     quote: крайне важно после родов заботиться не только о младенце, но и о роженице
     relation: supports
   independence:
@@ -421,7 +421,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:21
     quote: ребенку рядом нужен человек в ресурсном состоянии, который готов откликаться на его потребности
     relation: supports
   independence:
@@ -464,7 +464,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:21
     quote: Увы, это не всегда может быть папа
     relation: supports
   independence:
@@ -505,7 +505,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:21
     quote: расстройство у обоих родителей так важно распознать вовремя
     relation: supports
   independence:

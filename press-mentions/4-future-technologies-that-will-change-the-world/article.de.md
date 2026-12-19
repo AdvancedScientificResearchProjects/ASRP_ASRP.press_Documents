@@ -1,5 +1,9 @@
 # 4 Zukunftstechnologien, die die Welt verändern werden
 
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: Типичный программист (tproger.ru) · Author / Автор: Капустин Михаил · Published / Дата: 2023-09-03 · Original / Оригинал: [https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij](https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij) · Archived copy / Архивная копия: [https://web.archive.org/web/20260715041657/https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij](https://web.archive.org/web/20260715041657/https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+
+> **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
+
 In unserer Zeit entwickeln sich technologischer Fortschritt und Innovation mit unglaublicher Geschwindigkeit und verändern unsere Welt buchstäblich vor unseren Augen. Lassen Sie uns eine faszinierende Reise in die Zukunft unternehmen und einige der spannendsten Technologien betrachten, die in den kommenden Jahrzehnten die Spielregeln neu schreiben werden.
 
 Autor: Mikhail Kapustin, CTO vertreten die Firma ASRP (Advanced Scientific Research Projects & Association of Sleep Research Projects).

@@ -1,5 +1,9 @@
 {
  "as_of": "2026-12-14",
+ "attribution": {
+  "asrp-publication": 25,
+  "third-party": 36
+ },
  "by_outlet": {
   "1prime.ru": 2,
   "argumenti.ru": 1,
@@ -40,6 +44,11 @@
   "2025": 15,
   "2026": 4
  },
+ "date_differs": [
+  "al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them",
+  "al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh",
+  "study-of-clear-dreams-in-russia"
+ ],
  "date_first": "2021-08-10",
  "date_last": "2026-09-10",
  "full_text": 28,
@@ -87,6 +96,11 @@
    "unresolved": 73
   },
   "sources": 188
+ },
+ "live_match": {
+  "confirmed": 41,
+  "not_verified": 8,
+  "probable": 2
  },
  "metadata_only": 33,
  "not_registered": [],

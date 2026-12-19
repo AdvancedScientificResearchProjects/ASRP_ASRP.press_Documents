@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # My personal exam: how I built an MVP LLM agent on Google ADK
-*2025-09-01 — habr.com*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: habr.com · Author / Автор: Mykhailo Kapustin · Published / Дата: 2025-09-01 · Original / Оригинал: [https://habr.com/ru/articles/942696/](https://habr.com/ru/articles/942696/) · Archived copy / Архивная копия: [https://web.archive.org/web/20250902120141/https://habr.com/ru/articles/942696/](https://web.archive.org/web/20250902120141/https://habr.com/ru/articles/942696/). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://habr.com/ru/articles/942696/](https://habr.com/ru/articles/942696/) (live)
 

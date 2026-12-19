@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # ASRP at the Theta Network European Conference & Hackathon, Berlin 2025
-*2025-09-14 — linkedin.com (страница ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC)*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: linkedin.com (страница ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC) · Author / Автор: ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC (company page) · Published / Дата: 2025-09-14 · Original / Оригинал: [https://www.linkedin.com/posts/asrptech_eurothetanetwork-hackathon-globalforecastingsystem-activity-7373070252735111168-csez](https://www.linkedin.com/posts/asrptech_eurothetanetwork-hackathon-globalforecastingsystem-activity-7373070252735111168-csez). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://www.linkedin.com/posts/asrptech_eurothetanetwork-hackathon-globalforecastingsystem-activity-7373070252735111168-csez](https://www.linkedin.com/posts/asrptech_eurothetanetwork-hackathon-globalforecastingsystem-activity-7373070252735111168-csez) (live)
 

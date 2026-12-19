@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # My first AI & blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin
-*2025-09-17 — habr.com*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: habr.com · Author / Автор: Mykhailo Kapustin · Published / Дата: 2025-09-17 · Original / Оригинал: [https://habr.com/ru/articles/947040/](https://habr.com/ru/articles/947040/) · Archived copy / Архивная копия: [https://web.archive.org/web/20251008213233/https://habr.com/ru/articles/947040/](https://web.archive.org/web/20251008213233/https://habr.com/ru/articles/947040/). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://habr.com/ru/articles/947040/](https://habr.com/ru/articles/947040/) (live)
 

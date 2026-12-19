@@ -1,5 +1,9 @@
 # ¿La sincronización de los biorritmos cerebrales permitirá entrar en un sueño compartido?
 
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: not found (self-hosted only) · Published / Дата: 2024-01-18 · Original / Оригинал: not found / не найден. Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+
+> **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
+
 La idea de los sueños compartidos es popular entre los soñadores. Un grupo de autores liderado por Denis Banchenko planteó la hipótesis de que existe un ambiente biológico, una especie de campo, dentro del cual las personas transmiten información mentalmente entre sí, formando una conciencia colectiva. Y durante actividades conjuntas o sincronizadas (por ejemplo, lectura de textos, visualización de películas, discusiones en chats), es posible ajuste mutuo y sincronización – como resultado, las personas verán sueños idénticos o sueños con elementos comunes.
 
 Para probar la hipótesis, se realizó un experimento. Los autores partieron de la idea de que un grupo de participantes debe constar de al menos siete personas (según una hipótesis, seis deben estar en estado de sueño ordinario, y uno – en un sueño lúcido). Los investigadores querían saber: ¿aparecerían temas comunes discutidos durante el día en los sueños de los miembros del grupo, y aumentaría el número de sueños lúcidos?

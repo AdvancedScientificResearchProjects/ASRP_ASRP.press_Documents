@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # How AI helps study lucid dreams
-*2025-10-29 — astanahub.com (Astana Hub, блог участника)*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: astanahub.com (Astana Hub, блог участника) · Author / Автор: Mykhailo Kapustin, CTO · Published / Дата: 2025-10-29 · Original / Оригинал: [https://astanahub.com/ru/blog/kak-ii-pomogaet-izuchat-osoznannye-snovideniia1761496278](https://astanahub.com/ru/blog/kak-ii-pomogaet-izuchat-osoznannye-snovideniia1761496278). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://astanahub.com/ru/blog/kak-ii-pomogaet-izuchat-osoznannye-snovideniia1761496278](https://astanahub.com/ru/blog/kak-ii-pomogaet-izuchat-osoznannye-snovideniia1761496278) (live)
 

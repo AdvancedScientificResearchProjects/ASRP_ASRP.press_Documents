@@ -14,3 +14,6 @@ cluster_ids: [consciousness]
 company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
+author: "Марина Куцина"
+archive_url: "https://web.archive.org/web/20260414191605/https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny"
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

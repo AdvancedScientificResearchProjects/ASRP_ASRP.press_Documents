@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Psychokinetic Banchenko: Cherry Helps Normalize Sleep Schedule
-*2024-09-04 — medzdrav.info (Medzdrav.info)*
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: medzdrav.info (Medzdrav.info) · Author / Автор: Inga Lanskaya · Published / Дата: 2024-09-04 · Original / Оригинал: [https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/](https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/) · Archived copy / Архивная копия: [https://web.archive.org/web/20260810052920/https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/](https://web.archive.org/web/20260810052920/https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 **Original source:** [https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/](https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/) (live)
 

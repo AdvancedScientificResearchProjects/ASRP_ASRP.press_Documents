@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Overcoming social jetlag: what Formula 1 experience can teach us about managing sleep
-*2026-02-26 — forbes.ru*
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: forbes.ru · Author / Автор: Olga Kustova-Krolombi, Maria Blinova · Published / Дата: 2026-02-26 · Original / Оригинал: [https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom](https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom) · Archived copy / Архивная копия: [https://web.archive.org/web/20260228154640/https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom](https://web.archive.org/web/20260228154640/https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 **Original source:** [https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom](https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom) (live)
 

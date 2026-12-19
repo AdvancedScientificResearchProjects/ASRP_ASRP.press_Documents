@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # How to arrange a veranda or terrace in a private house: design ideas with photos
-*2026-09-10 — hoff.ru*
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: hoff.ru · Published / Дата: 2026-09-10 · Original / Оригинал: [https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/](https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 **Original source:** [https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/](https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/) (live)
 

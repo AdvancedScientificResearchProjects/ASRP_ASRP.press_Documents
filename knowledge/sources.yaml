@@ -18,8 +18,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:7
-  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:166
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:9
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:168
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Catch-all for "more researchers are turning to AI" and "humanity has studied dreams for centuries";
@@ -47,7 +47,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:25
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:27
   attribution: explicit
   resolution: resolved
   resolution_note_en: Title and URL printed as a link in the article; not opened.
@@ -81,8 +81,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:47
   - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:49
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:51
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The text says 'as media report' and 'this was told by' Aksakov; no outlet or date is named.
@@ -108,7 +108,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:48
+  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:50
   attribution: named
   resolution: unresolved
   resolution_note_en: The technique is named in the text; identified from background knowledge (a breath-awareness meditation
@@ -144,8 +144,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
-  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:26
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
+  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:28
   attribution: explicit
   resolution: resolved
   resolution_note_en: The text links publicrecords.copyright.gov/detailed-record/30445851 as the BFS concept; not opened in
@@ -210,7 +210,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
   attribution: named
   resolution: unresolved
   resolution_note_en: The text says the diet is 'очень сильно учитывается и используется при обучении на моих авторских курсах';
@@ -247,10 +247,10 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:51
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
-  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:25
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+  - press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:53
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:53
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:27
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:29
   attribution: explicit
   resolution: resolved
   resolution_note_en: The article names a study called 'Алгоритм Банченко' and links https://www.oatext.com/pdf/JBN-8-134.pdf.
@@ -286,7 +286,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:20
+  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:22
   attribution: none
   resolution: resolved
   resolution_note_en: The first-person account in case one is the only basis; the narrator is not named separately from the
@@ -315,9 +315,9 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:3
   - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:5
-  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:74
+  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:7
+  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:76
   attribution: speaker
   resolution: resolved
   resolution_note_en: The piece names him as the person the topic is worked through with and as 'author of the material';
@@ -346,11 +346,11 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:69
-  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:83
-  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:89
-  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:99
-  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:114
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:71
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:85
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:91
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:101
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:116
   attribution: speaker
   resolution: resolved
   resolution_note_en: Quoted or paraphrased as an expert ('according to Denis Banchenko'); the title is as printed, not checked.
@@ -377,7 +377,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:3
+  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:5
   attribution: named
   resolution: probable
   resolution_note_en: The article says 'Большой обзор рынка провела группа исследователей под руководством Дениса Банченко'
@@ -440,12 +440,12 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:25
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:27
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:33
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:71
-  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:206
-  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:224
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:29
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:35
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:73
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:208
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:226
   attribution: explicit
   resolution: resolved
   resolution_note_en: Title and OSF URL printed in the article; not opened. The link to the private study is by theme.
@@ -480,13 +480,13 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:9
-  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:21
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:11
   - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:23
   - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:25
-  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:29
-  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:41
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:27
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:31
   - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:43
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:45
   attribution: speaker
   resolution: resolved
   resolution_note_en: Expert named in the text; quoted directly, no work is cited.
@@ -513,14 +513,14 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:5
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:11
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:7
   - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:17
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:21
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:31
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:15
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:19
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:23
   - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:33
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:37
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:35
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:39
   attribution: speaker
   resolution: resolved
   resolution_note_en: Interviewee named in the text; speaks in the piece, is not cited.
@@ -547,9 +547,9 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:3
-  - press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:7
-  - press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:11
+  - press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:5
+  - press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:9
+  - press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:13
   attribution: speaker
   resolution: resolved
   resolution_note_en: Expert named in the text; quoted directly, no work is cited.
@@ -576,7 +576,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:21
   attribution: speaker
   resolution: resolved
   resolution_note_en: Expert named in the text; quoted directly, no work is cited.
@@ -602,7 +602,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:25
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:27
   attribution: named
   resolution: probable
   resolution_note_en: Service named by Banchenko, no link; identified by its domain, not opened.
@@ -635,7 +635,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:23
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:25
   attribution: named
   resolution: probable
   resolution_note_en: Exchange named as an example; identified from background knowledge, not opened.
@@ -668,7 +668,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:87
   attribution: named
   resolution: unresolved
   resolution_note_en: The speaker names no title, journal, authors or year; ASRP's Banchenko algorithm is a research-hub topic,
@@ -728,8 +728,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:3
-  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:39
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:5
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:41
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Catch-all for 'experts note' and 'experts forecast' with no name or work.
@@ -756,7 +756,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:87
   attribution: speaker
   resolution: resolved
   resolution_note_en: A person quoted in a block quote and introduced by the piece; the identity and title are as printed,
@@ -784,7 +784,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:37
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:39
   attribution: explicit
   resolution: resolved
   resolution_note_en: A Wikipedia link printed on 'лаборатория Calico от Google'; the claim about no open publications is
@@ -819,7 +819,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:38
+  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:40
   attribution: none
   resolution: unresolved
   resolution_note_en: The second case names no company or person and the piece does not say who observed it or whether it
@@ -848,7 +848,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:7
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:9
   attribution: speaker
   resolution: resolved
   resolution_note_en: Expert quoted by the agency; identity and title as printed.
@@ -874,7 +874,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:49
   attribution: named
   resolution: unresolved
   resolution_note_en: Well-known anecdotes told without a reference.
@@ -909,9 +909,9 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:97
-  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:107
-  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:175
+  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:99
+  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:109
+  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:177
   attribution: speaker
   resolution: resolved
   resolution_note_en: Named and quoted in the piece; the piece does not cite any work of his.
@@ -938,10 +938,10 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:43
   - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
   - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
   - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:49
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:51
   attribution: speaker
   resolution: resolved
   resolution_note_en: Named expert with an introduced title; speaks in a boxed 'Special opinion'.
@@ -967,8 +967,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:45
-  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:172
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:47
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:174
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The article does not say what the database is, who collected it, its size or licence.
@@ -1019,7 +1019,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
   attribution: named
   resolution: resolved
   resolution_note_en: Title, journal and month are given in line 111; no link or author. Not opened.
@@ -1054,23 +1054,23 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:23
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:25
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:27
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:33
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:29
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:35
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:57
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:73
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:83
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:101
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:37
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:45
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:53
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:59
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:75
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:85
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:89
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:103
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:105
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:115
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:117
   attribution: speaker
   resolution: resolved
   resolution_note_en: The person answers all questions (lines 9-115) and has a dossier at the end (lines 117-121); he is not
@@ -1098,7 +1098,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
   attribution: named
   resolution: unresolved
   resolution_note_en: Named in line 111; the Blokhin Dreaming Cell concept appears in the title of the linked synchronisation
@@ -1135,10 +1135,10 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:57
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:91
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:53
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:59
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:93
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:95
   attribution: named
   resolution: unresolved
   resolution_note_en: Lines 51, 57, 91-93 describe these works through the speaker; none is cited with a title or link.
@@ -1173,8 +1173,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
   attribution: explicit
   resolution: resolved
   resolution_note_en: The link slug reads 'The Application of the Banchenko's Mnemonic Dream Synchronization Method for the
@@ -1212,8 +1212,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:89
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:91
   attribution: named
   resolution: unresolved
   resolution_note_en: Announced in lines 87-89 as due 'in coming months'; no title, no link.
@@ -1248,7 +1248,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:45
   attribution: named
   resolution: unresolved
   resolution_note_en: Line 43 says the joint work 'comes out soon'; no title or link. The hub has a Grivtsova alpha-correction
@@ -1308,7 +1308,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:103
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:105
   attribution: named
   resolution: unresolved
   resolution_note_en: Named once in line 103 with no first name, institution or work.
@@ -1343,14 +1343,14 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:15
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:17
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:63
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:67
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:19
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:65
   - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:69
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:85
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:71
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:115
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Lines 13-17, 63-69, 85 state facts about lucid dreaming, its research history, herbs, oils, nutrients
@@ -1381,7 +1381,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:39
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:41
   attribution: named
   resolution: resolved
   resolution_note_en: Described in line 39 by institutions only; no title, authors, journal or year. Not identified.
@@ -1415,7 +1415,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:115
+  - press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:117
   attribution: named
   resolution: unresolved
   resolution_note_en: Line 115 describes the call; no date, proceedings or paper.
@@ -1449,7 +1449,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:40
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:42
   attribution: named
   resolution: unresolved
   resolution_note_en: Scale named by the speaker without reference; identified from background knowledge as the Cox-Holden-Sagovsky
@@ -1485,7 +1485,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:72
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:74
   attribution: named
   resolution: resolved
   resolution_note_en: Product named in the article without a link; identified from background knowledge, not opened.
@@ -1518,7 +1518,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:19
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
   attribution: implicit
   resolution: unresolved
   resolution_note_en: '''Согласно исследованиям, проведённым во многих странах, таких как, например, Финляндия'' with no title,
@@ -1546,7 +1546,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:22
+  - press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:24
   attribution: implicit
   resolution: probable
   resolution_note_en: 'The text names no study. Identified from background knowledge, not opened: it resembles the North Karelia
@@ -1575,7 +1575,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:3
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:5
   attribution: named
   resolution: resolved
   resolution_note_en: Freud is named, no work is given; identified from background knowledge, not opened.
@@ -1608,7 +1608,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:33
   attribution: explicit
   resolution: resolved
   resolution_note_en: A Wikipedia link printed on 'предел Хейфлика'; used as a pointer, not opened.
@@ -1671,8 +1671,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:15
-  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:72
+  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:17
+  - press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:74
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Statements of fact are given without naming any study, guideline or author; only 'in the course of research
@@ -1725,7 +1725,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:19
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:21
   attribution: named
   resolution: probable
   resolution_note_en: Author and Russian title are printed; identified from background knowledge as Aberkane's 'Libérez votre
@@ -1761,8 +1761,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:9
   - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:11
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:13
   attribution: speaker
   resolution: resolved
   resolution_note_en: The expert speaks in line 11.
@@ -1789,10 +1789,10 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:21
   - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
   - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:25
   - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:27
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:29
   attribution: speaker
   resolution: resolved
   resolution_note_en: The expert speaks in lines 23-27; he is not cited as a work.
@@ -1818,8 +1818,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:25
   - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:27
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:29
   attribution: named
   resolution: unresolved
   resolution_note_en: Only the university and the result are named; no author, work or date.
@@ -1878,7 +1878,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:35
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:37
   attribution: named
   resolution: resolved
   resolution_note_en: Author and Russian title are printed; identified from background knowledge as 'Emotional Intelligence',
@@ -1913,8 +1913,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:33
   - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:35
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:37
   attribution: speaker
   resolution: resolved
   resolution_note_en: The expert speaks in line 35.
@@ -1940,10 +1940,10 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:3
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:7
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:35
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:5
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:9
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:25
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:37
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The editor, Akhundov, Banchenko and Krupchatnikova say 'scientists say' and 'researchers conducted studies'
@@ -1996,7 +1996,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:25
   attribution: named
   resolution: unresolved
   resolution_note_en: The British psychologist is named with a result (about 3 points lower by 2014 than in 1950); no title,
@@ -2059,7 +2059,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:31
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:33
   attribution: named
   resolution: unresolved
   resolution_note_en: Person, year and the 35% figure are given; no statement text or venue.
@@ -2094,8 +2094,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:29
   - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:31
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:33
   attribution: speaker
   resolution: resolved
   resolution_note_en: The expert speaks in line 31.
@@ -2121,7 +2121,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:25
   attribution: named
   resolution: probable
   resolution_note_en: 'Only the university is named. Probable match, not confirmed by the article: G. R. Crabtree, ''Our fragile
@@ -2190,10 +2190,10 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:13
   - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:15
   - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:17
   - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:19
+  - press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:21
   attribution: speaker
   resolution: resolved
   resolution_note_en: The expert speaks in lines 15 and 19.
@@ -2219,7 +2219,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
   attribution: named
   resolution: unresolved
   resolution_note_en: The text says 'Официальное научное исследование ... опубликовано Journal of the American College of
@@ -2279,8 +2279,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:49
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:51
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Catch-all for statements that lean on unnamed data or research; no work is identified.
@@ -2308,7 +2308,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:17
   attribution: speaker
   resolution: resolved
   resolution_note_en: Speaks in lines 25-26 and 44 as an interviewee; he is not cited as a work.
@@ -2336,7 +2336,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:17
   attribution: speaker
   resolution: resolved
   resolution_note_en: Speaks in lines 21 and 32-40 as an interviewee; she is not cited as a work.
@@ -2362,7 +2362,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:5
+  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:7
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Line 5 says "based on current scientific research" without naming any work.
@@ -2412,7 +2412,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:17
   attribution: named
   resolution: unresolved
   resolution_note_en: Line 15 says the interview was given to Pravda.Ru; the metadata found no external publication with this
@@ -2440,7 +2440,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+  - press-mentions/how-to-learn-lucid-dreaming/article.ru.md:17
   attribution: named
   resolution: unresolved
   resolution_note_en: Line 15 says the interview was given to Pravda.Ru; the metadata found no external publication with this
@@ -2469,8 +2469,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:5
   - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:7
+  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:9
   attribution: speaker
   resolution: resolved
   resolution_note_en: Quoted indirectly ("as the enthusiast explained") and directly (one sentence in guillemets) in lines
@@ -2498,7 +2498,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:7
+  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:9
   attribution: named
   resolution: resolved
   resolution_note_en: Named as the Hollywood film "Начало"; identified from background knowledge, not opened.
@@ -2534,7 +2534,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:3
+  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:5
   attribution: explicit
   resolution: resolved
   resolution_note_en: Title, issue and date are printed. The press item keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
@@ -2596,8 +2596,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:9
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+  - press-mentions/study-of-clear-dreams-in-russia/article.ru.md:11
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
   attribution: explicit
   resolution: probable
   resolution_note_en: 'The article links a token page. Opened 2026-12-11: the live page did not answer and the Wayback snapshot
@@ -2667,7 +2667,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
   attribution: named
   resolution: unresolved
   resolution_note_en: Only the institute is named; no publication or method description is given.
@@ -2702,7 +2702,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:15
+  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:17
   attribution: explicit
   resolution: unresolved
   resolution_note_en: The piece says it was published in August 2023 in the journal and links the issue page; this is the
@@ -2739,7 +2739,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:13
   attribution: named
   resolution: resolved
   resolution_note_en: The text names the French historian and the Russian title only; identified from background knowledge
@@ -2776,7 +2776,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:27
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:29
   attribution: named
   resolution: probable
   resolution_note_en: The text names the British researcher and the Russian title; identified from background knowledge as
@@ -2813,8 +2813,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:25
   attribution: explicit
   resolution: resolved
   resolution_note_en: The DOI is printed as a link twice in the text; the work was not opened and its title is unknown.
@@ -2848,7 +2848,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
   attribution: explicit
   resolution: resolved
   resolution_note_en: The DOI is printed as a link in the text; the work was not opened and its title is unknown.
@@ -2882,7 +2882,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
   attribution: named
   resolution: unresolved
   resolution_note_en: Two people are named as early speakers about lucid dreaming; no work or passage is given.
@@ -2917,7 +2917,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
   attribution: explicit
   resolution: resolved
   resolution_note_en: Author, title (German and Russian) and year are printed in the text.
@@ -2951,7 +2951,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
   attribution: named
   resolution: resolved
   resolution_note_en: The text gives the Russian title and the year but not the author; identified from background knowledge
@@ -2986,8 +2986,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:3
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:5
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:21
   attribution: named
   resolution: unresolved
   resolution_note_en: The physiologist is named with MILD/WILD and 'several versions of a device'; no work, product name or
@@ -3024,8 +3024,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:29
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:25
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:31
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The text says 'scientists say', 'many researchers noted' and 'a number of scientific articles describe'
@@ -3078,7 +3078,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
   attribution: explicit
   resolution: resolved
   resolution_note_en: The URL is printed in the text; its slug reads 'the-method-of-dialogue-with-the-sleeping-subject-in-the-state-of-lucid-dream-using-respiratory-movements'.
@@ -3115,7 +3115,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+  - press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
   attribution: explicit
   resolution: resolved
   resolution_note_en: Author, title, year and the number of dreams analysed are printed in the text; the work is identified
@@ -3151,7 +3151,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:98
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:100
   attribution: named
   resolution: unresolved
   resolution_note_en: Practice named in line 98; the article says it is widely used in yoga. Identified from background knowledge
@@ -3188,14 +3188,14 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:11
   - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:13
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:21
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:28
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:15
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:23
   - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:30
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:37
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:45
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:53
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:32
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:39
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:47
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:55
   attribution: speaker
   resolution: resolved
   resolution_note_en: The person speaks in the piece (lines 11-55) and is credited as author of the material (line 126); he
@@ -3223,7 +3223,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:3
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:5
   attribution: named
   resolution: probable
   resolution_note_en: Named in line 3 with the three figures; no title, date, link or publisher page is given, so the exact
@@ -3259,25 +3259,25 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:13
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:21
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:30
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:31
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:39
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:59
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:15
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:23
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:32
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:33
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:41
   - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:61
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:65
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:63
   - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:67
   - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:69
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:73
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:82
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:90
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:96
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:104
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:108
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:112
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:118
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:122
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:71
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:75
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:84
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:92
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:98
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:106
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:110
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:114
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:120
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:124
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The speaker's phrases 'latest scientific data' (line 13) and 'objective data' (line 39), and the explainer
@@ -3330,7 +3330,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:31
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:33
   attribution: named
   resolution: unresolved
   resolution_note_en: Named by the speaker in line 31 (conference, city, year, topic); the report itself, its authors and
@@ -3366,7 +3366,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:9
+  - press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:11
   attribution: named
   resolution: unresolved
   resolution_note_en: The editor's question (line 9) says American scientists published such data; no authors, journal or
@@ -3403,8 +3403,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:21
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:25
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:23
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:27
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: strategy director and co-founder of Napoleon
@@ -3434,9 +3434,9 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
   - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:63
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:65
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: psychokinetician, head of the international
@@ -3465,7 +3465,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:17
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:19
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: product director at HFLabs.'
@@ -3491,7 +3491,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:69
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:71
   attribution: explicit
   resolution: resolved
   resolution_note_en: The generated answer is printed in the piece in full (lines 69-71).
@@ -3518,8 +3518,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:27
   - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:29
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:31
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: programmer-developer at BGmaing.'
@@ -3546,7 +3546,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: engineer, inventor, information-security specialist.'
@@ -3574,8 +3574,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:49
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:51
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:55
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: senior data engineer at Kaspersky Lab.'
@@ -3603,7 +3603,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
   attribution: named
   resolution: unresolved
   resolution_note_en: A person is named ('years ago'); no statement is dated or linked.
@@ -3629,7 +3629,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:59
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:61
   attribution: named
   resolution: unresolved
   resolution_note_en: Attributed to 'разработчики ChatGPT'; no document.
@@ -3655,7 +3655,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:75
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:77
   attribution: implicit
   resolution: unresolved
   resolution_note_en: No number, date or office is given; whether it is an application or a granted patent is not said.
@@ -3682,7 +3682,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:5
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:7
   attribution: named
   resolution: probable
   resolution_note_en: The piece says 'по данным Reuters'; no title, date or link is printed.
@@ -3716,7 +3716,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:53
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:55
   attribution: named
   resolution: unresolved
   resolution_note_en: Named by the speaker; no report or link printed.
@@ -3742,7 +3742,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:7
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:9
   attribution: named
   resolution: probable
   resolution_note_en: The piece says the press service's words are quoted by TASS; no title or link.
@@ -3778,7 +3778,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:41
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:43
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: secretary of the Union of Journalists of Russia,
@@ -3807,8 +3807,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:33
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:37
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:35
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:39
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: business development director at Format Koda.'
@@ -3836,7 +3836,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:13
+  - press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:15
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: head of insourcing at ITGLOBAL.COM.'
@@ -3863,8 +3863,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:79
-  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:81
+  - press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:87
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The piece says 'research shows' and 'research in neuroplasticity confirms' without naming any work.
@@ -3892,7 +3892,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:54
   attribution: named
   resolution: probable
   resolution_note_en: The text gives outlet, date and subject, not title or author. A Samara interview with the same speaker
@@ -3958,7 +3958,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:60
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The text says 'information has survived'; no source, text or tradition is named.
@@ -4009,20 +4009,20 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:10
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:20
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:12
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:22
   - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:40
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:34
   - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:42
   - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:44
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:46
   - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:68
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:54
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:60
   - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:70
   - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:74
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:86
   attribution: speaker
   resolution: resolved
   resolution_note_en: The person answers all questions (lines 10-84) and has a dossier (line 88); he is not cited as a work.
@@ -4050,7 +4050,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:68
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:70
   attribution: named
   resolution: unresolved
   resolution_note_en: The speaker says Bezrukov 'repeatedly tells in his public talks'; no talk is named.
@@ -4085,7 +4085,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:70
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
   attribution: named
   resolution: unresolved
   resolution_note_en: The text names her and her conclusion; no statement, date or venue is given.
@@ -4121,7 +4121,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
   attribution: explicit
   resolution: resolved
   resolution_note_en: Authors, title and year are printed in the text; identified from background knowledge as the Novosibirsk
@@ -4158,7 +4158,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:86
   attribution: explicit
   resolution: probable
   resolution_note_en: Title, year, studio and director are printed in the text; identified from background knowledge as the
@@ -4196,7 +4196,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
   attribution: explicit
   resolution: probable
   resolution_note_en: Title, year, volume and editor are printed in the text; identified from background knowledge, not opened;
@@ -4260,7 +4260,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:34
   attribution: named
   resolution: resolved
   resolution_note_en: The text gives the year, the office and the author's name, not a title or link; not identified.
@@ -4294,8 +4294,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:44
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:46
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:60
   attribution: named
   resolution: unresolved
   resolution_note_en: The project and its founder are named; no document is cited.
@@ -4354,7 +4354,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:74
   attribution: named
   resolution: unresolved
   resolution_note_en: The institutes and the contracting parties are named; no contract, date or document is given.
@@ -4388,7 +4388,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
   attribution: named
   resolution: unresolved
   resolution_note_en: Only the years and the team leader are named; no publication is given.
@@ -4422,7 +4422,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:60
   attribution: named
   resolution: probable
   resolution_note_en: Product and person are named; identified from background knowledge as Google ATAP's Project Soli, not
@@ -4459,7 +4459,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The text asserts Russian priority and a 1966 first publication without naming the publication; one catch-all
@@ -4513,7 +4513,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+  - press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The speaker recalls the video from his student years; no title, author or date is given.
@@ -4539,7 +4539,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
   attribution: explicit
   resolution: resolved
   resolution_note_en: A Wikipedia link printed in the text on the word 'нутригенетика'; used as a pointer, not opened.
@@ -4594,7 +4594,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:73
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:75
   attribution: named
   resolution: unresolved
   resolution_note_en: Product named in the article without a link; identified from background knowledge, not opened.
@@ -4628,7 +4628,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:17
+  - press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:19
   attribution: named
   resolution: probable
   resolution_note_en: Two platforms named in the text without links; identified from background knowledge, not opened.
@@ -4662,7 +4662,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:71
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:73
   attribution: named
   resolution: resolved
   resolution_note_en: Product named in the article without a link; identified from background knowledge, not opened.
@@ -4696,12 +4696,12 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:17
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:22
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:9
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:19
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:24
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:25
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:29
   attribution: speaker
   resolution: resolved
   resolution_note_en: Quoted in guillemets and paraphrased throughout; line 39 also names him as author of the material, so
@@ -4729,7 +4729,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:25
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Line 23 says he carried out studies with colleagues; no title, year or link.
@@ -4755,10 +4755,10 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:21
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:9
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:15
   - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:25
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Statements such as "studies say" and "American scientists claim" name no work.
@@ -4809,7 +4809,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:29
   attribution: explicit
   resolution: resolved
   resolution_note_en: The PubMed id is printed in the link given as other studies confirming the fact. The record was not
@@ -4848,7 +4848,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:15
   attribution: implicit
   resolution: resolved
   resolution_note_en: Identified by design (153 adults aged 21-55, two weeks of sleep records, rhinovirus nasal drops, 2.9
@@ -4911,7 +4911,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+  - press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Line 11 says "the study carried out not long ago by our team" without title, year or link. Not identified.
@@ -4963,9 +4963,9 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:55
   - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
   - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
+  - press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:61
   attribution: speaker
   resolution: resolved
   resolution_note_en: Named expert with an introduced title; speaks in a boxed 'Comment'.
@@ -4992,7 +4992,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:13
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:15
   attribution: speaker
   resolution: resolved
   resolution_note_en: Expert named in the text; quoted directly. Added by verifier run-press-0604v.
@@ -5018,8 +5018,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:7
-  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:9
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:21
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Catch-all for 'various statistical data' and 'very little research' with no named work.
@@ -5069,7 +5069,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:9
+  - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:11
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The piece says 'previous studies on this topic' were also not peer reviewed but names none; catch-all
@@ -5124,10 +5124,10 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:3
   - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:5
   - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:7
-  - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:13
+  - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:9
+  - press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:15
   attribution: explicit
   resolution: resolved
   resolution_note_en: The piece prints the OSF link; the preprint was read in full on 2026-12-11 and every number the piece
@@ -5199,7 +5199,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:27
+  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:29
   attribution: explicit
   resolution: resolved
   resolution_note_en: URL printed in the text; not opened in this run.
@@ -5232,7 +5232,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:68
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:70
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Described by Petrov without author, place or date.
@@ -5259,8 +5259,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:73
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:74
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:75
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:76
   attribution: named
   resolution: probable
   resolution_note_en: Banchenko says the full protocol is on ResearchGate; no title, link or DOI is printed, so it is not
@@ -5324,11 +5324,11 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:29
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:64
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:73
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:74
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:81
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:31
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:66
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:75
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:76
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:83
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: general director and founder of the company
@@ -5356,7 +5356,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:73
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:75
   attribution: named
   resolution: probable
   resolution_note_en: Named in line 73; the piece gives no title or link. Matched by name with the hub's study of the Banchenko
@@ -5384,7 +5384,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:70
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:72
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Year and kind of work are given by Petrov; authors, title and venue are not.
@@ -5410,7 +5410,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:65
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:67
   attribution: named
   resolution: unresolved
   resolution_note_en: The piece names the laboratory but no title, year or link.
@@ -5436,7 +5436,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:70
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:72
   attribution: named
   resolution: unresolved
   resolution_note_en: Named as police statistics of New York; no dataset id or link.
@@ -5463,12 +5463,12 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:51
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:60
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:63
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:68
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:53
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:62
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:65
   - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:70
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:78
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:72
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:80
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: chairman of the Public Council at Roshydromet,
@@ -5496,7 +5496,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:73
+  - press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:75
   attribution: named
   resolution: probable
   resolution_note_en: Institution and year are printed; no title. A 2013 study of full-moon sleep from a Swiss chronobiology
@@ -5524,7 +5524,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:7
+  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:9
   attribution: named
   resolution: unresolved
   resolution_note_en: The text says 'Ароматерапевты утверждают' and 'Некоторые люди утверждают'; no practitioner, work or
@@ -5584,7 +5584,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:5
+  - press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:7
   attribution: implicit
   resolution: unresolved
   resolution_note_en: '''учёные не раз отмечали'' and ''Существует гипотеза'' with no reference.'
@@ -5611,7 +5611,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:9
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:11
   attribution: speaker
   resolution: resolved
   resolution_note_en: Expert named in the text; quoted directly. Added by verifier run-press-0604v.
@@ -5638,7 +5638,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:33
   attribution: named
   resolution: unresolved
   resolution_note_en: The text says Steenblock 'в своих публикациях ... неоднократно рассказывал'; no title, year or venue.
@@ -5676,7 +5676,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:25
+  - press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:27
   attribution: speaker
   resolution: resolved
   resolution_note_en: Expert quoted by the agency; identity and title as printed.
@@ -5703,7 +5703,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:40
+  - press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:42
   attribution: speaker
   resolution: resolved
   resolution_note_en: Expert named in the text; quoted directly.
@@ -5731,8 +5731,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:52
-  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:68
+  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:54
+  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:70
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: CEO, founder and head of the independent international
@@ -5761,7 +5761,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:34
+  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:36
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: CEO of OOO REBIS and OOO Neurosputnik, as printed.'
@@ -5788,7 +5788,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:46
+  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:48
   attribution: named
   resolution: unresolved
   resolution_note_en: Named product of a third-party company; no page, paper or link is printed.
@@ -5815,8 +5815,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:72
-  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:81
+  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:74
+  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:83
   attribution: explicit
   resolution: probable
   resolution_note_en: Title printed in line 72, no link or DOI. Matched to a private study by title and by GMS/GFS; not opened.
@@ -5843,7 +5843,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:17
+  - press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:19
   attribution: named
   resolution: probable
   resolution_note_en: Named as the inspiration for the article; no outlet, link or date printed.
@@ -5906,7 +5906,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:67
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:69
   attribution: explicit
   resolution: resolved
   resolution_note_en: The link printed in line 67 equals original_source_url of the press item how-does-artificial-intelligence-help-in-studying-lucid-dreams
@@ -5941,7 +5941,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:13
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:15
   attribution: named
   resolution: unresolved
   resolution_note_en: Only the name in the study title is given; no author first name, publication or link.
@@ -5975,8 +5975,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:61
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:109
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:63
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:111
   attribution: named
   resolution: unresolved
   resolution_note_en: Named in the article and in the study title; no model description, code or link to the model itself
@@ -6012,7 +6012,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:43
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:45
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The hypothesis leans on mechanisms of brain-rhythm synchronisation without naming any work.
@@ -6062,7 +6062,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:43
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:45
   attribution: named
   resolution: probable
   resolution_note_en: The article names a meme theory and tag-memes without author, title or reference. The term tag-meme
@@ -6129,12 +6129,12 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:13
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:43
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:85
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:91
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:103
-  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:109
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:15
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:45
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:87
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:93
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:105
+  - press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:111
   attribution: explicit
   resolution: resolved
   resolution_note_en: The article prints the full title and an OSF link. The link was not opened. The match to the private
@@ -6170,26 +6170,26 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:25
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:27
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:32
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:29
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:34
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:36
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:38
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:39
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:40
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:41
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:44
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:43
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:46
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:48
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:50
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:54
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:52
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:66
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:60
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:68
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:72
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:70
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:78
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: CEO of the independent research group, holding
@@ -6217,7 +6217,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
   attribution: named
   resolution: probable
   resolution_note_en: Name printed in line 56; no title or link. The hub mentions dreaming cells as a hypothesis from outside
@@ -6245,9 +6245,9 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:60
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
   attribution: named
   resolution: probable
   resolution_note_en: Name printed in line 56; no description, code or link. Matched by name with the hub's Kapustin dream-matching
@@ -6276,7 +6276,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:133
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:135
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: Python course teacher at Bang Bang Education,
@@ -6304,8 +6304,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:46
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:48
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:50
   attribution: implicit
   resolution: unresolved
   resolution_note_en: Catch-all for 'there was one interesting study'; no author, title or year.
@@ -6332,7 +6332,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:39
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:41
   attribution: named
   resolution: resolved
   resolution_note_en: Outlet and title printed (line 39); no link; no matching press-corner document found by title.
@@ -6367,7 +6367,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:41
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:43
   attribution: named
   resolution: resolved
   resolution_note_en: Title printed (line 41) and equal to the title of a press-corner document (press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby).
@@ -6393,7 +6393,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:38
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:40
   attribution: named
   resolution: resolved
   resolution_note_en: Title printed (line 38) and equal to the title of a press-corner document (press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq).
@@ -6419,7 +6419,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:56
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:58
   attribution: named
   resolution: probable
   resolution_note_en: Name printed in line 56; no title or link. Matched by name with the hub's 'Mnemonic Synchronization'
@@ -6448,7 +6448,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:82
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:84
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: Senior .NET developer at arcsinus.'
@@ -6474,10 +6474,10 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:66
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:68
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:72
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:70
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:74
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:76
   attribution: implicit
   resolution: probable
   resolution_note_en: No title or link is given; matched by theme with the hub's dream-synchronisation pilot and its AI-matching
@@ -6506,8 +6506,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:125
   - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:127
+  - press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:129
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: development team lead at IT Test.'
@@ -6533,8 +6533,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:75
-  - press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:117
+  - press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:77
+  - press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.ru.md:119
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The article says 'Исследования показывают / свидетельствуют' about dream-time brain activity, creativity
@@ -6586,7 +6586,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:39
+  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:41
   attribution: named
   resolution: probable
   resolution_note_en: Named in line 39; no title or link printed. Matched by name with the hub's study of the Banchenko algorithm;
@@ -6616,8 +6616,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:19
-  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:33
+  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:21
+  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:35
   attribution: speaker
   resolution: resolved
   resolution_note_en: 'Speaks in the piece; named with the role printed there: professor, lecturer in training theory and
@@ -6646,8 +6646,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:13
-  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:19
+  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:15
+  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:21
   attribution: implicit
   resolution: unresolved
   resolution_note_en: The piece and the speaker describe studies without title, year or venue.
@@ -6674,10 +6674,10 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:3
   - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:5
-  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:23
-  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:31
+  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:7
+  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:25
+  - press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:33
   attribution: explicit
   resolution: probable
   resolution_note_en: Title printed in line 5 as the inspiration; no link. The corner of ASRP.media articles may hold it;
@@ -6739,7 +6739,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:99
+  - press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:101
   attribution: implicit
   resolution: probable
   resolution_note_en: The definition leans on common knowledge of TypeScript; no document is cited.
@@ -6765,7 +6765,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
   attribution: named
   resolution: resolved
   resolution_note_en: The text says UNESCO recognised the diet as national cultural heritage in 2010; the recognition is identified
@@ -6803,7 +6803,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:17
   attribution: named
   resolution: probable
   resolution_note_en: The text names Forbes and Business Insider as having written about Vejo; no title, date or link given.
@@ -6837,8 +6837,8 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:29
   - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:31
+  - press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:33
   attribution: speaker
   resolution: resolved
   resolution_note_en: Named and quoted in the piece.
@@ -6865,7 +6865,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+  - press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
   attribution: named
   resolution: resolved
   resolution_note_en: The article's figures (56.9 million, 54%, 15.2 million) are word for word in the 2016-data edition of

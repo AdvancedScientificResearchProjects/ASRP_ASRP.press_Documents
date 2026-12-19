@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # How to run LLMs locally with LM Studio: complete guide 2026 (reprint)
-*2026-02-28 — braintools.ru*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: braintools.ru · Author / Автор: Mikhail Kapustin (reprint from Habr) · Published / Дата: 2026-02-28 · Original / Оригинал: [https://www.braintools.ru/article/26391](https://www.braintools.ru/article/26391). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://www.braintools.ru/article/26391](https://www.braintools.ru/article/26391) (live)
 

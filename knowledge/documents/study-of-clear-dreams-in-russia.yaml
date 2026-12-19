@@ -40,7 +40,7 @@ document:
     relation: continues
     note_en: The piece continues the earlier Argumenty i Fakty Samara article of 17 November 2021 that it names as its trigger.
     note_ru: Материал продолжает прежнюю статью «Аргументов и фактов — Самара» от 17 ноября 2021, названную как повод.
-    evidence: article.ru.md:3
+    evidence: article.ru.md:5
   - document: press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming
     relation: related
     note_en: The metadata of this item says it may be the same piece under another title; same outlet and topic.

@@ -4,7 +4,7 @@ title: 'How to integrate Google ADK with a custom interface: step-by-step guide 
 title_ru: 'Как интегрировать Google ADK с кастомным интерфейсом: пошаговое руководство с примерами'
 date: '2025-08-04'
 original_source_url: https://habr.com/ru/articles/933804/
-archive_url: null
+archive_url: "https://web.archive.org/web/20251213030912/https://habr.com/ru/articles/933804/"
 outlet: habr.com (Хабр)
 language: ru
 uuid: 69b52c7c-fdfc-4d82-a75e-923062969327
@@ -22,3 +22,4 @@ translations: []
 kind: column-by-asrp
 author: Mykhailo Kapustin
 initiated_by: asrp
+attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)

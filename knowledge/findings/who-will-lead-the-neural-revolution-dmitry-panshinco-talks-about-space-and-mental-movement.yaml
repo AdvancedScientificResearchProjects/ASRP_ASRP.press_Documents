@@ -19,7 +19,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:6
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:8
     quote: с главой Европейского представительства международной робототехнической компании SMP Robotiсs Systems Corp
     relation: supports
   independence:
@@ -67,11 +67,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:10
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:12
     quote: Российская Федерация входит в тройку лидеров с США и Китаем
     relation: supports
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:10
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:12
     quote: все проекты по исследованию дальнего космоса - международные и вовлекают в свою реализацию специалистов из разных
       стран
     relation: supports
@@ -120,7 +120,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:20
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:22
     quote: Мне нравится сравнивать Самару с живым 3D-принтером, на котором можно напечатать всё что угодно, были бы правильные
       чертежи
     relation: supports
@@ -169,7 +169,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:20
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:22
     quote: На одной из подобных выставок я был приятно удивлён радарныму комплексу, разработанному в Самаре
     relation: supports
   independence:
@@ -217,7 +217,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:20
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:22
     quote: понимают специфику и легко могут начать изготавливать вместо частей ракет детали для прогрессивного аэрокосмического
       транспорта (UAPTF)
     relation: supports
@@ -266,11 +266,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:28
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
     quote: Вы говорили, что строить технологии на основе легендарной «семёрки»
     relation: supports
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
     quote: Когда я учился в МАИ, нас, студентов специальности «Летательные аппараты», интересовали перспективные идеи.
     relation: supports
   independence:
@@ -318,7 +318,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
     quote: Однажды однокурсник нашёл видео, где были представлены две любопытные технологии
     relation: supports
   independence:
@@ -366,12 +366,12 @@ findings:
   design: n/a
   evidence:
   - source: nrev-student-video
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
     quote: Зеркальная форма аппарата концентрирует излучение таким образом, что в нижней его части производятся воздушные
       микровзрывы
     relation: supports
   - source: nrev-student-video
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
     quote: В классических ракетах используется топливо, и оно составляет значительную часть массы, а тут его нет
     relation: supports
   independence:
@@ -421,7 +421,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-larson-2008
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:34
     quote: В 2008 году в Управлении научно-технической информации Министерства энергетики США на официальном сайте опубликовали
       статью, в которой её автор Вильям Ларсон рассказывает об успешно завершенных исследованиях в этой области
     relation: supports
@@ -470,7 +470,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:34
     quote: На мой взгляд, это одна из перспективных и экологически чистых технологий будущего, не требует топлива, а вся подкачка
       необходимой энергии производится лазерным излучением с Земли
     relation: supports
@@ -519,7 +519,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:40
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:42
     quote: 'Во-первых, вес оборудования: меньше вес - меньше нужно топлива и больше грузоподъёмность, ниже энергопотребление.'
     relation: supports
   independence:
@@ -567,7 +567,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:42
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:44
     quote: Биологические системы эффективней электронных. Например, у светлячков фантастический КПД - до 98% энергии переходит
       в свет.
     relation: supports
@@ -616,7 +616,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:42
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:44
     quote: Головной мозг человека потребляет порядка 25 Ватт/час, но при этом выполняет невероятное количество функций и производит
       неимоверные вычисления.
     relation: supports
@@ -665,7 +665,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:44
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:46
     quote: вся визуальная информация будет транслироваться напрямую в мозг - это всего лишь виртуальное изображение, которое
       ничего не весит и не потребляет энергии
     relation: supports
@@ -714,7 +714,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-neuralink
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:44
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:46
     quote: Но Neuralink - бледная тень настоящей нейрореволюции, которая, безусловно, произойдёт
     relation: supports
   independence:
@@ -777,12 +777,12 @@ findings:
   design: n/a
   evidence:
   - source: nrev-soviet-biocomm-implicit
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
     quote: В области беспроводных двухсторонних нейроинтерфейсов и систем биологической радиосвязи пальма первенства в фундаментальных
       исследованиях у России.
     relation: supports
   - source: nrev-soviet-biocomm-implicit
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
     quote: Первая публикация по биологическим системам связи датирована ещё 1966 годом.
     relation: supports
   independence:
@@ -833,7 +833,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-kaznacheev-1981
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
     quote: Результаты этих работ были зарегистрированы в качестве научного открытия, опубликованы в 1981 году в книге В.П.
       Казначеева и Л.П. Михайловой «Сверхслабые излучения в межклеточных взаимодействиях»
     relation: supports
@@ -884,7 +884,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-krasnogorskaya-1984
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
     quote: Результаты «телепатических» (электромагнитно-биологических) экспериментов с использованием кроликов в качестве
       индукторов и перципиентов для построения биологической системы связи были опубликованы в 1978-м и в 1984 году - в первом
       томе книги «Электромагнитные поля в биосфере» под редакцией доктора физико-математических наук Н.В. Красногорской.
@@ -937,7 +937,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-perov-rabbit-experiments
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
     quote: Опыты на кроликах проводились с 1965 по 1967 годы коллективом специалистов под руководством доктора технических
       наук В.П. Перова.
     relation: supports
@@ -988,7 +988,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-armeyskiy-vestnik-2019
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:54
     quote: А уже в издании Минобороны РФ «Армейский Вестник» от 26 февраля 2019 года вышла статья, в которой рассказывают
       о так называемом метаконтакте - технологии, позволяющей по электромагнитным биологическим системам связи подключаться
       к подсознанию других людей, биологическим или информационным системам.
@@ -1046,7 +1046,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:54
     quote: А уже в издании Минобороны РФ «Армейский Вестник» от 26 февраля 2019 года вышла статья, в которой рассказывают
       о так называемом метаконтакте - технологии, позволяющей по электромагнитным биологическим системам связи подключаться
       к подсознанию других людей, биологическим или информационным системам.
@@ -1109,7 +1109,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:54
     quote: Как бы фантастично это ни звучало, технология является продолжением истории с нейроинтерфейсами
     relation: supports
   independence:
@@ -1156,7 +1156,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:54
     quote: лично у меня имеется опыт реального использования данной технологии!
     relation: supports
   independence:
@@ -1204,7 +1204,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-poupyrev-soli
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:60
     quote: микрорадары Soli** Ивана Пупырева** от компании Google позволяют управлять устройствами с помощью жестов и ощущать
       виртуальные объекты
     relation: supports
@@ -1251,7 +1251,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:60
     quote: наша цивилизация заново открывает технологии, которые уже были до нас
     relation: supports
   independence:
@@ -1300,11 +1300,11 @@ findings:
   design: n/a
   evidence:
   - source: nrev-atlantis-tradition
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:60
     quote: сохранились сведения об артефакте времен Атлантиды в Древнем Египте
     relation: supports
   - source: nrev-atlantis-tradition
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:60
     quote: Она представляет из себя беспроводной нейроинтерфейс.
     relation: supports
   independence:
@@ -1364,7 +1364,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:60
     quote: который, по сути, так же является биологическим нейроинтерфейсом между сознанием (полевая форма жизни) и физическим
       телом (биологическая форма жизни)
     relation: supports
@@ -1415,11 +1415,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:60
     quote: Как это изменит баланс сил на планете? Так же, как в свое время это сделало ядерное оружие.
     relation: supports
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:60
     quote: Чтобы России не оказаться одной из них, нужно успеть создать беспроводной двухсторонний нейроинтерфейс.
     relation: supports
   independence:
@@ -1472,7 +1472,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-bezrukov-talks
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:68
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:70
     quote: так называемые технологии критической инфраструктуры -  технологии связи, в том числе спутниковой и квантовой,
       также системы вооружений, ядерная энергетика и фундаментальные исследования в этой области
     relation: supports
@@ -1521,7 +1521,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:70
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
     quote: В своё время СССР объявил лженаукой кибернетику и генетику, из-за чего сегодня имеется колоссальное отставание
       в развитии микропроцессорных технологий и генетики.
     relation: supports
@@ -1570,7 +1570,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-kasperskaya
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:70
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
     quote: реальный же лидер, как справедливо делает вывод российский предприниматель в сфере информационных технологий **Наталья
       Касперская**, пока что на планете один и это - США
     relation: supports
@@ -1621,7 +1621,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:74
     quote: научное сообщество России пытается объявить психокинетические исследования (способность, позволяющая человеку влиять
       на физические системы посредствам психики без физического взаимодействия) лженаукой
     relation: supports
@@ -1671,11 +1671,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:74
     quote: Если и тут удастся отличиться по аналогии с предыдущими, то катастрофа неизбежна.
     relation: supports
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:74
     quote: порекомендую лишь перечитать сказку о Гамельнском крысолове
     relation: supports
   independence:
@@ -1723,7 +1723,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-noetic-monroe-darpa
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:74
     quote: в США Институт ноэтических наук и институт Монро не только успешно ведут исследования в этой области, но заключают
       контракты на совместные работы с DARPA и Министерством обороны США
     relation: supports
@@ -1772,11 +1772,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:82
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
     quote: Когда на Марсе появятся первые поселения? Ваш прогноз.
     relation: supports
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:86
     quote: В 1968 году на Ленинградской студии был выпущен в прокат фильм «Марс»
     relation: supports
   independence:
@@ -1824,7 +1824,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-klushantsev-mars
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:86
     quote: рассказывается о физических условиях на планете Марс, возможности жизни и гипотетических формах растительности
       на ней
     relation: supports
@@ -1875,7 +1875,7 @@ findings:
   design: n/a
   evidence:
   - source: nrev-klushantsev-mars
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:86
     quote: фильм этот на самом деле необходимо рассматривать как документальный, и единственная реальная причина ожесточённой
       гонки и битвы за Марс среди мировых держав - это трофеи, остатки городов и высоких технологий предыдущей цивилизации
     relation: supports
@@ -1924,11 +1924,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:86
     quote: Рискую нарваться на критику, но правда в том, что
     relation: supports
   - source: self
-    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:86
     quote: Открытым остаётся вопрос - о чём договорятся элиты стран между собой.
     relation: supports
   independence:

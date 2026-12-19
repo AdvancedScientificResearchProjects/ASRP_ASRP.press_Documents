@@ -29,6 +29,7 @@ to work here: every check below runs from this repository alone.
 | `guide/knowledge/*` | `python3 tools/build_knowledge_views.py` |
 | `guide/qa/mobile_audit.*` | `python3 tools/showcase/mobile_audit.py` (needs playwright and markdown-it-py) |
 | `press-mentions/index.json` | `node scripts/build-index.mjs` (after `npm ci`) |
+| `NOTICE.md`, line 4 of `press-mentions/*/README.md`, the label lines after the H1 of `press-mentions/*/article.*.md` | `python3 tools/attribution.py` (from `attribution:` in each `meta.yaml`: `third-party` or `asrp-publication`) |
 
 `press-mentions/README.md` and `press-mentions/meta.yaml` (the registry) are kept by hand.
 
@@ -44,7 +45,7 @@ make it pass. Figures are drawn with `tools/showcase/showcase_svg.py`.
 ## Before you finish
 ```
 python3 -m pip install -r tools/requirements.txt
-python3 tools/showcase/build_pages.py && python3 tools/build_knowledge_views.py
+python3 tools/attribution.py && python3 tools/showcase/build_pages.py && python3 tools/build_knowledge_views.py
 npm ci && node scripts/build-index.mjs
 python3 -m unittest discover -s tests/showcase
 python3 -I tools/showcase/verify_no_loss.py

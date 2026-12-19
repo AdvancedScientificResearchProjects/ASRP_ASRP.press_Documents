@@ -4,7 +4,7 @@ title: 'Awakening of Art: Creativity through Lucid Dreams and New Technologies'
 title_ru: 'Пробуждение Искусства: творчество через осознанные сны и новые технологии'
 date: '2024'
 original_source_url: https://panor.ru/articles/probuzhdenie-iskusstva-tvorchestvo-cherez-osoznannye-sny-i-novye-tekhnologii/108111.html
-archive_url: null
+archive_url: "https://web.archive.org/web/20250312131527/https://panor.ru/articles/probuzhdenie-iskusstva-tvorchestvo-cherez-osoznannye-sny-i-novye-tekhnologii/108111.html"
 outlet: panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама»)
 language: ru
 uuid: 5ce470b4-9de6-47b4-aff4-0efca25f9d7f
@@ -24,3 +24,4 @@ translations: []
 kind: column-by-asrp
 author: null
 initiated_by: asrp
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # My AI & Blockchain Berlin Hackathon: Building the Global Forecasting System
-*2025-10-29 — astanahub.com (Astana Hub, блог)*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: astanahub.com (Astana Hub, блог) · Author / Автор: Mykhailo Kapustin, CTO and co-founder · Published / Дата: 2025-10-29 · Original / Оригинал: [https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system](https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system](https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system) (live)
 

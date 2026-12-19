@@ -19,7 +19,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:3
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:5
     quote: сегодня успешно развивается совместный проект ИВНДиНФ (Института высшей нервной деятельности и нейрофизиологии
       Российской Академии Наук) и независимого исследователя
     relation: supports
@@ -68,7 +68,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:3
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:5
     quote: уже более двадцати лет исследующего осознанный сон и разработавшего несколько эффективных методик погружения, применяющихся
       наравне с известными методами
     relation: supports
@@ -117,11 +117,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:3
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:5
     quote: совместный проект ИВНДиНФ (Института высшей нервной деятельности и нейрофизиологии Российской Академии Наук)
     relation: qualifies
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
     quote: в рамках [***проекта НИИ ВНДиН по изучению методик погружения
     relation: qualifies
   independence:
@@ -171,7 +171,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:3
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:5
     quote: Финансовые аналитики в недоумении перед новой тенденцией
     relation: supports
   independence:
@@ -219,7 +219,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:5
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:7
     quote: Влиятельные люди, в руках которых сосредоточены активы, позволяющие влиять на ход мировой истории, все чаще становятся
       инвесторами научных проектов и исследований в новой области
     relation: supports
@@ -268,7 +268,7 @@ findings:
   design: n/a
   evidence:
   - source: mot-early-accounts
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
     quote: Одним из первых о своем опыте осознанного сна заговорил ***Фридрих Ницше***
     relation: supports
   independence:
@@ -318,7 +318,7 @@ findings:
   design: n/a
   evidence:
   - source: mot-hervey-1867
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
     quote: Начиная с выхода в свет во ***Франции 1867 году*** первого серьезного труда под название ***«Сны и способы управления
       сновидениями»***
     relation: supports
@@ -367,7 +367,7 @@ findings:
   design: n/a
   evidence:
   - source: mot-freud-1900
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:9
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
     quote: '***Фрейд***, благодаря своему статусу невролога, уважаемого в научных кругах, придал теме снов, для многих остающейся
       на стыке мистики и науки, новую для нее легитимность'
     relation: supports
@@ -416,11 +416,11 @@ findings:
   design: n/a
   evidence:
   - source: mot-carroy
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:13
     quote: впервые было опубликовано анонимно
     relation: supports
   - source: mot-carroy
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:11
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:13
     quote: показал, что анонимно выпускались именно те труды, где говорилось, что для человека возможно научится спать осознанно
     relation: supports
   independence:
@@ -468,7 +468,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:13
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:15
     quote: то мы увидим, что ореол ***«запретной темы»*** по-прежнему сопровождает всю информацию
     relation: supports
   independence:
@@ -517,12 +517,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:13
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:15
     quote: публикации, исключая статьи в научных журналах, передачи, и прочая информация на эту тему остается малодоступной
       для широкой публики
     relation: supports
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:13
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:15
     quote: Необходимо свободное знание нескольких иностранных языков, и значительное упорство
     relation: supports
   independence:
@@ -570,11 +570,11 @@ findings:
   design: n/a
   evidence:
   - source: mot-van-eeden-1913
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
     quote: предложивший в ***1913 году***
     relation: supports
   - source: mot-van-eeden-1913
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
     quote: посвященной анализу ***52 осознанных снов***
     relation: supports
   independence:
@@ -623,7 +623,7 @@ findings:
   design: n/a
   evidence:
   - source: mot-doi-medication
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
     quote: осознанный сон  будет возможно вызывать с помощью безвредных и не вызывающих зависимость
     relation: supports
   independence:
@@ -673,11 +673,11 @@ findings:
   design: n/a
   evidence:
   - source: mot-doi-current-biology
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
     quote: а сны будут фиксироваться не ученым со слов рассказчика-сновидца, а новейшей
     relation: supports
   - source: mot-doi-current-biology
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:25
     quote: Сегодня момент начала осознанного сна фиксирует аппаратура, так же как и изменения в физиологических параметрах
     relation: supports
   independence:
@@ -725,11 +725,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
     quote: далеко не каждая лаборатория без поддержки из вне может себе позволить приобрести оборудование
     relation: supports
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
     quote: И именно тут и возникает альянс науки и мира финансов
     relation: supports
   independence:
@@ -779,7 +779,7 @@ findings:
   design: n/a
   evidence:
   - source: mot-soc-ecol-page
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:17
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
     quote: стартует новое исследование разработанных и успешно применяемых
     relation: supports
   independence:
@@ -832,12 +832,12 @@ findings:
   design: n/a
   evidence:
   - source: mot-laberge
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:21
     quote: с восьмидесятых годов двадцатого века ученый физиолог Stephen LaBerge не только активно исследует феномен осознанного
       сна
     relation: supports
   - source: mot-laberge
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:21
     quote: уже несколько версий прибора, который, как утверждают его создатели, поможет погрузиться в осознанный сон
     relation: supports
   independence:
@@ -885,7 +885,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:19
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:21
     quote: Кем и в силу каких причин финансируется производство этих необычных гаджетов?
     relation: supports
   independence:
@@ -933,7 +933,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:25
     quote: есть некая часть информации, недоступная и, возможно, тщательно охраняемая от любопытства публики
     relation: supports
   independence:
@@ -989,7 +989,7 @@ findings:
   design: n/a
   evidence:
   - source: mot-literature-implicit
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:25
     quote: сегодня, благодаря последним результатам исследований осознанного сна неудержимо переходит в разряд сомнительных
       и уязвимых
     relation: supports
@@ -1042,11 +1042,11 @@ findings:
   design: n/a
   evidence:
   - source: mot-literature-implicit
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:25
     quote: Ведь уже сегодня ученые говорят о том, что возможен одновременный осознанный сон двух и более людей
     relation: supports
   - source: mot-literature-implicit
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:23
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:25
     quote: Новейшие цифровые технологии в теории позволят безошибочно фиксировать тот момент, когда происходит
     relation: supports
   independence:
@@ -1098,7 +1098,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:25
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:27
     quote: Осознанный сон, не является ли этот термин новым названием для феномена, давно известного в различных мистических
       практиках?
     relation: supports
@@ -1149,11 +1149,11 @@ findings:
   design: n/a
   evidence:
   - source: mot-devereux-book
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:27
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:29
     quote: проводит параллель между осознанным сном и мистическими практиками шаманизма
     relation: supports
   - source: mot-devereux-book
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:27
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:29
     quote: Шаманизм и тайные законы
     relation: supports
   independence:
@@ -1201,7 +1201,7 @@ findings:
   design: n/a
   evidence:
   - source: mot-literature-implicit
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:29
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:31
     quote: нередко сопряжен с ощущением выхода из собственного тела
     relation: supports
   independence:
@@ -1253,7 +1253,7 @@ findings:
   design: n/a
   evidence:
   - source: mot-literature-implicit
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:29
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:31
     quote: рассказывали с удивительной точностью о том, как например, выйдя из своего тела, они по своей воле оказывались
       в соседнем помещении, где до эксперимента они никогда ранее не были
     relation: supports
@@ -1305,7 +1305,7 @@ findings:
   design: n/a
   evidence:
   - source: mot-literature-implicit
-    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:29
+    locator: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:31
     quote: Такие данные дают возможность предполагать, что для человека возможно в состояние осознанного сна нечто большее,
       чем простое понимание того, что он спит
     relation: supports

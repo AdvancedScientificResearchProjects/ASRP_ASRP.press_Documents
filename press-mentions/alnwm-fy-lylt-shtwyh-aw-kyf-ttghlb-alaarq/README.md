@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Sleep in a Winter Night, or How to Beat Insomnia
-*2022-12-21 — Московская правда (mospravda.ru)*
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Московская правда (mospravda.ru) · Published / Дата: 2022-12-21 · Original / Оригинал: [https://mospravda.ru/2022/12/21/667657/](https://mospravda.ru/2022/12/21/667657/) · Archived copy / Архивная копия: [https://web.archive.org/web/20250623093944/https://mospravda.ru/2022/12/21/667657/](https://web.archive.org/web/20250623093944/https://mospravda.ru/2022/12/21/667657/). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 **Original source:** [https://mospravda.ru/2022/12/21/667657/](https://mospravda.ru/2022/12/21/667657/) (confirmed)
 
