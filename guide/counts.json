@@ -1,0 +1,116 @@
+{
+ "as_of": "2026-12-14",
+ "by_outlet": {
+  "1prime.ru": 2,
+  "argumenti.ru": 1,
+  "asrp.media": 2,
+  "astanahub.com": 2,
+  "braintools.ru": 1,
+  "decornews.ru": 1,
+  "digital-report.ru": 2,
+  "dzen.ru": 1,
+  "en.wikipedia.org": 1,
+  "forbes.ru": 1,
+  "get-investor.ru": 1,
+  "habr.com": 7,
+  "hoff.ru": 1,
+  "iz.ru": 1,
+  "kp.ru": 1,
+  "linkedin.com": 1,
+  "medzdrav.info": 2,
+  "mospravda.ru": 3,
+  "not-found": 5,
+  "oatext.com": 1,
+  "osnmedia.ru": 1,
+  "panor.ru": 2,
+  "postnews.ru": 1,
+  "qje.su": 1,
+  "ria.ru": 1,
+  "rzd-partner.ru": 1,
+  "samara.aif.ru": 7,
+  "severpost.ru": 1,
+  "tproger.ru": 7,
+  "youtube.com": 2
+ },
+ "by_year": {
+  "2021": 7,
+  "2022": 7,
+  "2023": 15,
+  "2024": 12,
+  "2025": 15,
+  "2026": 4
+ },
+ "date_first": "2021-08-10",
+ "date_last": "2026-09-10",
+ "full_text": 28,
+ "generator": "tools/showcase/build_pages.py",
+ "images": 24,
+ "initiated_by_asrp": 18,
+ "k": {
+  "basis": {
+   "own-text": 549,
+   "study-text": 326
+  },
+  "claims": 48,
+  "claims_hold": 29,
+  "claims_open": 19,
+  "core": 161,
+  "data_as_of": "2026-12-14",
+  "documents": 55,
+  "evidence_level": {
+   "E0": 684,
+   "E1": 191,
+   "E2": 0,
+   "E3": 0,
+   "E4": 0
+  },
+  "findings": 875,
+  "links_research": 0,
+  "links_research_by_relation": {},
+  "pieces_without_record": 6,
+  "record_status": {
+   "open": 177,
+   "proven": 411,
+   "stated": 287
+  },
+  "rests_on": {
+   "explicit": 85,
+   "implicit": 116,
+   "mixed": 9,
+   "named": 116,
+   "self": 549
+  },
+  "runs": 23,
+  "source_resolution": {
+   "probable": 31,
+   "resolved": 84,
+   "unresolved": 73
+  },
+  "sources": 188
+ },
+ "metadata_only": 33,
+ "not_registered": [],
+ "outlets_confirmed": 29,
+ "pieces": 61,
+ "pieces_with_images": 8,
+ "registered": 61,
+ "registered_before_2026_12": 61,
+ "russian_only": 5,
+ "shared_urls": [
+  "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya"
+ ],
+ "status": {
+  "live": 51,
+  "not-found": 5,
+  "unverified": 5
+ },
+ "translated_en_es_de": 23,
+ "undated": [
+  "camerton-wikipedia"
+ ],
+ "year_only": [
+  "awakening-art-through-lucid-dreams-and-new-technologies",
+  "creative-awakening-art-through-lucid-dreams-new-technologies-en"
+ ],
+ "years": "2021–2026"
+}
