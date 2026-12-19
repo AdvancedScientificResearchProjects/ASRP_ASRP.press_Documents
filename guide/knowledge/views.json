@@ -865,8 +865,8 @@
    "outlet": "en.wikipedia.org",
    "link": "live",
    "byline_asrp": "no",
-   "thesis_en": "An encyclopedia article describes CAMERTON as a Russian vehicle tracking system and credits an enterprise called 'Advanced Scientific - Research Projects' in St. Petersburg; the link to ASRP is unconfirmed.",
-   "thesis_ru": "Статья энциклопедии описывает CAMERTON как российскую систему слежения за автомобилями и приписывает её предприятию «Advanced Scientific - Research Projects» в Санкт-Петербурге; связь с ASRP не подтверждена.",
+   "thesis_en": "An encyclopedia article describes CAMERTON as a Russian vehicle tracking system and credits an enterprise called 'Advanced Scientific - Research Projects' in St. Petersburg; the ASRP owner confirmed on 2026-12-19 that this enterprise is ASRP.",
+   "thesis_ru": "Статья энциклопедии описывает CAMERTON как российскую систему слежения за автомобилями и приписывает её предприятию «Advanced Scientific - Research Projects» в Санкт-Петербурге; владелец ASRP подтвердил 2026-12-19, что это предприятие — ASRP.",
    "top_level": "E0",
    "research": []
   }
@@ -3016,8 +3016,8 @@
    "E1": 0,
    "E2plus": 0,
    "proven": 0,
-   "stated": 1,
-   "open": 1,
+   "stated": 2,
+   "open": 0,
    "refuted": 0
   }
  ],
@@ -3111,12 +3111,6 @@
    {
     "doc": "building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems",
     "finding": "f-pm-building-ai-agent-infras-ec70-client",
-    "status": "open",
-    "relation": "supports"
-   },
-   {
-    "doc": "camerton-wikipedia",
-    "finding": "f-pm-camerton-wikipedia-6822-developer",
     "status": "open",
     "relation": "supports"
    },
@@ -3523,7 +3517,7 @@
    "E0": 2,
    "E1": 0,
    "E2plus": 0,
-   "open": 1,
+   "open": 0,
    "findings": [
     "f-pm-camerton-wikipedia-6822-developer",
     "f-pm-camerton-wikipedia-6822-definition"

@@ -8,7 +8,7 @@
 
 # Catalog of pieces
 
-All 61 folders of `press-mentions/` with a `meta.yaml`, oldest first: 36 third-party pieces and 25 ASRP publications. Status is the piece's own `status:` as of 2026-12-14 (live: the original page opened at the last check; not found: the original could not be resolved; not checked yet: no original link has been matched). Pieces whose original was not found and whose outlet is unknown show **Archived text — no publisher page found** in place of the outlet. ASRP publications are tagged “ASRP publication (ASRP's own channel)” or “By an ASRP author on a third-party platform (not independent editorial coverage)” (from the site or ASRP account of the original link). Nothing here is typed by hand.
+All 61 folders of `press-mentions/` with a `meta.yaml`, oldest first: 36 third-party pieces and 25 ASRP publications. Status is the piece's own `status:` as of 2026-12-19 (live: the original page opened at the last check; not found: the original could not be resolved; not checked yet: no original link has been matched). Pieces whose original was not found and whose outlet is unknown show **Archived text — no publisher page found** in place of the outlet. ASRP publications are tagged “ASRP publication (ASRP's own channel)” or “By an ASRP author on a third-party platform (not independent editorial coverage)” (from the site or ASRP account of the original link). Nothing here is typed by hand.
 
 **Years:** [2021](#2021) · [2022](#2022) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026) · [No date](#no-date)
 

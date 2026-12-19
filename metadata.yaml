@@ -28,7 +28,7 @@ third_party_label_ru: "Материал третьего лица, привод�
 language: [en, ru]            # hub-level prose; per-article bodies carry ru/en/es/de
 languages_per_article: [ru, en, es, de]
 
-as_of: "2026-12-14"             # latest link check recorded in the entries' status_note
+as_of: "2026-12-19"             # latest link check recorded in the entries' status_note
 date_range:
   start: "2021-08-10"
   end: "2026-09-10"
@@ -101,7 +101,7 @@ registry:
   machine_index: "press-mentions/meta.yaml"
   entries_glob: "press-mentions/*/meta.yaml"
 
-last_updated: "2026-12-14"
+last_updated: "2026-12-19"
 
 # uniform passport keys shared by ASRP repositories
 memory_path: sources/press

@@ -1,6 +1,6 @@
 {
  "archive_copy_linked": 39,
- "as_of": "2026-12-14",
+ "as_of": "2026-12-19",
  "attribution": {
   "asrp-publication": 25,
   "third-party": 36
@@ -114,9 +114,9 @@
   },
   "pieces_without_record": 6,
   "record_status": {
-   "open": 177,
+   "open": 176,
    "proven": 411,
-   "stated": 287
+   "stated": 288
   },
   "rests_on": {
    "explicit": 85,
@@ -138,8 +138,8 @@
   "third-party": 36
  },
  "live_match": {
-  "confirmed": 41,
-  "not_verified": 8,
+  "confirmed": 42,
+  "not_verified": 7,
   "probable": 2
  },
  "metadata_only": 33,

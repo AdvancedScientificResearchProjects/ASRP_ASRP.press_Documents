@@ -74,7 +74,7 @@
 - **2026-02-28** · [Как запускать LLM локально с LM Studio: Полное руководство 2026](../../press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/)<br>Издание: habr.com · ссылка `live` · наивысший уровень E0<br>Руководство технического директора ASRP по локальному запуску LLM в LM Studio подаёт это как часть его рабочего процесса в ASRP и говорит, что исследовательские проекты ASRP могут свободно использовать LM Studio для разработки и внутренних развёртываний.<br>Связи с исследованиями: нет
 - **2026-02-28** · [Как запускать LLM локально с LM Studio: Полное руководство 2026](../../press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/)<br>Издание: braintools.ru · ссылка `live` · наивысший уровень E0<br>Руководство технического директора ASRP по локальному запуску LLM в LM Studio подаёт это как часть его рабочего процесса в ASRP и говорит, что исследовательские проекты ASRP могут свободно использовать LM Studio для разработки и внутренних развёртываний.<br>Связи с исследованиями: нет
 - **2026-09-10** · [Как обустроить веранду или террасу в частном доме: идеи по оформлению с фото](../../press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/)<br>Издание: hoff.ru · ссылка `live` · наивысший уровень E0<br>Блог розничной сети о верандах говорит, что, по исследованиям ASRP, опубликованным в издании «Brain Nreves», красный свет нормализует биоритмы и благотворно влияет на нервную систему человека.<br>Связи с исследованиями: same_topic → banchenko-dream-research: не публично
-- **None** · [CAMERTON (Википедия)](../../press-mentions/camerton-wikipedia/)<br>Издание: en.wikipedia.org · ссылка `live` · наивысший уровень E0<br>Статья энциклопедии описывает CAMERTON как российскую систему слежения за автомобилями и приписывает её предприятию «Advanced Scientific - Research Projects» в Санкт-Петербурге; связь с ASRP не подтверждена.<br>Связи с исследованиями: нет
+- **None** · [CAMERTON (Википедия)](../../press-mentions/camerton-wikipedia/)<br>Издание: en.wikipedia.org · ссылка `live` · наивысший уровень E0<br>Статья энциклопедии описывает CAMERTON как российскую систему слежения за автомобилями и приписывает её предприятию «Advanced Scientific - Research Projects» в Санкт-Петербурге; владелец ASRP подтвердил 2026-12-19, что это предприятие — ASRP.<br>Связи с исследованиями: нет
 
 <a id="claims"></a>
 
@@ -212,7 +212,7 @@
 | 2026-02-28<br>[Как запускать LLM локально с LM Studio: Полное руководство 2026](../../press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/) | 3 (0)<br>3 / 0 / 0<br>0 / 2 / 1 |
 | 2026-02-28<br>[Как запускать LLM локально с LM Studio: Полное руководство 2026](../../press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/) | 3 (0)<br>3 / 0 / 0<br>0 / 2 / 1 |
 | 2026-09-10<br>[Как обустроить веранду или террасу в частном доме: идеи по оформлению с фото](../../press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/) | 1 (0)<br>1 / 0 / 0<br>0 / 0 / 1 |
-| None<br>[CAMERTON (Википедия)](../../press-mentions/camerton-wikipedia/) | 2 (0)<br>2 / 0 / 0<br>0 / 1 / 1 |
+| None<br>[CAMERTON (Википедия)](../../press-mentions/camerton-wikipedia/) | 2 (0)<br>2 / 0 / 0<br>0 / 2 / 0 |
 
 <a id="tens"></a>
 
@@ -233,7 +233,7 @@
 
 Опровергнутых выводов нет, поэтому ничто на них не опирается.
 
-Тезисов, опирающихся на вывод, который проверка оставила `open`: 23. Такой материал говорит больше, чем показывают цитаты.
+Тезисов, опирающихся на вывод, который проверка оставила `open`: 22. Такой материал говорит больше, чем показывают цитаты.
 
 | Материал | Вывод · статус · роль |
 |---|---|
@@ -241,7 +241,6 @@
 | [#ASRPmedia Осознанные сновидения, методы индукции, эффективность применения рекомендации.](../../press-mentions/asrpmedia-lucid-dreaming-induction-video/) | `f-pm-asrpmedia-lucid-dreaming-987c-potential`<br>open · supports |
 | [Пробуждение Искусства: творчество через осознанные сны и новые технологии](../../press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/) | `f-pm-awakening-art-through-lu-ad52-method`<br>open · supports |
 | [Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../../press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/) | `f-pm-building-ai-agent-infras-ec70-client`<br>open · supports |
-| [CAMERTON (Википедия)](../../press-mentions/camerton-wikipedia/) | `f-pm-camerton-wikipedia-6822-developer`<br>open · supports |
 | [Творческое пробуждение: искусство через осознанные сны и новые технологии](../../press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/) | `f-pm-creative-awakening-art-t-2cf6-method`<br>open · supports |
 | [Частые ошибки проектирования дизайна интерьера](../../press-mentions/frequent-interior-design-mistakes/) | `f-pm-frequent-interior-design-2943-attribution`<br>open · supports |
 | [Частые ошибки проектирования дизайна интерьера](../../press-mentions/frequent-interior-design-mistakes/) | `f-pm-frequent-interior-design-2943-red-lamps`<br>open · supports |
@@ -296,7 +295,7 @@
 | [#ASRPmedia Осознанные сновидения, методы индукции, эффективность применения рекомендации.](../../press-mentions/asrpmedia-lucid-dreaming-induction-video/) | 2<br>2 / 0 / 0<br>1 |
 | [Пробуждение Искусства: творчество через осознанные сны и новые технологии](../../press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/) | 2<br>2 / 0 / 0<br>1 |
 | [Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../../press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/) | 2<br>2 / 0 / 0<br>1 |
-| [CAMERTON (Википедия)](../../press-mentions/camerton-wikipedia/) | 2<br>2 / 0 / 0<br>1 |
+| [CAMERTON (Википедия)](../../press-mentions/camerton-wikipedia/) | 2<br>2 / 0 / 0<br>0 |
 | [Творческое пробуждение: искусство через осознанные сны и новые технологии](../../press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/) | 1<br>1 / 0 / 0<br>1 |
 | [Docling в работе с текстами, языками и знаниями](../../press-mentions/docling-in-working-with-texts-languages-and-knowledge/) | 1<br>1 / 0 / 0<br>0 |
 | [Экономика сновидений. Как наши сны влияют на мировые рынки?](../../press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/) | 10<br>6 / 4 / 0<br>0 |

@@ -9,20 +9,20 @@ document:
   outlet: en.wikipedia.org
   url: https://en.wikipedia.org/wiki/CAMERTON
   byline_asrp: 'no'
-  asrp_role_en: Independent mention only if the named enterprise is ASRP, which is not confirmed (initiated_by unknown).
-  asrp_role_ru: Независимое упоминание, только если названное предприятие — ASRP, что не подтверждено (initiated_by unknown).
+  asrp_role_en: Mention of ASRP as the developer of CAMERTON; the ASRP owner confirmed on 2026-12-19 that the credited enterprise is ASRP (initiated_by unknown).
+  asrp_role_ru: Упоминание ASRP как разработчика CAMERTON; владелец ASRP подтвердил 2026-12-19, что названное предприятие — ASRP (initiated_by unknown).
   thesis_en: An encyclopedia article describes CAMERTON as a Russian vehicle tracking system and credits an enterprise called
-    'Advanced Scientific - Research Projects' in St. Petersburg; the link to ASRP is unconfirmed.
+    'Advanced Scientific - Research Projects' in St. Petersburg; the ASRP owner confirmed on 2026-12-19 that this enterprise is ASRP.
   thesis_ru: Статья энциклопедии описывает CAMERTON как российскую систему слежения за автомобилями и приписывает её предприятию
-    «Advanced Scientific - Research Projects» в Санкт-Петербурге; связь с ASRP не подтверждена.
+    «Advanced Scientific - Research Projects» в Санкт-Петербурге; владелец ASRP подтвердил 2026-12-19, что это предприятие — ASRP.
   rests_on:
   - finding: f-pm-camerton-wikipedia-6822-developer
     relation: supports
   - finding: f-pm-camerton-wikipedia-6822-definition
     relation: supports
-  source_base_en: The credit to the enterprise has no source in the quoted lines; two references of the article are by Denis
+  source_base_en: The credit to the enterprise has no source in the quoted lines (the identity rests on the owner's confirmation of 2026-12-19); two references of the article are by Denis
     Banchenko.
-  source_base_ru: У приписывания предприятию нет источника в цитируемых строках; две ссылки статьи — работы Дениса Банченко.
+  source_base_ru: У приписывания предприятию нет источника в цитируемых строках (тождество — по подтверждению владельца от 2026-12-19); две ссылки статьи — работы Дениса Банченко.
   author_en: null
   series: null
   shielding_en: null
@@ -31,9 +31,9 @@ document:
   links_research: []
   links_other_hubs: []
   open_questions_en:
-  - Is the 'enterprise in St. Petersburg' ASRP? ASRP LLC is registered in Florida; the identity is not confirmed.
+  - None on identity: confirmed by the ASRP owner on 2026-12-19. ASRP LLC is registered in Florida; the St. Petersburg credit is the article's wording.
   open_questions_ru:
-  - «Предприятие в Санкт-Петербурге» — это ASRP? ASRP LLC зарегистрирована во Флориде; тождество не подтверждено.
+  - По тождеству вопросов нет: подтверждено владельцем ASRP 2026-12-19. ASRP LLC зарегистрирована во Флориде; Санкт-Петербург — формулировка статьи.
   path: press-mentions/camerton-wikipedia
   verification:
     semantic: pass
