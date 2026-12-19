@@ -13,16 +13,6 @@
   },
   {
    "file": "README.md",
-   "text": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public",
-   "reason": "Private repository; a public page links no private repository."
-  },
-  {
-   "file": "README.md",
-   "text": "https://github.com/AdvancedScientificResearchProjects/asrp.memory",
-   "reason": "Private repository (the company knowledge base); a public page links no private repository."
-  },
-  {
-   "file": "README.md",
    "text": "https://github.com/AdvancedScientificResearchProjects/asrp.press",
    "reason": "Old name of this repository; replaced by https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents."
   },
@@ -40,16 +30,6 @@
    "file": "README.ru.md",
    "text": "https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study",
    "reason": "Старое имя; заменено на ASRP_UAP_Reverse_Engineering_Study."
-  },
-  {
-   "file": "README.ru.md",
-   "text": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public",
-   "reason": "Приватный репозиторий; публичная страница не ссылается на приватные репозитории."
-  },
-  {
-   "file": "README.ru.md",
-   "text": "https://github.com/AdvancedScientificResearchProjects/asrp.memory",
-   "reason": "Приватный репозиторий (база знаний компании); публичная страница не ссылается на приватные репозитории."
   },
   {
    "file": "README.ru.md",
@@ -78,13 +58,13 @@
   {
    "file": "README.md",
    "line": 4,
-   "text": "Passport: `asrp.press` · status `active` · classification `PUBLIC` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/press` · machine-readable: [`metadata.yaml`](./metadata.yaml)",
+   "text": "Passport: `asrp.press` · status `active` · classification `PUBLIC` · mounted in asrp.memory (private) at `sources/press` · machine-readable: [`metadata.yaml`](./metadata.yaml)",
    "reason": "Title in sentence case, one language per page. Passport line rewritten: the repository is now named ASRP_ASRP.press_Documents and the public page links no private repository (the old line linked the private company knowledge base)."
   },
   {
    "file": "README.ru.md",
    "line": 4,
-   "text": "Паспорт: `asrp.press` · status `active` · classification `PUBLIC` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/press` · machine-readable: [`metadata.yaml`](./metadata.yaml)",
+   "text": "Паспорт: `asrp.press` · status `active` · classification `PUBLIC` · mounted in asrp.memory (private) at `sources/press` · machine-readable: [`metadata.yaml`](./metadata.yaml)",
    "reason": "Заголовок в обычном регистре, один язык на страницу. Строка паспорта переписана: репозиторий теперь называется ASRP_ASRP.press_Documents, а публичная страница не ссылается на приватные репозитории (старая строка вела в приватную базу знаний компании)."
   },
   {
@@ -816,13 +796,13 @@
   {
    "file": "README.md",
    "line": 142,
-   "text": "[View](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public)",
+   "text": "View (private)",
    "reason": "Related repositories: old names replaced by the current ASRP_* names (checked with gh repo view); the private repository asrp-portfolio-public is no longer listed; the EN / RU markers are dropped."
   },
   {
    "file": "README.ru.md",
    "line": 142,
-   "text": "[Просмотр](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public)",
+   "text": "Просмотр (private)",
    "reason": "Связанные репозитории: старые имена заменены текущими ASRP_* (проверено gh repo view); приватный репозиторий asrp-portfolio-public больше не указан; маркеры EN / RU убраны."
   },
   {
