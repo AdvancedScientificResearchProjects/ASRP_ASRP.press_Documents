@@ -192,15 +192,21 @@ PATENTS = [
 ]
 # Public ASRP repositories this archive links (checked with `gh repo view --json visibility`: PUBLIC, 2026-12-19).
 # Private ones are not listed; their names are never linked from a public page.
-ECOSYSTEM = [
-    ("ASRP_Research_Hub", "The registry of ASRP studies, publications and patent applications; its JSON-LD names ASRP by the same ROR id as `data/press.jsonld`, so the two graphs join",
-     "Реестр исследований, публикаций и патентных заявок ASRP; его JSON-LD называет ASRP тем же ROR-идентификатором, что и `data/press.jsonld`, поэтому графы связываются"),
-    ("ASRP_Ecosystem_Marketing", "The ASRP ecosystem: directions, products and how they connect", "Экосистема ASRP: направления, продукты и их связи"),
-    ("ASRP_ASRP.media_Documents", "ASRP's own media channel asrp.media, the source of the first entries' Russian texts",
-     "Собственный медиаканал ASRP asrp.media, источник русских текстов первых записей"),
+ECOSYSTEM = [  # descriptions as on the Research Hub's README; the two study repositories were linked by the old README
+    ("ASRP_Research_Hub", "the registry of ASRP studies, publications and patent applications; its JSON-LD names ASRP by the same ROR id as `data/press.jsonld`, so the two graphs join",
+     "реестр исследований, публикаций и патентных заявок ASRP; его JSON-LD называет ASRP тем же ROR-идентификатором, что и `data/press.jsonld`, поэтому графы связываются"),
+    ("ASRP_Ecosystem_Marketing", "the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support",
+     "хаб экосистемы ASRP: что построила группа, на чём это основано, как стать партнёром или поддержать"),
+    ("ASRP_ASRP.media_Documents", "media catalogue, interviews, articles and research pieces about ASRP; asrp.media is also the source of the first entries' Russian texts",
+     "медиакаталог, интервью, статьи и исследовательские материалы об ASRP; asrp.media — и источник русских текстов первых записей"),
+    ("ASRP_Arcanum12th_Documents", "Arcanum 12th documents", "документы Arcanum 12th"),
     ("ASRP_UAP_Reverse_Engineering_Study", "UAP research hub", "Хаб исследований НАЯ"),
-    ("ASRP_Hyperbolic_Field_Agricultural_Study", "Hyperbolic-field plant and seed study", "Исследование влияния гиперболических полей на растения и семена"),
+    ("ASRP_Hyperbolic_Field_Agricultural_Study", "hyperbolic-field plant and seed study", "Исследование влияния гиперболических полей на растения и семена"),
 ]
+# Kazpatent status line of the patent table (in the fold at the foot of the README)
+PATENT_STATUS = ("Status (Kazpatent cabinet snapshot of 2026-07-14): applications at examination stages; no grant is documented. The international application PCT/KZ2026/000010 (ASRP.art) has been deemed withdrawn since 2026-05-12. The reply deadline on the ASRP.drift application passed on 2026-08-18; its current status is not confirmed.",
+                 "Состояние (снимок кабинета Казпатента на 2026-07-14): заявки на стадиях экспертизы; выдача патента ни по одной не подтверждена. Международная заявка PCT/KZ2026/000010 (ASRP.art) считается изъятой с 2026-05-12. Срок ответа по заявке ASRP.drift истёк 2026-08-18; её текущее состояние не подтверждено.")
+HUB_PATENTS = f"{ORG_URL}/ASRP_Research_Hub/blob/main/docs/patents/README.md"
 # The "Start here" table: (icon, EN label, EN line, RU label, RU line, EN target, RU target)
 START = [
     ("publications", "Catalog of all {n} entries", "By date: outlet, link status, what the archive keeps",
@@ -228,8 +234,16 @@ def anchor(a):
     return f'<a id="{a}"></a>'
 
 
-def anchors(key):
-    return "".join(anchor(a) for a in LEGACY[key])
+# Ids of the H3 headings these sections had until 2026-12 (tests/showcase/anchors.json): the sections are flat now,
+# the ids stay so inbound links still land. One list per language: GitHub derives the id from the heading text.
+FLAT = {"en": {"security": ["data-classification"], "ecosystem": ["related-repositories"], "patents": ["patent-applications"],
+               "contact": ["corporate-contact"]},
+        "ru": {"security": ["классификация-данных"], "ecosystem": ["связанные-репозитории"], "patents": ["патентные-заявки"],
+               "contact": ["корпоративные-контакты"]}}
+
+
+def anchors(key, lang=None):
+    return "".join(anchor(a) for a in LEGACY[key] + (FLAT[lang].get(key, []) if lang else []))
 
 
 def start_here(lang, f, up=""):
@@ -250,7 +264,7 @@ def lead_counts(f, lang):
         return (f"It holds {f['pieces']} entries dated {f['date_first']} to {f['date_last']}: {at['third-party']} pieces by other outlets and "
                 f"{at['asrp-publication']} ASRP publications; link to the original as of {f['as_of']}: {st['live']} live, {st['not-found']} not found, "
                 f"{st['unverified']} not checked yet — find any piece in the [catalog of all {f['pieces']} entries](guide/CATALOG.md).")
-    return (f"В нём записей: {f['pieces']}, с {f['date_first']} по {f['date_last']}: материалов других изданий — {at['third-party']}, публикаций ASRP — "
+    return (f"В нём {f['pieces']} {G.plural_ru(f['pieces'], 'запись', 'записи', 'записей')} с {f['date_first']} по {f['date_last']}: материалов других изданий — {at['third-party']}, публикаций ASRP — "
             f"{at['asrp-publication']}; ссылка на оригинал на {f['as_of']}: жива — {st['live']}, не найдена — {st['not-found']}, ещё не проверена — "
             f"{st['unverified']}; любой материал — в [каталоге всех записей ({f['pieces']})](guide/CATALOG.ru.md).")
 
@@ -279,10 +293,10 @@ def build_readme(lang, f):
     p = ["**English | [Русский](README.ru.md)**" if en else "**[English](README.md) | Русский**", ""]
     p += ["# ASRP press archive" if en else "# Архив прессы ASRP", "", anchors("top"), "", GEN_NOTE, ""]
     p.append("**Archive of third-party press coverage of ASRP (Advanced Scientific Research Projects) and of publications by ASRP authors, kept for the record.**" if en else
-             "**Архив сторонней прессы об ASRP (Advanced Scientific Research Projects) и публикаций авторов ASRP, хранимых для архива.**")
-    p += [lead_counts(f, lang), ""]
-    p.append("> **Third-party material, kept for the record.** Pieces by other outlets are kept as the outlet wrote them: where a piece states a fact about ASRP wrongly, its text is not corrected. Rights in each third-party piece stay with its outlet and author." if en else
-             "> **Материал третьего лица, приводится для архива.** Материалы других изданий хранятся так, как их написало издание: если материал неверно излагает факт об ASRP, его текст не исправляется. Права на каждый сторонний материал остаются у издания и автора.")
+             "**Архив сторонней прессы об ASRP (Advanced Scientific Research Projects) и публикаций авторов ASRP, собранных для архива.**")
+    p += ["", lead_counts(f, lang), ""]
+    p.append("> **Third-party material, kept for the record.** Pieces by other outlets are kept as the outlet wrote them: where a piece states a fact about ASRP wrongly, its text is not corrected. Rights in each third-party piece stay with its outlet and author. ASRP's own publications carry the label “ASRP publication” and are not independent coverage." if en else
+             "> **Материал третьего лица, приводится для архива.** Материалы других изданий хранятся так, как их написало издание: если материал неверно излагает факт об ASRP, его текст не исправляется. Права на каждый сторонний материал остаются у издания и автора. Собственные публикации ASRP помечены «Публикация ASRP» и не являются независимыми публикациями.")
     p += ["", '<div align="center">', fig("hero-banner", f, lang), "</div>", ""]
     p += ["<!-- asrp.memory:passport -->",
           f"> **Passport:** `{REPO}` · status `active` · classification `PUBLIC` · machine-readable: [`metadata.yaml`](./metadata.yaml) · [`data/press.jsonld`](data/press.jsonld)" if en else
@@ -299,7 +313,7 @@ def build_readme(lang, f):
         p.append(f"Pieces that name ASRP, its people or its research (lucid dreaming, sleep science, neurotechnology): {at['third-party']} by other outlets and "
                  f"{at['asrp-publication']} by ASRP people or on ASRP's own channels (`attribution` in each `meta.yaml`): {vn['asrp-channel']} on ASRP's own channels and "
                  f"{vn['asrp-author-platform']} by ASRP authors on third-party platforms, which are not independent editorial coverage. Neither kind is an ASRP research result. "
-                 f"They come from {f['outlets_confirmed']} sites, ASRP's own channels among them; for {st['not-found']} pieces the original outlet was not found ({f['no_publisher_page']} marked “{P.NO_PUBLISHER_LABEL[0]}”). "
+                 f"They come from {f['outlets_confirmed']} sites, ASRP's own channels among them; for {st['not-found']} pieces the original outlet was not found ({'each' if f['no_publisher_page'] == st['not-found'] else f"{f['no_publisher_page']}"} marked “{P.NO_PUBLISHER_LABEL[0]}”). "
                  + (f"{yo} entries give only the year and {ud} has no date. " if (yo or ud) else "")
                  + f"Every number on this page is computed from the files by `{GEN}`.")
         p.append("")
@@ -311,11 +325,11 @@ def build_readme(lang, f):
         p.append(f"Материалы, где названы ASRP, её люди или её исследования (осознанные сновидения, сомнология, нейротехнологии): {at['third-party']} — других изданий, "
                  f"{at['asrp-publication']} — людей ASRP или собственных каналов ASRP (поле `attribution` в каждом `meta.yaml`): на собственных каналах ASRP — {vn['asrp-channel']}, "
                  f"авторов ASRP на сторонних платформах — {vn['asrp-author-platform']}; последние не являются независимыми редакционными публикациями. Ни те, ни другие не являются результатами исследований ASRP. "
-                 f"Они взяты с сайтов ({f['outlets_confirmed']}), среди них и собственные каналы ASRP; для {st['not-found']} материалов оригинальное издание не найдено (помечены «{P.NO_PUBLISHER_LABEL[1]}»: {f['no_publisher_page']}). "
+                 f"Они взяты с {f['outlets_confirmed']} сайтов, среди них и собственные каналы ASRP; для {st['not-found']} материалов оригинальное издание не найдено ({'все помечены' if f['no_publisher_page'] == st['not-found'] else f"помечены: {f['no_publisher_page']}"} «{P.NO_PUBLISHER_LABEL[1]}»). "
                  + (f"У {yo} записей указан только год, у {ud} даты нет. " if (yo or ud) else "")
                  + f"Каждое число на этой странице вычислено по файлам скриптом `{GEN}`.")
         p.append("")
-        p.append("**Зачем этот архив.** Ссылки в прессе гниют. Каждая запись хранит метаданные материала, ссылку на оригинал и, если он есть в архиве, текст — "
+        p.append("**Зачем этот архив.** Ссылки на публикации со временем перестают открываться. Каждая запись хранит метаданные материала, ссылку на оригинал и, если он есть в архиве, текст — "
                  "независимо от того, открывается ли оригинал. Русские тексты первых записей взяты из базы данных собственного сайта ASRP asrp.media (2026-07-09); "
                  "ссылки проверены веб-поиском 2026-07-10 и последующими проходами, их даты — в каждом `meta.yaml`. Тексты на английском, испанском и немецком — машинные переводы. "
                  "Это архив, а не экспериментальное исследование: протоколов и результатов здесь нет.")
@@ -370,25 +384,73 @@ def build_readme(lang, f):
                  "Дерево папок и все страницы: [guide/README.ru.md](guide/README.ru.md).")
     p.append("")
 
-    # -- security
-    p += [f"## {T[5]}", "", anchors("security"), ""]
-    p += [heading(118, lang, 3), "", classification(lang), ""]
-    p.append("> **Note:** All content in this archive is **PUBLIC**: it reproduces press that was already published, and pieces ASRP published itself. No private personal contact information of journalists or sources is stored beyond public bylines." if en else
-             "> **Примечание:** всё содержимое этого архива относится к уровню **ПУБЛИЧНЫЙ**: он воспроизводит уже опубликованную прессу и материалы, которые опубликовала сама ASRP. Частная контактная информация журналистов или источников не хранится сверх публичных подписей авторов.")
-    p.append("")
-    p.append(f"Removal requests and reports: [SECURITY{sfx}.md](SECURITY{sfx}.md)." if en else f"Запросы на удаление и сообщения: [SECURITY{sfx}.md](SECURITY{sfx}.md).")
+    # -- security (the hub's form: one pointer; the old classification table is in the fold at the foot)
+    p += [f"## {T[5]}", "", anchors("security", lang), ""]
+    if en:
+        p.append(f"How to report a problem or ask for a removal, and what never enters this repository: [SECURITY.md](SECURITY.md). "
+                 "All content in this archive is **PUBLIC**: it reproduces press that was already published, and pieces ASRP published itself. "
+                 "No private personal contact information of journalists or sources is stored beyond public bylines.")
+    else:
+        p.append(f"Как сообщить о проблеме или попросить удалить материал и что никогда не попадает в этот репозиторий: [SECURITY.ru.md](SECURITY.ru.md). "
+                 "Всё содержимое этого архива относится к уровню **ПУБЛИЧНЫЙ**: он воспроизводит уже опубликованную прессу и материалы, которые опубликовала сама ASRP. "
+                 "Частная контактная информация журналистов или источников не хранится сверх публичных подписей авторов.")
     p.append("")
 
-    # -- ecosystem
-    p += [f"## {T[6]}", "", anchors("ecosystem"), ""]
-    p += [heading(136, lang, 3), ""]
+    # -- ecosystem (the hub's list of public ASRP repositories, plus the study repositories the old README linked)
+    p += [f"## {T[6]}", "", anchors("ecosystem", lang), ""]
+    p.append("Machine-readable links to the ASRP ecosystem: [`.asrp/project.yaml`](.asrp/project.yaml). Public ASRP repositories:" if en else
+             "Машиночитаемые ссылки на экосистему ASRP: [`.asrp/project.yaml`](.asrp/project.yaml). Публичные репозитории ASRP:")
+    p.append("")
     p += [f"- [{r}]({ORG_URL}/{r}): {a if en else b}" for r, a, b in ECOSYSTEM]  # a list: the long names do not fit a phone table
     p.append(f"- [{REPO}]({ORG_URL}/{REPO}): {'Press archive (this repository)' if en else 'Архив прессы (этот репозиторий)'}")
     p.append("")
     p.append(f"All of them belong to the [AdvancedScientificResearchProjects]({ORG_URL}) organization on GitHub. Other ASRP repositories (research studies, hubs, knowledge bases) exist there; those that are private are not listed here. No private repository is implied to be open." if en else
              f"Все они принадлежат организации [AdvancedScientificResearchProjects]({ORG_URL}) на GitHub. Там есть и другие репозитории ASRP (исследования, хабы, базы знаний); приватные здесь не перечислены. Ни один приватный репозиторий не выдаётся за открытый.")
     p.append("")
-    p += ["### Patent applications" if en else "### Патентные заявки", "", anchors("patents"), ""]
+    p.append(anchors("patents", lang))
+    p.append(f"**Patent applications.** This press archive is not the subject of any patent application. The patent applications related to ASRP research, and the studies they rest on, are listed in the Research Hub: [Patent applications]({HUB_PATENTS}); they are applications, not granted patents. The table that stood here is in the fold at the foot of this page." if en else
+             f"**Патентные заявки.** Этот архив прессы не является предметом патентной заявки. Патентные заявки, связанные с исследованиями ASRP, и исследования, на которые они опираются, перечислены в научном хабе: [Патентные заявки]({HUB_PATENTS}); это заявки, а не выданные патенты. Таблица, что стояла здесь, — в свёрнутом блоке внизу страницы.")
+    p.append("")
+
+    # -- licence (files: LICENSE, LICENSE-code; NOTICE.md and the per-entry labels are written by tools/attribution.py)
+    p += [f"## {T[7]}", ""]
+    if en:
+        p.append("**Licence:** ASRP's own texts, metadata, indexes and README files: [CC BY 4.0](LICENSE) · code (`scripts/`, `tools/`, `tests/`): [MIT](LICENSE-code) · "
+                 f"third-party material: not licensed by ASRP, rights stay with each author and outlet ([NOTICE.md](NOTICE.md) lists the {at['third-party']} third-party entries and the {at['asrp-publication']} ASRP publications) · "
+                 "how to cite: [`CITATION.cff`](CITATION.cff).")
+        p.append("")
+        p.append("Copyright (c) 2021-2026 Advanced Scientific Research Projects LLC. Rights holders: write to info@asrp.tech (see NOTICE.md).")
+    else:
+        p.append("**Лицензия:** собственные тексты ASRP, метаданные, индексы и README — [CC BY 4.0](LICENSE) · код (`scripts/`, `tools/`, `tests/`) — [MIT](LICENSE-code) · "
+                 f"материалы третьих лиц ASRP не лицензирует, права остаются у авторов и изданий (в [NOTICE.md](NOTICE.md) — записи третьих лиц ({at['third-party']}) и публикации ASRP ({at['asrp-publication']})) · "
+                 "как цитировать: [`CITATION.cff`](CITATION.cff).")
+        p.append("")
+        p.append("Авторские права (c) 2021-2026 принадлежат Advanced Scientific Research Projects LLC. Правообладателям: пишите на info@asrp.tech (см. NOTICE.md).")
+    p.append("")
+
+    # -- contact (the hub's four-row table)
+    p += [f"## {T[8]}", "", anchors("contact", lang), ""]
+    p += ["| Field | Value |" if en else "| Поле | Значение |", "|---|---|"]
+    if en:
+        p += ["| **Organization** | Advanced Scientific Research Projects LLC (ASRP LLC), Florida, USA |",
+              "| **In Kazakhstan** | ТОО «Перспективные научно-исследовательские разработки» (ТОО ПНИР), Republic of Kazakhstan: the address for patent correspondence |",
+              "| **Website** | [asrp.tech](https://asrp.tech) |",
+              f"| **E-mail** | info@asrp.tech — security issues and removal requests: see [SECURITY.md](SECURITY.md) |"]
+    else:
+        p += ["| **Организация** | Advanced Scientific Research Projects LLC (ASRP LLC), штат Флорида, США |",
+              "| **В Казахстане** | ТОО «Перспективные научно-исследовательские разработки» (ТОО ПНИР), Республика Казахстан: адрес для патентной корреспонденции |",
+              "| **Сайт** | [asrp.tech](https://asrp.tech) |",
+              f"| **Эл. почта** | info@asrp.tech — уязвимости и просьбы об удалении: см. [SECURITY.ru.md](SECURITY.ru.md) |"]
+    p.append("")
+
+    # -- fold: what the previous README said in these sections, word for word (verify_no_loss H7 keeps every old
+    #    segment on the page); the full previous page: archive/
+    p += ["<details><summary>" + ("From the previous README: data classification, contact purposes, patent applications" if en else
+                                  "Из прежнего README: классификация данных, назначение контактов, патентные заявки") + "</summary>", ""]
+    p += [f"**{half(lines(118, 118)[0].lstrip('# '), lang)}**", "", classification(lang), ""]
+    p += [f"**{half(lines(136, 136)[0].lstrip('# '), lang)}**: " + ("the list is in [ASRP ecosystem](#asrp-ecosystem)." if en else "список — в разделе [Экосистема ASRP](#экосистема-asrp)."), ""]
+    p += [f"**{'Corporate contact: purposes' if en else 'Корпоративные контакты: назначение'}**", "", carry(188, 194, lang), ""]
+    p += [f"**{'Patent applications' if en else 'Патентные заявки'}**", ""]
     p.append("This press archive is not the subject of any patent application: it is a record of media coverage. The table lists patent applications related to ASRP research, for cross-reference only. The applicants are individuals (the inventors); no assignment to an ASRP company is documented." if en else
              "Этот архив прессы не является предметом патентной заявки: это запись освещения в СМИ. В таблице — патентные заявки, связанные с исследованиями ASRP, только для перекрёстной ссылки. Заявители — физические лица (изобретатели); передача прав компании ASRP документами не оформлена.")
     p.append("")
@@ -398,49 +460,20 @@ def build_readme(lang, f):
         link = f"<br>[{'Applicant’s repository: ' if en else 'Репозиторий заявителя: '}{short}]({url})" if url else ""
         p.append(f"| **{name}** | {a}{link} |")
     p.append("")
-    p.append("Status (Kazpatent cabinet snapshot of 2026-07-14): applications at examination stages; no grant is documented. The international application PCT/KZ2026/000010 (ASRP.art) has been deemed withdrawn since 2026-05-12. The reply deadline on the ASRP.drift application passed on 2026-08-18; its current status is not confirmed." if en else
-             "Состояние (снимок кабинета Казпатента на 2026-07-14): заявки на стадиях экспертизы; выдача патента ни по одной не подтверждена. Международная заявка PCT/KZ2026/000010 (ASRP.art) считается изъятой с 2026-05-12. Срок ответа по заявке ASRP.drift истёк 2026-08-18; её текущее состояние не подтверждено.")
-    p.append("")
+    p.append(PATENT_STATUS[0] if en else PATENT_STATUS[1])
+    p += ["", ("The whole previous page: [archive/](archive/)." if en else "Прежняя страница целиком: [archive/](archive/)."), "", "</details>", ""]
 
-    # -- licence (files: LICENSE, LICENSE-code; NOTICE.md and the per-entry labels are written by tools/attribution.py)
-    p += [f"## {T[7]}", ""]
+    # -- foot (the hub's: a rule, then one line; the old "How this page is built" / "Navigation index" anchors stay)
+    p += ["---", ""]
+    foot_ids = "".join(anchor(a) for _, a in NAV[lang][9:]) + anchors("nav")
     if en:
-        p.append("ASRP's own texts, metadata, indexes and README files are licensed under [CC BY 4.0](LICENSE); the code (`scripts/`, `tools/`, `tests/`) under [MIT](LICENSE-code). "
-                 f"Third-party press material is not licensed by ASRP: rights stay with each author and outlet. [NOTICE.md](NOTICE.md) lists the {at['third-party']} third-party entries and the {at['asrp-publication']} ASRP publications. "
-                 "Each entry page and each article file opens with its label, “Third-party material, kept for the record” or “ASRP publication”, with outlet, author where recorded, date, original link and archived copy where recorded; every machine translation is labelled as such. "
-                 "Copyright (c) 2021-2026 Advanced Scientific Research Projects LLC. Rights holders: write to info@asrp.tech (see NOTICE.md).")
+        p.append(foot_ids + f"**Last updated:** {f['as_of']} · [↑ Back to top](#asrp-press-archive) · [Catalog](guide/CATALOG.md) · "
+                 "[Site map and how this page is built](guide/README.md) · [Русский](README.ru.md)")
+        p += ["", "**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)"]
     else:
-        p.append("Собственные тексты ASRP, метаданные, индексы и README распространяются по лицензии [CC BY 4.0](LICENSE); код (`scripts/`, `tools/`, `tests/`) — по лицензии [MIT](LICENSE-code). "
-                 f"Материалы третьих лиц ASRP не лицензирует: права остаются у авторов и изданий. В [NOTICE.md](NOTICE.md) перечислены записи третьих лиц ({at['third-party']}) и публикации ASRP ({at['asrp-publication']}). "
-                 "Страница каждой записи и каждый файл статьи начинаются с метки «Материал третьего лица, приводится для архива» или «Публикация ASRP», с изданием, автором (если записан), датой, ссылкой на оригинал и архивной копией (если записана); каждый машинный перевод помечен. "
-                 "Авторские права (c) 2021-2026 принадлежат Advanced Scientific Research Projects LLC. Правообладателям: пишите на info@asrp.tech (см. NOTICE.md).")
-    p.append("")
-
-    # -- contact
-    p += [f"## {T[8]}", "", anchors("contact"), ""]
-    p += ["### Corporate contact" if en else "### Корпоративные контакты", ""]
-    p += ["| Field | Value |" if en else "| Поле | Значение |", "|---|---|"]
-    if en:
-        p += ["| **Organization** | Advanced Scientific Research Projects LLC (Florida, USA) |",
-              "| **Address for patent correspondence** | ТОО «Перспективные научно-исследовательские разработки» (a limited liability partnership in the Republic of Kazakhstan) |"]
-    else:
-        p += ["| **Организация** | Advanced Scientific Research Projects LLC (штат Флорида, США) |",
-              "| **Адрес для патентной корреспонденции** | ТОО «Перспективные научно-исследовательские разработки» (Республика Казахстан) |"]
-    p.append(carry(185, 186, lang))
-    p.append("")
-    p.append(carry(188, 194, lang))
-    p.append("")
-    p.append(f"**{'Last updated' if en else 'Последнее обновление'}:** {f['as_of']}")
-    p.append("")
-
-    # -- foot: "How this page is built" and the "Navigation index" live on the site map; their anchors stay here
-    p += ["---", "", "".join(anchor(a) for _, a in NAV[lang][9:]) + anchors("nav"), ""]
-    if en:
-        p.append("**How this page is built** and the **navigation index** of the previous README: [guide/README.md](guide/README.md). "
-                 "[↑ Back to top](#asrp-press-archive) · [Catalog](guide/CATALOG.md) · [Русский](README.ru.md)")
-    else:
-        p.append("**Как собрана эта страница** и **навигационный индекс** прежнего README: [guide/README.ru.md](guide/README.ru.md). "
-                 "[↑ Наверх](#архив-прессы-asrp) · [Каталог](guide/CATALOG.ru.md) · [English](README.md)")
+        p.append(foot_ids + f"**Последнее обновление:** {f['as_of']} · [↑ Наверх](#архив-прессы-asrp) · [Каталог](guide/CATALOG.ru.md) · "
+                 "[Карта сайта и как собрана эта страница](guide/README.ru.md) · [English](README.md)")
+        p += ["", "**Поддержка:** если эта работа ценна для вас — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)"]
     return re.sub(r"\n{3,}", "\n\n", "\n".join(p)).rstrip("\n") + "\n"
 
 
@@ -452,13 +485,13 @@ def status_table(f, lang):
             ("Pieces (folders in `press-mentions/` with a `meta.yaml`)", f["pieces"], "`press-mentions/*/meta.yaml`"),
             ("Original link: page opened at check / not found / not checked yet", f"{st['live']} / {st['not-found']} / {st['unverified']}", "`status:` in each piece's `meta.yaml`"),
             ("Of the opened pages, same piece: confirmed / probable / not verified", f"{f['live_match']['confirmed']} / {f['live_match']['probable']} / {f['live_match']['not_verified']}", "`source_confidence:` of the `live` pieces"),
-            ("Dates that differ from the live page", len(f["date_differs"]), "publication date in `status_note:` vs `date:`: " + ", ".join(f"`{s}`" for s in f["date_differs"])),
+            ("Dates that differ from the live page", len(f["date_differs"]), "publication date in `status_note:` vs `date:` (the pieces: [catalog](guide/CATALOG.md))"),
             ("Russian text kept (`article.ru.md`)", f["full_text"], "files present in each piece folder"),
             ("Metadata and link only", f["metadata_only"], "pieces without `article.ru.md`"),
             ("Machine translations EN, ES, DE (`article.en/es/de.md`)", f["translated_en_es_de"], "files present"),
             ("Pieces with images", f"{f['pieces_with_images']} ({f['images']} images)", "`images/image-*` folders"),
             ("Dates", f"{f['date_first']} – {f['date_last']}", f"`date:`; year only: {len(f['year_only'])}, no date: {len(f['undated'])}"),
-            ("Pieces published by ASRP itself", f["attribution"]["asrp-publication"], "`attribution: asrp-publication`"),
+            (f"ASRP publications: on ASRP's own channels {f['venue']['asrp-channel']}, by ASRP authors on third-party platforms {f['venue']['asrp-author-platform']}", f["attribution"]["asrp-publication"], "`attribution: asrp-publication`; the split from the original link"),
             ("Listed in the registry `press-mentions/meta.yaml`", f["registered"], "`entities` of the registry"),
         ]
         head = "| What · computed from | Value |"
@@ -468,13 +501,13 @@ def status_table(f, lang):
             ("Материалы (папки в `press-mentions/` с `meta.yaml`)", f["pieces"], "`press-mentions/*/meta.yaml`"),
             ("Ссылка на оригинал: страница открылась при проверке / не найдена / ещё не проверена", f"{st['live']} / {st['not-found']} / {st['unverified']}", "поле `status:` в `meta.yaml` каждого материала"),
             ("Из открывшихся страниц тот же материал: подтверждено / вероятно / не проверено", f"{f['live_match']['confirmed']} / {f['live_match']['probable']} / {f['live_match']['not_verified']}", "`source_confidence:` у материалов `live`"),
-            ("Даты, отличающиеся от живой страницы", len(f["date_differs"]), "дата публикации в `status_note:` и `date:`: " + ", ".join(f"`{s}`" for s in f["date_differs"])),
+            ("Даты, отличающиеся от живой страницы", len(f["date_differs"]), "дата публикации в `status_note:` и `date:` (сами материалы: [каталог](guide/CATALOG.ru.md))"),
             ("Русский текст сохранён (`article.ru.md`)", f["full_text"], "файлы в папке материала"),
             ("Только метаданные и ссылка", f["metadata_only"], "материалы без `article.ru.md`"),
             ("Машинные переводы EN, ES, DE (`article.en/es/de.md`)", f["translated_en_es_de"], "файлы в папке материала"),
             ("Материалы с изображениями", f"{f['pieces_with_images']} ({f['images']} — всего изображений)", "папки `images/image-*`"),
             ("Даты", f"{f['date_first']} – {f['date_last']}", f"`date:`; только год: {len(f['year_only'])}, без даты: {len(f['undated'])}"),
-            ("Материалы, опубликованные самой ASRP", f["attribution"]["asrp-publication"], "`attribution: asrp-publication`"),
+            (f"Публикации ASRP: на собственных каналах ASRP — {f['venue']['asrp-channel']}, авторов ASRP на сторонних платформах — {f['venue']['asrp-author-platform']}", f["attribution"]["asrp-publication"], "`attribution: asrp-publication`; разбивка — по ссылке на оригинал"),
             ("Перечислены в реестре `press-mentions/meta.yaml`", f["registered"], "`entities` реестра"),
         ]
         head = "| Что · откуда вычислено | Значение |"
@@ -485,7 +518,8 @@ def status_table(f, lang):
 def two_col(head, rows):
     """A What / Value table that fits a phone: the source goes under the label (`<br>`), the value keeps its own
     cell (`| 34 |`), so the gate's number check (verify_no_loss H8) reads it as before."""
-    return "\n".join([head, "|---|---:|"] + [f"| {a}<br><sub>{c}</sub> | {b} |" for a, b, c in rows])
+    # not <sub>: GitHub's stylesheet gives sub line-height 0, so a source that wraps overprints its own row
+    return "\n".join([head, "|---|---:|"] + [f"| {a}<br>{c} | {b} |" for a, b, c in rows])
 
 
 def knowledge_table(f, lang):
@@ -613,7 +647,7 @@ def build_figures(lang, f):
     if en:
         L += [f"Every image of the repository is reachable from here: the figures drawn for the README, the navigation icons and {len(ras)} raster images archived with the pieces (counted on disk). The previous README showed no image except four shields.io badges; the banner replaces them.", "",
               "## Drawn for the README", "",
-              f"Drawn by `tools/showcase/figures.py` (called by `{GEN}`) from the same numbers the pages print, on the research hub's figure engine and `asrp-dark` theme (`tools/theme/asrp-dark.json`), with the press archive's own layer over it (`tools/theme/press.json`): a front page with a fold line, a serif masthead, newspaper rules and one glyph per venue — cyan clipping for independent press, amber diamond for ASRP's own channels, amber diamond in a grey frame for ASRP authors on third-party platforms. Every text run is measured; the build stops when text would fall below 13 units (11 px in the 846 px column) or leave its box. Each figure is as of {f['as_of']}.", ""]
+              f"Drawn by `tools/showcase/figures.py` (called by `{GEN}`) from the same numbers the pages print, on the research hub's figure engine and `asrp-dark` theme (`tools/theme/asrp-dark.json`), in the hub's palette only (`tools/theme/press.json` names the press roles: violet masthead rule and kicker, gold as-of): a front page with a fold line, newspaper rules and one glyph per venue — cyan clipping for independent press, gold diamond for ASRP's own channels, gold diamond in a grey frame for ASRP authors on third-party platforms. Every text run is measured; the build stops when text would fall below 13 units (11 px in the 846 px column) or leave its box. Each figure is as of {f['as_of']}.", ""]
         for n in FIGS:
             L += [f"- `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg`: {FIG_DESC[n][0]}.",
                   f"  Data: {FIG_SRC[n]}. Shown in: README. Phone twin: `guide/figures/{PHONE_DIR}/{n}-mobile.en.svg · guide/figures/{PHONE_DIR}/{n}-mobile.ru.svg`."]
@@ -626,7 +660,7 @@ def build_figures(lang, f):
     else:
         L += [f"Отсюда доступно каждое изображение репозитория: рисунки, нарисованные для README, значки навигации и растровые изображения, сохранённые вместе с материалами (посчитаны на диске): {len(ras)}. В прежнем README не было изображений, кроме четырёх значков shields.io; их заменил баннер.", "",
               "## Нарисовано для README", "",
-              f"Рисует `tools/showcase/figures.py` (его вызывает `{GEN}`) по тем же числам, что печатают страницы, на движке рисунков научного хаба и его теме `asrp-dark` (`tools/theme/asrp-dark.json`), со своим слоем архива прессы поверх неё (`tools/theme/press.json`): первая полоса с линией сгиба, шапка с засечками, газетные линейки и свой значок для каждого вида площадки — голубая вырезка для независимой прессы, янтарный ромб для собственных каналов ASRP, янтарный ромб в серой рамке для авторов ASRP на сторонних платформах. Каждая строка текста измеряется; сборка останавливается, если текст стал бы меньше 13 единиц (11 px в колонке 846 px) или вышел за свою рамку. Каждый рисунок — на {f['as_of']}.", ""]
+              f"Рисует `tools/showcase/figures.py` (его вызывает `{GEN}`) по тем же числам, что печатают страницы, на движке рисунков научного хаба и его теме `asrp-dark` (`tools/theme/asrp-dark.json`), только в палитре хаба (`tools/theme/press.json` называет роли архива: фиолетовая линейка шапки и подпись, золотая дата): первая полоса с линией сгиба, газетные линейки и свой значок для каждого вида площадки — голубая вырезка для независимой прессы, золотой ромб для собственных каналов ASRP, золотой ромб в серой рамке для авторов ASRP на сторонних платформах. Каждая строка текста измеряется; сборка останавливается, если текст стал бы меньше 13 единиц (11 px в колонке 846 px) или вышел за свою рамку. Каждый рисунок — на {f['as_of']}.", ""]
         for n in FIGS:
             L += [f"- `guide/figures/{n}.en.svg · guide/figures/{n}.ru.svg`: {FIG_DESC[n][1]}.",
                   f"  Данные: {FIG_SRC[n]}. Где: README. Вариант для телефона: `guide/figures/{PHONE_DIR}/{n}-mobile.en.svg · guide/figures/{PHONE_DIR}/{n}-mobile.ru.svg`."]

@@ -99,11 +99,9 @@ class ShowcaseTests(unittest.TestCase):
                          ("**Last Updated:** July 2026", "**Последнее обновление:** Июль 2026"))
 
     def test_svgs_are_wellformed_and_follow_the_palette(self):
-        """Every drawn SVG uses only the colours and fonts of the vendored hub theme (tools/theme/asrp-dark.json) and of
-        the press layer over it (tools/theme/press.json)."""
+        """Every drawn SVG uses only the colours and fonts of the vendored hub theme (tools/theme/asrp-dark.json)."""
         theme = json.loads((ROOT / "tools/theme/asrp-dark.json").read_text(encoding="utf-8"))
-        press = json.loads((ROOT / "tools/theme/press.json").read_text(encoding="utf-8"))
-        palette = {c.upper() for c in theme["colors"].values()} | {c.upper() for c in press["colors"].values()}
+        palette = {c.upper() for c in theme["colors"].values()}
         svgs = sorted((ROOT / "guide/figures").rglob("*.svg")) + sorted((ROOT / "guide/icons").glob("*.svg"))
         self.assertEqual(len(list((ROOT / "guide/figures").glob("*.svg"))), 2 * len(G.FIGS))
         for p in svgs:
@@ -111,26 +109,22 @@ class ShowcaseTests(unittest.TestCase):
             xml.dom.minidom.parseString(text)
             self.assertIn("<title" if "/icons/" not in p.as_posix() else "aria-hidden", text)
             colours = {c.upper() for c in re.findall(r'(?:fill|stroke|stop-color)="(#[0-9a-fA-F]{6})"', text)}
-            self.assertLessEqual(colours, palette, f"{p.name}: colours outside asrp-dark + press: {colours - palette}")
+            self.assertLessEqual(colours, palette, f"{p.name}: colours outside asrp-dark: {colours - palette}")
             for fam in re.findall(r'font-family="([^"]+)"', text):
-                self.assertIn(fam.replace("&#x27;", "'"), (theme["fonts"]["sans"], theme["fonts"]["mono"], press["fonts"]["serif"]), p.name)
+                self.assertIn(fam.replace("&#x27;", "'"), (theme["fonts"]["sans"], theme["fonts"]["mono"]), p.name)
 
-    def test_press_layer_only_adds_and_stays_legible(self):
-        """tools/theme/press.json adds tokens and never redefines a hub token; each of its colours reads at WCAG AA
-        (4.5:1) on every card surface of the hub theme."""
+    def test_press_layer_uses_the_hub_palette(self):
+        """tools/theme/press.json adds no colour and no font; its roles are new names pointing at hub colour tokens,
+        and the violet accent of the ASRP family (accent2) carries the masthead rule and kicker."""
         hub = json.loads((ROOT / "tools/theme/asrp-dark.json").read_text(encoding="utf-8"))
         press = json.loads((ROOT / "tools/theme/press.json").read_text(encoding="utf-8"))
-        self.assertFalse(set(press["colors"]) & set(hub["colors"]))
-        self.assertFalse(set(press["fonts"]) & set(hub["fonts"]))
-
-        def lum(h):
-            c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
-            c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
-            return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
-        for name, fg in press["colors"].items():
-            for surface in ("bg", "bg2", "panel", "panel_hi"):
-                a, b = sorted((lum(fg), lum(hub["colors"][surface])), reverse=True)
-                self.assertGreaterEqual((a + .05) / (b + .05), 4.5, f"{name} on {surface}")
+        self.assertFalse(press["colors"])
+        self.assertFalse(press["fonts"])
+        self.assertFalse(set(press["roles"]) & set(hub["colors"]))
+        self.assertLessEqual(set(press["roles"].values()), set(hub["colors"]))
+        self.assertEqual((press["roles"]["rule"], press["roles"]["kicker"]), ("accent2", "accent2"))
+        banner = (ROOT / "guide/figures/hero-banner.en.svg").read_text(encoding="utf-8")
+        self.assertIn(hub["colors"]["accent2"], banner)
 
     def test_venues_keep_their_own_glyph(self):
         """Independent press, ASRP's own channels and ASRP authors on third-party platforms never share a glyph."""
@@ -213,8 +207,9 @@ class ShowcaseTests(unittest.TestCase):
 class PublicTextTests(unittest.TestCase):
     """What a public reader sees: no private repository links, no sibling paths, the facts as documented."""
     # ASRP_Research_Hub is public since 2026-12 (gh repo view: visibility PUBLIC) and is linked; its _Sensitive twin is not.
+    # ASRP_Arcanum12th_Documents is public since 2026-12-19 (gh repo view: visibility PUBLIC; the Research Hub lists it).
     PRIVATE = ("asrp.memory", "ASRP_All_Memory", "asrp-portfolio-public", "ASRP_Research_Hub_Sensitive", "ASRP_Agents_Hierarchy", "Model_Vault",
-               "Models_Vault", "asrp.research-hub", "Banchenko_Dream_Research_Study", "ASRP_Arcanum12th_Documents")
+               "Models_Vault", "asrp.research-hub", "Banchenko_Dream_Research_Study")
 
     def public_files(self):
         out = ["README.md", "README.ru.md", "metadata.yaml", "AGENTS.md", "CLAUDE.md", "SECURITY.md", "SECURITY.ru.md",

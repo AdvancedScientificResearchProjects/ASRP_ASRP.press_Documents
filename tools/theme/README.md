@@ -10,10 +10,11 @@ Do not edit it here; update it there first, then copy it again.
 Не правьте её здесь: сначала обновите её там, затем скопируйте заново.
 Её читает `tools/showcase/figures.py` для каждого рисунка этого архива.
 
-`press.json` is this archive's own layer over the hub theme: two colours (newsprint `paper`, `sepia`) and a serif for
-titles. It may only add tokens; `tools/showcase/figures.py` refuses a key that redefines a hub token, and
-`tests/showcase/test_showcase.py` checks that and the contrast of each added colour on every card surface.
+`press.json` names the roles of this archive's figures (masthead rule, kicker, fold line, title, as-of date) and the
+hub token each one uses (violet `accent2`, `text`, gold `implemented`). It adds no colour and no font: the press draws in
+the hub palette. `tools/showcase/figures.py` refuses a colour or font in it, and `tests/showcase/test_showcase.py`
+checks that.
 
-`press.json` — собственный слой архива поверх темы хаба: два цвета (газетный `paper`, `sepia`) и шрифт с засечками
-для заголовков. Он может только добавлять ключи; `tools/showcase/figures.py` не примет ключ, переопределяющий ключ
-хаба, а `tests/showcase/test_showcase.py` проверяет это и контраст каждого добавленного цвета на всех фонах карточек.
+`press.json` называет роли рисунков архива (линейка шапки, подпись, линия сгиба, заголовок, дата) и ключ темы хаба для
+каждой (фиолетовый `accent2`, `text`, золотой `implemented`). Он не добавляет ни цвета, ни шрифта: архив рисует в палитре
+хаба. `tools/showcase/figures.py` не примет в нём цвет или шрифт, а `tests/showcase/test_showcase.py` это проверяет.
