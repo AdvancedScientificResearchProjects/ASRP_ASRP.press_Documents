@@ -2,16 +2,23 @@ id: img-al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-l
 type: figure
 article_id: al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh
 figure_number: 1
-title: "Trader monitoring stock charts"
-caption: "Fig. 1. Screen displaying stock exchange charts and diagrams."
+title: Man on the phone at two trading monitors
+caption: Fig. 1. Man in a suit talking on the phone in front of two monitors with price charts and market data.
 asset: photo.jpg
 format: jpg
 dimensions:
   width: 630
   height: 420
-alt: "Screen displaying stock exchange charts and diagrams"
-description: "A man in a suit on the phone, looking at two monitors displaying stock price charts and market data in a Bloomberg-style terminal. Depicts a trader/investor monitoring markets, illustrating the article's topic of investing and capital markets."
+bytes: 86201
+alt: Man in a suit talking on the phone in front of two monitors with price charts and market data.
+alt_ru: Мужчина в костюме говорит по телефону перед двумя мониторами с графиками цен и биржевыми данными.
+description: 'Photograph, landscape: a man in a suit on the phone, looking at two monitors that show price charts and market data.'
+source_caption: Экран, транслирующий биржевые графики и диаграммы
+credit_line: © РИА Новости. Алексей Филиппов
+credit_where: printed under the image on the original page
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "## Investor: What is the Nature of the Activity, How to Invest Capital to Make a Profit"
-  after: "*Screen displaying stock exchange charts and diagrams © [RIA Novosti](http://www.rian.ru/docs/about/copyright.html). Alexey Filippov / [Go to photo bank](http://visualrian.ru/images/item/1252075)*"
+  before: '## Investor: What is the Nature of the Activity, How to Invest Capital to Make a Profit'
+  after: '*Screen displaying stock exchange charts and diagrams © [RIA Novosti](http://www.rian.ru/docs/about/copyright.html). Alexey Filippov / [Go to photo bank](http://visualrian.ru/images/item/1252075)*'

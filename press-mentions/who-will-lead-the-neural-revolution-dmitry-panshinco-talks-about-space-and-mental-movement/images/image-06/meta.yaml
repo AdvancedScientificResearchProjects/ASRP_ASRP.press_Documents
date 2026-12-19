@@ -2,16 +2,30 @@ id: img-who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-a
 type: figure
 article_id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
 figure_number: 6
-title: "1911 magazine page on telepathy research"
-caption: "Fig. 6. The first telepathy experiments were conducted in pre-revolutionary Russia."
+title: Scanned magazine page with a drawing of a head
+caption: Fig. 6. Scan of a magazine page headed 'Природа и люди', No. 32–1911, with a drawing of a head in profile and an article titled 'Передача мыслей на разстояніе'.
 asset: photo.jpg
 format: jpg
 dimensions:
   width: 900
   height: 1290
-alt: "The first telepathy experiments were conducted in pre-revolutionary Russia."
-description: "Scanned page from the 1911 Russian magazine 'Природа и люди' (Nature and People), issue No. 32, showing an illustrated article titled 'Передача мыслей на расстояние' ('Thought Transmission at a Distance') by A. Barchenko, with a diagram of a human head and brain pathways. Historical source illustrating early 20th-century telepathy research by A. Barchenko, referenced in the article."
+bytes: 244111
+alt: Scan of a magazine page headed 'Природа и люди', No. 32–1911, with a drawing of a head in profile and an article titled 'Передача мыслей на разстояніе'.
+alt_ru: Скан страницы журнала «Природа и люди», № 32–1911, с рисунком головы в профиль и статьёй «Передача мыслей на разстояніе».
+description: 'Scan, portrait orientation: a printed magazine page in pre-1918 Russian spelling, headed ''Природа и люди'', No. 32–1911, p. 513, with a drawing of a head in profile and a diagram; the article on it is titled ''Передача мыслей на разстояніе'', as printed on the page.'
+source_caption: Первые опыты по телепатии проводились ещё в дореволюционной России.
+credit_line: 'Фото: из личного архива Дениса Банченко'
+credit_where: printed under the image on the original page
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
+original:
+  width: 900
+  height: 1290
+  bytes: 787972
+  sha256: defa6e3b4cb83673c6979a5f8dcdb3e64bf57ffddb5949ba81d07068ca5d612c
+  git: 6c19bd2:press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/images/image-06/photo.jpg
+derivative: 'resized for the web on 2026-12-19: long edge at most 1600 px, aspect kept, JPEG quality 85; the original file is in git history at the commit above'
 placement:
   article: article.en.md
-  before: "There are many technologies in the world that seem like magic due to ignorance. For example, Soli micro radars by Ivan Popyrev from Google allow you to control devices with gestures and feel virtual objects. But you..."
-  after: "*The first telepathy experiments were conducted in pre-revolutionary Russia. Photo: [from Denis Banchenko's personal archive](https://www.linkedin.com/in/denisbanchenko/)*"
+  before: There are many technologies in the world that seem like magic due to ignorance. For example, Soli micro radars by Ivan Popyrev from Google allow you to control devices with gestures and feel virtual objects. But you...
+  after: '*The first telepathy experiments were conducted in pre-revolutionary Russia. Photo: [from Denis Banchenko''s personal archive](https://www.linkedin.com/in/denisbanchenko/)*'

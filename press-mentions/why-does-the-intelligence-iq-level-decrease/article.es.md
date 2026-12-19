@@ -1,12 +1,12 @@
 # ¿Por qué disminuye el nivel de CI?
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: Московская правда (mospravda.ru) · Published / Дата: 2023-05-17 · Original / Оригинал: [https://mospravda.ru/2023/05/17/686367/](https://mospravda.ru/2023/05/17/686367/). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: Московская правда (mospravda.ru)<br>Published / Дата: 2023-05-17<br>Original / Оригинал: [mospravda.ru](https://mospravda.ru/2023/05/17/686367/)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 > **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
 
 ***Los científicos suenan la alarma: el nivel promedio de IQ de la humanidad está disminuyendo rápidamente. Pero ¿es esto realmente cierto, por qué disminuye el coeficiente intelectual promedio año tras año y se puede arreglar la situación? Moscow Pravda se enteró de esto de los expertos.***
 
-![inteligencia, confusión, mente, Foto wayhomestudio / Freepik](images/image-01/photo.png)
+<p align="center"><img src="images/image-01/photo.png" alt="Young woman in a straw hat and young man in glasses, both shrugging, on a grey background." width="720"><br><sub>Fig. 1 · Photo: wayhomestudio / Freepik / Фото: wayhomestudio / Freepik (as printed / как в оригинале)</sub></p>
 
 Las pruebas de IQ aparecieron a principios del siglo XX y siguen siendo populares hoy en día. Ayudan a determinar el nivel de capacidades mentales de una persona. Se considera normal una puntuación de 90-110 puntos, pero hoy sería apropiado bajar este umbral. ¿Qué está pasando? Los científicos citan diferentes razones: desde el envejecimiento general de la humanidad y la falta de voluntad de las mujeres con alto IQ para tener hijos, hasta la reducción del volumen cerebral y el uso de gadgets.
 

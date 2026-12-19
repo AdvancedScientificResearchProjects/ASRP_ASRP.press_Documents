@@ -2,16 +2,30 @@ id: img-who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-a
 type: figure
 article_id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
 figure_number: 5
-title: "Egyptian statue, 'Crown of Upper Egypt'"
-caption: "Fig. 5. The reading machine of the Atlanteans, better known as the Crown of Upper Egypt."
+title: Stone head with a tall crown
+caption: Fig. 5. Carved stone head wearing a tall conical crown, lit against a black background.
 asset: photo.jpg
 format: jpg
 dimensions:
+  width: 835
+  height: 1600
+bytes: 160441
+alt: Carved stone head wearing a tall conical crown, lit against a black background.
+alt_ru: Каменная скульптурная голова в высокой конической короне, подсвеченная на чёрном фоне.
+description: 'Photograph, tall portrait orientation: a carved stone head wearing a tall conical crown, lit from the side against a black background.'
+source_caption: Читающая машина Атлантов более известная как «Корона Верхнего Египта».
+credit_line: 'Фото: из личного архива Дениса Банченко'
+credit_where: printed under the image on the original page
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
+original:
   width: 900
   height: 1725
-alt: "The reading machine of the Atlanteans, better known as the Crown of Upper Egypt."
-description: "Ancient Egyptian stone sculpture of a head wearing the tall White Crown (Hedjet) of Upper Egypt, lit dramatically against a black background. Illustrates the article's reference to the 'Crown of Upper Egypt' artifact discussed in connection with ancient technology speculation."
+  bytes: 702897
+  sha256: 581b685eade0fbf333ac058e6104de9e94bd5030e6fe9e7381f169df8ffb05ae
+  git: 6c19bd2:press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/images/image-05/photo.jpg
+derivative: 'resized for the web on 2026-12-19: long edge at most 1600 px, aspect kept, JPEG quality 85; the original file is in git history at the commit above'
 placement:
   article: article.en.md
-  before: "And already in the edition of the Russian Ministry of Defense \"Army Bulletin\" from February 26, 2019, an article appeared describing the so-called meta-contact - a technology that allows connecting to the subconscious of"
-  after: "*The reading machine of the Atlanteans, better known as the \"Crown of Upper Egypt\". Photo: [from Denis Banchenko's personal archive](https://www.linkedin.com/in/denisbanchenko/)*"
+  before: And already in the edition of the Russian Ministry of Defense "Army Bulletin" from February 26, 2019, an article appeared describing the so-called meta-contact - a technology that allows connecting to the subconscious of
+  after: '*The reading machine of the Atlanteans, better known as the "Crown of Upper Egypt". Photo: [from Denis Banchenko''s personal archive](https://www.linkedin.com/in/denisbanchenko/)*'

@@ -2,16 +2,23 @@ id: img-who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-a
 type: figure
 article_id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
 figure_number: 3
-title: "Experimental hovering device"
-caption: "Fig. 3. The mirror shape of the apparatus concentrates radiation so that air micro-explosions occur beneath it."
+title: Blurred frame of a metal cone above the ground
+caption: Fig. 3. Blurred frame of a metallic cone-shaped object above the ground with bright flashes beneath it.
 asset: photo.jpg
 format: jpg
 dimensions:
   width: 640
   height: 425
-alt: "The mirror shape of the apparatus concentrates radiation so that air micro-explosions occur beneath it."
-description: "Blurry archival photo/video still of a shiny conical, saucer-like object hovering above the ground with bright flames or light bursts underneath it, in an open field. Illustrates a historical experimental aircraft/device referenced in the article's discussion of unconventional propulsion or 'anti-gravity' experiments."
+bytes: 101625
+alt: Blurred frame of a metallic cone-shaped object above the ground with bright flashes beneath it.
+alt_ru: 'Размытый кадр: металлический конусообразный предмет над землёй, под ним яркие вспышки.'
+description: 'Blurred still frame, landscape: a shiny metallic cone-shaped object above the ground with bright flashes beneath it; a field in the background.'
+source_caption: Зеркальная форма аппарата концентрирует излучение таким образом, что в нижней его части производятся воздушные микровзрывы.
+credit_line: 'Фото: из личного архива Дениса Банченко'
+credit_where: printed under the image on the original page
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "- I like to compare Samara to a living 3D printer on which you can print anything if you have the right blueprints. Let me give you an example. At the Intertraffic Amsterdam exhibition, cutting-edge technologies in..."
-  after: "*The mirror shape of the apparatus concentrates radiation in such a way that air microexplosions are produced in its lower part. Photo: [from Denis Banchenko's personal..."
+  before: '- I like to compare Samara to a living 3D printer on which you can print anything if you have the right blueprints. Let me give you an example. At the Intertraffic Amsterdam exhibition, cutting-edge technologies in...'
+  after: '*The mirror shape of the apparatus concentrates radiation in such a way that air microexplosions are produced in its lower part. Photo: [from Denis Banchenko''s personal...'

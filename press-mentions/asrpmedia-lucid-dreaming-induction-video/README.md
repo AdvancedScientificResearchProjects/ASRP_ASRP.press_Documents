@@ -1,9 +1,9 @@
-[← Media Mentions](../README.md)
+[ASRP press archive](../../README.md) › [Press mentions](../README.md) › [Catalog, 2025](../../guide/CATALOG.md#2025) · [Каталог, 2025](../../guide/CATALOG.ru.md#2025)
 
 # #ASRPmedia Lucid Dreams, Induction Methods, Effectiveness, Recommendations (video)
-> **ASRP publication / Публикация ASRP.** Outlet / Издание: youtube.com — канал ASRPmedia · Author / Автор: ASRPmedia (channel) · Published / Дата: 2025-02-05 · Original / Оригинал: [https://www.youtube.com/watch?v=MoAdXQxly0k](https://www.youtube.com/watch?v=MoAdXQxly0k). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+> **ASRP publication / Публикация ASRP.**<br>Outlet / Издание: youtube.com — канал ASRPmedia<br>Author / Автор: ASRPmedia (channel)<br>Published / Дата: 2025-02-05<br>Original / Оригинал: [youtube.com](https://www.youtube.com/watch?v=MoAdXQxly0k)<br>Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены.<br>[NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
-**Original source:** [https://www.youtube.com/watch?v=MoAdXQxly0k](https://www.youtube.com/watch?v=MoAdXQxly0k) (live)
+**Original source:** [youtube.com](https://www.youtube.com/watch?v=MoAdXQxly0k) (live)
 
 **Status:** `live` — Opened in a browser on 2026-12-14; date is the page uploadDate. Video on ASRP's own channel ASRPmedia. A text version of the interview is a separate entry.
 

@@ -1,6 +1,6 @@
 # Exchange: What Is It, Types of Trading Platforms, How to Make Money on Them
 
-> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: РИА Новости / ПРАЙМ (1prime.ru) · Published / Дата: 2023-08-18 · Original / Оригинал: [https://1prime.ru/articles/20230718/841076462.html](https://1prime.ru/articles/20230718/841076462.html) · Archived copy / Архивная копия: [https://web.archive.org/web/20231001043737/https://1prime.ru/articles/20230718/841076462.html](https://web.archive.org/web/20231001043737/https://1prime.ru/articles/20230718/841076462.html). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.**<br>Outlet / Издание: РИА Новости / ПРАЙМ (1prime.ru)<br>Published / Дата: 2023-08-18<br>Original / Оригинал: [1prime.ru](https://1prime.ru/articles/20230718/841076462.html) · Archived copy / Архивная копия: [web.archive.org](https://web.archive.org/web/20231001043737/https://1prime.ru/articles/20230718/841076462.html)<br>Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла.<br>Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.<br>[NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 > **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
 
@@ -10,7 +10,7 @@ An exchange — what it is in simple terms, how it works, what types of platform
 
 "An exchange is a platform for conducting transactions involving the purchase and sale of various assets and financial instruments, as well as their derivatives in online and offline modes. On an exchange, you can buy or sell currency, securities, commodities and raw materials, precious metals, energy resources, etc.," comments Vladimir Chernov, analyst at Freedom Finance Global. Maxim Fedorov, investment advisor at Fontvielle IC, notes that with the development of remote trading technologies, the ability to use stock exchange instruments became available to a wide range of people.
 
-![](images/image-01/photo.jpg)
+<p align="center"><img src="images/image-01/photo.jpg" alt="Red Moscow Exchange logo sign on a building facade; a Kremlin tower at the end of the street." width="720"><br><sub>Fig. 1 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 ## What it is needed for
 
@@ -28,7 +28,7 @@ The first exchange was founded in 1585 in Frankfurt, the economic center of Germ
 
 "Exchanges took on a new turn of development with the appearance of the telegraph, which created the possibility for fast and efficient trading. During this period, exchanges became organized and regulated," says Natalia Timoshkina, independent financial advisor, expert in personal and family finance management. "In 1792, the world's largest exchange appeared — the New York Stock Exchange, which holds a leading position today. In Japan's financial market, the Tokyo Stock Exchange began operations in 1878, where the largest companies in the Asian and European regions place their securities. In the XVIII-XIX centuries, only companies and citizens with substantial capital could be participants in trading. The XX century brought the stock market to a new level thanks to electronic trading platforms, which simplified the trading process and increased market liquidity.
 
-![](images/image-02/photo.jpg)
+<p align="center"><img src="images/image-02/photo.jpg" alt="Two dice, showing one and six pips, on a glowing blue screen with price lines." width="720"><br><sub>Fig. 2 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 Today, various types of exchanges operate in the world and participation in trading is available to everyone through intermediaries — brokerage companies, where any citizen can open an account.
 
@@ -109,7 +109,7 @@ Economic factors, market conditions, political events can influence prices and m
 
 Government and supervisory bodies regulate the activities of exchanges to ensure fairness, transparency and protection of the interests of all market participants. They establish rules and standards, regulate the listing of companies, monitor compliance with trading rules and requirements for information transparency, and take measures in case of violations. Sergey Bylinkin notes that exchange inspectors and regulatory bodies monitor compliance with legislation and standards to protect the interests of market participants and ensure its efficient functioning.
 
-![](images/image-03/photo.jpg)
+<p align="center"><img src="images/image-03/photo.jpg" alt="A 1-ruble coin standing on a stack of coins in front of an orange bar chart on a dark screen." width="720"><br><sub>Fig. 3 · Photo: no credit printed on the original page / Фото: подпись на исходной странице не указана</sub></p>
 
 ## Advantages and disadvantages of exchanges
 

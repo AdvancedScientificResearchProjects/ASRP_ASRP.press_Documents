@@ -2,16 +2,23 @@ id: img-why-does-the-intelligence-iq-level-decrease-1
 type: figure
 article_id: why-does-the-intelligence-iq-level-decrease
 figure_number: 1
-title: "Confused couple, cover image"
-caption: "Fig. 1. Intellect, confusion, mind — a young woman in a straw hat and a young man in glasses, both shrugging."
+title: Two people shrugging
+caption: Fig. 1. Young woman in a straw hat and young man in glasses, both shrugging, on a grey background.
 asset: photo.png
 format: png
 dimensions:
   width: 800
   height: 562
-alt: "Intellect, confusion, mind — a young woman in a straw hat and a young man in glasses, both shrugging."
-description: "Stock photo of a young woman in a straw hat and a young man in glasses, both shrugging with confused, quizzical expressions, against a plain grey background. Cover image conveying confusion/uncertainty, matching the article's theme of puzzling over why average IQ is declining."
+bytes: 103065
+alt: Young woman in a straw hat and young man in glasses, both shrugging, on a grey background.
+alt_ru: Молодая женщина в соломенной шляпе и молодой человек в очках пожимают плечами, на сером фоне.
+description: 'Photograph, landscape: a young woman in a straw hat and a young man in glasses and a denim shirt, both shrugging, on a plain grey background.'
+source_caption: интеллект, непонятки, ум, Фото wayhomestudio / Freepik
+credit_line: Фото wayhomestudio / Freepik
+credit_where: in the image's alt text on the original page
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "***Scientists are sounding the alarm: the average IQ level of humanity is rapidly declining. But is this really true, why does the average intelligence coefficient decline year after year, and can the situation be..."
-  after: "IQ tests appeared at the dawn of the 20th century and remain popular today. They help determine the level of a person's mental abilities. A score of 90-110 points is considered normal, but today it would be appropriate..."
+  before: '***Scientists are sounding the alarm: the average IQ level of humanity is rapidly declining. But is this really true, why does the average intelligence coefficient decline year after year, and can the situation be...'
+  after: IQ tests appeared at the dawn of the 20th century and remain popular today. They help determine the level of a person's mental abilities. A score of 90-110 points is considered normal, but today it would be appropriate...

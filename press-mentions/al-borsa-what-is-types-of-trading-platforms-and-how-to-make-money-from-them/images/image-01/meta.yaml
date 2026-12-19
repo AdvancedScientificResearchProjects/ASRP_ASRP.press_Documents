@@ -2,16 +2,29 @@ id: img-al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-t
 type: figure
 article_id: al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them
 figure_number: 1
-title: "Moscow Exchange building facade"
-caption: "Fig. 1. Red 'Moscow Exchange' logo sign on a building facade, with a Kremlin tower visible down the street."
+title: Exchange sign on a building facade
+caption: Fig. 1. Red Moscow Exchange logo sign on a building facade; a Kremlin tower at the end of the street.
 asset: photo.jpg
 format: jpg
 dimensions:
+  width: 1600
+  height: 895
+bytes: 205494
+alt: Red Moscow Exchange logo sign on a building facade; a Kremlin tower at the end of the street.
+alt_ru: Красная вывеска «Московская биржа» на фасаде здания; в конце улицы видна башня Кремля.
+description: 'Photograph, landscape: a red Moscow Exchange logo sign on the pale facade of a building, shot at a low angle along a street, with a Kremlin tower in the distance.'
+source_caption: null
+credit_line: null
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
+original:
   width: 3661
   height: 2048
-alt: "Red 'Moscow Exchange' logo sign on a building facade, with a Kremlin tower visible down the street."
-description: "A red 'Moscow Exchange' logo sign mounted on the light-green facade of a building, shot at a low angle along a city street with a Kremlin tower visible in the distance. Illustrates the Moscow Exchange (MOEX), the main Russian trading platform discussed in the article on stock exchanges and trading."
+  bytes: 1087382
+  sha256: 06c399ee0003de2cf13fdc190543172ae818296af985c47401694ab80585d02f
+  git: 6c19bd2:press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/images/image-01/photo.jpg
+derivative: 'resized for the web on 2026-12-19: long edge at most 1600 px, aspect kept, JPEG quality 85; the original file is in git history at the commit above'
 placement:
   article: article.en.md
-  before: "\"An exchange is a platform for conducting transactions involving the purchase and sale of various assets and financial instruments, as well as their derivatives in online and offline modes. On an exchange, you can buy or"
-  after: "## What it is needed for"
+  before: '"An exchange is a platform for conducting transactions involving the purchase and sale of various assets and financial instruments, as well as their derivatives in online and offline modes. On an exchange, you can buy or'
+  after: '## What it is needed for'

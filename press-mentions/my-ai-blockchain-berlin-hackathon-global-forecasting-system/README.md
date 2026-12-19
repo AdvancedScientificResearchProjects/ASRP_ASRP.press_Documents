@@ -1,9 +1,9 @@
-[← Media Mentions](../README.md)
+[ASRP press archive](../../README.md) › [Press mentions](../README.md) › [Catalog, 2025](../../guide/CATALOG.md#2025) · [Каталог, 2025](../../guide/CATALOG.ru.md#2025)
 
 # My AI & Blockchain Berlin Hackathon: Building the Global Forecasting System
-> **ASRP publication / Публикация ASRP.** Outlet / Издание: astanahub.com (Astana Hub, блог) · Author / Автор: Mykhailo Kapustin, CTO and co-founder · Published / Дата: 2025-10-29 · Original / Оригинал: [https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system](https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+> **ASRP publication / Публикация ASRP.**<br>Outlet / Издание: astanahub.com (Astana Hub, блог)<br>Author / Автор: Mykhailo Kapustin, CTO and co-founder<br>Published / Дата: 2025-10-29<br>Original / Оригинал: [astanahub.com](https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system)<br>Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены.<br>[NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
-**Original source:** [https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system](https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system) (live)
+**Original source:** [astanahub.com](https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system) (live)
 
 **Status:** `live` — The page was opened in a browser on 2026-12-14 but could not be re-fetched by script (the site is behind Cloudflare, no archive copy). Column of the ASRP CTO on a startup-hub blog, machine-translated page; the listing date is 2025-10-29, the hackathon dates in the text are September 2025.
 

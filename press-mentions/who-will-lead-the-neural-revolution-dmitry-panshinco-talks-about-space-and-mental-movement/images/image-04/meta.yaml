@@ -2,16 +2,23 @@ id: img-who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-a
 type: figure
 article_id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
 figure_number: 4
-title: "Soviet-era animal telepathy experiment"
-caption: "Fig. 4. That very rabbit on which Soviet scientists conducted experiments."
+title: Black-and-white photograph of a rabbit
+caption: Fig. 4. Black-and-white photograph of a rabbit with a strap around its head.
 asset: photo.jpg
 format: jpg
 dimensions:
   width: 640
   height: 425
-alt: "That very rabbit on which Soviet scientists conducted experiments."
-description: "Vintage black-and-white photo of a rabbit with a strap or device fitted around its head. Illustrates historical Soviet-era telepathy/animal experiments mentioned in the article."
+bytes: 189941
+alt: Black-and-white photograph of a rabbit with a strap around its head.
+alt_ru: Чёрно-белая фотография кролика с ремешком вокруг головы.
+description: 'Photograph, black and white, landscape, high contrast: a rabbit with a strap fitted around its head.'
+source_caption: Тот самый кролик, на котором ставили опыты советские учёные.
+credit_line: 'Фото: из личного архива Дениса Банченко'
+credit_where: printed under the image on the original page
+rights: third-party; not licensed by ASRP
+description_by: ASRP, machine-assisted, checked against the file on 2026-12-19
 placement:
   article: article.en.md
-  before: "Imagine if we could get rid of monitors and instrument interfaces entirely; all visual information would be transmitted directly to the brain - this is just a virtual image that weighs nothing and consumes no energy...."
-  after: "*That very rabbit on which Soviet scientists conducted experiments. Photo: [from Denis Banchenko's personal archive](https://www.linkedin.com/in/denisbanchenko/)*"
+  before: Imagine if we could get rid of monitors and instrument interfaces entirely; all visual information would be transmitted directly to the brain - this is just a virtual image that weighs nothing and consumes no energy....
+  after: '*That very rabbit on which Soviet scientists conducted experiments. Photo: [from Denis Banchenko''s personal archive](https://www.linkedin.com/in/denisbanchenko/)*'
