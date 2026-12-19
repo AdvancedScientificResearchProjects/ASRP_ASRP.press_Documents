@@ -35,7 +35,8 @@ to work here: every check below runs from this repository alone.
 ## Showcase layer
 The README twins, `metadata.yaml` and `guide/` are built from the files. `python3 -I tools/showcase/verify_no_loss.py`
 must print `RESULT PASS`: every file of the base commit (`BASE_SHA` in `tools/showcase/showcase_facts.py`) outside the
-content folders `press-mentions/` and `knowledge/` unchanged, the old README and passport archived byte-identical,
+content folders `press-mentions/` and `knowledge/` unchanged, the old README and passport archived byte-identical
+(after the private-link redactions listed in `tools/showcase/redactions.json`, applied to the base as well),
 every old link, anchor and English / Russian half of each old line present in `README.md` / `README.ru.md` (or waived
 with a reason in `tools/showcase/waivers.json`). New entries do not fail it. Never edit the gate or the waivers to
 make it pass. Figures are drawn with `tools/showcase/showcase_svg.py`.

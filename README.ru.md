@@ -117,7 +117,7 @@ ASRP_ASRP.press_Documents/
 ├── knowledge/                   # уголок знаний: что утверждают материалы и на что это опирается
 ├── guide/                       # каталог, рисунки, виды уголка знаний (генерируются)
 ├── tools/, tests/               # генераторы и проверки
-└── archive/                     # прежние README и паспорт, байт в байт
+└── archive/                     # прежние README и паспорт (ссылки на закрытые репозитории убраны)
 ```
 
 Изображения скачаны со страниц статей-источников; у каждого есть `meta.yaml` с описанием, написанным ИИ.
@@ -194,7 +194,7 @@ ASRP_ASRP.press_Documents/
 
 ## Как собрана эта страница
 
-Эту страницу, её английский двойник, `metadata.yaml`, `guide/` и рисунки собирает `tools/showcase/build_pages.py` из файлов репозитория; вручную их не правят. `python3 -I tools/showcase/verify_no_loss.py` проверяет этот слой относительно базового коммита `7bfc845` (main до слоя): все прочие файлы вне папок содержимого `press-mentions/` и `knowledge/` совпадают побайтно; прежние README и паспорт лежат в [`archive/`](archive/) без изменений; каждая ссылка, каждый якорь и каждая английская или русская половина каждой старой строки есть на этой странице или на её английском двойнике, либо снята с проверки с причиной в `tools/showcase/waivers.json`. Новые записи в папках содержимого проверку не ломают. Сборка: `python3 tools/showcase/build_pages.py` и `python3 tools/build_knowledge_views.py`. Тесты: `python3 -m unittest discover -s tests/showcase`. На телефоне каждый рисунок показывает свой портретный двойник и свёрнутое текстовое описание (`tools/showcase/mobile_pictures.py`); что проверить вручную: [guide/qa/PHONE_CHECK.ru.md](guide/qa/PHONE_CHECK.ru.md).
+Эту страницу, её английский двойник, `metadata.yaml`, `guide/` и рисунки собирает `tools/showcase/build_pages.py` из файлов репозитория; вручную их не правят. `python3 -I tools/showcase/verify_no_loss.py` проверяет этот слой относительно базового коммита `7bfc845` (main до слоя): все прочие файлы вне папок содержимого `press-mentions/` и `knowledge/` совпадают побайтно; прежние README и паспорт лежат в [`archive/`](archive/) без изменений, кроме ссылок на закрытые репозитории: они заменены простым текстом (список в `tools/showcase/redactions.json`); каждая ссылка, каждый якорь и каждая английская или русская половина каждой старой строки есть на этой странице или на её английском двойнике, либо снята с проверки с причиной в `tools/showcase/waivers.json`. Новые записи в папках содержимого проверку не ломают. Сборка: `python3 tools/showcase/build_pages.py` и `python3 tools/build_knowledge_views.py`. Тесты: `python3 -m unittest discover -s tests/showcase`. На телефоне каждый рисунок показывает свой портретный двойник и свёрнутое текстовое описание (`tools/showcase/mobile_pictures.py`); что проверить вручную: [guide/qa/PHONE_CHECK.ru.md](guide/qa/PHONE_CHECK.ru.md).
 
 ## Навигационный индекс
 

@@ -47,9 +47,15 @@ class ShowcaseTests(unittest.TestCase):
             self.assertIn(f"| {f['k']['findings']} |", text)
 
     def test_archive_is_byte_identical(self):
+        """The archive equals the base blob after the documented private-link redactions, and every redaction is used."""
+        used = set()
         for name, arch in V.ARCHIVE.items():
             old = subprocess.run(["git", "-C", str(ROOT), "show", f"{F.base_ref()}:{name}"], capture_output=True, check=True).stdout
-            self.assertEqual((ROOT / arch).read_bytes(), old)
+            red, u = V.redact(name, old)
+            used |= u
+            self.assertEqual((ROOT / arch).read_bytes(), red)
+            self.assertEqual(V.redact(name, red)[0], red)  # idempotent: a shallow clone rebuilds the same bytes
+        self.assertEqual(used, {r["name"] for r in V.REDACTIONS["private_repositories"]})
 
     def test_new_relative_links_and_anchors_resolve(self):
         tracked = set(F.git("ls-files").splitlines())
@@ -123,12 +129,14 @@ class ShowcaseTests(unittest.TestCase):
 
 class PublicTextTests(unittest.TestCase):
     """What a public reader sees: no private repository links, no sibling paths, the facts as documented."""
-    PRIVATE = ("asrp.memory", "ASRP_All_Memory", "asrp-portfolio-public", "ASRP_Agents_Hierarchy", "Model_Vault",
+    PRIVATE = ("asrp.memory", "ASRP_All_Memory", "asrp-portfolio-public", "ASRP_Research_Hub_Sensitive", "ASRP_Agents_Hierarchy", "Model_Vault",
                "Models_Vault", "ASRP_Research_Hub", "asrp.research-hub", "Banchenko_Dream_Research_Study")
 
     def public_files(self):
         out = ["README.md", "README.ru.md", "metadata.yaml", "AGENTS.md", "CLAUDE.md", "SECURITY.md", "SECURITY.ru.md",
-               "CONTRIBUTING.md", "CONTRIBUTING.ru.md", ".asrp/project.yaml", ".asrp/knowledge-views.yaml"]
+               "CONTRIBUTING.md", "CONTRIBUTING.ru.md", ".asrp/project.yaml", ".asrp/knowledge-views.yaml",
+               "tools/showcase/waivers.json", "tools/showcase/redactions.json"]
+        out += sorted(str(p.relative_to(ROOT)) for p in (ROOT / "archive").glob("*"))
         return out + sorted(str(p.relative_to(ROOT)) for p in (ROOT / "guide").rglob("*") if p.suffix in (".md", ".json", ".svg"))
 
     def test_no_private_repository_links_or_sibling_paths(self):

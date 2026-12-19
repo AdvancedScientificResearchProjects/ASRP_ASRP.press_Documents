@@ -13,7 +13,9 @@ because of this repository's base, none loosens a check:
     AGENTS.md, CLAUDE.md, SECURITY(.ru).md, CONTRIBUTING(.ru).md, .asrp/project.yaml, .asrp/knowledge-views.yaml.
   * H8 checks the press archive's own computed numbers (tools/showcase/showcase_facts.py).
   * Base: commit showcase_facts.BASE_SHA (main after the knowledge corner and the 61 entries). No tag is needed.
-  * metadata.yaml (the passport) is generated as well; it and README.md are archived byte for byte (H5).
+  * metadata.yaml (the passport) is generated as well; it and README.md are archived byte for byte (H5), after one
+    documented redaction: links to private repositories listed in tools/showcase/redactions.json become plain text.
+    The redaction is applied identically to the base blob, so H5-H7 compare against the redacted base.
   * The content folders press-mentions/ and knowledge/ belong to the archive, not to this layer: files there may be
     added or changed (new entries, regenerated index.json, corrected records) without failing H2-H4; a base file
     there may still not be deleted or renamed. So the gate keeps passing as the archive grows.
@@ -24,7 +26,7 @@ Hard checks (exit 1 on any failure):
   H2 every path of the base exists at the ref with the same blob id, except the rewritten files and content folders
   H3 the only modified files are README.md, README.ru.md, metadata.yaml and content files; nothing deleted or renamed
   H4 every added path lies under archive/, guide/, tools/, tests/, a content folder or is a standard repository file
-  H5 archive/ README and passport are byte-identical to the base blobs
+  H5 archive/ README and passport are byte-identical to the base blobs after the redactions (every redaction used)
   H6 every link / image target of the old README is present in the new README.md and README.ru.md
   H7 every segment of the old README is present in the new README of the same language, or waived with a reason
   H8 computed numbers on the pages equal the repository files
@@ -56,6 +58,7 @@ STANDARD_FILES = ("README.ru.md", "AGENTS.md", "CLAUDE.md", "SECURITY.md", "SECU
                   "CONTRIBUTING.ru.md", ".asrp/project.yaml", ".asrp/knowledge-views.yaml", ".github/workflows/checks.yml")
 ARCHIVE = {"README.md": f"archive/README_pre-showcase_{F.BASE_SHORT}.md",
            "metadata.yaml": f"archive/metadata_pre-showcase_{F.BASE_SHORT}.yaml"}
+REDACTIONS = json.loads((HERE / "redactions.json").read_text(encoding="utf-8"))
 FORBIDDEN = ["ASRP memory", "memory records", "owner ruling", "решение владельца", "memory-policy"]
 CY = re.compile(r"[А-Яа-яЁё]")
 failures = []
@@ -64,6 +67,24 @@ failures = []
 def git(*a, raw=False):
     r = subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, check=True)
     return r.stdout if raw else r.stdout.decode("utf-8", "surrogateescape")
+
+
+def _redaction_re(name):
+    org = re.escape(REDACTIONS["org"])
+    return re.compile(r"\[([^\]]*)\]\(https://github\.com/" + org + "/" + re.escape(name) + r"(?:[/#?][^)\s]*)?\)")
+
+
+def redact(name, data):
+    """Base blob `name` (bytes) with the links of tools/showcase/redactions.json turned into plain text.
+    Returns (bytes, names of private repositories that matched). Idempotent."""
+    if name not in REDACTIONS["files"]:
+        return data, set()
+    text, used = data.decode("utf-8"), set()
+    for r in REDACTIONS["private_repositories"]:
+        text, n = _redaction_re(r["name"]).subn(lambda m: m.group(1) + " (private)", text)
+        if n:
+            used.add(r["name"])
+    return text.encode("utf-8"), used
 
 
 def check(name, ok, detail=""):
@@ -202,17 +223,20 @@ def main():
     stray = [p for p in added if not p.startswith(ADDED_OK + CONTENT) and p not in STANDARD_FILES]
     check("H4 added files only under archive/ guide/ tools/ tests/, content folders (+ standard files)", not stray, f"{len(added)} added; stray: {stray[:5]}")
 
-    ok5 = True
+    ok5, used = True, set()
     for name, arch in ARCHIVE.items():
         a = git("cat-file", "blob", f"{ref}:{arch}", raw=True) if arch in t1 else None
-        b = git("cat-file", "blob", f"{base}:{name}", raw=True)
+        b, u = redact(name, git("cat-file", "blob", f"{base}:{name}", raw=True))
+        used |= u
         ok5 &= a == b
-    check("H5 archived README and passport byte-identical to base", ok5)
+    unused = sorted({r["name"] for r in REDACTIONS["private_repositories"]} - used)
+    check("H5 archived README and passport byte-identical to base (after redactions.json)", ok5 and not unused,
+          f"unused redactions: {unused}" if unused else "")
 
     waivers = json.loads((HERE / "waivers.json").read_text(encoding="utf-8"))
     new = {n: git("cat-file", "blob", f"{ref}:{n}", raw=True).decode("utf-8") for n in READMES}
     nn = {n: norm(t) for n, t in new.items()}
-    o = git("cat-file", "blob", f"{base}:README.md", raw=True).decode("utf-8")
+    o = redact("README.md", git("cat-file", "blob", f"{base}:README.md", raw=True))[0].decode("utf-8")
     lost_links, lost_segs, waived, checked = [], [], 0, 0
     for n in READMES:
         lw = {w["text"] for w in waivers["links"] if w["file"] == n}
