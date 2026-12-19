@@ -14,12 +14,12 @@ description: >-
   Curated archive of third-party press coverage of ASRP (Advanced Scientific
   Research Projects) — media mentions of the organization, its people, and its
   research (lucid dreaming, sleep science, neurotechnology) in outside
-  publications, 2021–2024.
+  publications, 2021–2026.
 description_ru: >-
   Курируемый архив стороннего освещения ASRP (Advanced Scientific Research
   Projects) в прессе — упоминаний организации, её людей и её исследований
   (осознанные сновидения, сомнология, нейротехнологии) во внешних изданиях,
-  2021–2024.
+  2021–2026.
 
 language: [en, ru]            # hub-level prose (EN+RU); per-article bodies carry ru/en/es/de
 languages_per_article: [ru, en, es, de]

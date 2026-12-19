@@ -34,7 +34,7 @@
 |---|---|---|
 | [Overview / Обзор](#overview--обзор) | What this archive is and why it exists / Что это за архив и зачем он нужен | Defined / Определено |
 | [Press Mentions Registry / Реестр упоминаний](#press-mentions-registry--реестр-упоминаний-прессы) | Central index of all 61 entries / Центральный индекс всех 61 записи | Available / Доступно |
-| [Status Breakdown / Разбивка по статусам](#status-breakdown--разбивка-по-статусам) | 24 live / 5 not-found honesty / Честность: 24 живых / 5 не найдено | Available / Доступно |
+| [Status Breakdown / Разбивка по статусам](#status-breakdown--разбивка-по-статусам) | 61 entries: 24 live / 5 not found / 5 unverified / 27 link only / 61 запись: 24 живых / 5 не найдено / 5 не подтверждено / 27 только ссылка | Available / Доступно |
 | [Structure / Структура](#structure--структура) | Folder layout of the archive / Структура папок архива | In sync / Синхронизировано |
 | [Security / Безопасность](#security--безопасность) | Data classification / Классификация данных | Defined / Определено |
 | [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) | Related repos + patent portfolio / Связанные репозитории + патентный портфель | Defined / Определено |
@@ -46,7 +46,7 @@
 
 ### ENGLISH
 
-This repository is a **press archive** — a curated record of third-party press coverage of **ASRP** (Advanced Scientific Research Projects): media mentions of the organization, its people, and its research (lucid dreaming, sleep science, neurotechnology) published by outside outlets between 2021 and 2024.
+This repository is a **press archive** — a curated record of third-party press coverage of **ASRP** (Advanced Scientific Research Projects): media mentions of the organization, its people, and its research (lucid dreaming, sleep science, neurotechnology) published by outside outlets between 2021 and 2026.
 
 **Why this repo exists.** Press links rot: outlets restructure, articles get taken down, sites disappear. This repo preserves each mention as full text with structured metadata, independent of whether the original URL still loads. The Russian originals were recovered from an `asrp.media` production database dump (2026-07-09), where the mentions had been cached; a web-search pass (2026-07-10) then resolved and verified the original-source URLs.
 
@@ -54,7 +54,7 @@ The archive is plain Markdown + YAML, designed to be readable by both humans and
 
 ### РУССКИЙ
 
-Этот репозиторий — **архив прессы**: курируемая подборка стороннего освещения **ASRP** (Advanced Scientific Research Projects) в СМИ — упоминаний организации, её людей и её исследований (осознанные сновидения, сомнология, нейротехнологии), опубликованных во внешних изданиях в период с 2021 по 2024 год.
+Этот репозиторий — **архив прессы**: курируемая подборка стороннего освещения **ASRP** (Advanced Scientific Research Projects) в СМИ — упоминаний организации, её людей и её исследований (осознанные сновидения, сомнология, нейротехнологии), опубликованных во внешних изданиях в период с 2021 по 2026 год.
 
 **Зачем существует этот репозиторий.** Ссылки в прессе гниют: издания реструктурируются, статьи снимают, сайты исчезают. Этот репозиторий сохраняет каждое упоминание полным текстом со структурированными метаданными — независимо от того, доступен ли ещё оригинальный URL. Русские оригиналы были восстановлены из дампа продакшен-БД `asrp.media` (2026-07-09), где упоминания кэшировались; затем проход веб-поиска (2026-07-10) разрешил и проверил URL оригинальных источников.
 
@@ -81,8 +81,8 @@ The archive is plain Markdown + YAML, designed to be readable by both humans and
 | **Link only / Только ссылка** | 27 | Added 2026-12-14; title, date, outlet, links and short quotes, no full text; 18 are ASRP's own publications, 6 could not be re-fetched by the second check / Добавлено 2026-12-14; заголовок, дата, издание, ссылки и короткие цитаты, без полного текста; 18 — собственные публикации ASRP, 6 не удалось повторно скачать при второй проверке |
 | **Total / Всего** | **61** | 2021–2026 / 2021–2026 |
 
-**EN:** 24 confirmed live (18 with full text, 6 metadata-only) · 5 not found. Outlet names and dates are taken from the original articles; none are invented.
-**RU:** 24 подтверждено живых (18 с полным текстом, 6 — только метаданные) · 5 не найдено. Названия изданий и даты взяты из оригинальных статей; ничего не выдумано.
+**EN:** Of the original 29: 24 confirmed live (18 with full text, 6 metadata-only) · 5 not found. Outlet names and dates are taken from the original articles; none are invented.
+**RU:** Из исходных 29: 24 подтверждено живых (18 с полным текстом, 6 — только метаданные) · 5 не найдено. Названия изданий и даты взяты из оригинальных статей; ничего не выдумано.
 
 ---
 
@@ -98,7 +98,7 @@ asrp.press/
     └── <slug>/                  # one folder per mention (61 total)
         ├── README.md            # short summary: title, date/outlet, source link, status, excerpt
         ├── meta.yaml            # structured metadata (title, date, outlet, url, status, tags, ...)
-        ├── article.ru.md        # original article text (Russian)  — 23 entries
+        ├── article.ru.md        # original article text (Russian)  — 28 entries
         ├── article.en.md        # LLM translation                  — 23 entries
         ├── article.es.md        # LLM translation                  — 23 entries
         ├── article.de.md        # LLM translation                  — 23 entries
@@ -196,7 +196,7 @@ asrp.press/
 ---
 
 **Last Updated / Последнее обновление:** December 2026 / Декабрь 2026
-**Status / Статус:** The archive holds 61 entries (2021–2026): 24 confirmed live, 5 not found by web search, 5 with archived text but an unmatched original, and 27 link-only entries added 2026-12-14 (18 of them ASRP's own publications); no invented outlets or dates. / В архиве 61 запись (2021–2026): 24 подтверждены как живые, 5 не найдены веб-поиском, 5 с текстом в архиве, но несверенным оригиналом, и 27 записей «только ссылка», добавленных 2026-12-14 (из них 18 — собственные публикации ASRP); названия изданий и даты не выдуманы.
+**Status / Статус:** The archive holds 61 entries (2021–2026): 24 confirmed live, 5 not found by web search, 5 with archived text whose original and web-archive links were checked but whose text was not compared with the live page, and 27 link-only entries added 2026-12-14 (18 of them ASRP's own publications); no invented outlets or dates. / В архиве 61 запись (2021–2026): 24 подтверждены как живые, 5 не найдены веб-поиском, 5 с текстом в архиве (ссылки на оригинал и веб-архив проверены, текст с живой страницей не сверен), и 27 записей «только ссылка», добавленных 2026-12-14 (из них 18 — собственные публикации ASRP); названия изданий и даты не выдуманы.
 
 ---
 
