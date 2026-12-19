@@ -48,6 +48,7 @@ As of 2026-12-14: 61 entries, 2021-08-10 to 2026-09-10. One mark is one piece; o
 - [guide/CATALOG.md](guide/CATALOG.md): all 61 entries by date, with outlet, link status and what the archive keeps; built from each entry's `meta.yaml`.
 - [`press-mentions/README.md`](press-mentions/README.md): the registry, kept by hand; 61 entries are listed in its machine-readable twin [`press-mentions/meta.yaml`](press-mentions/meta.yaml). The checked status of each piece is in the piece's own `meta.yaml`.
 - [`press-mentions/`](press-mentions/): one folder per entry. [`press-mentions/index.json`](press-mentions/index.json): machine index written by `scripts/build-index.mjs`; [`metadata.yaml`](metadata.yaml): the repository passport.
+- [`data/press.jsonld`](data/press.jsonld): schema.org JSON-LD (Dataset and ItemList of all 61 entries), written by `tools/build_jsonld.py`.
 
 ## Status
 
@@ -108,6 +109,7 @@ Views per piece and per claim: [guide/knowledge/README.md](guide/knowledge/READM
 ASRP_ASRP.press_Documents/
 ├── README.md, README.ru.md      # this page and its Russian twin (generated)
 ├── metadata.yaml                # repository passport (generated)
+├── data/press.jsonld            # schema.org JSON-LD (generated)
 ├── press-mentions/
 │   ├── README.md, meta.yaml     # the registry, kept by hand
 │   ├── index.json               # machine index (scripts/build-index.mjs)
@@ -150,6 +152,8 @@ Removal requests and reports: [SECURITY.md](SECURITY.md).
 - [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): Press archive (this repository)
 - [ASRP_UAP_Reverse_Engineering_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study): UAP research hub
 - [ASRP_Hyperbolic_Field_Agricultural_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study): Hyperbolic-field plant and seed study
+
+Related: [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the registry of ASRP studies. Its JSON-LD and [`data/press.jsonld`](data/press.jsonld) name ASRP by the same ROR id, so the two graphs join.
 
 Other ASRP repositories (research studies, hubs, knowledge bases) exist within the organization; those that are private are not listed here. No private repository is implied to be open.
 
