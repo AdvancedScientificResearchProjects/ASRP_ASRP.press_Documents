@@ -5,7 +5,7 @@
 
 **Original source:** [https://m.severpost.ru/read/152876/](https://m.severpost.ru/read/152876/) (not-found)
 
-**Status:** `live` — Live 2026-07-10, severpost.ru, 2023-04-27 — date matches the DB exactly. Denis Banchenko is mentioned as ASRP's lead. Found manually by the user (web-search agents missed it).
+**Status:** `live` — Live 2026-07-10, severpost.ru, 2023-04-27 — date matches the asrp.media record. Denis Banchenko is mentioned as ASRP's lead.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

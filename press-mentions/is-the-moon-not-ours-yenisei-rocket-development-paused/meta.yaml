@@ -8,7 +8,7 @@ outlet: "Аргументы и факты — Самара (samara.aif.ru)"
 language: ru
 uuid: "584dfc07-f992-4243-9be7-e94859653377"
 status: live
-status_note: "Live 2026-07-10, samara.aif.ru. Denis Banchenko quoted as a former НПО им. С.А. Лавочкина engineer and РКК «Энергия» test engineer, commenting on Russia's lunar program and alternative propulsion. URL provided by the user."
+status_note: "Live 2026-07-10, samara.aif.ru. Denis Banchenko quoted as a former НПО им. С.А. Лавочкина engineer and РКК «Энергия» test engineer, commenting on Russia's lunar program and alternative propulsion."
 tags: [space, aerospace, technology]
 cluster_ids: [rnd]
 company: asrp

@@ -8,7 +8,7 @@ outlet: "Московский экономический журнал (qje.su) �
 language: ru
 uuid: "20820d89-6fe7-43a5-b1c5-952f8128658b"
 status: live
-status_note: "qje.su original still 404s with no Wayback snapshot, but the identical text (verbatim match, same 'published August 2023 in Московский экономический журнал' line) is live at phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/, confirmed 2026-07-10. Found via a URL the user shared."
+status_note: "qje.su original still 404s with no Wayback snapshot, but the identical text (verbatim match, same 'published August 2023 in Московский экономический журнал' line) is live at phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/, confirmed 2026-07-10."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp

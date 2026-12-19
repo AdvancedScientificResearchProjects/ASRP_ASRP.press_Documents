@@ -5,7 +5,7 @@
 
 **Original source:** [https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya](https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya) (probable)
 
-**Status:** `live` — PROBABLE match — the title differs ("The Future Belongs to Dreams...", 2022-02-22 vs. the DB date 2022-01-18), but the topic and content (LD research in Russia, IHNA RAS, T. Blokhina) line up. Needs manual text verification.
+**Status:** `live` — Probable match, not confirmed by a text comparison: the linked page has a different title and date (2022-02-22 vs. the asrp.media record 2022-01-18); the IHNA RAS topic is similar.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

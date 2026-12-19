@@ -8,7 +8,7 @@ outlet: "Аргументы и факты — Самара"
 language: ru
 uuid: "f67be9d2-826f-48ec-9d71-0ecedb564edf"
 status: live
-status_note: "PROBABLE match — the title differs (\"The Future Belongs to Dreams...\", 2022-02-22 vs. the DB date 2022-01-18), but the topic and content (LD research in Russia, IHNA RAS, T. Blokhina) line up. Needs manual text verification."
+status_note: "Probable match, not confirmed by a text comparison: the linked page has a different title and date (2022-02-22 vs. the asrp.media record 2022-01-18); the IHNA RAS topic is similar."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp

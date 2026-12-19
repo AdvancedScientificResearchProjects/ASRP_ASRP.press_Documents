@@ -5,7 +5,7 @@
 
 **Original source:** []() (not-found)
 
-**Status:** `not-found` — Not found; incidental details from the summarizer ("Invest-Forecast", "IHNA") are not confirmed by any primary source — dismissed as a likely hallucination.
+**Status:** `not-found` — Not found. Two details ("Invest-Forecast", "IHNA") are not confirmed by any primary source.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

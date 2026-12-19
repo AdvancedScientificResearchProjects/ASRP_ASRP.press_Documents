@@ -5,7 +5,7 @@
 
 **Original source:** [https://argumenti.ru/opinion/2021/10/744387](https://argumenti.ru/opinion/2021/10/744387) (confirmed)
 
-**Status:** `live` — Confirmed earlier via a data-url attribute in the HTML (scraper marker) — 2021-10-27, argumenti.ru.
+**Status:** `live` — Confirmed on the outlet's page — 2021-10-27, argumenti.ru.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 
