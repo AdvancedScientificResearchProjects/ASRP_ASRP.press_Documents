@@ -74,7 +74,7 @@ The thesis is the piece's, in its own voice; the highest evidence level of any o
 - **2026-02-28** · [How to run LLMs locally with LM Studio: complete guide 2026](../../press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/)<br>Outlet: habr.com · link `live` · highest level E0<br>The ASRP CTO's guide to running LLMs locally with LM Studio presents it as part of his workflow at ASRP and says LM Studio can be used freely by ASRP research projects for development and internal deployment.<br>Research links: none
 - **2026-02-28** · [How to run LLMs locally with LM Studio: complete guide 2026 (reprint)](../../press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/)<br>Outlet: braintools.ru · link `live` · highest level E0<br>The ASRP CTO's guide to running LLMs locally with LM Studio presents it as part of his workflow at ASRP and says LM Studio can be used freely by ASRP research projects for development and internal deployment.<br>Research links: none
 - **2026-09-10** · [How to arrange a veranda or terrace in a private house: design ideas with photos](../../press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/)<br>Outlet: hoff.ru · link `live` · highest level E0<br>A retail blog on terraces says that, according to ASRP research published in a journal called 'Brain Nreves', red light normalises biorhythms and benefits the human nervous system.<br>Research links: same_topic → banchenko-dream-research: not public
-- **None** · [CAMERTON](../../press-mentions/camerton-wikipedia/)<br>Outlet: en.wikipedia.org · link `live` · highest level E0<br>An encyclopedia article describes CAMERTON as a Russian vehicle tracking system and credits an enterprise called 'Advanced Scientific - Research Projects' in St. Petersburg; the link to ASRP is unconfirmed.<br>Research links: none
+- **None** · [CAMERTON](../../press-mentions/camerton-wikipedia/)<br>Outlet: en.wikipedia.org · link `live` · highest level E0<br>An encyclopedia article describes CAMERTON as a Russian vehicle tracking system and credits an enterprise called 'Advanced Scientific - Research Projects' in St. Petersburg; the ASRP owner confirmed on 2026-12-19 that this enterprise is ASRP.<br>Research links: none
 
 <a id="claims"></a>
 
@@ -212,7 +212,7 @@ Links the pieces make to each other (`links_internal`): related 54, repeats_idea
 | 2026-02-28<br>[How to run LLMs locally with LM Studio: complete guide 2026](../../press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/) | 3 (0)<br>3 / 0 / 0<br>0 / 2 / 1 |
 | 2026-02-28<br>[How to run LLMs locally with LM Studio: complete guide 2026 (reprint)](../../press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/) | 3 (0)<br>3 / 0 / 0<br>0 / 2 / 1 |
 | 2026-09-10<br>[How to arrange a veranda or terrace in a private house: design ideas with photos](../../press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/) | 1 (0)<br>1 / 0 / 0<br>0 / 0 / 1 |
-| None<br>[CAMERTON](../../press-mentions/camerton-wikipedia/) | 2 (0)<br>2 / 0 / 0<br>0 / 1 / 1 |
+| None<br>[CAMERTON](../../press-mentions/camerton-wikipedia/) | 2 (0)<br>2 / 0 / 0<br>0 / 2 / 0 |
 
 <a id="tens"></a>
 
@@ -233,7 +233,7 @@ none
 
 No finding is refuted, so nothing rests on a refuted finding.
 
-Theses that rest on a finding the verifier left `open`: 23. Such a piece says more than its quoted words show.
+Theses that rest on a finding the verifier left `open`: 22. Such a piece says more than its quoted words show.
 
 | Piece | Finding · status · role |
 |---|---|
@@ -241,7 +241,6 @@ Theses that rest on a finding the verifier left `open`: 23. Such a piece says mo
 | [#ASRPmedia Lucid Dreams, Induction Methods, Effectiveness, Recommendations (video)](../../press-mentions/asrpmedia-lucid-dreaming-induction-video/) | `f-pm-asrpmedia-lucid-dreaming-987c-potential`<br>open · supports |
 | [Awakening of Art: Creativity through Lucid Dreams and New Technologies](../../press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/) | `f-pm-awakening-art-through-lu-ad52-method`<br>open · supports |
 | [Building AI agent infrastructure: three paths from chaos to scalable systems](../../press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/) | `f-pm-building-ai-agent-infras-ec70-client`<br>open · supports |
-| [CAMERTON](../../press-mentions/camerton-wikipedia/) | `f-pm-camerton-wikipedia-6822-developer`<br>open · supports |
 | [Creative Awakening: Art through Lucid Dreams and New Technologies](../../press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/) | `f-pm-creative-awakening-art-t-2cf6-method`<br>open · supports |
 | [Frequent Interior Design Mistakes](../../press-mentions/frequent-interior-design-mistakes/) | `f-pm-frequent-interior-design-2943-attribution`<br>open · supports |
 | [Frequent Interior Design Mistakes](../../press-mentions/frequent-interior-design-mistakes/) | `f-pm-frequent-interior-design-2943-red-lamps`<br>open · supports |
@@ -296,7 +295,7 @@ Every thesis rests on findings at E0–E1 (211 thesis findings, E2 or higher: 0)
 | [#ASRPmedia Lucid Dreams, Induction Methods, Effectiveness, Recommendations (video)](../../press-mentions/asrpmedia-lucid-dreaming-induction-video/) | 2<br>2 / 0 / 0<br>1 |
 | [Awakening of Art: Creativity through Lucid Dreams and New Technologies](../../press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/) | 2<br>2 / 0 / 0<br>1 |
 | [Building AI agent infrastructure: three paths from chaos to scalable systems](../../press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/) | 2<br>2 / 0 / 0<br>1 |
-| [CAMERTON](../../press-mentions/camerton-wikipedia/) | 2<br>2 / 0 / 0<br>1 |
+| [CAMERTON](../../press-mentions/camerton-wikipedia/) | 2<br>2 / 0 / 0<br>0 |
 | [Creative Awakening: Art through Lucid Dreams and New Technologies](../../press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/) | 1<br>1 / 0 / 0<br>1 |
 | [Docling in working with texts, languages, and knowledge](../../press-mentions/docling-in-working-with-texts-languages-and-knowledge/) | 1<br>1 / 0 / 0<br>0 |
 | [The Economy of Dreams. How do our dreams influence global markets?](../../press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/) | 10<br>6 / 4 / 0<br>0 |

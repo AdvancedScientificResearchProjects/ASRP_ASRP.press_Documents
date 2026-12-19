@@ -10,7 +10,7 @@
 
 <a id="press-mentions--упоминания-в-прессе"></a><a id="note-on-full-text-entries--примечание-о-записях-с-полным-текстом"></a><a id="by-status--по-статусу"></a><a id="full-registry--полный-реестр"></a><a id="confirmed-original-outlets--подтверждённые-оригинальные-издания"></a>
 
-61 entries, 2021-08-10 to 2026-09-10: 36 third-party pieces and 25 ASRP publications (4 on ASRP's own channels, 21 by ASRP authors on third-party platforms, not independent editorial coverage); link to the original as of 2026-12-14: 51 live, 5 not found, 5 not checked yet. Each entry is a folder `press-mentions/<slug>/` with a short `README.md` and a structured `meta.yaml`; the machine-readable lists are [`meta.yaml`](meta.yaml) (61 entries) and [`index.json`](index.json). The same entries by year: [catalog](../guide/CATALOG.md).
+61 entries, 2021-08-10 to 2026-09-10: 36 third-party pieces and 25 ASRP publications (4 on ASRP's own channels, 21 by ASRP authors on third-party platforms, not independent editorial coverage); link to the original as of 2026-12-19: 51 live, 5 not found, 5 not checked yet. Each entry is a folder `press-mentions/<slug>/` with a short `README.md` and a structured `meta.yaml`; the machine-readable lists are [`meta.yaml`](meta.yaml) (61 entries) and [`index.json`](index.json). The same entries by year: [catalog](../guide/CATALOG.md).
 
 ## By status
 

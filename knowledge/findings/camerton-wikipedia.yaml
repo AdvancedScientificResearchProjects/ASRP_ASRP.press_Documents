@@ -43,9 +43,9 @@ findings:
   origin: agent:2026-12-14:run-press-1101
 - id: f-pm-camerton-wikipedia-6822-developer
   claim_en: The article says the system was developed and implemented by an enterprise called 'Advanced Scientific - Research
-    Projects' in St. Petersburg; whether this is ASRP is not established.
+    Projects' in St. Petersburg; the ASRP owner confirmed on 2026-12-19 that this enterprise is ASRP (owner confirmation 2026-12-19).
   claim_ru: Статья говорит, что система разработана и внедрена предприятием «Advanced Scientific - Research Projects» в Санкт-Петербурге;
-    ASRP ли это, не установлено.
+    владелец ASRP подтвердил 2026-12-19, что это предприятие — ASRP (подтверждение владельца 2026-12-19).
   type: observation
   polarity: positive
   scope_en: null
@@ -53,7 +53,7 @@ findings:
   tier: raw
   basis: own-text
   voice: editor
-  record_status: open
+  record_status: stated
   evidence_level: E0
   design: n/a
   evidence:
