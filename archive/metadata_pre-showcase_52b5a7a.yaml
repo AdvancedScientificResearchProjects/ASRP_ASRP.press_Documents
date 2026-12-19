@@ -1,3 +1,6 @@
+# Superseded on 2026-12-19. Patent, organization and count statements below are outdated; see README.md.
+# Заменено 2026-12-19. Сведения о патентах, организации и количествах ниже устарели; см. README.md.
+
 # Machine-readable point of truth for asrp.press.
 # Keep in sync with README.md. Archive (not an experimental study) — no protocols/results.
 
@@ -43,7 +46,7 @@ counts:
   link_only_page_not_refetched: 6              # source_confidence: unverified
 
 provenance:
-  original_text_source: "asrp.media production DB dump (2026-07-09)"
+  original_text_source: "[removed: outdated, see README.md]"
   web_search_verification_pass: "2026-07-10"
   translations: "LLM translations from Russian original (2026-07-10)"
   honesty_note: >-
@@ -54,15 +57,10 @@ provenance:
 
 patents:
   filing_for_this_repo: none   # a press archive is not IP; no patent basis
-  note: >-
-    asrp.press is a media-coverage record, not intellectual property. ASRP
-    organization grounding patents (Fractal Biomedical System, ASRP.art,
-    ASRP.drift, GFS, Biophotonic Neurodiagnostic, Inspira-X, Body Food System)
-    are cross-referenced in README.md but are not the basis for this repo.
+  note: "[removed: outdated, see README.md]"
 
 contact:
-  organization: 'ТОО "Перспективные Научно-Исследовательские Разработки" / Advanced Scientific Research Projects LLP'
-  country: "Republic of Kazakhstan / Республика Казахстан"
+  # [removed: outdated, see README.md]
   website: "https://asrp.tech"
   email: "info@asrp.tech"
 

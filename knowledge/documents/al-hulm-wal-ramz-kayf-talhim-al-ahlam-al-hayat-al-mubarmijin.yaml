@@ -68,12 +68,12 @@ document:
   - Does the Banchenko Algorithm paper (oatext JBN-8-134) actually report a profession breakdown with programmers leading,
     and with what numbers?
   - Which studies stand behind the two unnamed 'research shows' passages?
-  - Is 'CTO' in the byline a documented ASRP role? (title, for owner)
+  - Is 'CTO' in the byline a documented ASRP role?
   open_questions_ru:
   - Приводит ли работа «Алгоритм Банченко» (oatext JBN-8-134) разбивку по профессиям с лидерством программистов и с какими
     числами?
   - Какие исследования стоят за двумя безымянными «исследования показывают»?
-  - Подтверждена ли должность «CTO» в подписи как роль в ASRP? (должность, для владельца)
+  - Подтверждена ли должность «CTO» в подписи как роль в ASRP?
   verification:
     semantic: pending
     verified_by: null

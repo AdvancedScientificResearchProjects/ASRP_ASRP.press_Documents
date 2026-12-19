@@ -31,9 +31,9 @@ document:
   links_research: []
   links_other_hubs: []
   open_questions_en:
-  - Is the 'enterprise in St. Petersburg' ASRP? ASRP LLC is registered in Florida; the owner has not confirmed the identity.
+  - Is the 'enterprise in St. Petersburg' ASRP? ASRP LLC is registered in Florida; the identity is not confirmed.
   open_questions_ru:
-  - «Предприятие в Санкт-Петербурге» — это ASRP? ASRP LLC зарегистрирована во Флориде; владелец тождество не подтвердил.
+  - «Предприятие в Санкт-Петербурге» — это ASRP? ASRP LLC зарегистрирована во Флориде; тождество не подтверждено.
   path: press-mentions/camerton-wikipedia
   verification:
     semantic: pass

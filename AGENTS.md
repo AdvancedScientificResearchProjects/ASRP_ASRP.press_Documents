@@ -37,10 +37,11 @@ to work here: every check below runs from this repository alone.
 The README twins, `metadata.yaml` and `guide/` are built from the files. `python3 -I tools/showcase/verify_no_loss.py`
 must print `RESULT PASS`: every file of the base commit (`BASE_SHA` in `tools/showcase/showcase_facts.py`) outside the
 content folders `press-mentions/` and `knowledge/` unchanged, the old README and passport archived byte-identical
-(after the private-link redactions listed in `tools/showcase/redactions.json`, applied to the base as well),
+after the redactions listed in `tools/showcase/redactions.json` (private links as plain text, applied to the base as
+well; a "superseded" notice and one-line replacements of outdated statements, in the archived copy only),
 every old link, anchor and English / Russian half of each old line present in `README.md` / `README.ru.md` (or waived
 with a reason in `tools/showcase/waivers.json`). New entries do not fail it. Never edit the gate or the waivers to
-make it pass. Figures are drawn with `tools/showcase/showcase_svg.py`.
+make it pass. Figures are drawn with `tools/showcase/figures.py`.
 
 ## Before you finish
 ```
@@ -50,7 +51,8 @@ npm ci && node scripts/build-index.mjs
 python3 -m unittest discover -s tests/showcase
 python3 -I tools/showcase/verify_no_loss.py
 ```
-CI runs the same checks read-only (`.github/workflows/checks.yml`). The knowledge corner is also checked with the
+CI does not run these checks: its only workflow, `.github/workflows/press-index.yml`, rebuilds
+`press-mentions/index.json`. Run them locally before you push. The knowledge corner is also checked with the
 ASRP knowledge checker (standard 1.2) where that private tool is available: 0 errors.
 
 ## Language

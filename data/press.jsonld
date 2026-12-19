@@ -126,7 +126,7 @@
        "name": "Аргументы и факты — Самара",
        "url": "https://samara.aif.ru"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused",
@@ -220,7 +220,7 @@
        "name": "Комсомольская правда",
        "url": "https://kp.ru"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region",
@@ -499,7 +499,7 @@
        "name": "РЖД-Партнер",
        "url": "https://rzd-partner.ru"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay",
@@ -636,7 +636,7 @@
        "name": "Аргументы и факты — Самара",
        "url": "https://samara.aif.ru"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church",
@@ -870,7 +870,7 @@
        "name": "decornews.ru",
        "url": "https://decornews.ru"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/frequent-interior-design-mistakes",
@@ -1440,7 +1440,7 @@
        "name": "iz.ru",
        "url": "https://iz.ru"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/magnetic-storms-september-2024-izvestia",
@@ -1467,7 +1467,7 @@
        "name": "medzdrav.info",
        "url": "https://medzdrav.info"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav",
@@ -1493,7 +1493,7 @@
        "name": "osnmedia.ru",
        "url": "https://osnmedia.ru"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/psychokinetic-banchenko-cherry-affects-sleep-normalization-osn",
@@ -1519,7 +1519,7 @@
        "name": "medzdrav.info",
        "url": "https://medzdrav.info"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/psychokinetic-banchenko-quitting-sugar-improves-sleep-quality",
@@ -1659,7 +1659,7 @@
        "name": "youtube.com — канал «Altai Dreamer: АлтайскаЯсновидящая»",
        "url": "https://youtube.com"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/first-public-lecture-cyprus-lucid-dreams-banchenko-methods",
@@ -2117,7 +2117,7 @@
        "name": "hoff.ru",
        "url": "https://hoff.ru"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house",
@@ -2142,7 +2142,7 @@
        "name": "en.wikipedia.org",
        "url": "https://en.wikipedia.org"
       },
-      "about": {
+      "mentions": {
        "@id": "https://ror.org/03v7hjb52"
       },
       "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/camerton-wikipedia",

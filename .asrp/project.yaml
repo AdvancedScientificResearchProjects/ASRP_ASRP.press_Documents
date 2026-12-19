@@ -33,8 +33,6 @@ repository_standard:
       note: two pieces carry the same original link; which page it belongs to is not settled
     - id: corners-not-resolved-here
       note: links_research targets are private research corners; they resolve only with check_knowledge.py --corners
-    - id: third-party-label-on-entries
-      note: the label "Third-party material, kept for the record" is on the README and metadata.yaml, not yet on each entry page
 knowledge:
   standard: asrp-knowledge/1.2
   corner: knowledge/

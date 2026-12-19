@@ -85,7 +85,11 @@ def piece_node(p: dict, m: dict) -> dict:
         pub = outlet_node(p["outlet"], p["row"])
         if pub:
             n["publisher"] = pub
-    n["about"] = {"@id": ROR}
+    # asrp_role in meta.yaml: "subject" (default) or "mentioned" (ASRP is not the subject of the piece).
+    role = m.get("asrp_role", "subject")
+    if role not in ("subject", "mentioned"):
+        raise SystemExit(f"{p['slug']}/meta.yaml: asrp_role must be subject or mentioned, not {role!r}")
+    n["about" if role == "subject" else "mentions"] = {"@id": ROR}
     n["mainEntityOfPage"] = page
     n["genre"] = "ASRP publication" if own else "third-party material, kept for the record"
     tr = [lg for lg in ("en", "es", "de") if (P.PRESS / p["slug"] / f"article.{lg}.md").exists()]
@@ -150,9 +154,11 @@ def problems(text: str) -> list[str]:
     walk(g, "@graph")
     for it in items:
         n = it["item"]
-        for k in ("@type", "@id", "name", "headline", "mainEntityOfPage", "about"):
+        for k in ("@type", "@id", "name", "headline", "mainEntityOfPage"):
             if k not in n:
                 out.append(f"{n.get('@id')}: missing {k}")
+        if ("about" in n) == ("mentions" in n):
+            out.append(f"{n.get('@id')}: needs exactly one of about / mentions")
     return out
 
 

@@ -25,3 +25,4 @@ kind: expert-quote
 author: Inga Lanskaya
 initiated_by: unknown
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+asrp_role: mentioned   # subject (default) | mentioned: ASRP is not the subject (data/press.jsonld: "mentions", not "about")

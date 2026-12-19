@@ -1,10 +1,88 @@
 {
- "description": "Links to private repositories removed from the archived copy of the base README before the repository went public. The gate (tools/showcase/verify_no_loss.py) and the generator (tools/showcase/build_pages.py) apply this list identically to the base blob; H5 then requires archive/ to be byte-identical to the redacted base. Nothing else may differ.",
+ "description": "Redactions of the archived copies of the base README and passport. (1) Links to private repositories become plain text; the gate (tools/showcase/verify_no_loss.py) and the generator (tools/showcase/build_pages.py) apply this identically to the base blob. (2) 'superseded': the archived copies carry a superseded notice on top, and the listed blocks of outdated statements are replaced by one line. H5 then requires archive/ to be byte-identical to the redacted base. Nothing else may differ.",
  "rule": "A Markdown link [TEXT](https://github.com/<org>/<name>) whose <name> is listed below becomes the plain text 'TEXT (private)'. Every listed name must occur as such a link in the base README.",
  "org": "AdvancedScientificResearchProjects",
- "files": ["README.md"],
+ "files": [
+  "README.md"
+ ],
  "private_repositories": [
-  {"name": "asrp.memory", "reason": "Company knowledge base (now ASRP_All_Memory); private."},
-  {"name": "asrp-portfolio-public", "reason": "Engineering portfolio; private despite its name."}
- ]
+  {
+   "name": "asrp.memory",
+   "reason": "Company knowledge base (now ASRP_All_Memory); private."
+  },
+  {
+   "name": "asrp-portfolio-public",
+   "reason": "Engineering portfolio; private despite its name."
+  }
+ ],
+ "superseded": {
+  "date": "2026-12-19",
+  "rule": "The notice is put on top of the archived copy; each block (whole lines from the line starting with `first` through the next line starting with `last`; `first` must occur once) becomes `replacement`, or `placeholder` when none is given. Every block must match. Applied to the archived copy only: H6, H7 and H12 still compare the new README with the full base README. A block with `old`/`new` replaces the phrase `old` (exactly once in the file) by `new` and keeps the rest of the line. A file marked `in_place` has no base blob (the hand-kept registry was copied from a commit outside this history): the redaction was applied to the file once, and H5 checks that it starts with its notice, holds every `new` phrase once and no `old` phrase.",
+  "placeholder": "[removed: outdated, see README.md]",
+  "files": {
+   "README.md": {
+    "notice": "> **Superseded on 2026-12-19.** Patent, organization and count statements below are outdated; see [README.md](../README.md).\n> **Заменено 2026-12-19.** Сведения о патентах, организации и количествах ниже устарели; см. [README.md](../README.md).\n\n",
+    "blocks": [
+     {
+      "first": "> **EN / RU:** This press archive is **not** the subject of any patent filing",
+      "last": "| **Body Food System / Система питания организма** |",
+      "reason": "Called patent applications of individuals the organization's 'grounding patents', with outdated numbers and statuses (PCT withdrawn, incoming number, a 'pending' application that does not exist)."
+     },
+     {
+      "first": "| **Organization / Организация** | ТОО",
+      "last": "| **Country / Страна** |",
+      "reason": "Named the Kazakh LLP as the organization; the current README names the organization."
+     },
+     {
+      "old": "recovered from an `asrp.media` production database dump (2026-07-09)",
+      "new": "recovered from `asrp.media` publication records (2026-07-09)",
+      "reason": "Described the text source in internal terms; the entry pages record each source."
+     },
+     {
+      "old": "восстановлены из дампа продакшен-БД `asrp.media` (2026-07-09)",
+      "new": "восстановлены из записей публикаций `asrp.media` (2026-07-09)",
+      "reason": "Described the text source in internal terms; the entry pages record each source."
+     }
+    ]
+   },
+   "metadata.yaml": {
+    "notice": "# Superseded on 2026-12-19. Patent, organization and count statements below are outdated; see README.md.\n# Заменено 2026-12-19. Сведения о патентах, организации и количествах ниже устарели; см. README.md.\n\n",
+    "blocks": [
+     {
+      "first": "  original_text_source: \"asrp.media production DB dump",
+      "replacement": "  original_text_source: \"[removed: outdated, see README.md]\"",
+      "reason": "Described the text source in internal terms; the entry pages record each source."
+     },
+     {
+      "first": "  note: >-",
+      "last": "    are cross-referenced in README.md but are not the basis for this repo.",
+      "replacement": "  note: \"[removed: outdated, see README.md]\"",
+      "reason": "Called patent applications of individuals the organization's 'grounding patents'."
+     },
+     {
+      "first": "  organization: 'ТОО",
+      "last": "  country: \"Republic of Kazakhstan",
+      "replacement": "  # [removed: outdated, see README.md]",
+      "reason": "Named the Kazakh LLP as the organization; the current passport names the organization."
+     }
+    ]
+   },
+   "archive/press-mentions_README_hand-kept_6c19bd2.md": {
+    "in_place": true,
+    "notice": "> **Superseded on 2026-12-19.** Count and source statements below are outdated; see [press-mentions/README.md](../press-mentions/README.md).\n> **Заменено 2026-12-19.** Сведения о количествах и источниках ниже устарели; см. [press-mentions/README.md](../press-mentions/README.md).\n\n",
+    "blocks": [
+     {
+      "old": "extracted from the asrp.media production DB dump (2026-07-09)",
+      "new": "extracted from asrp.media publication records (2026-07-09)",
+      "reason": "Described the text source in internal terms; the entry pages record each source."
+     },
+     {
+      "old": "извлечённым из дампа продакшен-БД asrp.media (2026-07-09)",
+      "new": "извлечённым из записей публикаций asrp.media (2026-07-09)",
+      "reason": "Described the text source in internal terms; the entry pages record each source."
+     }
+    ]
+   }
+  }
+ }
 }

@@ -132,9 +132,6 @@ One folder per entry in `press-mentions/<slug>/` (61): `README.md` and `meta.yam
 | Level | Access · Marking · Description |
 |---|---|
 | **PUBLIC** | Open · GREEN · General information |
-| **RESEARCH** | Team Only · YELLOW · Research data |
-| **RESTRICTED** | Core Team · RED · Sensitive analysis |
-| **INTERNAL** | Director Only · BLACK · Director-level review only |
 
 > **Note:** All content in this archive is **PUBLIC**: it reproduces press that was already published, and pieces ASRP published itself. No private personal contact information of journalists or sources is stored beyond public bylines.
 

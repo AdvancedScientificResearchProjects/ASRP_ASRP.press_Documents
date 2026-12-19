@@ -2,9 +2,9 @@
 
 # Knowledge corner — press
 
-**Records checked by agents, not by humans (ADR-0007 D10). The D6 spot check by an independent strong model was run on 2026-12-19: 25 core findings, 3 corrected (`runs/run-press-spot-1219.yaml`). / Записи проверены агентами, не людьми (ADR-0007 D10). Выборочная проверка сильной моделью по D6 проведена 2026-12-19: 25 выводов ядра, 3 исправлены (`runs/run-press-spot-1219.yaml`).**
+**Records checked by AI agents, not by humans. A spot check by an independent, stronger AI model was run on 2026-12-19: 25 core findings, 3 corrected (`runs/run-press-spot-1219.yaml`). / Записи проверены ИИ-агентами, не людьми. Выборочная проверка независимой, более сильной ИИ-моделью проведена 2026-12-19: 25 выводов ядра, 3 исправлены (`runs/run-press-spot-1219.yaml`).**
 
-Machine-readable knowledge of this repository under the ASRP knowledge standard 1.2 (content hub; `rules/knowledge-standard.md` §13 in asrp.memory). It covers press pieces about ASRP or quoting its people (outside outlets), under `press-mentions/`. The texts stay the canon; this folder records what each text says, what it rests on and how it links to other texts and to ASRP research.
+Machine-readable knowledge of this repository under the ASRP knowledge standard 1.2 (content hub). It covers press pieces about ASRP or quoting its people (outside outlets), under `press-mentions/`. The texts stay the canon; this folder records what each text says, what it rests on and how it links to other texts and to ASRP research.
 
 ## Contents
 
@@ -18,7 +18,7 @@ Machine-readable knowledge of this repository under the ASRP knowledge standard 
 | Runs (`runs/`) | extract 11 · semantic 10 · sources 1 · spot-check 1 |
 
 `manifest.yaml` holds the counts, the map of merged source ids (`source_aliases`) and documents not extracted.
-Check: `python3 tools/check_knowledge.py <this repo>` from asrp.memory (0 errors at assembly).
+Check: the ASRP knowledge checker (a private tool, not part of this repository) reported 0 errors at assembly.
 
 ## How it was made
 
@@ -34,7 +34,7 @@ Two axes. `record_status` says whether the **record** is right; `evidence_level`
 ## Known limits
 
 - Sources used by core findings are mostly not appraised (checker warning K15): a content hub retells; appraisal of the named works belongs to the research corners.
-- Visibility (D8): `.asrp/knowledge-views.yaml` → `hub_public: true`. All research corners these texts link to are private studies, so links to them appear only as `<study>:(private finding)` in `links_other_hubs` and in claim notes, without claim text or ids; `links_research` is empty.
+- Visibility: `.asrp/knowledge-views.yaml` → `hub_public: true`. All research corners these texts link to are private studies, so links to them appear only as `<study>:(private finding)` in `links_other_hubs` and in claim notes, without claim text or ids; `links_research` is empty.
 - `stated` means the record is checked but the claim rests on a retelling; `open` means the verifier rejected the record — it stays raw, is kept for audit and no document rests on it. Records and hub claims that failed verification are not shown in `hub.md` (ADR-0007 O4); they stay in the YAML files for audit only.
 - Personal data, funding, valuation and legal-entity content were removed in a privacy sweep (ids only in the assembly log, outside this repository). Patent records are applications, never granted patents.
 - Six press items have no text of record and are listed in `manifest.yaml` `not_extracted`.
