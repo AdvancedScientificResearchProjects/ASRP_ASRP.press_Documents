@@ -54,7 +54,7 @@ As of 2026-12-14: 61 entries in the archive. One section per kind of venue, one 
 
 <details><summary>Figure description</summary>
 
-As of 2026-12-14: 61 entries in the archive. Original publication: link to the original recorded: 56; the original opens: 51; not checked yet: 5; original not found: 5; web.archive.org copy linked: 39. Archive copy in this repository: entry page + metadata (outlet, date, link, status): 61; Russian text kept (article.ru.md): 28; metadata and link only: 33; pieces with images from the original page: 8 (24 images). Machine translations: EN + ES + DE: 23; Russian text only: 5; no text to translate: 33; Translations were made by a language model.. Label on every entry page (counted on disk): Third-party label on 36 of 36 third-party entry pages; “ASRP publication / Публикация ASRP” label on 25 of 25 ASRP-publication pages. Where an outlet got a fact about ASRP wrong, its text stays as the outlet wrote it.
+As of 2026-12-14: 61 entries in the archive. Original publication: link to the original recorded: 56; the original opens: 51; not checked yet: 5; original not found: 5; web.archive.org copy linked: 39. Archive copy in this repository: entry page + metadata (outlet, date, link, status): 61; Russian text kept: 28 (article.ru.md); metadata and link only: 33; pieces with images from the original page: 8 (24 images). Machine translations: EN + ES + DE: 23; Russian text only: 5; no text to translate: 33; Translations were made by a language model.. Label on every entry page (counted on disk): Third-party label on 36 of 36 third-party entry pages; “ASRP publication / Публикация ASRP” label on 25 of 25 ASRP-publication pages. Where an outlet got a fact about ASRP wrong, its text stays as the outlet wrote it.
 
 </details>
 

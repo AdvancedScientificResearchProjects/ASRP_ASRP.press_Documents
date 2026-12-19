@@ -200,6 +200,7 @@ T = {
                        "asrp-channel": "ASRP's own sites and accounts.",
                        "asrp-author-platform": "Written by ASRP people on someone else's platform: not independent editorial coverage.",
                        None: "ASRP publication whose original link names no site."},
+        "status_lead": "Link status:",
         "status": {"live": "filled: the original opens", "unverified": "outline: not checked yet",
                    "not-found": "crossed: original not found"},
         "src": "Data: press-mentions/*/meta.yaml", "src_k": "Data: knowledge/findings, sources.yaml, claims.yaml",
@@ -220,6 +221,7 @@ T = {
                        "asrp-channel": "Собственные сайты и аккаунты ASRP.",
                        "asrp-author-platform": "Написано людьми ASRP на чужой площадке: не независимая редакционная публикация.",
                        None: "Публикация ASRP, в ссылке на оригинал которой нет сайта."},
+        "status_lead": "Состояние ссылки:",
         "status": {"live": "залито: оригинал открывается", "unverified": "контур: ещё не проверено",
                    "not-found": "крест: оригинал не найден"},
         "src": "Данные: press-mentions/*/meta.yaml", "src_k": "Данные: knowledge/findings, sources.yaml, claims.yaml",
@@ -329,24 +331,32 @@ def chip(cv: Canvas, x: float, y: float, label: str, col: str, glyph_: str | Non
 
 
 def legend(cv: Canvas, lang: str, y: float, venues=VENUES) -> float:
-    """The venue glyphs, then the status fills, with words; flows onto as many lines as needed. Returns the next baseline."""
-    t, size, x0 = T[lang], 13, cv.pad
+    """Venue glyphs on the first line(s); then, on a row of its own led by "Link status:", each status drawn in both
+    glyph families (clipping and framed diamond), since status applies to every venue. Returns the next baseline."""
+    t, size, x0, C = T[lang], 13, cv.pad, cv.C
     maxw, cx = cv.w - 2 * cv.pad, x0
-    items = [(v, "live", t["venue"][v], True) for v in venues] + \
-            [("third-party", s, t["status"][s], False) for s in ("live", "unverified", "not-found")]
-    for i, (v, s, lab, strong) in enumerate(items):
-        if i == len(venues) and cx > x0:  # the status key starts on its own line
-            cx, y = x0, y + 24
-        w = 20 + text_w(lab, size, strong) + 22
+    for v in venues:
+        lab = t["venue"][v]
+        w = 20 + text_w(lab, size, True) + 22
         if cx + w > x0 + maxw and cx > x0:
             cx, y = x0, y + 24
-        cv.add(glyph(cv.C, v, cx + 7, y - 4.5, 5.5, s))
-        kw = dict(fill=cv.C["text"] if strong else cv.C["muted"], weight=700 if strong else 400)
-        if 20 + text_w(lab, size, strong) > maxw:  # wider than the whole line: wraps under its own glyph
-            y = cv.para(cx + 20, y, lab, size, maxw - 20, 19, **kw) - 19
+        cv.add(glyph(C, v, cx + 7, y - 4.5, 5.5))
+        if 20 + text_w(lab, size, True) > maxw:
+            y = cv.para(cx + 20, y, lab, size, maxw - 20, 19, weight=700, fill=C["text"]) - 19
             cx = x0 + maxw
             continue
-        cv.text(cx + 20, y, lab, size, maxw=maxw - (cx - x0) - 20, **kw)
+        cv.text(cx + 20, y, lab, size, weight=700, fill=C["text"], maxw=maxw - (cx - x0) - 20)
+        cx += w
+    y += 26
+    lead = t["status_lead"]
+    cx = x0 + cv.text(x0, y, lead, size, weight=700, fill=C["muted"]) + 12
+    for st in STATUS_ORDER:
+        lab = t["status"][st]
+        w = 38 + text_w(lab, size) + 22
+        if cx + w > x0 + maxw:
+            cx, y = x0, y + 24
+        cv.add(glyph(C, "third-party", cx + 6, y - 4.5, 5.5, st) + glyph(C, "asrp-author-platform", cx + 22, y - 4.5, 5.5, st))
+        cv.text(cx + 36, y, lab, size, fill=C["muted"], maxw=maxw - (cx - x0) - 36)
         cx += w
     return y + 28
 
@@ -359,7 +369,6 @@ HERO = {
            "dateline_1": lambda f: f"{f['pieces']} ENTRIES · {f['outlets_confirmed']} OUTLETS",
            "dateline_2": lambda f: f"{f['date_first']} – {f['date_last']}",
            "asof": lambda f: f"AS OF {f['as_of']}",
-           "above": "ABOVE THE FOLD · WHAT OTHER OUTLETS WROTE", "below": "BELOW THE FOLD · WHAT ASRP PEOPLE WROTE",
            "above_s": "ABOVE THE FOLD · OTHER OUTLETS", "below_s": "BELOW THE FOLD · ASRP PEOPLE",
            "index": "IN THIS ARCHIVE", "nodate": "no date",
            "idx": {"third-party": "pieces by other outlets: independent press", "asrp-channel": "on ASRP's own channels",
@@ -383,7 +392,6 @@ HERO = {
            "dateline_1": lambda f: f"ЗАПИСЕЙ {f['pieces']} · ИЗДАНИЙ {f['outlets_confirmed']}",
            "dateline_2": lambda f: f"{f['date_first']} – {f['date_last']}",
            "asof": lambda f: f"НА {f['as_of']}",
-           "above": "НАД СГИБОМ · ЧТО ПИСАЛИ ДРУГИЕ ИЗДАНИЯ", "below": "ПОД СГИБОМ · ЧТО ПИСАЛИ ЛЮДИ ASRP",
            "above_s": "НАД СГИБОМ · ДРУГИЕ ИЗДАНИЯ", "below_s": "ПОД СГИБОМ · ЛЮДИ ASRP",
            "index": "В АРХИВЕ", "nodate": "без даты",
            "idx": {"third-party": "материалы других изданий: независимая пресса", "asrp-channel": "на собственных каналах ASRP",
@@ -447,7 +455,8 @@ def _fold(cv, x0, x1, label_y, slots, cols, px, py, r, labels, tab_size, nodate)
         for grp, sgn, col in ((above[k], -1, C["accent"]), (below[k], 1, C["implemented"])):
             for j, p in enumerate(grp):
                 rr, cc = divmod(j, cols)
-                mx, my = cx + (cc - (cols - 1) / 2) * px, fold + sgn * (first + rr * py)
+                in_row = min(cols, len(grp) - rr * cols)  # a short row is centred on its column
+                mx, my = cx + (cc - (in_row - 1) / 2) * px, fold + sgn * (first + rr * py)
                 cv.add(glyph(C, p["venue"], mx, my, r, "live", None))
             if grp:
                 n_rows = math.ceil(len(grp) / cols)
@@ -459,9 +468,13 @@ def _fold(cv, x0, x1, label_y, slots, cols, px, py, r, labels, tab_size, nodate)
         cv.rect(cx - tw / 2, fold - tab_size / 2 - 5, tw, tab_size + 10, C["panel"], rx=4, stroke=C["border"])
         cv.text(cx, fold + tab_size * .36, lab, tab_size, anchor="middle", weight=700, mono=True,
                 fill=C["paper"] if k else C["muted"])
-    bottom = fold + first + (rows_b - 1) * py + r * 1.3 + tab_size + 4
-    cv.text(x0, bottom + 26, labels[1], tab_size, weight=700, fill=C["implemented"], spacing=1.2, maxw=x1 - x0)
-    return bottom + 26
+    depth = lambda k: fold + first + (max(1, math.ceil(len(below[k]) / cols)) - 1) * py + r * 1.3 + tab_size + 4  # noqa: E731
+    bottom = max(depth(k) for k in keys)
+    lw = text_w(labels[1], tab_size, True) + 1.2 * len(labels[1])
+    spanned = [k for i, k in enumerate(keys) if x0 + cw * i < x0 + lw]  # the label sits just under the columns it spans
+    ly = max(depth(k) for k in spanned) + 26
+    cv.text(x0, ly, labels[1], tab_size, weight=700, fill=C["implemented"], spacing=1.2, maxw=x1 - x0)
+    return max(bottom, ly)
 
 
 def _index(cv, lang, f, x, y, wbox, num, lab, r, venues):
@@ -529,7 +542,7 @@ def banner(f: dict, pieces: list, lang: str, w: int) -> str:
         y = cv.rule(y + 29)
         ck = [k for k in slots]
         chart_bottom = _fold(cv, pad, 622, y + 36, {k: slots[k] for k in ck}, 4, 17, 17, 5.4,
-                             (t["above"], t["below"]), 13, t["nodate"])
+                             (t["above_s"], t["below_s"]), 13, t["nodate"])
         box_bottom = _index(cv, lang, f, 652, y + 22, w - pad - 652, 30, 14, 7, venues)
         h = max(chart_bottom, box_bottom) + 26
     else:
@@ -746,7 +759,7 @@ KP = {
                                   f"original not found: {f['status']['not-found']}",
                                   f"web.archive.org copy linked: {f['archive_copy_linked']}"],
            "b2_lines": lambda f: [f"entry page + metadata (outlet, date, link, status): {f['pieces']}",
-                                  f"Russian text kept (article.ru.md): {f['full_text']}",
+                                  f"Russian text kept: {f['full_text']} (article.ru.md)",
                                   f"metadata and link only: {f['metadata_only']}",
                                   f"pieces with images from the original page: {f['pieces_with_images']} ({f['images']} images)"],
            "b3_lines": lambda f: [f"EN + ES + DE: {f['translated_en_es_de']}", f"Russian text only: {f['russian_only']}",
@@ -766,7 +779,7 @@ KP = {
                                   f"оригинал не найден: {f['status']['not-found']}",
                                   f"есть копия web.archive.org: {f['archive_copy_linked']}"],
            "b2_lines": lambda f: [f"страница записи + метаданные (издание, дата, ссылка, статус): {f['pieces']}",
-                                  f"русский текст сохранён (article.ru.md): {f['full_text']}",
+                                  f"русский текст сохранён: {f['full_text']} (article.ru.md)",
                                   f"только метаданные и ссылка: {f['metadata_only']}",
                                   f"материалы с изображениями со страницы оригинала: {f['pieces_with_images']} (изображений: {f['images']})"],
            "b3_lines": lambda f: [f"EN + ES + DE: {f['translated_en_es_de']}", f"только русский текст: {f['russian_only']}",
