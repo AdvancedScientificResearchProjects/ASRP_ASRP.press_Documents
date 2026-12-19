@@ -96,7 +96,7 @@ By the way, researcher in respiratory science and breathing practices specialist
 
 His research emphasizes the significance of breathing practices in modern science and their potential for improving quality of life and expanding consciousness, including the ability to have lucid dreams.
 
-<p align="center"><img src="images/image-04/photo.webp" alt="Selfie of a bearded man with a hair bun and a patterned scarf, red rock formations behind him at dusk." width="360"><br><sub>Fig. 4 · Photo: from the personal archive of Igor Sibir / Фото: из личного архива Игоря Сибири (as printed / как в оригинале)</sub></p>
+<p align="center"><img src="images/image-04/photo.webp" alt="Selfie of a bearded man with a hair bun and a patterned scarf, red rock formations behind him at dusk." width="360"><br><sub>Fig. 4 · Photo: from the personal archive of Igor Siberia / Фото: из личного архива Игоря Сибири (as printed / как в оригинале)</sub></p>
 
 *Photo: [From the personal archive](https://aif.ru) of Igor Siberia*
 

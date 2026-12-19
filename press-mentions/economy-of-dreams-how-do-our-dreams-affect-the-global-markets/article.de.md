@@ -96,7 +96,7 @@ Nebenbei bemerkt, der Forscher auf dem Gebiet der Atemwissenschaft und Atempraxi
 
 Seine Forschung unterstreicht die Bedeutung von Atemtechniken in der modernen Wissenschaft und ihr Potenzial zur Verbesserung der Lebensqualität und zur Erweiterung des Bewusstseins, einschließlich der Fähigkeit zu luziden Träumen.
 
-<p align="center"><img src="images/image-04/photo.webp" alt="Selfie of a bearded man with a hair bun and a patterned scarf, red rock formations behind him at dusk." width="360"><br><sub>Fig. 4 · Photo: from the personal archive of Igor Sibir / Фото: из личного архива Игоря Сибири (as printed / как в оригинале)</sub></p>
+<p align="center"><img src="images/image-04/photo.webp" alt="Selfie of a bearded man with a hair bun and a patterned scarf, red rock formations behind him at dusk." width="360"><br><sub>Fig. 4 · Photo: from the personal archive of Igor Siberia / Фото: из личного архива Игоря Сибири (as printed / как в оригинале)</sub></p>
 
 *Foto: [Aus dem Privatarchiv](https://aif.ru) von Igor Siberia*
 

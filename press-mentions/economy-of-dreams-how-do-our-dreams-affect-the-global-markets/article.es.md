@@ -96,7 +96,7 @@ A propósito, el investigador en ciencia respiratoria y especialista en práctic
 
 Su investigación enfatiza la importancia de las prácticas de respiración en la ciencia moderna y su potencial para mejorar la calidad de vida y expandir la conciencia, incluyendo la capacidad de tener sueños lúcidos.
 
-<p align="center"><img src="images/image-04/photo.webp" alt="Selfie of a bearded man with a hair bun and a patterned scarf, red rock formations behind him at dusk." width="360"><br><sub>Fig. 4 · Photo: from the personal archive of Igor Sibir / Фото: из личного архива Игоря Сибири (as printed / как в оригинале)</sub></p>
+<p align="center"><img src="images/image-04/photo.webp" alt="Selfie of a bearded man with a hair bun and a patterned scarf, red rock formations behind him at dusk." width="360"><br><sub>Fig. 4 · Photo: from the personal archive of Igor Siberia / Фото: из личного архива Игоря Сибири (as printed / как в оригинале)</sub></p>
 
 *Foto: [Del archivo personal](https://aif.ru) de Igor Siberia*
 
