@@ -1,9 +1,12 @@
 # Hub map — press corner / Карта хаба — уголок прессы
 
 What the 28 press pieces about ASRP or its speakers say as a body, what that rests on, and how it meets ASRP research.
+This map is a snapshot of 2026-12-09 and reads those 28 documents; the corner now holds 55 document records (current counts:
+`manifest.yaml`, `README.md`). Records checked by agents, not by humans.
 The registry is `knowledge/claims.yaml` (48 hub claims, writer `agent:opus:run-press-0701`; verifier `agent:sonnet:run-press-0702`, 2026-12-09: 29 claims
-`stated` with semantic pass, 19 claims `open` with semantic fail — marked **[open]** below; the narrower wording that would
-hold is in each claim's `verification.notes`, and only the passing form should be quoted). Every number below is computed from `knowledge/` files on 2026-12-09; none is estimated.
+`stated` with semantic pass, 19 claims `open` with semantic fail). Only the 29 passing claims are shown below; the 19 failed
+claims are not shown in this view (ADR-0007 O4) and stay in `claims.yaml` for audit only. Every number below is computed from
+`knowledge/` files on 2026-12-09; none is estimated.
 The hub records what the corpus says and what it rests on; it does not judge whether a teaching is true.
 
 ## Corpus at a glance / Корпус в цифрах
@@ -26,13 +29,10 @@ chain-stronger-than-study 3 · basis 3 · shared-text 2 · basis-drift 1 · chai
 
 ### 1. Sleep, light and melatonin / Сон, свет и мелатонин
 The densest recurring teaching, carried by pieces under Banchenko's name (2022-12 to 2024-01).
-- `c-daylight-sets-night-sleep` — **[open]** night sleep depends on daytime light; 3 documents, but 'directly' and 'even in cloudy weather' only in the two 2022-12 and 2023-02 pieces.
 - `c-retina-light-melatonin-chain` — retina (near-IR, near-UV) → serotonin → melatonin; the chain shortens over time.
 - `c-red-lamps-for-sleep` — red lamps as the practical advice; 3 documents, no study named (no link to research: the press never states the pineal claim).
 - `c-incandescent-lamp-basis-shifts` — the tungsten-lamp statement moves from general knowledge (2022) to "our studies" (2024).
-- `c-sleep-drugs-warning-escalates` — **[open]** sleeping pills without a doctor are dangerous (one explainer printed in 2 documents); one piece escalates to pharmacy melatonin and cancer.
 - `c-insomnia-explainer-reused` — one insomnia explainer printed in two documents (5 matched statement pairs).
-- `c-sleep-hygiene-then-doctor` — **[open]** conventional hygiene advice in 4 documents; the GP-first route only in the one explainer printed twice.
 - `c-sleep-as-health-lever` — sleep as a lever of health, cognition and disease prediction.
 - `c-own-team-studies-unnamed` — the team's own studies are cited but cannot be identified.
 
@@ -42,16 +42,10 @@ The densest recurring teaching, carried by pieces under Banchenko's name (2022-1
 - `c-lucid-dream-body-health-claims` — control of body, rejuvenation, learning in dreams, drug-free treatment; unsourced.
 - `c-lucid-dream-risk-stances` — harmless vs possibly harmful vs "dangerous beyond a threshold": stances, not a contradiction.
 - `c-dreams-carry-hidden-information` — "all dreams are prophetic" (2021) → hidden patterns (2023) → accurate dream books (2024).
-- `c-field-hidden-or-military` — **[open]** the field as unofficially military, a forbidden topic, part of the information guarded (2 documents; the 2024 'tacit ban' reasons are mundane).
-- `c-mod-2019-article-two-names` — **[open]** two interviews cite a February 2019 MoD journal article under different journal and article names; one article is not established.
 - `c-who-leads-the-field` — the West leads dream research, Russia leads biocommunication: different fields.
-- `c-lucid-dream-history-canon` — **[open]** Freud (two documents); the 1867 French work, van Eeden 1913 and LaBerge in one document only.
 
 ### 3. Market, cocoa and nutrition / Рынок, какао и питание
 - `c-lucid-dream-market-exists` — a goods market (2023) becomes the "Banchenko Market" that moves world markets (2024).
-- `c-cocoa-hypothesis-to-confirmed` — cocoa → lucid induction: "a hypothesis exists" (2023) → "confirmation" plus a ~90% share rise (2024); no data. **[open]** the ~90% is for the importer's shares, not for futures.
-- `c-market-lists-shared-2023-2024` — **[open]** the essential-oils statement is shared by the 2023 digest and the 2024 interview; the herb and diet lists have no digest finding.
-- `c-bfs-purpose-drifts` — **[open]** (staff-diet origin not carried by members) Body Food System: disease risk (2021) → genetic and microbiome food (2023) → lucid-dream induction (2024).
 - `c-bfs-copyright-record-shared` — both BFS pieces rest on one US Copyright Office record: a registration, not a patent.
 - `c-finland-diet-story-unreferenced` — Finland as diet evidence in two pieces, never referenced.
 - `c-cautious-investing-advice` — finance advice is cautious throughout (diversify, no guaranteed profit, avoid crypto in 2022).
@@ -59,33 +53,23 @@ The densest recurring teaching, carried by pieces under Banchenko's name (2022-1
 ### 4. Dream synchronisation and AI — chains to research / Синхронизация снов и ИИ — цепочки к исследованиям
 - `c-dream-sync-retold-stronger` — the 2023 column states more than the study concludes; the 2024 interview drops its caveats.
 - `c-dream-sync-lucid-result-diverges` — "including lucid dreams" (2023) vs "lucid dreams did not increase" (2024): divergence, not contradiction.
-- `c-dream-sync-group-size-drift` — **[open]** "a group of seven" (2024 interview) vs 8 participants; the news item's "at least seven" is a design assumption.
 - `c-dream-ai-model-accuracy-claimed` — "statistically significant", "high accuracy", "indispensable" with no figure; research: code and hold-out unpublished.
-- `c-sync-mechanism-field-or-rhythm` — **[open]** brain-rhythm, meme and field hypotheses for dream synchronisation (2023, 2024); the 2022 Schumann and 2021 interface statements are about other things; no piece measures a signal.
 - `c-sync-caveats-only-outside-asrp` — only the piece of unknown authorship says "not peer-reviewed, method unconfirmed".
 - `c-banchenko-algorithm-paper-cited-for-different-things` — one ASRP paper cited for professions, an AI ecosystem and pineal calcification.
 - `c-asrp-research-retold-by-asrp-voices` — 5 of 5 documents resting on ASRP study records have an ASRP byline or speaker.
 
 ### 5. How ASRP and its people are presented / Как представлены ASRP и её люди
 - `c-banchenko-titles-vary` — 11 documents, titles from psychokinetic and mystic to investor and head of ASRP.
-- `c-asrp-named-from-2023` — **[open]** article text names ASRP in 2 of 9 documents of 2021-2022 and 10 of 14 of 2023-2024 (recounted; the writer had 11).
 - `c-asrp-name-expanded-differently` — three expansions of ASRP, one misspelt.
 - `c-banchenko-credited-as-author-of-interviews` — the speaker is credited as author of the material in 3 documents.
-- `c-banchenko-expert-outside-asrp-research` — **[open]** 6 of 23 documents quote him on trading, investing, crypto, PPD, IQ, neurointerfaces with no ASRP study or product named ('outside ASRP research' does not hold for NFT and neurointerfaces).
-- `c-cto-column-in-programmer-outlet` — **[open]** four 2023 tproger pieces bylined by ASRP's CTO (a standing 'column' is not shown).
 - `c-ras-joint-experiment-announced-only` — three pieces in 8 days of January 2022 announce a joint RAS study; no later mention.
 - `c-nft-role-drifts` — NFT: data container (2022-01) → rights registration (2022-09) → origin of the market paradigm (2024-06).
-- `c-inception-promise-to-danger` — **[open]** Inception: an intrigue (2022) becomes a warning (2024); 'promise' is an interpretation.
 
 ### 6. Neurointerfaces and psi / Нейроинтерфейсы и пси
 - `c-soviet-psi-tradition-as-basis` — rabbit telepathy, a 1981 "discovery" book and 2019 MoD articles, none opened.
-- `c-establishment-dismisses-the-field` — **[open]** the scientific community's pseudoscience labelling (psychokinesis, 2021) and conservatism (lucid dreams, 2024); 2 documents.
-- `c-neurointerfaces-coming-revolution` — **[open]** neutral tech with ethics (2023 column) vs geopolitical revolution (2021 interview); 2 documents.
 
 ### 7. Source base and gaps (corpus-wide) / Источники и пробелы (по корпусу)
 - `c-implicit-science-catch-all` — "scientists say": 75 findings in 18 documents rest only on implicit sources.
-- `c-named-works-retold-not-opened` — **[open]** the listed named works are retold in one sentence and unresolved; 74 of 138 sources unresolved (but 64 are resolved or probable, so not 'every named work').
-- `c-texts-contradict-themselves` — **[open]** one text contradicts itself (WHO figures: seven, three, four causes); the expert disagreement and the institute naming are not contradictions.
 
 ## Source base / Источниковая база
 
@@ -172,7 +156,7 @@ and `c-ai-dream-matching-unpublished` 3 each. In `claims.yaml`, 10 claims carry 
   the study's conclusion** ("confirmed", "including lucid dreams", "a discovery", "statistically significant increase in
   accuracy"); the 2024 interview matches the study's own conclusion without its caveats; the January 2024 news item retells
   the study's direction and its null lucid result. Claims: `c-dream-sync-retold-stronger`, `c-dream-sync-lucid-result-diverges`,
-  `c-dream-sync-group-size-drift` (**[open]**), `c-dream-ai-model-accuracy-claimed`.
+  `c-dream-ai-model-accuracy-claimed`.
 - *Banchenko Algorithm* (`research-hub:c-banchenko-algorithm-induces-lucid-dreams`): the press cites the paper for results the
   research record does not hold (professions, pineal calcification, neuroplasticity); recorded as `explains` with notes, not as
   support. Claim: `c-banchenko-algorithm-paper-cited-for-different-things`.
@@ -187,22 +171,15 @@ cannot both hold):
 - Safety of lucid-dream practice (`c-lucid-dream-risk-stances`).
 - Who leads the field — dream research vs biocommunication (`c-who-leads-the-field`).
 - Lucid dreams in the synchronisation study — emphasis differs between 2023 and 2024 (`c-dream-sync-lucid-result-diverges`).
-- Neurointerfaces — ethics framing vs power framing (`c-neurointerfaces-coming-revolution`, **[open]**).
-- Texts contradicting themselves (`c-texts-contradict-themselves`, **[open]**): only the WHO sentence (seven, three, four causes) is
-  an internal inconsistency; 5 more records are `open` (rejected by the record verifier) and are not lifted, among them the ultraviolet
-  statement printed in two documents.
 
 ## Gaps / Пробелы
 
 Ideas asserted often with no source at all, or with a source that cannot be identified:
 - Health powers of lucid dreams (`c-lucid-dream-body-health-claims`) — 3 documents, no source.
-- Pharmacy melatonin and cancer (`c-sleep-drugs-warning-escalates`, **[open]** as a whole) — the strongest health statement, unsourced.
 - The team's own studies (`c-own-team-studies-unnamed`) — cited, not identifiable.
-- Cocoa "confirmation" and the ~90% share rise (`c-cocoa-hypothesis-to-confirmed`, **[open]**) — no data.
-- Secrecy and military use (`c-field-hidden-or-military`, **[open]**) — no document named.
 - Finland diet evidence (`c-finland-diet-story-unreferenced`).
 - The RAS joint study (`c-ras-joint-experiment-announced-only`) — announced, no outcome in the corpus.
-- Corpus-wide: "scientists say" (`c-implicit-science-catch-all`) and named-but-unopened works (`c-named-works-retold-not-opened`, **[open]**).
+- Corpus-wide: "scientists say" (`c-implicit-science-catch-all`).
 
 <!-- run-press-1001:start -->
 ## Source reading, batches src-27..30 / Чтение источников, партии src-27..30
@@ -238,7 +215,7 @@ Most claims (82) could not be checked: the article names no work ("scientists sa
   in the article text of 2 of the 9 documents of 2021-2022. Teaching on lucid dreams, psi and neurointerfaces; the RAS joint
   study and an NFT token announced in January 2022.
 - **2022-12 to 2023-05**: sleep and light teaching under Banchenko's authorship (red lamps, daylight, melatonin).
-- **2023-06 to 2023-10**: ASRP's own voice — four CTO-bylined tproger columns (AI dream model, sync study, Banchenko Algorithm);
+- **2023-06 to 2023-10**: ASRP's own voice — four CTO-bylined tproger pieces (AI dream model, sync study, Banchenko Algorithm);
   agency pieces introduce Banchenko as head of ASRP; the lucid-dream market and BFS investor story appear.
 - **2024-01 to 2024-06**: sync study retold with (news item) and without (interview) caveats; the market becomes the
   "Banchenko Market"; cocoa moves from hypothesis to confirmation; BFS is reframed for lucid-dream induction.
