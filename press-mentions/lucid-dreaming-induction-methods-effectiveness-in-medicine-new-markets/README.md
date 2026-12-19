@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations
-*2025-03-06 — asrp.media (собственное издание ASRP)*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: asrp.media (собственное издание ASRP) · Author / Автор: Oksana Golovina (ASRP.media) · Published / Дата: 2025-03-06 · Original / Оригинал: [https://asrp.media/ru/interviews/osoznannye-snovideniya-metody-induktsii-effektivnost-v-meditsine-novye-rynki-i-prakticheskie-rekomendatsii](https://asrp.media/ru/interviews/osoznannye-snovideniya-metody-induktsii-effektivnost-v-meditsine-novye-rynki-i-prakticheskie-rekomendatsii). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://asrp.media/ru/interviews/osoznannye-snovideniya-metody-induktsii-effektivnost-v-meditsine-novye-rynki-i-prakticheskie-rekomendatsii](https://asrp.media/ru/interviews/osoznannye-snovideniya-metody-induktsii-effektivnost-v-meditsine-novye-rynki-i-prakticheskie-rekomendatsii) (live)
 

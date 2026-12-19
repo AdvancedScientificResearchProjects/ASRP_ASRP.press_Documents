@@ -18,7 +18,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:69
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:71
     quote: Денис Банченко, руководитель международной научно-исследовательской группы ASRP (Advaced Scientific Reserch Projects)
     relation: supports
   independence:
@@ -69,23 +69,23 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:71
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:73
     quote: 'Акции: доли владения компанией, которые можно приобрести и продать на бирже.'
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:72
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:74
     quote: 'Облигации: финансовые инструменты, представляющие собой займы'
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:73
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:75
     quote: 'Фьючерсы: соглашения о покупке или продаже актива в будущем по заранее оговоренной цене и дате.'
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:74
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:76
     quote: 'Опционы: контракты, которые дают право, но не обязанность, купить или продать актив'
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:75
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:77
     quote: Валютный рынок (в т.ч. Forex)
     relation: supports
   independence:
@@ -136,12 +136,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:83
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:85
     quote: По словам Дениса Банченко, биржевые индексы отражают коллективные изменения цен на группу акций или других финансовых
       инструментов.
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:83
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:85
     quote: S&P 500, Dow Jones Industrial Average, Nasdaq Composite и FTSE 100
     relation: supports
   independence:
@@ -186,11 +186,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:89
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:91
     quote: заработок на бирже возможен через торговлю акциями, облигациями, фьючерсами, опционами или валютами
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:89
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:91
     quote: Это требует изучения рынка, анализа данных, стратегического подхода и принятия информированных решений.
     relation: supports
   independence:
@@ -237,11 +237,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:99
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:101
     quote: 'По мнению Дениса Банченко, торговля на бирже сопряжена с рисками:'
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:102
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:104
     quote: Торговля на бирже может привести к потере капитала
     relation: supports
   independence:
@@ -288,15 +288,15 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:114
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:116
     quote: Денис Банченко выделил основные преимущества и недостатки бирж.
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:119
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:121
     quote: ликвидность. Биржевые активы могут быть относительно легко куплены и проданы
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:125
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:127
     quote: волатильность. Колебание цен на бирже может создавать неопределенность
     relation: supports
   independence:
@@ -343,7 +343,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:3
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:5
     quote: в материале агентства «Прайм»
     relation: supports
   independence:
@@ -386,7 +386,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:7
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:9
     quote: Биржа — это площадка для заключения сделок купли-продажи различных активов и финансовых инструментов
     relation: supports
   independence:
@@ -428,15 +428,15 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:23
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:25
     quote: Первая биржа основана в 1585 году во Франкфурте
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:23
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:25
     quote: В 1602 году была открыта Амстердамская фондовая биржа
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:23
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:25
     quote: Петр I в 1703 издал указ об основании биржи в России
     relation: supports
   independence:
@@ -480,11 +480,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:25
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:27
     quote: В 1792 году появилась крупнейшая биржа в мире — Нью-Йоркская
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:25
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:27
     quote: в 1878 году начала деятельность Токийская фондовая биржа
     relation: supports
   independence:
@@ -528,7 +528,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:135
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:137
     quote: 'В России есть две фондовые биржи: Московская и Санкт-Петербургская'
     relation: supports
   independence:
@@ -570,11 +570,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:155
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:157
     quote: начинать с малых сумм и постепенно увеличивать объемы сделок
     relation: supports
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:159
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:161
     quote: не пытаться получить быструю прибыль на краткосрочных сделках
     relation: supports
   independence:
@@ -616,7 +616,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:164
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:166
     quote: https://1prime.ru/articles/20230718/841076462.html
     relation: supports
   independence:

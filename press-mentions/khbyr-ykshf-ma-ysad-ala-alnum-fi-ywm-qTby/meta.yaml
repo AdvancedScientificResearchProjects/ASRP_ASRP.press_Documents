@@ -14,3 +14,4 @@ cluster_ids: [media]
 company: asrp
 source_confidence: not-found
 translations: [ru, en, es, de]
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

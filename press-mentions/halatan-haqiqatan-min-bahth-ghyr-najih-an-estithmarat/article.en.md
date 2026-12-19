@@ -1,5 +1,9 @@
 # Two Real Cases of Unsuccessful Investment Searches
 
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: get-investor.ru · Author / Автор: Денис Банченко; Константин Зусманович · Published / Дата: 2023-09-15 · Original / Оригинал: [https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij](https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij) · Archived copy / Архивная копия: [https://web.archive.org/web/20260717044019/https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij](https://web.archive.org/web/20260717044019/https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
+
+> **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
+
 *Authors: Denis Banchenko, entrepreneur, founder of *
 
 [*Advanced Scientific Research Projects & Association of Sleep Research Projects*](https://asrp.tech)

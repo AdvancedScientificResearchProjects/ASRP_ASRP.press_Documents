@@ -1,5 +1,9 @@
 # Alimentación según el código genético
 
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: not found (self-hosted only) · Published / Дата: 2021-10-07 · Original / Оригинал: not found / не найден. Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+
+> **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
+
 El valor de una vida humana individual en la historia moderna y en el mundo, frente a la pandemia y antes de ella—durante varias guerras y desastres—ha estado creciendo constantemente. Estamos comenzando a entender: para tener tiempo de entender y aprender algo sobre cómo funciona nuestro mundo, una persona individual en lugar de toda la humanidad en conjunto, la esperanza de vida promedio de 50 años como en Rusia, 70 años como en Europa, o 80 años como en Japón no es suficiente. Además, la esperanza de vida está lejos de serlo todo: durante todos estos años debemos estar, por así decirlo, completamente funcionales, vigorosos y en nuestro sano juicio. Sin embargo, en realidad nuestra eficiencia ya comienza a disminuir bruscamente después de los 30 años.
 
 ### ¿Cuánto tiempo vives?

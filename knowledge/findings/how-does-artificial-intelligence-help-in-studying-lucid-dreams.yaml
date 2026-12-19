@@ -23,7 +23,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: ai-dream-literature-implicit
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:7
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:9
     quote: все больше исследователей обращают внимание на потенциал искусственного интеллекта
     relation: supports
   independence:
@@ -66,7 +66,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:13
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:15
     quote: уникальную модель на базе искусственного интеллекта, разработанную компанией ASRP
     relation: supports
   independence:
@@ -111,11 +111,11 @@ findings:
   assumptions_ru: []
   evidence:
   - source: banchenko-algorithm-paper
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:25
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:27
     quote: основанная на исследовании
     relation: supports
   - source: banchenko-algorithm-paper
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:25
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:27
     quote: https://doi.org/10.15761/JBN.1000134
     relation: supports
   independence:
@@ -157,7 +157,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: dream-database
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:45
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:47
     quote: Обучена на обширной базе данных сновидений
     relation: supports
   independence:
@@ -201,7 +201,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:51
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:53
     quote: С полной уверенностью мы предлагаем инновацию в качестве незаменимого инструмента
     relation: supports
   independence:
@@ -243,7 +243,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:63
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:65
     quote: Проект основан на микросервисной архитектуре
     relation: supports
   independence:
@@ -285,7 +285,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: pinecone
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:71
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:73
     quote: Сервис векторного поиска Pinecone
     relation: supports
   independence:
@@ -328,7 +328,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: elasticsearch
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:72
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:74
     quote: Сервис хранения и индексации данных Elasticsearch
     relation: supports
   independence:
@@ -372,7 +372,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: openai-chatgpt-3-5
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:73
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:75
     quote: основан на OpenAI и языковой модели ChatGPT3.5
     relation: supports
   independence:
@@ -419,7 +419,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:79
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:81
     quote: данные о сновидениях сохраняются и индексируются в Elasticsearch
     relation: supports
   independence:
@@ -464,7 +464,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: typescript-docs-implicit
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:99
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:101
     quote: TypeScript — это современный язык программирования
     relation: supports
   independence:
@@ -508,7 +508,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:129
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:131
     quote: используя технологии Docker и контейнеризации
     relation: supports
   independence:
@@ -553,7 +553,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:148
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:150
     quote: Она может быть использована людьми, желающими более глубоко изучать свои сновидения
     relation: supports
   independence:
@@ -607,11 +607,11 @@ findings:
   - Толкование снов имеет терапевтическую ценность.
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:154
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:156
     quote: может быть полезна в терапии
     relation: supports
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:173
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:175
     quote: Анализ и интерпретация сновидений помогает расширить самосознание и способствует процессу исцеления
     relation: supports
   independence:
@@ -653,11 +653,11 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:154
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:156
     quote: инструментом для художников и писателей
     relation: supports
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:174
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:176
     quote: Может служить источником вдохновения
     relation: supports
   independence:
@@ -699,7 +699,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: ai-dream-literature-implicit
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:166
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:168
     quote: который человечество изучает и интерпретирует на протяжении многих веков
     relation: supports
   independence:
@@ -745,7 +745,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:172
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:174
     quote: модель позволяет обнаруживать скрытые паттерны и взаимосвязи
     relation: supports
   independence:
@@ -789,7 +789,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:192
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:194
     quote: модель может автоматически обрабатывать и классифицировать сны
     relation: supports
   independence:
@@ -831,7 +831,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:193
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:195
     quote: которые могут быть незамеченными при традиционных методах анализа
     relation: supports
   independence:
@@ -873,7 +873,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:194
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:196
     quote: система настроена на индивидуальные особенности каждого пользователя
     relation: supports
   independence:
@@ -919,11 +919,11 @@ findings:
   assumptions_ru: []
   evidence:
   - source: banchenko-market-paper
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:206
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:208
     quote: представлен новый рынок осознанных сновидений, который прогнозируется в ближайшем будущем
     relation: supports
   - source: banchenko-market-paper
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:206
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:208
     quote: http://osf.io/a26jp
     relation: supports
   independence:
@@ -969,11 +969,11 @@ findings:
   assumptions_ru: []
   evidence:
   - source: banchenko-market-paper
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:240
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:242
     quote: Благодаря прозрачности, безопасности и независимости, которые предлагает блокчейн
     relation: supports
   - source: banchenko-market-paper
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:246
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:248
     quote: в виде цифровых активов
     relation: supports
   independence:
@@ -1025,7 +1025,7 @@ findings:
   - Модель работает так, как описано.
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:264
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:266
     quote: Модель на базе искусственного интеллекта обладает потенциалом стать важным инструментом на будущем рынке осознанных
       сновидений
     relation: supports
@@ -1068,7 +1068,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:276
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:278
     quote: Технология, разработанная компанией ASRP, открывает новые горизонты
     relation: supports
   independence:
@@ -1111,7 +1111,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:292
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:294
     quote: Мы приглашаем исследователей, специалистов и энтузиастов присоединиться к нам
     relation: supports
   independence:
@@ -1153,7 +1153,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:298
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:300
     quote: Капустин Михаил, CTO департамента развития проектов на базе искусственного интеллекта, представляющий компанию
       ASRP
     relation: supports

@@ -14,3 +14,5 @@ cluster_ids: [rnd]
 company: asrp
 source_confidence: confirmed
 translations: []
+archive_url: "https://web.archive.org/web/20260614135459/https://www.rzd-partner.ru/logistics/comments/chipirovanie-otkladyvaetsya-moskovskiy-metropoliten-perekhodit-na-facepay-/"
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

@@ -14,3 +14,5 @@ cluster_ids: [consciousness]
 company: asrp
 source_confidence: probable
 translations: [ru, en, es, de]
+archive_url: "https://web.archive.org/web/20260718080933/https://postnews.ru/a/28162"
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

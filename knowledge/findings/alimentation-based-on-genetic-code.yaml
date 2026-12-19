@@ -18,11 +18,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:3
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:5
     quote: средней продолжительности жизни в 50 лет, как в России, 70 лет, как в Европе, или 80 лет, как в Японии, недостаточно
     relation: supports
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:3
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:5
     quote: наша эффективность уже после 30 лет начинает резко снижаться
     relation: supports
   independence:
@@ -65,11 +65,11 @@ findings:
   design: n/a
   evidence:
   - source: who-causes-of-death-statistics
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
     quote: из 56,9 млн случаев смерти во всём мире более половины (54%) были вызваны
     relation: supports
   - source: who-causes-of-death-statistics
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
     quote: ишемическая болезнь сердца и инсульт, в общей сложности 15,2 млн
     relation: supports
   independence:
@@ -120,7 +120,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
     quote: из 56,9 млн случаев смерти во всём мире более половины (54%) были вызваны
     relation: supports
   - source: who-causes-of-death-statistics
@@ -184,7 +184,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
     quote: из 56,9 млн случаев смерти во всём мире более половины (54%) были вызваны
     relation: supports
   - source: who-causes-of-death-statistics
@@ -245,11 +245,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
     quote: следующими семью причинами (тройка лидеров)
     relation: supports
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
     quote: диабет, 1,6 млн (физические нагрузки)
     relation: supports
   independence:
@@ -291,11 +291,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:11
     quote: на некачественное или качественное, но неправильное, что чаще, питание приходиться более половины смертей
     relation: supports
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
     quote: ишемическая болезнь сердца и инсульт, в общей сложности 15,2 млн
     relation: supports
   independence:
@@ -340,11 +340,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:11
     quote: от типа питания зависит состояние сердечно-сосудистой и капиллярной систем человека
     relation: supports
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:11
     quote: И тут нам на помощь приходит диета, но не обычная
     relation: supports
   independence:
@@ -396,7 +396,7 @@ findings:
   design: n/a
   evidence:
   - source: jacc-mediterranean-diet-study
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
     quote: Единственная серьёзно изученная диета, научные исследования по которой подтверждают, что люди, которые придерживаются
       её, объективно живут дольше по сравнению с остальными, — средиземноморская
     relation: supports
@@ -451,7 +451,7 @@ findings:
   design: n/a
   evidence:
   - source: jacc-mediterranean-diet-study
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
     quote: Официальное научное исследование среднеземноморской диеты опубликовано Journal of the American College of Cardiolog
     relation: supports
   independence:
@@ -496,7 +496,7 @@ findings:
   design: n/a
   evidence:
   - source: author-courses-nutrition
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
     quote: система питания очень сильно учитывается и используется при обучении на моих авторских курсах
     relation: supports
   independence:
@@ -538,7 +538,7 @@ findings:
   design: n/a
   evidence:
   - source: unesco-mediterranean-diet-2010
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
     quote: единственная система питания, признанная ЮНЕСКО национальным культурным наследием в 2010 году
     relation: supports
   independence:
@@ -582,11 +582,11 @@ findings:
   design: n/a
   evidence:
   - source: vejo-press-coverage
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:17
     quote: германо-американский проект Vejo, о котором писали Forbes и Business Insider
     relation: supports
   - source: vejo-press-coverage
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:17
     quote: электрический миксер с датчиками для их приготовления и контроля
     relation: supports
   independence:
@@ -628,7 +628,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:17
     quote: Результаты просто поразительные, и они доступны для ознакомления в открытых источниках
     relation: supports
   independence:
@@ -672,7 +672,7 @@ findings:
   design: n/a
   evidence:
   - source: finland-and-other-country-nutrition-studies
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:19
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
     quote: существует прямая корреляция среднего уровня жизни и развития хронических заболеваний
     relation: supports
   independence:
@@ -712,7 +712,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:19
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
     quote: Даже такие продукты питания, как сахар и соль, которые многие из нас потребляют бездумно и бесконтрольно, каждый
       день наносят урон здоровью человека, зачастую непоправимый
     relation: supports
@@ -755,15 +755,15 @@ findings:
   design: n/a
   evidence:
   - source: asrp-body-food-system-record
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
     quote: В 2018 году компания
     relation: supports
   - source: asrp-body-food-system-record
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
     quote: разработала концепцию — систему
     relation: supports
   - source: asrp-body-food-system-record
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
     quote: BFS (или Body Food System)
     relation: supports
   independence:
@@ -811,12 +811,12 @@ findings:
   design: n/a
   evidence:
   - source: asrp-body-food-system-record
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
     quote: Платформа определяет набор продуктов, предпочтительных для употребления конкретным человеком, нейтральных и тех,
       которые запрещены к употреблению из-за риска развития заболеваний
     relation: supports
   - source: asrp-body-food-system-record
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
     quote: Это стало возможным благодаря генетическим исследованиям
     relation: supports
   independence:
@@ -861,7 +861,7 @@ findings:
   design: n/a
   evidence:
   - source: nutrigenetics-wikipedia
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
     quote: вокруг которой идут ожесточенные научные споры и которая является в настоящее время пионером, находящимся в начале
       своего пути
     relation: supports
@@ -910,7 +910,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
     quote: вокруг которой идут ожесточенные научные споры и которая является в настоящее время пионером, находящимся в начале
       своего пути
     relation: supports
@@ -969,11 +969,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:25
     quote: ясно видна необходимость на мировом рынке продукта
     relation: supports
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:25
     quote: вокруг одной экосистемы и концепции продления жизни
     relation: supports
   independence:
@@ -1015,7 +1015,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:25
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:27
     quote: подобные проекты могут стать настоящим прорывом и подарить всем нам дополнительные десятилетия полноценной жизни
     relation: supports
   independence:
@@ -1057,11 +1057,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:27
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:29
     quote: получила бы в своё распоряжение огромный массив метаданных
     relation: supports
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:27
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:29
     quote: можно изучить влияние тех или иных продуктов на продолжительность жизни, здоровье граждан
     relation: supports
   independence:
@@ -1103,11 +1103,11 @@ findings:
   design: n/a
   evidence:
   - source: hayflick-limit-wikipedia
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:33
     quote: бессмертным пока что стать не получится, так как существуют различные пределы
     relation: supports
   - source: hayflick-limit-wikipedia
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:33
     quote: предел
     relation: supports
   independence:
@@ -1156,7 +1156,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:33
     quote: бессмертным пока что стать не получится, так как существуют различные пределы
     relation: supports
   - source: hayflick-limit-wikipedia
@@ -1216,7 +1216,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:33
     quote: если нам удается пережить инфаркты, инсульты и онкологию, то мы все равно столкнемся с целым рядом нейродегенеративных
       болезней
     relation: supports
@@ -1261,11 +1261,11 @@ findings:
   design: n/a
   evidence:
   - source: steenblock-publications
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:33
     quote: одна из них — это токсин, выделяемый дрожжевыми бактериями
     relation: supports
   - source: steenblock-publications
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:33
     quote: явно говорит о том, что и эти болезни могут быть преодолены
     relation: supports
   independence:
@@ -1307,11 +1307,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:35
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:37
     quote: Можно ли отменить старение вовсе — и построить вокруг этого полноценный бизнес? Да, возможно
     relation: supports
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:35
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:37
     quote: достижение существенной продолжительности жизни возможно, только если бизнес будет всё более и более обращать на
       эти области внимание
     relation: supports
@@ -1366,11 +1366,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:37
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:39
     quote: «Черная» же наука, результаты которой намного более значимы и существенны, запрещает какие-либо публикации в принципе
     relation: supports
   - source: calico-wikipedia
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:37
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:39
     quote: инвестиции получены колоссальные, но публикаций в открытых источниках практически нет
     relation: supports
   independence:
@@ -1412,11 +1412,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:39
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:41
     quote: 'Автор материала: Денис Банченко'
     relation: supports
   - source: self
-    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:41
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:43
     quote: 'Перевод и редактирование: Mykhailo Kapustin'
     relation: supports
   independence:

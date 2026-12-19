@@ -23,7 +23,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: freud-royal-road-keys-aif
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:3
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:5
     quote: Зигмунд Фрейд называл сон королевской дорогой в подсознание.
     relation: supports
   independence:
@@ -64,7 +64,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:3
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:5
     quote: Одну треть своей жизни мы проводим во сне.
     relation: supports
   independence:
@@ -107,7 +107,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:5
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:7
     quote: Вместе с мистиком, психокинетиком и исследователем осознанных сновидений
     relation: supports
   independence:
@@ -150,7 +150,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:5
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:7
     quote: Что нужно, чтобы попасть в сон 5D, и как самому его менять?
     relation: supports
   independence:
@@ -195,7 +195,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:11
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
     quote: Во время сна головной мозг работает более активно, чем во время бодрствования.
     relation: supports
   independence:
@@ -238,7 +238,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:11
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
     quote: Не исключено, что в этом состоянии нам откроются новые возможности
     relation: supports
   independence:
@@ -291,7 +291,7 @@ findings:
   - Осознанность сновидца можно проверить.
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:15
     quote: получая интерфейс управления своим телом и автономными процессами в нём
     relation: supports
   independence:
@@ -344,7 +344,7 @@ findings:
   - Осознанность сновидца можно проверить.
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:15
     quote: человек может повлиять на свое здоровье, вплоть до омоложения организма или восстановления утерянной памяти
     relation: supports
   independence:
@@ -395,7 +395,7 @@ findings:
   - Навык, освоенный во сне, переносится на деятельность наяву.
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:15
     quote: 'В осознанном сне можно освоить новое: выучить иностранный язык'
     relation: supports
   independence:
@@ -438,7 +438,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:13
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:15
     quote: Уже сейчас биатлонисты взяли на вооружение систему осознанных сновидений для своих тренировок.
     relation: supports
   independence:
@@ -479,7 +479,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:17
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:19
     quote: Сейчас существует более тысячи техник, которые помогают попасть в осознанное сновидение.
     relation: supports
   independence:
@@ -522,7 +522,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:17
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:19
     quote: у большей части людей связь между сознанием и подсознанием слабая, поэтому многим сложно дается вход в это состояние
     relation: supports
   independence:
@@ -565,7 +565,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:17
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:19
     quote: Осознанные сновидения, на мой взгляд, доступны всем при условии настойчивости, желания и дисциплины.
     relation: supports
   independence:
@@ -610,7 +610,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:21
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:23
     quote: Максимальный срок - два года, когда человек при непрерывных попытках и дисциплине тренирует способность сознания
       просыпаться в момент сна.
     relation: supports
@@ -655,7 +655,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: aif-son-pro-ne-son
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:25
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:27
     quote: Сон про не сон. Осознанные сновидения бывают реальнее действительности
     relation: supports
   independence:
@@ -697,7 +697,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:31
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:33
     quote: Потому что в открытом доступе недостаточно достоверной информации на эту тему.
     relation: supports
   independence:
@@ -740,7 +740,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:33
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:35
     quote: официально в России нет масштабных фундаментальных исследований в этой области, как скажем в США
     relation: supports
   independence:
@@ -782,7 +782,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:33
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:35
     quote: неофициально они есть и используются в военных целях
     relation: supports
   independence:
@@ -825,7 +825,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:33
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:35
     quote: за исключением Казахстана, подобные исследования официально публикуются крайне мало
     relation: supports
   independence:
@@ -867,7 +867,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:33
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:35
     quote: В исследовании сна и осознанных сновидений лидируют японцы, американцы и ряд европейских стран.
     relation: supports
   independence:
@@ -920,7 +920,7 @@ findings:
   - Алгоритм расшифровки в принципе существует.
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:37
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:39
     quote: Абсолютно все сны являются вещими, просто у людей нет алгоритмов и механизмов для того, чтобы их расшифровывать
     relation: supports
   independence:
@@ -963,7 +963,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:37
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:39
     quote: Собрать этот пазл можно только при обработке и анализе тысяч или десяток тысяч снов у разных людей.
     relation: supports
   independence:
@@ -1009,7 +1009,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
     quote: У 70% молодых людей бывают осознанные сновидения, но с возрастом исчезают.
     relation: supports
   independence:
@@ -1059,7 +1059,7 @@ findings:
   - Частоту осознанных снов можно измерить в разных возрастах.
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
     quote: Вероятно, потому, что психика становится более устойчивой.
     relation: supports
   independence:
@@ -1102,7 +1102,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
     quote: Есть ряд мифов, что в состоянии такого сна можно путешествовать по разным интересным местам, но это научно не доказано.
     relation: supports
   independence:
@@ -1148,7 +1148,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
     quote: Практика осознанных сновидений не приносит вреда. Но увлекаться не стоит.
     relation: supports
   independence:
@@ -1198,7 +1198,7 @@ findings:
   - Решение задач во сне осуществляется нейронными вычислениями, отражёнными в образах снов.
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
     quote: Наш мозг - очень мощный компьютер, он обсчитывает разные варианты событий и выдает во сне образы.
     relation: supports
   independence:
@@ -1244,7 +1244,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: dali-pushkin-anecdotes-keys-aif
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:49
     quote: Сальвадор Дали, к примеру, держал в руке ложечку над медным тазом во время дневного сна
     relation: supports
   independence:
@@ -1287,7 +1287,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: dali-pushkin-anecdotes-keys-aif
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:49
     quote: Так Александр Сергеевич Пушкин на ночь возле кровати клал бумагу и перо
     relation: supports
   independence:
@@ -1330,7 +1330,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: keys-aif-literature-implicit
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:49
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:51
     quote: как показали наши исследования, отвечать на вопросы и решать определенные задачи
     relation: supports
   independence:
@@ -1373,7 +1373,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
     quote: Осознанные сновидения на самом деле не редкость.
     relation: supports
   independence:
@@ -1416,7 +1416,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: monroe-institute-keys-aif
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
     quote: Существуют методики, связанные с механизмами обратной связи, которыми занимаются в США в институте Монро.
     relation: supports
   independence:
@@ -1461,7 +1461,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: keys-aif-literature-implicit
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
     quote: Есть данные, что при посттравматическом расстройстве такой подход помогает.
     relation: supports
   independence:
@@ -1507,7 +1507,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:57
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
     quote: суть этого вмешательства в природу сна еще не изучена, и пока неизвестно, чем это может в итоге закончиться
     relation: supports
   independence:
@@ -1552,7 +1552,7 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:61
     quote: Неврологи и психиатры выступают категорически против применения методов осознанных или, как их называют врачи,
       люцидных сновидений для широкой практики.
     relation: supports
@@ -1602,7 +1602,7 @@ findings:
   - «Могут спровоцировать» — причинное утверждение о восприимчивой подгруппе.
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:61
     quote: у людей с неустойчивой психикой они могут спровоцировать психические расстройства
     relation: supports
   independence:
@@ -1645,11 +1645,11 @@ findings:
   assumptions_ru: []
   evidence:
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:45
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:47
     quote: Практика осознанных сновидений не приносит вреда.
     relation: supports
   - source: self
-    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:59
+    locator: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:61
     quote: у людей с неустойчивой психикой они могут спровоцировать психические расстройства
     relation: undermines
   independence:

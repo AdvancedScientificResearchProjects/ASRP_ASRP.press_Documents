@@ -14,3 +14,4 @@ cluster_ids: [consciousness]
 company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

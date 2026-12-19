@@ -1,5 +1,9 @@
 # Ernährung nach dem genetischen Code
 
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: not found (self-hosted only) · Published / Дата: 2021-10-07 · Original / Оригинал: not found / не найден. Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
+
+> **Machine translation by ASRP; not reviewed or endorsed by the outlet. / Машинный перевод ASRP; издание его не проверяло и не одобряло.** Original / Оригинал: [article.ru.md](article.ru.md). <!-- label: tools/attribution.py -->
+
 Der Wert eines einzelnen menschlichen Lebens in der modernen Geschichte und in der Welt angesichts der Pandemie und davor—während verschiedener Kriege und Katastrophen—ist stetig gestiegen. Wir beginnen zu verstehen: Um Zeit zu haben, etwas über die Funktionsweise unserer Welt zu verstehen und zu erfahren, eine einzelne Person statt der gesamten Menschheit, die durchschnittliche Lebenserwartung von 50 Jahren wie in Russland, 70 Jahren wie in Europa oder 80 Jahren wie in Japan ist nicht ausreichend. Darüber hinaus ist die Lebensdauer bei weitem nicht alles: Während all dieser Jahre müssen wir, so zu sagen, vollständig funktionsfähig, lebhaft und bei Verstand sein. Doch in der Realität beginnt unsere Effizienz bereits nach dem 30. Lebensjahr stark zu sinken.
 
 ### Wie lange lebst du?

@@ -4,7 +4,7 @@ title: Docling in working with texts, languages, and knowledge
 title_ru: Docling в работе с текстами, языками и знаниями
 date: '2025-08-09'
 original_source_url: https://habr.com/en/articles/935584/
-archive_url: null
+archive_url: "https://web.archive.org/web/20260216041741/https://habr.com/en/articles/935584/"
 outlet: habr.com
 language: en
 uuid: 56fa89f4-e604-4534-af69-224e4c223092
@@ -22,3 +22,4 @@ translations: []
 kind: column-by-asrp
 author: Mykhailo Kapustin
 initiated_by: asrp
+attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)

@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # "Havana Syndrome" or the Dark Side of Technology
-*2021-10-02 — Digital Report (digital-report.ru)*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: Digital Report (digital-report.ru) · Author / Автор: Денис Банченко · Published / Дата: 2021-10-02 · Original / Оригинал: [https://digital-report.ru/gavanskij-sindrom-ili-tjomnaja-storona-tehnologij/](https://digital-report.ru/gavanskij-sindrom-ili-tjomnaja-storona-tehnologij/) · Archived copy / Архивная копия: [https://web.archive.org/web/20260310182734/https://digital-report.ru/gavanskij-sindrom-ili-tjomnaja-storona-tehnologij/](https://web.archive.org/web/20260310182734/https://digital-report.ru/gavanskij-sindrom-ili-tjomnaja-storona-tehnologij/). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://digital-report.ru/gavanskij-sindrom-ili-tjomnaja-storona-tehnologij/](https://digital-report.ru/gavanskij-sindrom-ili-tjomnaja-storona-tehnologij/) (live)
 

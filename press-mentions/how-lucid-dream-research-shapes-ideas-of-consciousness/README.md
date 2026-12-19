@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # How Scientific Research on Lucid Dreams Shapes Ideas about Consciousness
-*2025-05-07 — dzen.ru — авторский канал «Денис Банченко» (5 подписчиков)*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: dzen.ru — авторский канал «Денис Банченко» (5 подписчиков) · Author / Автор: Denis Banchenko (channel) · Published / Дата: 2025-05-07 · Original / Оригинал: [https://dzen.ru/a/aBpwVdaRIgERSKBK](https://dzen.ru/a/aBpwVdaRIgERSKBK). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://dzen.ru/a/aBpwVdaRIgERSKBK](https://dzen.ru/a/aBpwVdaRIgERSKBK) (live)
 

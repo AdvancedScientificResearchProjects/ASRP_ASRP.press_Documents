@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Voice AI systems powered by Jambonz: from telephony to human-machine dialogue
-*2025-10-21 — habr.com*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: habr.com · Author / Автор: Mykhailo Kapustin · Published / Дата: 2025-10-21 · Original / Оригинал: [https://habr.com/ru/articles/958670/](https://habr.com/ru/articles/958670/) · Archived copy / Архивная копия: [https://web.archive.org/web/20251126190923/https://habr.com/ru/articles/958670/](https://web.archive.org/web/20251126190923/https://habr.com/ru/articles/958670/). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://habr.com/ru/articles/958670/](https://habr.com/ru/articles/958670/) (live)
 

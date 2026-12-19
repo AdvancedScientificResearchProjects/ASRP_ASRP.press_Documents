@@ -21,3 +21,4 @@ source_confidence: unverified
 translations:
 - ru
 author: Mykhailo Kapustin
+attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)

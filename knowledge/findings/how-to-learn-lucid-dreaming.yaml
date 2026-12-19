@@ -18,11 +18,11 @@ findings:
   design: n/a
   evidence:
   - source: ld-literature-implicit
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:5
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:7
     quote: Исходя из текущих научных исследований
     relation: supports
   - source: ld-literature-implicit
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:5
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:7
     quote: пробуждается префронтальная кора, активность которой обычно подавлена в состоянии сна
     relation: supports
   independence:
@@ -77,11 +77,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:7
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:9
     quote: Префронтальная кора отвечает за высшую психическую деятельность
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:9
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:11
     quote: критическое мышление
     relation: supports
   independence:
@@ -123,11 +123,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:13
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
     quote: нас не удивляет ничего, что происходит во время сна
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:13
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
     quote: мы можем испытать ощущение
     relation: supports
   independence:
@@ -171,16 +171,16 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:17
     quote: сотрудница лаборатории нейробиологии сна и бодрствования Института высшей нервной деятельности и нейрофизиологии
       РАН Татьяна Блохина
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:17
     quote: психокинетик, изобретатель Денис Банченко
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:15
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:17
     quote: работают сейчас над совместным фундаментальным научным исследованием сознания
     relation: supports
   independence:
@@ -225,11 +225,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:21
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:23
     quote: Обычно выделяют несколько уровней осознанности и контроля
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:21
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:23
     quote: спящий может совершать действия по своему желанию и менять сюжет сна
     relation: supports
   independence:
@@ -272,11 +272,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:21
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:23
     quote: составляют специальный план на осознанный сон
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:21
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:23
     quote: не проснуться от сильных эмоций
     relation: supports
   independence:
@@ -319,12 +319,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:25
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:27
     quote: Осознанный сон возникает и считается осознанным тогда, когда в момент активной работы подсознания просыпается сознание
       личности
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:25
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:27
     quote: все отделы, за исключением моторных, отвечающих за управление конечностями
     relation: supports
   independence:
@@ -367,7 +367,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:25
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:27
     quote: В остальных случаях это фаза быстрого сна с частичным осознанием
     relation: supports
   independence:
@@ -410,11 +410,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:26
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:28
     quote: однажды летним днём я заснул на балконе, проснулся и пошёл на кухню заниматься своими делами
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:26
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:28
     quote: Только перепробовав все возможные методы, я смог вернуться и проснуться по-настоящему
     relation: supports
   independence:
@@ -457,11 +457,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:26
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:28
     quote: Некоторые люди проверяют фазу парадоксального сна, щипая себя
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:26
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:28
     quote: в таких глубоких состояниях это совершенно не работает
     relation: supports
   independence:
@@ -502,7 +502,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:33
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:35
     quote: нужно завести дневник снов
     relation: supports
   independence:
@@ -545,11 +545,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:34
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:36
     quote: делать проверки реальности в течение дня
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:34
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:36
     quote: задавать себе вопрос — не сон ли это
     relation: supports
   independence:
@@ -592,7 +592,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:37
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:39
     quote: проткнуть рукой стену, подышать с зажатым носом
     relation: supports
   independence:
@@ -635,7 +635,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:38
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:40
     quote: Перед сном повторите с уверенностью, что вы сможете сегодня увидеть осознанный сон
     relation: supports
   independence:
@@ -678,7 +678,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:38
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:40
     quote: поставить будильник примерно через 4,5 часа после засыпания
     relation: supports
   independence:
@@ -721,11 +721,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:38
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:40
     quote: вы фактически нарушаете нормальную картину сна
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:38
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:40
     quote: не стоит практиковать такие прерывания сна часто
     relation: supports
   independence:
@@ -768,7 +768,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:39
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:41
     quote: не сдавайтесь после первых попыток, чтобы не сформировать негативную обратную связь
     relation: supports
   independence:
@@ -811,11 +811,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:40
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:42
     quote: эффект новичка
     relation: supports
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:40
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:42
     quote: если бросить проводить все необходимые практики, то эффект быстро исчезнет
     relation: supports
   independence:
@@ -858,7 +858,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:44
+    locator: press-mentions/how-to-learn-lucid-dreaming/article.ru.md:46
     quote: область эта более чем серьёзная, а после определённого порога становится и опасной
     relation: supports
   independence:

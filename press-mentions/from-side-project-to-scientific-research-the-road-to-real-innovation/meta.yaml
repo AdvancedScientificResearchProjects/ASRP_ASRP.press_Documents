@@ -14,3 +14,6 @@ cluster_ids: [media]
 company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
+author: "Капустин Михаил"
+archive_url: "https://web.archive.org/web/20260818075754/https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii"
+attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)

@@ -69,6 +69,14 @@ patents:
     cross-reference only. The applicants are individuals (the inventors); no
     assignment to an ASRP company is documented and no grant is documented.
 
+license:
+  own_content: CC-BY-4.0       # LICENSE
+  code: MIT                    # LICENSE-code: scripts/, tools/, tests/
+  third_party: "not licensed by ASRP; see NOTICE.md"
+  holder: "Advanced Scientific Research Projects LLC (Florida, USA)"
+  entries_third_party: 36       # attribution: third-party
+  entries_asrp_publication: 25  # attribution: asrp-publication
+
 contact:
   organization: "Advanced Scientific Research Projects LLC (Florida, USA)"
   patent_correspondence_address: "ТОО «Перспективные научно-исследовательские разработки» (Republic of Kazakhstan)"

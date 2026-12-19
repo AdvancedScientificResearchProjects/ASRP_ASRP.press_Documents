@@ -41,7 +41,7 @@ document:
     relation: related
     note_en: The piece links 'Как ИИ помогает изучать осознанные сновидения' as a related read; same outlet and author.
     note_ru: Материал даёт ссылку «Как ИИ помогает изучать осознанные сновидения» как «по теме»; то же издание и автор.
-    evidence: article.ru.md:28
+    evidence: article.ru.md:30
   - document: press-mentions/how-to-learn-lucid-dreaming
     relation: related
     note_en: Another press piece on lucid dreaming with ASRP involvement.

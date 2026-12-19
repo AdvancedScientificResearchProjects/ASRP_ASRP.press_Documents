@@ -18,7 +18,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:3
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:5
     quote: Казахстанско-российский учёный-энтузиаст
     relation: supports
   independence:
@@ -60,7 +60,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:3
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:5
     quote: международной независимой научно-исследовательской группы «Перспективные Научно-Исследовательские Разработки»
     relation: supports
   independence:
@@ -104,11 +104,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:3
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:5
     quote: ему с коллегами удалось открыть и описать новое направление в мировой экономике
     relation: supports
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:5
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:7
     quote: Участники научно-исследовательской группы в числе первых осваивают эту нишу.
     relation: supports
   independence:
@@ -151,11 +151,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
     quote: Основная причина, как мне кажется, отсутствие видения прямого прикладного значения.
     relation: supports
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
     quote: Вторая причина кроется в консерватизме научного сообщества в данной области.
     relation: supports
   independence:
@@ -200,11 +200,11 @@ findings:
   design: n/a
   evidence:
   - source: ed-literature-implicit
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
     quote: Только сегодня сон стал неотъемлемой частью любого протокола лечения.
     relation: supports
   - source: ed-literature-implicit
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
     quote: Только после отладки этих двух составляющих, вместе с микробиомом, можно говорить о высокой эффективности какой-либо
       терапии.
     relation: supports
@@ -249,7 +249,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:11
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
     quote: Мы предприняли попытки опубликовать нашу концепцию в четырёх странах
     relation: supports
   independence:
@@ -294,11 +294,11 @@ findings:
   design: n/a
   evidence:
   - source: ed-literature-implicit
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:15
     quote: состояние, при котором человек осознаёт, что он спит и может в той или иной мере управлять сюжетом сна
     relation: supports
   - source: ed-literature-implicit
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:13
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:15
     quote: Это состояние фиксируется приборами ЭЭГ, например, с помощью полисомнографии.
     relation: supports
   independence:
@@ -341,7 +341,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-literature-implicit
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:15
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:17
     quote: Интересно, что до 1979 года исследования учёных - энтузиастов, связанные с изучением ОС, игнорировались большинством
       научных журналов.
     relation: supports
@@ -385,11 +385,11 @@ findings:
   design: n/a
   evidence:
   - source: ed-literature-implicit
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:17
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:19
     quote: Французские исследователи долгое время сохраняли лидерство в данном вопросе.
     relation: supports
   - source: ed-literature-implicit
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:17
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:19
     quote: Германия, Швейцария, Китай, Япония и Южная Корея пытаются наверстать отставание.
     relation: supports
   independence:
@@ -432,11 +432,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:23
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:25
     quote: фактически сформирован новый рынок ОС
     relation: supports
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:23
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:25
     quote: подушки одеяла и так далее, без чего качественные ОС недоступны
     relation: supports
   independence:
@@ -480,7 +480,7 @@ findings:
   design: n/a
   evidence:
   - source: banchenko-market-paper
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:25
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:27
     quote: в прошлом году с выходом [одноименной научной экономической статьи, опубликованной в августе 2023 года в «Московском
       экономическом журнале».]
     relation: supports
@@ -525,7 +525,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:27
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:29
     quote: Открытие произошло случайно. Были нужны средства на научные исследования, и родилась концепция финансирования с
       помощью NFT.
     relation: supports
@@ -569,7 +569,7 @@ findings:
   design: n/a
   evidence:
   - source: banchenko-market-paper
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:27
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:29
     quote: как модель финансирования фундаментальных научных исследований независимыми частными инвесторами, так и сам рынок
       осознанных сновидений
     relation: supports
@@ -615,7 +615,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:33
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:35
     quote: исходя из опыта, за 25 лет мы поняли, что прежде, чем практиковать ОС, надо отладить обычный сон
     relation: supports
   independence:
@@ -658,7 +658,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:33
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:35
     quote: Рынок растёт экспоненциально. Складывается новое направление экономики, оказывающее влияние на мировые фондовые
       рынки.
     relation: supports
@@ -706,11 +706,11 @@ findings:
   design: n/a
   evidence:
   - source: banchenko-market-paper
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:35
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:37
     quote: акции, одного из крупнейших производителей шоколада и импортёра какао в России выросли почти на 90%
     relation: supports
   - source: banchenko-market-paper
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:35
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:37
     quote: Это можно легко проверить по датам, как и рост мировых фьючерсов на какао.
     relation: supports
   independence:
@@ -763,7 +763,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:37
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:39
     quote: С осознанными сновидениями всё тоже самое.
     relation: supports
   independence:
@@ -806,7 +806,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-mit-harvard-montreal-essay
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:39
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:41
     quote: Согласно эссе, опубликованному учёными-сомнологами из Массачусетского технологического института (MIT), Гарварда
       и Монреальского университета, маркетологи уже активно ищут способ вторжения в сновидения.
     relation: supports
@@ -850,7 +850,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-mit-harvard-montreal-essay
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:39
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:41
     quote: пяти из 18 испытуемых приснился рекламируемый продукт
     relation: supports
   independence:
@@ -894,7 +894,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:41
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
     quote: Главная опасность применения таких технологий в том, что сам человек может ничего не помнить о воздействии.
     relation: supports
   independence:
@@ -939,12 +939,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:45
     quote: сотрудничество с нейропсихологом, руководителем МИЦ ЧФ «СТРАТЕГИЯ» **Ириной Гривцовой** (Томск), открыло для нас
       совершенно новые перспективы
     relation: supports
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:45
     quote: Мы обнаружили, что это один из главных недостающих элементов работы со снами
     relation: supports
   independence:
@@ -987,7 +987,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:45
     quote: качество сна и индукции ОС человека, находящего в состоянии стресса, и без такового совершенно отличаются
     relation: supports
   independence:
@@ -1030,15 +1030,15 @@ findings:
   design: n/a
   evidence:
   - source: ed-grivtsova-joint-work
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:45
     quote: Исследование ярко показало полную перестройку содержания сновидений при работе со стрессом.
     relation: supports
   - source: ed-grivtsova-joint-work
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:45
     quote: Скоро выходит наша совместная работа.
     relation: supports
   - source: ed-grivtsova-joint-work
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:43
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:45
     quote: Ириной Гривцовой
     relation: supports
   independence:
@@ -1082,7 +1082,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:45
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:47
     quote: Экономика сновидений — это новая реальность, которая, так или иначе, вошла в нашу жизнь и нам придётся к ней адаптироваться.
     relation: supports
   independence:
@@ -1125,11 +1125,11 @@ findings:
   design: n/a
   evidence:
   - source: ed-coauthor-work
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:53
     quote: изучила, пожалуй, все основные рекомендации, какие только есть в мире
     relation: supports
   - source: ed-coauthor-work
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:53
     quote: решила провести исследование и сравнительный анализ всех методов и практик
     relation: supports
   independence:
@@ -1172,7 +1172,7 @@ findings:
   design: n/a
   evidence:
   - source: banchenko-algorithm-paper
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:51
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:53
     quote: '[моей методикой индукции ОС](https://www.researchgate.net/publication/370913525_Research_on_methods_of_inducing_lucid_dreaming_in_the_framework_of_Ban-chenko_Algorithm)'
     relation: supports
   independence:
@@ -1218,7 +1218,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-coauthor-work
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:57
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:59
     quote: лично взяла интервью у одного из ведущих учёных тренирующих в ОС, представляете, олимпийскую сборную Швейцарии
     relation: supports
   independence:
@@ -1261,7 +1261,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-literature-implicit
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:63
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:65
     quote: Учёные не раз отмечали влияние фармацевтических препаратов, а также определенных видов трав и чая на качества сна.
     relation: supports
   independence:
@@ -1303,7 +1303,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:65
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:67
     quote: Нам также удалось получить подтверждение нашей гипотезы о влиянии какао на индукцию осознанных сновидений.
     relation: supports
   independence:
@@ -1352,7 +1352,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-literature-implicit
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:67
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:69
     quote: Ароматерапевтами замечено, что определенные эфирные масла помогают добиться более ярких и запоминающихся снов.
     relation: supports
   independence:
@@ -1397,12 +1397,12 @@ findings:
   design: n/a
   evidence:
   - source: banchenko-market-paper
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:69
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:71
     quote: дать организму витамин В6, калий, магний, холин и триптофан, так как они улучшают мозговую активность и регулируют
       сон и настроение
     relation: supports
   - source: banchenko-market-paper
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:71
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:73
     quote: Яичные желтки (продукты с высоким содержанием холина, так называемая холиновая диета), бананы, молоко, йогурт,
       овсянку
     relation: supports
@@ -1449,12 +1449,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:73
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:75
     quote: разработали систему питания по генетическому коду человека и генетическому коду микробиома человека, так называемая
       Body Food System
     relation: supports
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:73
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:75
     quote: диета подбирается индивидуально, на базе ДНК теста микробиома и человека
     relation: supports
   independence:
@@ -1497,7 +1497,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:83
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:85
     quote: Будет невероятный бум, потому что уже сейчас появляются новые методики лечения заболеваний без лекарств через коррекцию
       сна и работу с ОС.
     relation: supports
@@ -1547,7 +1547,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-literature-implicit
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:85
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
     quote: уже есть устройства, способные считывать речь человека во сне
     relation: supports
   independence:
@@ -1591,11 +1591,11 @@ findings:
   design: n/a
   evidence:
   - source: ed-forthcoming-dream-content-study
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:89
     quote: Пока что сами сны ничего не стоят, но мы работаем над этим.
     relation: supports
   - source: ed-forthcoming-dream-content-study
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:89
     quote: предоставил нам обширные недостающие сырые данные для будущего исследования
     relation: supports
   independence:
@@ -1639,7 +1639,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-forthcoming-dream-content-study
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:87
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:89
     quote: появится целое новое поколение сонников уже с очень высокой точностью и ценностью
     relation: supports
   independence:
@@ -1684,7 +1684,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-forthcoming-dream-content-study
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:89
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:91
     quote: работала над ней больше года, в итоге мы получили дополнительное расширение рынка сновидений
     relation: supports
   independence:
@@ -1729,11 +1729,11 @@ findings:
   design: n/a
   evidence:
   - source: ed-coauthor-work
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:91
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:93
     quote: представил прогноз развития рынка дыхательных технологий, включая их экономический аспект
     relation: supports
   - source: ed-coauthor-work
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:93
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:95
     quote: включая способность к осознанным сновидениям
     relation: supports
   independence:
@@ -1776,7 +1776,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:101
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:103
     quote: Самый большой вызов человечеству — это перспективы внедрения ИИ.
     relation: supports
   independence:
@@ -1819,7 +1819,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-kaplan-meditation
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:103
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:105
     quote: это прямой доступ к нейросети, формирующей нашу личность, сознание и подсознание
     relation: supports
   independence:
@@ -1862,7 +1862,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:103
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:105
     quote: специалист по защите и безопасности подсознания, нейроинженер по переформатированию личности и расширению функций
       сознания
     relation: supports
@@ -1906,11 +1906,11 @@ findings:
   design: n/a
   evidence:
   - source: ed-dream-sync-paper
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
     quote: Мы уже научились частично синхронизировать сны.
     relation: supports
   - source: ed-dream-sync-paper
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
     quote: Нам удалось объединить элементы сновидений у группы из семи человек.
     relation: supports
   independence:
@@ -1953,11 +1953,11 @@ findings:
   design: n/a
   evidence:
   - source: ed-dream-sync-paper
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
     quote: При помощи ИИ, на базе модели, которую мы разработали совместно с нашим техническим директором
     relation: supports
   - source: ed-dream-sync-paper
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:109
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
     quote: удалось выявить общие элементы в сновидениях у всей группы
     relation: supports
   independence:
@@ -2000,7 +2000,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-blokhin-concept
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
     quote: Кубик сна, который создал Илья для управления сновидениями, на мой взгляд, может в итоге перерасти в технологию
       двойного назначения
     relation: supports
@@ -2048,12 +2048,12 @@ findings:
   design: n/a
   evidence:
   - source: ed-army-collection-2019
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
     quote: Пять лет назад вышла статья «Суперсолдат для войн будущего» в журнале Минобороны «Армейский сборник» (февраль,
       2019).
     relation: supports
   - source: ed-army-collection-2019
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
     quote: Делается это в том числе и с помощью синхронизации сновидений
     relation: supports
   independence:
@@ -2096,11 +2096,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:115
     quote: А теперь полиграфы работают в московских аэропортах для проверки пассажиров.
     relation: supports
   - source: self
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:115
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:117
     quote: Тоже самое будет и с областью сновидения.
     relation: supports
   independence:
@@ -2144,7 +2144,7 @@ findings:
   design: n/a
   evidence:
   - source: ed-padova-conference
-    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:115
+    locator: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:117
     quote: практически синхронно пришли к одним и тем же открытиям, и сейчас ищем пути объединения наших исследований
     relation: supports
   independence:

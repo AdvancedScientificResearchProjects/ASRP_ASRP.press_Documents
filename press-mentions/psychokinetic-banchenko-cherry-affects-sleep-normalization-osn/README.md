@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # Psychokinetic Banchenko: Cherry Affects Sleep Normalization
-*2024-09-05 — osnmedia.ru (Общественная служба новостей, ОСН)*
+> **Third-party material, kept for the record / Материал третьего лица, приводится для архива.** Outlet / Издание: osnmedia.ru (Общественная служба новостей, ОСН) · Author / Автор: Anastasia Mishkina (OSN) · Published / Дата: 2024-09-05 · Original / Оригинал: [https://www.osnmedia.ru/obshhestvo/psihokinetik-banchenko-vishnya-vliyaet-na-normalizatsiyu-sna/](https://www.osnmedia.ru/obshhestvo/psihokinetik-banchenko-vishnya-vliyaet-na-normalizatsiyu-sna/). Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them / Утверждения об ASRP в этом тексте — слова издания; ASRP их не проверяла. Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует. [NOTICE](../../NOTICE.md) · info@asrp.tech <!-- label: tools/attribution.py -->
 
 **Original source:** [https://www.osnmedia.ru/obshhestvo/psihokinetik-banchenko-vishnya-vliyaet-na-normalizatsiyu-sna/](https://www.osnmedia.ru/obshhestvo/psihokinetik-banchenko-vishnya-vliyaet-na-normalizatsiyu-sna/) (live)
 

@@ -22,3 +22,4 @@ translations: []
 kind: column-by-asrp
 author: Denis Banchenko (channel)
 initiated_by: asrp
+attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)

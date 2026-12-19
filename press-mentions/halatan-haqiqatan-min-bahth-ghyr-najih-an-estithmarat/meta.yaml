@@ -14,3 +14,6 @@ cluster_ids: [commerce]
 company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
+author: "Денис Банченко; Константин Зусманович"
+archive_url: "https://web.archive.org/web/20260717044019/https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij"
+attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)

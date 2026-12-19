@@ -23,3 +23,4 @@ translations: []
 kind: expert-quote
 author: Inga Lanskaya
 initiated_by: unknown
+attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

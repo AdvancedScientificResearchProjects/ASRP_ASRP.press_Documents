@@ -4,7 +4,7 @@ title: 'My personal exam: how I built an MVP LLM agent on Google ADK'
 title_ru: 'Мой личный экзамен: как я разработал MVP LLM-агента на Google ADK'
 date: '2025-09-01'
 original_source_url: https://habr.com/ru/articles/942696/
-archive_url: null
+archive_url: "https://web.archive.org/web/20250902120141/https://habr.com/ru/articles/942696/"
 outlet: habr.com
 language: ru
 uuid: d0bbc982-aa30-40b6-9aa8-97b4f0e19023
@@ -22,3 +22,4 @@ translations: []
 kind: column-by-asrp
 author: Mykhailo Kapustin
 initiated_by: asrp
+attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)

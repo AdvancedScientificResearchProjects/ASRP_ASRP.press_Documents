@@ -2,7 +2,7 @@
 
 [Русская версия](CATALOG.ru.md) · [README](../README.md) · [Figures](FIGURES.md) · [Knowledge views](knowledge/README.md)
 
-All 61 folders of `press-mentions/` with a `meta.yaml`, oldest first. Built by `tools/showcase/build_pages.py` from each piece's `meta.yaml` and the files in its folder; nothing here is typed by hand. Status is the piece's own `status:` (live: the original was found and loads; not found: the original could not be resolved; not checked yet: no original link has been matched). “registry: —” means the folder is not yet listed in `press-mentions/meta.yaml`.
+All 61 folders of `press-mentions/` with a `meta.yaml`, oldest first. Built by `tools/showcase/build_pages.py` from each piece's `meta.yaml` and the files in its folder; nothing here is typed by hand. Status is the piece's own `status:` (live: the original page opened at the last check; whether it is the same piece is the entry's `source_confidence`; not found: the original could not be resolved; not checked yet: no original link has been matched). “registry: —” means the folder is not yet listed in `press-mentions/meta.yaml`.
 
 ## 2021
 

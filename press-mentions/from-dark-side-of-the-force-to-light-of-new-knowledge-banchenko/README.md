@@ -1,7 +1,7 @@
 [← Media Mentions](../README.md)
 
 # From the "Dark Side of the Force" to the Light of Knowledge of the New Era: Interview with Denis Banchenko
-*2025-08-10 — asrp.media (собственное издание ASRP)*
+> **ASRP publication / Публикация ASRP.** Outlet / Издание: asrp.media (собственное издание ASRP) · Author / Автор: Marina Kutsina · Published / Дата: 2025-08-10 · Original / Оригинал: [https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko](https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko). Written by ASRP people or published on an ASRP channel; claims in it are the authors' as published, not independently verified / Написано людьми ASRP или опубликовано на канале ASRP; утверждения в тексте — слова авторов в опубликованном виде, независимо не проверены. [NOTICE](../../NOTICE.md) <!-- label: tools/attribution.py -->
 
 **Original source:** [https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko](https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko) (live)
 
