@@ -9,8 +9,9 @@ archive_url: 'https://web.archive.org/web/20260716174315/https://tproger.ru/arti
 outlet: Типичный программист (tproger.ru)
 language: ru
 status: unverified
-status_note: 'Added 2026-12-11 (run-press-0801): an external publication naming ASRP that was not in the archive. Date and
-  outlet are taken from the folder name and the text; no URL was supplied, so the original has not been matched.'
+status_note: 'Added 2026-12-11 (run-press-0801): an external publication naming ASRP that was not in the archive.
+  Original and web-archive links added after the links were opened and checked on 2026-12-13; the stored text was not
+  compared with the live page.'
 tags:
 - neurointerfaces
 - hr
@@ -19,3 +20,4 @@ company: asrp
 source_confidence: unverified
 translations:
 - ru
+author: Mykhailo Kapustin; Александра Карл Бернадотт

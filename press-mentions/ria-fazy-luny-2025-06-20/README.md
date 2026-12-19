@@ -3,9 +3,11 @@
 # Moon Phases: What They Are, How to Tell Them, Effect on People
 *2025-06-20 — РИА Новости*
 
-**Original source:** not recorded (no URL supplied).
+**Original source:** [https://ria.ru/20250620/luna-2020740324.html](https://ria.ru/20250620/luna-2020740324.html)
 
-**Status:** `unverified` — added 2026-12-11 as an external publication that names ASRP and was not in the archive; date and outlet come from the folder name and the text.
+**Web archive:** [https://web.archive.org/web/20261103131948/https://ria.ru/20250620/luna-2020740324.html](https://web.archive.org/web/20261103131948/https://ria.ru/20250620/luna-2020740324.html)
+
+**Status:** `unverified` — added 2026-12-11 as an external publication that names ASRP and was not in the archive; original and web-archive links opened and checked 2026-12-13; the stored text was not compared with the live page.
 
 **Translations:** [Русский](article.ru.md)
 

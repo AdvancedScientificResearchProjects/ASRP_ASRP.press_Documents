@@ -3,9 +3,11 @@
 # Pet Projects That Will Shoot in 2025: Ideas and Advice
 *2024-03-25 — Типичный программист (tproger.ru)*
 
-**Original source:** not recorded (no URL supplied).
+**Original source:** [https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei](https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei)
 
-**Status:** `unverified` — added 2026-12-11 as an external publication that names ASRP and was not in the archive; date and outlet come from the folder name and the text.
+**Web archive:** [https://web.archive.org/web/20260711171650/https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei](https://web.archive.org/web/20260711171650/https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei)
+
+**Status:** `unverified` — added 2026-12-11 as an external publication that names ASRP and was not in the archive; original and web-archive links opened and checked 2026-12-13; the stored text was not compared with the live page.
 
 **Translations:** [Русский](article.ru.md)
 

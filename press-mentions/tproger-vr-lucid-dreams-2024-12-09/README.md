@@ -3,9 +3,11 @@
 # Lucid Dreams and VR: Swiss Olympic Team Training in Sleep
 *2024-12-09 — Типичный программист (tproger.ru)*
 
-**Original source:** not recorded (no URL supplied).
+**Original source:** [https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne](https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne)
 
-**Status:** `unverified` — added 2026-12-11 as an external publication that names ASRP and was not in the archive; date and outlet come from the folder name and the text.
+**Web archive:** [https://web.archive.org/web/20260716102646/https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne](https://web.archive.org/web/20260716102646/https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne)
+
+**Status:** `unverified` — added 2026-12-11 as an external publication that names ASRP and was not in the archive; original and web-archive links opened and checked 2026-12-13; the stored text was not compared with the live page.
 
 **Translations:** [Русский](article.ru.md)
 
