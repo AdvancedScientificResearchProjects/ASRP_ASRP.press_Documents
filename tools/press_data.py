@@ -17,6 +17,7 @@ PRESS = ROOT / "press-mentions"
 KNOW = ROOT / "knowledge"
 
 STATUSES = ("live", "not-found", "unverified")  # order used everywhere
+ATTRIBUTIONS = ("third-party", "asrp-publication")
 
 
 def read_yaml(p: Path):
@@ -73,6 +74,15 @@ def date_differs(date, note) -> bool:
     return any(x < "2026-01-01" and x != date for x in found)
 
 
+# The label each entry page opens with (written by tools/attribution.py), by attribution.
+PAGE_LABEL = {"third-party": "Third-party material, kept for the record", "asrp-publication": "ASRP publication / Публикация ASRP"}
+
+
+def _label_on_page(readme: Path, attribution) -> bool:
+    """True when the entry page carries the label of its own attribution (counted on disk for the figures)."""
+    return readme.exists() and PAGE_LABEL.get(attribution, "\0") in readme.read_text(encoding="utf-8")
+
+
 def load_pieces() -> list[dict]:
     """One dict per press-mentions/<slug>/ folder that has a meta.yaml, sorted by date then slug."""
     pieces = []
@@ -95,7 +105,6 @@ def load_pieces() -> list[dict]:
             "url": m.get("original_source_url") or None,
             "status": str(m.get("status")),
             "uuid": m.get("uuid"),
-            "initiated_by": m.get("initiated_by"),
             "attribution": m.get("attribution"),  # third-party | asrp-publication (label and NOTICE.md: tools/attribution.py)
             "confidence": str(m.get("source_confidence")),  # does the opened page match the archived piece
             "date_differs": date_differs(date, m.get("status_note")),
@@ -103,6 +112,10 @@ def load_pieces() -> list[dict]:
             "translated": all((d / f"article.{lang}.md").exists() for lang in ("en", "es", "de")),
             "images": len(images),
             "record": (KNOW / "documents" / f"{d.name}.yaml").exists(),
+            "language": str(m.get("language") or ""),
+            "tags": [str(x) for x in m.get("tags") or []],
+            "archive_copy": bool(m.get("archive_url")),
+            "label_on_page": _label_on_page(d / "README.md", m.get("attribution")),
         })
     pieces.sort(key=lambda p: (p["date"] or "9999", p["slug"]))  # undated pieces last
     # outlet row: domain printed in the outlet name, else the URL host, else the domain another piece of the same
@@ -191,8 +204,14 @@ def counts() -> dict:
         "undated": sorted(p["slug"] for p in pieces if p["date_kind"] == "none"),
         "by_year": dict(sorted(years.items())),
         "as_of": max(filter(None, (p["checked"] for p in pieces)), default=None),
-        "initiated_by_asrp": sum(p["attribution"] == "asrp-publication" for p in pieces),  # one source: attribution
-        "attribution": {k: sum(p["attribution"] == k for p in pieces) for k in ("third-party", "asrp-publication")},
+        # one source for "ASRP publication" everywhere: the `attribution` field (the retired `initiated_by` is not counted)
+        "attribution": {k: sum(p["attribution"] == k for p in pieces) for k in ATTRIBUTIONS},
+        "attribution_by_year": {y: {k: sum((p["date"] or "")[:4] == ("" if y == "none" else y) and p["attribution"] == k for p in pieces)
+                                    for k in ATTRIBUTIONS} for y in sorted(years) + (["none"] if any(not p["date"] for p in pieces) else [])},
+        "labels_on_pages": {k: sum(p["attribution"] == k and p["label_on_page"] for p in pieces) for k in ATTRIBUTIONS},
+        "original_link_recorded": sum(bool(p["url"]) for p in pieces),
+        "archive_copy_linked": sum(p["archive_copy"] for p in pieces),
+        "by_language": dict(sorted(collections.Counter(p["language"] for p in pieces).items(), key=lambda kv: (-kv[1], kv[0]))),
         # of the pieces whose original page opened at the check (status live): is it the same piece?
         "live_match": {"confirmed": sum(p["status"] == "live" and p["confidence"] == "confirmed" for p in pieces),
                        "probable": sum(p["status"] == "live" and p["confidence"] == "probable" for p in pieces),

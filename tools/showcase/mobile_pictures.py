@@ -14,7 +14,7 @@ page can show the twin on a phone and the original everywhere else. This script 
 
 into
 
-    <picture><source media="(max-width: 600px)" srcset="path/phone/NAME-mobile.en.svg"><img src="path/NAME.en.svg" alt="alt"></picture>
+    <picture><source media="(max-width: 600px)" srcset="path/phone/NAME-mobile.en.svg"><img src="path/NAME.en.svg" width="100%" alt="alt"></picture>
 
 only where the twin exists. It is idempotent.
 
@@ -107,7 +107,7 @@ def to_picture(text, md_path):
             if not has_twin(src, md_path):
                 return m.group(0)
             return (f'<picture><source media="{MEDIA}" srcset="{twin(src)}">'
-                    f'<img src="{src}" alt="{html.escape(alt, quote=True)}"></picture>')
+                    f'<img src="{src}" width="100%" alt="{html.escape(alt, quote=True)}"></picture>')
 
         def html_sub(m):
             src = m.group(1)

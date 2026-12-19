@@ -12,7 +12,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import press_data as P  # noqa: E402
 
 OUT = P.ROOT / "llms.txt"
-B = "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/"
+ORG = "https://github.com/AdvancedScientificResearchProjects"
+B = ORG + "/ASRP_ASRP.press_Documents/blob/main/"
 
 
 def render() -> str:
@@ -27,18 +28,23 @@ def render() -> str:
 
 ## Read first
 - [README]({B}README.md): overview and status of the archive (Russian: [README.ru.md]({B}README.ru.md))
-- [Registry of entries]({B}press-mentions/README.md): one row per entry; each entry folder has its own meta.yaml
-- [Knowledge corner]({B}knowledge/README.md): what the press says about ASRP research, checked claim by claim
+- [Catalog]({B}guide/CATALOG.md): all {c['pieces']} entries by year with outlet, link status and what is kept (complete, generated)
+- [Registry of entries]({B}press-mentions/README.md): the entries by status and by number (Russian: [README.ru.md]({B}press-mentions/README.ru.md)); each entry folder has its own meta.yaml
+- [Knowledge views]({B}guide/knowledge/README.md): the public brief: what each piece claims, what that rests on, which corpus claims hold
+- [Knowledge corner]({B}knowledge/README.md): records of what each piece claims, checked by agents, not by humans
+- [Site map]({B}guide/README.md): every page of the archive and how the pages are generated and checked
 - [Passport]({B}metadata.yaml): machine-readable summary, generated from the repository files
 - [LICENSE]({B}LICENSE) and [NOTICE]({B}NOTICE.md): terms, and what the licence does not cover
 - [JSON-LD]({B}data/press.jsonld): schema.org Dataset and ItemList of all {c['pieces']} entries (written by tools/build_jsonld.py)
 
 ## Related
-- [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP studies; its JSON-LD names ASRP by the same ROR id (https://ror.org/03v7hjb52)
+- [ASRP_Research_Hub]({ORG}/ASRP_Research_Hub): registry of ASRP studies, publications and patent applications; its JSON-LD names ASRP by the same ROR id (https://ror.org/03v7hjb52)
+- [ASRP_Ecosystem_Marketing]({ORG}/ASRP_Ecosystem_Marketing): the ASRP ecosystem, its directions and products
+- [ASRP_ASRP.media_Documents]({ORG}/ASRP_ASRP.media_Documents): ASRP's own media channel asrp.media, the source of the first entries' Russian texts
 
 ## Caveats
-- The press texts are third-party works kept for the record. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.
-- {c['initiated_by_asrp']} entries are ASRP's own columns, interviews and posts (attribution: asrp-publication); they are marked separately from outside coverage.
+- Third-party pieces are kept for the record as the outlet wrote them. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.
+- {c['attribution']['asrp-publication']} entries are ASRP's own columns, interviews and posts and {c['attribution']['third-party']} are third-party pieces (field `attribution` in each meta.yaml); each entry page carries its label.
 - Link status as of {c['as_of']}: {s['live']} live, {s['not-found']} not found, {s['unverified']} unverified. Unknown values stay unknown.
 - Patents named in the archive are applications, not granted patents.
 - ASRP Science is ASRP's own imprint; peer review is not documented there.

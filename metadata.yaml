@@ -45,7 +45,8 @@ counts:                       # computed from press-mentions/*/meta.yaml and the
   translated_en_es_de: 23
   entries_with_images: 8
   images: 24
-  published_by_asrp: 25           # attribution: asrp-publication
+  third_party: 36                # attribution: third-party (one source: the attribution field)
+  asrp_publication: 25           # attribution: asrp-publication (ASRP's own columns, interviews, posts)
   by_year:
     "2021": 7
     "2022": 7
@@ -83,8 +84,16 @@ contact:
   website: "https://asrp.tech"
   email: "info@asrp.tech"
 
+related_repositories:         # public ASRP repositories (gh repo view --json visibility: PUBLIC, 2026-12-19)
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
+
 registry:
   readme: "press-mentions/README.md"
+  readme_ru: "press-mentions/README.ru.md"
   machine_index: "press-mentions/meta.yaml"
   entries_glob: "press-mentions/*/meta.yaml"
 

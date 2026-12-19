@@ -1,4 +1,6 @@
-[← knowledge views](README.md)
+[Catalog](../CATALOG.md) · [Registry](../../press-mentions/README.md) · [Knowledge views](README.md) · [Figures](../FIGURES.md) · [Site map](../README.md) · [Rights](../../NOTICE.md)
+
+[ASRP press archive](../../README.md) › [Knowledge views](README.md) › **Change feed / Лента изменений**
 
 # Change feed / Лента изменений
 
