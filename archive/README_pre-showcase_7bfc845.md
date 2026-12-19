@@ -1,7 +1,7 @@
 # ASRP PRESS ARCHIVE
 
 <!-- asrp.memory:passport -->
-> **Passport / Паспорт:** `asrp.press` · status `active` · classification `PUBLIC` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/press` · machine-readable: [`metadata.yaml`](./metadata.yaml)
+> **Passport / Паспорт:** `asrp.press` · status `active` · classification `PUBLIC` · mounted in asrp.memory (private) at `sources/press` · machine-readable: [`metadata.yaml`](./metadata.yaml)
 # АРХИВ ПРЕССЫ ASRP
 
 **Archive of third-party press coverage of ASRP (Advanced Scientific Research Projects)**
@@ -142,7 +142,7 @@ asrp.press/
 | **asrp.press / Архив прессы** | Press archive (this repo) / Архив прессы (этот репозиторий) | [View / Просмотр](https://github.com/AdvancedScientificResearchProjects/asrp.press) |
 | **UAP Reverse Engineering Study / Исследование НАЯ** | UAP research hub / Хаб исследований НАЯ | [View / Просмотр](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
 | **Hyperbolic Field Agricultural Study / Гиперболическое полевое с.-х. исследование** | Hyperbolic-field plant & seed study / Исследование влияния гиперболических полей на растения | [View / Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **ASRP Portfolio (Public) / Портфолио ASRP (публичное)** | Engineering portfolio / Инженерное портфолио | [View / Просмотр](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public) |
+| **ASRP Portfolio (Public) / Портфолио ASRP (публичное)** | Engineering portfolio / Инженерное портфолио | View / Просмотр (private) |
 
 > **EN:** Additional ASRP repositories (research studies, hubs, second-brain knowledge bases) exist within the organization; several are still private and are not listed here. No private repository is implied to be open.
 > **RU:** Внутри организации существуют и другие репозитории ASRP (исследования, хабы, базы знаний «второго мозга»); некоторые из них пока приватны и здесь не перечислены. Ни один приватный репозиторий не выдаётся за открытый.

@@ -1,0 +1,10 @@
+{
+ "description": "Links to private repositories removed from the archived copy of the base README before the repository went public. The gate (tools/showcase/verify_no_loss.py) and the generator (tools/showcase/build_pages.py) apply this list identically to the base blob; H5 then requires archive/ to be byte-identical to the redacted base. Nothing else may differ.",
+ "rule": "A Markdown link [TEXT](https://github.com/<org>/<name>) whose <name> is listed below becomes the plain text 'TEXT (private)'. Every listed name must occur as such a link in the base README.",
+ "org": "AdvancedScientificResearchProjects",
+ "files": ["README.md"],
+ "private_repositories": [
+  {"name": "asrp.memory", "reason": "Company knowledge base (now ASRP_All_Memory); private."},
+  {"name": "asrp-portfolio-public", "reason": "Engineering portfolio; private despite its name."}
+ ]
+}
