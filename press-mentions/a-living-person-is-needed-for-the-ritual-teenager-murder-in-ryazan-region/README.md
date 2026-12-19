@@ -9,6 +9,6 @@
 
 No full text is archived here — see the original source for the complete article.
 
-This is a terrible story: on October 8, a missing-person notice for 15-year-old Roman Fedulov appeared among the dozens that show up daily on the search-and-rescue group "LizaAlert"'s web pages.
+Crime report by kp.ru. ASRP is not involved; Denis Banchenko is quoted only in a commentary sidebar (described by the outlet as "mystic, psychokinetic").
 
 Meta: [meta.yaml](meta.yaml)

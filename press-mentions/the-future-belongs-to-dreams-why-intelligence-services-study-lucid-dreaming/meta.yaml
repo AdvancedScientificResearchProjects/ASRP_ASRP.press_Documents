@@ -8,9 +8,9 @@ outlet: "Аргументы и факты — Самара (samara.aif.ru)"
 language: ru
 uuid: "0f106b0a-7b62-4ab3-8f95-263079a2390d"
 status: live
-status_note: "Live 2026-07-10, samara.aif.ru, co-bylined by Денис Банченко. Directly covers ASRP's core lucid-dreaming research, referencing ИВНДиНФ РАН and NeuroIDSS. Found via the author's own AiF-Samara author archive page."
+status_note: "Live 2026-07-10, samara.aif.ru, co-bylined by Денис Банченко. Its statements about a joint project with ИВНДиНФ РАН are as the outlet printed them."
 tags: [lucid-dreaming, dreams, research]
-cluster_ids: [consciousness, rnd]
+cluster_ids: [media]
 company: asrp
 source_confidence: confirmed
 translations: []

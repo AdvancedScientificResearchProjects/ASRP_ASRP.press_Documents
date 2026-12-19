@@ -8,9 +8,9 @@ outlet: "Digital Report (digital-report.ru)"
 language: ru
 uuid: "b366dc9b-ab78-4fe5-954e-b356260766c5"
 status: live
-status_note: "Live 2026-07-10, digital-report.ru, byline Денис Банченко. Confirmed via the outlet's own author archive page (digital-report.ru/author/banchenko/), which lists only this piece and the existing entry #7 under his byline. URL provided by the user."
-tags: [neurotechnology, security, research]
-cluster_ids: [rnd]
+status_note: "Live 2026-07-10, digital-report.ru, byline Денис Банченко. Confirmed via the outlet's own author archive page (digital-report.ru/author/banchenko/), which lists only this piece and the existing entry #7 under his byline. Opinion column retelling published reports; not an account of ASRP research."
+tags: [opinion, history-of-technology]
+cluster_ids: [media]
 company: asrp
 source_confidence: confirmed
 translations: []

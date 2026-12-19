@@ -5,7 +5,7 @@
 
 **Original source:** [https://postnews.ru/a/28162](https://postnews.ru/a/28162) (probable)
 
-**Status:** `live` — PROBABLE match — the article quotes Banchenko (ASRP) on sleep/health, no explicit date on the page, but the context fits. Needs manual text verification.
+**Status:** `live` — Probable match, not confirmed by a text comparison: the article quotes Banchenko (ASRP) on sleep and health; the page shows no date.
 
 **Translations:** [Русский](article.ru.md) | [English](article.en.md) | [Español](article.es.md) | [Deutsch](article.de.md)
 

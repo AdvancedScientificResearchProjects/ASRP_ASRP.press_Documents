@@ -1166,8 +1166,7 @@
       "research"
     ],
     "cluster_ids": [
-      "consciousness",
-      "rnd"
+      "media"
     ],
     "translations": []
   },
@@ -1315,9 +1314,8 @@
       "ru": "«Для обряда нужен живой человек»: убийство подростка в Рязанской области могло быть ритуальным"
     },
     "tags": [
-      "crime",
-      "occultism",
-      "media-commentary"
+      "media-commentary",
+      "expert-quote"
     ],
     "cluster_ids": [
       "media"
@@ -1363,12 +1361,11 @@
       "ru": "«Гаванский синдром» или тёмная сторона технологий"
     },
     "tags": [
-      "neurotechnology",
-      "security",
-      "research"
+      "opinion",
+      "history-of-technology"
     ],
     "cluster_ids": [
-      "rnd"
+      "media"
     ],
     "translations": []
   },

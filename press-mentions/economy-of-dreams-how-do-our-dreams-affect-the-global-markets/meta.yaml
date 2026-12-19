@@ -8,7 +8,7 @@ outlet: "Аргументы и факты — Самара"
 language: ru
 uuid: "bca4a48c-51db-4136-a1d7-9ed9f4593be8"
 status: live
-status_note: "Live 2026-07-10. Earlier memory incorrectly marked this dead — corrected."
+status_note: "Live 2026-07-10."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp

@@ -8,7 +8,7 @@ outlet: "СеверПост (severpost.ru)"
 language: ru
 uuid: "d0992bfa-f049-489b-ac13-fef16a7179c6"
 status: live
-status_note: "Live 2026-07-10, severpost.ru, 2023-04-27 — date matches the DB exactly. Denis Banchenko is mentioned as ASRP's lead. Found manually by the user (web-search agents missed it)."
+status_note: "Live 2026-07-10, severpost.ru, 2023-04-27 — date matches the asrp.media record. Denis Banchenko is mentioned as ASRP's lead."
 tags: [health, sleep]
 cluster_ids: [media]
 company: asrp

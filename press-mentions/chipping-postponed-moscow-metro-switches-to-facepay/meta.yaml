@@ -8,7 +8,7 @@ outlet: "РЖД-Партнер (rzd-partner.ru)"
 language: ru
 uuid: "32ec4ef9-1f60-4f8d-82f5-f76c1cca6751"
 status: live
-status_note: "Live 2026-07-10, rzd-partner.ru. Denis Banchenko quoted as 'эксперт в области высоких технологий' (high-tech expert) on NXP Mifare chip standards and FacePay privacy implications. URL provided by the user."
+status_note: "Live 2026-07-10, rzd-partner.ru. Denis Banchenko quoted as 'эксперт в области высоких технологий' (high-tech expert) on NXP Mifare chip standards and FacePay privacy implications."
 tags: [technology, biometrics, privacy]
 cluster_ids: [rnd]
 company: asrp
