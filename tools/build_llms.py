@@ -30,11 +30,11 @@ def render() -> str:
 - [Registry of entries]({B}press-mentions/README.md): one row per entry; each entry folder has its own meta.yaml
 - [Knowledge corner]({B}knowledge/README.md): what the press says about ASRP research, checked claim by claim
 - [Passport]({B}metadata.yaml): machine-readable summary, generated from the repository files
-- [LICENSE]({B}LICENSE) and [NOTICE]({B}NOTICE): terms, and what the licence does not cover
+- [LICENSE]({B}LICENSE) and [NOTICE]({B}NOTICE.md): terms, and what the licence does not cover
 
 ## Caveats
 - The press texts are third-party works kept for the record. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.
-- {c['initiated_by_asrp']} entries are ASRP's own columns, interviews and posts (initiated_by: asrp); they are marked separately from outside coverage.
+- {c['initiated_by_asrp']} entries are ASRP's own columns, interviews and posts (attribution: asrp-publication); they are marked separately from outside coverage.
 - Link status as of {c['as_of']}: {s['live']} live, {s['not-found']} not found, {s['unverified']} unverified. Unknown values stay unknown.
 - Patents named in the archive are applications, not granted patents.
 - ASRP Science is ASRP's own imprint; peer review is not documented there.

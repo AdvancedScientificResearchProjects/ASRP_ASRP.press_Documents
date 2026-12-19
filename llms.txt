@@ -10,11 +10,11 @@
 - [Registry of entries](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/README.md): one row per entry; each entry folder has its own meta.yaml
 - [Knowledge corner](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/knowledge/README.md): what the press says about ASRP research, checked claim by claim
 - [Passport](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/metadata.yaml): machine-readable summary, generated from the repository files
-- [LICENSE](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/LICENSE) and [NOTICE](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/NOTICE): terms, and what the licence does not cover
+- [LICENSE](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/LICENSE) and [NOTICE](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/NOTICE.md): terms, and what the licence does not cover
 
 ## Caveats
 - The press texts are third-party works kept for the record. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.
-- 18 entries are ASRP's own columns, interviews and posts (initiated_by: asrp); they are marked separately from outside coverage.
+- 25 entries are ASRP's own columns, interviews and posts (attribution: asrp-publication); they are marked separately from outside coverage.
 - Link status as of 2026-12-14: 51 live, 5 not found, 5 unverified. Unknown values stay unknown.
 - Patents named in the archive are applications, not granted patents.
 - ASRP Science is ASRP's own imprint; peer review is not documented there.

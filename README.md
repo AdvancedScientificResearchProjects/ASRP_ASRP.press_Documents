@@ -29,7 +29,7 @@ English · [Русский](README.ru.md)
 
 <a id="overview--обзор"></a><a id="english"></a><a id="русский"></a>
 
-As of 2026-12-14 (the latest link check recorded in the entries) the archive holds **61** entries dated 2021-08-10 to 2026-09-10 (2 give only the year, 1 has no date): press pieces that name ASRP, its people or its research (lucid dreaming, sleep science, neurotechnology), from 29 outlets; for 5 pieces the original outlet was not found. 18 entries are ASRP's own columns, interviews and posts (`initiated_by: asrp`). The archive holds other people's words, not ASRP results. Every number on this page is computed from the files by `tools/showcase/build_pages.py`.
+As of 2026-12-14 (the latest link check recorded in the entries) the archive holds **61** entries dated 2021-08-10 to 2026-09-10 (2 give only the year, 1 has no date): press pieces that name ASRP, its people or its research (lucid dreaming, sleep science, neurotechnology), from 29 outlets; for 5 pieces the original outlet was not found. 25 entries are ASRP's own columns, interviews and posts (`attribution: asrp-publication`). The archive holds other people's words, not ASRP results. Every number on this page is computed from the files by `tools/showcase/build_pages.py`.
 
 **Why it exists.** Press links rot: outlets restructure, articles are taken down, sites disappear. Each entry keeps the piece's metadata, a link to the original and, where the archive has it, the text, whether or not the original still loads. The Russian texts of the first entries come from the database of ASRP's own site asrp.media (2026-07-09); the original links were checked by a web search on 2026-07-10 and by later passes, dated in each entry's `meta.yaml`. The English, Spanish and German texts are machine translations. The archive is plain Markdown and YAML, for people and for AI agents. It is not an experimental study: it has no protocols and no results.
 
@@ -64,7 +64,7 @@ As of 2026-12-14: 61 entries, 2021-08-10 to 2026-09-10. One mark is one piece; o
 | Machine translations EN, ES, DE (`article.en/es/de.md`)<br><sub>files present</sub> | 23 |
 | Pieces with images<br><sub>`images/image-*` folders</sub> | 8 (24 images) |
 | Dates<br><sub>`date:`; year only: 2, no date: 1</sub> | 2021-08-10 – 2026-09-10 |
-| Pieces published by ASRP itself<br><sub>`initiated_by: asrp`</sub> | 18 |
+| Pieces published by ASRP itself<br><sub>`attribution: asrp-publication`</sub> | 25 |
 | Listed in the registry `press-mentions/meta.yaml`<br><sub>`entities` of the registry</sub> | 61 |
 
 Every piece is listed in the registry.

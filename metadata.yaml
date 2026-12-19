@@ -45,7 +45,7 @@ counts:                       # computed from press-mentions/*/meta.yaml and the
   translated_en_es_de: 23
   entries_with_images: 8
   images: 24
-  published_by_asrp: 18           # initiated_by: asrp
+  published_by_asrp: 25           # attribution: asrp-publication
   by_year:
     "2021": 7
     "2022": 7

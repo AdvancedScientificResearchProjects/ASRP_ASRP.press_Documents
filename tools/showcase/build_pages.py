@@ -329,7 +329,7 @@ def build_readme(lang, f):
         p.append(f"As of {f['as_of']} (the latest link check recorded in the entries) the archive holds **{f['pieces']}** entries dated {f['date_first']} to {f['date_last']}"
                  + (f" ({yo} give only the year, {ud} has no date)" if (yo or ud) else "")
                  + f": press pieces that name ASRP, its people or its research (lucid dreaming, sleep science, neurotechnology), from {f['outlets_confirmed']} outlets; for {st['not-found']} pieces the original outlet was not found. "
-                 f"{f['initiated_by_asrp']} entries are ASRP's own columns, interviews and posts (`initiated_by: asrp`). The archive holds other people's words, not ASRP results. Every number on this page is computed from the files by `{GEN}`.")
+                 f"{f['initiated_by_asrp']} entries are ASRP's own columns, interviews and posts (`attribution: asrp-publication`). The archive holds other people's words, not ASRP results. Every number on this page is computed from the files by `{GEN}`.")
         p.append("")
         p.append("**Why it exists.** Press links rot: outlets restructure, articles are taken down, sites disappear. Each entry keeps the piece's metadata, a link to the original and, where the archive has it, the text, whether or not the original still loads. "
                  "The Russian texts of the first entries come from the database of ASRP's own site asrp.media (2026-07-09); the original links were checked by a web search on 2026-07-10 and by later passes, dated in each entry's `meta.yaml`. "
@@ -338,7 +338,7 @@ def build_readme(lang, f):
         p.append(f"На {f['as_of']} (последняя проверка ссылок, записанная в записях) в архиве **{f['pieces']}** записей с датами с {f['date_first']} по {f['date_last']}"
                  + (f" (у {yo} указан только год, у {ud} даты нет)" if (yo or ud) else "")
                  + f": материалы прессы, где названы ASRP, её люди или её исследования (осознанные сновидения, сомнология, нейротехнологии), из изданий ({f['outlets_confirmed']}); для {st['not-found']} материалов оригинальное издание не найдено. "
-                 f"Записей, которые являются собственными колонками, интервью и постами ASRP (`initiated_by: asrp`): {f['initiated_by_asrp']}. Здесь чужие слова, а не результаты ASRP. Каждое число на этой странице вычислено по файлам скриптом `{GEN}`.")
+                 f"Записей, которые являются собственными колонками, интервью и постами ASRP (`attribution: asrp-publication`): {f['initiated_by_asrp']}. Здесь чужие слова, а не результаты ASRP. Каждое число на этой странице вычислено по файлам скриптом `{GEN}`.")
         p.append("")
         p.append("**Зачем этот архив.** Ссылки в прессе гниют: издания перестраиваются, статьи снимают, сайты исчезают. Каждая запись хранит метаданные материала, ссылку на оригинал и, если он есть в архиве, текст — независимо от того, открывается ли оригинал. "
                  "Русские тексты первых записей взяты из базы данных собственного сайта ASRP asrp.media (2026-07-09); ссылки на оригиналы проверены веб-поиском 2026-07-10 и последующими проходами, их даты — в `meta.yaml` каждой записи. "
@@ -530,7 +530,7 @@ def status_table(f, lang):
             ("Machine translations EN, ES, DE (`article.en/es/de.md`)", f["translated_en_es_de"], "files present"),
             ("Pieces with images", f"{f['pieces_with_images']} ({f['images']} images)", "`images/image-*` folders"),
             ("Dates", f"{f['date_first']} – {f['date_last']}", f"`date:`; year only: {len(f['year_only'])}, no date: {len(f['undated'])}"),
-            ("Pieces published by ASRP itself", f["initiated_by_asrp"], "`initiated_by: asrp`"),
+            ("Pieces published by ASRP itself", f["initiated_by_asrp"], "`attribution: asrp-publication`"),
             ("Listed in the registry `press-mentions/meta.yaml`", f["registered"], "`entities` of the registry"),
         ]
         head = "| What · computed from | Value |"
@@ -546,7 +546,7 @@ def status_table(f, lang):
             ("Машинные переводы EN, ES, DE (`article.en/es/de.md`)", f["translated_en_es_de"], "файлы в папке материала"),
             ("Материалы с изображениями", f"{f['pieces_with_images']} ({f['images']} — всего изображений)", "папки `images/image-*`"),
             ("Даты", f"{f['date_first']} – {f['date_last']}", f"`date:`; только год: {len(f['year_only'])}, без даты: {len(f['undated'])}"),
-            ("Материалы, опубликованные самой ASRP", f["initiated_by_asrp"], "`initiated_by: asrp`"),
+            ("Материалы, опубликованные самой ASRP", f["initiated_by_asrp"], "`attribution: asrp-publication`"),
             ("Перечислены в реестре `press-mentions/meta.yaml`", f["registered"], "`entities` реестра"),
         ]
         head = "| Что · откуда вычислено | Значение |"
@@ -793,7 +793,7 @@ counts:                       # computed from press-mentions/*/meta.yaml and the
   translated_en_es_de: {f['translated_en_es_de']}
   entries_with_images: {f['pieces_with_images']}
   images: {f['images']}
-  published_by_asrp: {f['initiated_by_asrp']}           # initiated_by: asrp
+  published_by_asrp: {f['initiated_by_asrp']}           # attribution: asrp-publication
   by_year:
 {by_year}
 
