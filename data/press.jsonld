@@ -1,0 +1,2155 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://ror.org/03v7hjb52",
+   "name": "Advanced Scientific Research Projects LLC",
+   "legalName": "Advanced Scientific Research Projects LLC",
+   "alternateName": "ASRP",
+   "url": "https://asrp.tech",
+   "identifier": "https://ror.org/03v7hjb52",
+   "sameAs": "https://ror.org/03v7hjb52"
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#dataset",
+   "name": "ASRP Press Archive",
+   "alternateName": "Архив прессы ASRP",
+   "description": "Archive of press coverage of Advanced Scientific Research Projects LLC (ASRP) and of publications by ASRP authors, kept for the record: 61 entries (36 third-party, 25 ASRP publications), 2021-2026, with outlet, author where recorded, date, original and archived links. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents",
+   "creator": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
+   "publisher": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
+   "about": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
+   "inLanguage": [
+    "en",
+    "ru"
+   ],
+   "isAccessibleForFree": true,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/NOTICE.md",
+   "conditionsOfAccess": "CC BY 4.0 covers ASRP's own texts, metadata, indexes and README files. Third-party press texts and images are excluded: they are not licensed by ASRP; rights stay with each author and outlet (NOTICE.md).",
+   "temporalCoverage": "2021-08-10/2026-09-10",
+   "dateModified": "2026-12-14",
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/main/press-mentions/index.json"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "application/ld+json",
+     "contentUrl": "https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/main/data/press.jsonld"
+    }
+   ],
+   "mainEntity": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#itemlist"
+   }
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#itemlist",
+   "name": "ASRP Press Archive: entries",
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "numberOfItems": 61,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement#publication",
+      "name": "Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике",
+      "headline": "Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике",
+      "alternativeHeadline": "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis",
+      "datePublished": "2021-08-10",
+      "inLanguage": "ru",
+      "url": "https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike",
+      "isBasedOn": "https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike",
+      "archivedAt": "https://web.archive.org/web/20260415001256/https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike",
+      "author": "Марина Куцина",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Аргументы и факты — Самара",
+       "url": "https://samara.aif.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused#publication",
+      "name": "Луна не наша? На «Прогрессе» приостановили разработку ракеты «Енисей»",
+      "headline": "Луна не наша? На «Прогрессе» приостановили разработку ракеты «Енисей»",
+      "alternativeHeadline": "Is the Moon Not Ours? Yenisei Rocket Development Paused at Progress",
+      "datePublished": "2021-09-21",
+      "inLanguage": "ru",
+      "url": "https://samara.aif.ru/society/luna_ne_nasha_na_progresse_priostanovili_razrabotku_rakety_enisey",
+      "isBasedOn": "https://samara.aif.ru/society/luna_ne_nasha_na_progresse_priostanovili_razrabotku_rakety_enisey",
+      "archivedAt": "https://web.archive.org/web/20260416083509/https://samara.aif.ru/society/luna_ne_nasha_na_progresse_priostanovili_razrabotku_rakety_enisey",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Аргументы и факты — Самара",
+       "url": "https://samara.aif.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/havana-syndrome-or-the-dark-side-of-technology#publication",
+      "name": "«Гаванский синдром» или тёмная сторона технологий",
+      "headline": "«Гаванский синдром» или тёмная сторона технологий",
+      "alternativeHeadline": "\"Havana Syndrome\" or the Dark Side of Technology",
+      "datePublished": "2021-10-02",
+      "inLanguage": "ru",
+      "url": "https://digital-report.ru/gavanskij-sindrom-ili-tjomnaja-storona-tehnologij/",
+      "isBasedOn": "https://digital-report.ru/gavanskij-sindrom-ili-tjomnaja-storona-tehnologij/",
+      "archivedAt": "https://web.archive.org/web/20260310182734/https://digital-report.ru/gavanskij-sindrom-ili-tjomnaja-storona-tehnologij/",
+      "author": "Денис Банченко",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "Digital Report",
+       "url": "https://digital-report.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/havana-syndrome-or-the-dark-side-of-technology",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/alimentation-based-on-genetic-code#publication",
+      "name": "Питание по генетическому коду",
+      "headline": "Питание по генетическому коду",
+      "alternativeHeadline": "Nutrition Based on Genetic Code",
+      "datePublished": "2021-10-07",
+      "inLanguage": "ru",
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/alimentation-based-on-genetic-code",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/alimentation-based-on-genetic-code/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/alimentation-based-on-genetic-code/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/alimentation-based-on-genetic-code/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region#publication",
+      "name": "«Для обряда нужен живой человек»: убийство подростка в Рязанской области могло быть ритуальным",
+      "headline": "«Для обряда нужен живой человек»: убийство подростка в Рязанской области могло быть ритуальным",
+      "alternativeHeadline": "\"A Living Person Is Needed for the Ritual\": Teenager's Murder in Ryazan Region May Have Been Ritualistic",
+      "datePublished": "2021-10-14",
+      "inLanguage": "ru",
+      "url": "https://www.kp.ru/daily/28343/4489660",
+      "isBasedOn": "https://www.kp.ru/daily/28343/4489660",
+      "archivedAt": "https://web.archive.org/web/20211018084719/https://www.kp.ru/daily/28343/4489660/",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Комсомольская правда",
+       "url": "https://kp.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help#publication",
+      "name": "Послеродовая депрессия не выдумка: как матери убивают своих новорожденных детей и почему им нужна помощь",
+      "headline": "Послеродовая депрессия не выдумка: как матери убивают своих новорожденных детей и почему им нужна помощь",
+      "alternativeHeadline": "Postpartum Depression is not a Fiction: How Mothers Kill Their Newborns and Why They Need Help",
+      "datePublished": "2021-10-27",
+      "inLanguage": "ru",
+      "url": "https://argumenti.ru/opinion/2021/10/744387",
+      "isBasedOn": "https://argumenti.ru/opinion/2021/10/744387",
+      "archivedAt": "https://web.archive.org/web/20260123050653/https://argumenti.ru/opinion/2021/10/744387",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Аргументы недели",
+       "url": "https://argumenti.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits#publication",
+      "name": "Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?",
+      "headline": "Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?",
+      "alternativeHeadline": "Keys to the Subconscious. What are Lucid Dreams and What Are They For?",
+      "datePublished": "2021-11-17",
+      "inLanguage": "ru",
+      "url": "https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny",
+      "isBasedOn": "https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny",
+      "archivedAt": "https://web.archive.org/web/20260414191605/https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny",
+      "author": "Марина Куцина",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Аргументы и факты — Самара",
+       "url": "https://samara.aif.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/study-of-clear-dreams-in-russia#publication",
+      "name": "В России будут изучать осознанные сны",
+      "headline": "В России будут изучать осознанные сны",
+      "alternativeHeadline": "Lucid Dreams Will Be Studied in Russia",
+      "datePublished": "2022-01-18",
+      "inLanguage": "ru",
+      "url": "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
+      "isBasedOn": "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
+      "archivedAt": "https://web.archive.org/web/20260610113511/https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Аргументы и факты — Самара",
+       "url": "https://samara.aif.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/study-of-clear-dreams-in-russia",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/study-of-clear-dreams-in-russia/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/study-of-clear-dreams-in-russia/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/study-of-clear-dreams-in-russia/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-to-learn-lucid-dreaming#publication",
+      "name": "Как научиться видеть осознанные сны",
+      "headline": "Как научиться видеть осознанные сны",
+      "alternativeHeadline": "How to Learn Lucid Dreaming",
+      "datePublished": "2022-01-24",
+      "inLanguage": "ru",
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-to-learn-lucid-dreaming",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/how-to-learn-lucid-dreaming/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/how-to-learn-lucid-dreaming/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/how-to-learn-lucid-dreaming/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams#publication",
+      "name": "Что побуждает богатых и влиятельных финансировать исследования осознанного сна?",
+      "headline": "Что побуждает богатых и влиятельных финансировать исследования осознанного сна?",
+      "alternativeHeadline": "What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?",
+      "datePublished": "2022-01-25",
+      "inLanguage": "ru",
+      "url": "https://digital-report.ru/chto-pobuzhdaet-bogatyh-i-vlijatelnyh-finansirovat-issledovanija-osoznannogo-sna/",
+      "isBasedOn": "https://digital-report.ru/chto-pobuzhdaet-bogatyh-i-vlijatelnyh-finansirovat-issledovanija-osoznannogo-sna/",
+      "archivedAt": "https://web.archive.org/web/20260515205711/https://digital-report.ru/chto-pobuzhdaet-bogatyh-i-vlijatelnyh-finansirovat-issledovanija-osoznannogo-sna/",
+      "author": "Денис Банченко",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "Digital Report",
+       "url": "https://digital-report.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams",
+      "genre": "ASRP publication",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming#publication",
+      "name": "Будущее за снами. Зачем спецслужбы мира изучают осознанные сновидения",
+      "headline": "Будущее за снами. Зачем спецслужбы мира изучают осознанные сновидения",
+      "alternativeHeadline": "The Future Belongs to Dreams: Why the World's Intelligence Services Study Lucid Dreaming",
+      "datePublished": "2022-02-22",
+      "inLanguage": "ru",
+      "url": "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
+      "isBasedOn": "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
+      "archivedAt": "https://web.archive.org/web/20260610113511/https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Аргументы и факты — Самара",
+       "url": "https://samara.aif.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay#publication",
+      "name": "Чипирование откладывается: Московский метрополитен переходит на FacePay",
+      "headline": "Чипирование откладывается: Московский метрополитен переходит на FacePay",
+      "alternativeHeadline": "Chipping Postponed: Moscow Metro Switches to FacePay",
+      "datePublished": "2022-03-22",
+      "inLanguage": "ru",
+      "url": "https://www.rzd-partner.ru/logistics/comments/chipirovanie-otkladyvaetsya-moskovskiy-metropoliten-perekhodit-na-facepay-/",
+      "isBasedOn": "https://www.rzd-partner.ru/logistics/comments/chipirovanie-otkladyvaetsya-moskovskiy-metropoliten-perekhodit-na-facepay-/",
+      "archivedAt": "https://web.archive.org/web/20260614135459/https://www.rzd-partner.ru/logistics/comments/chipirovanie-otkladyvaetsya-moskovskiy-metropoliten-perekhodit-na-facepay-/",
+      "publisher": {
+       "@type": "Organization",
+       "name": "РЖД-Партнер",
+       "url": "https://rzd-partner.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia#publication",
+      "name": "Возвращение ВТС. У NFT и криптовалют в России откроется «второе» дыхание?",
+      "headline": "Возвращение ВТС. У NFT и криптовалют в России откроется «второе» дыхание?",
+      "alternativeHeadline": "Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?",
+      "datePublished": "2022-09-23",
+      "inLanguage": "ru",
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq#publication",
+      "name": "Сон в зимнюю ночь, или Как победить инсомнию",
+      "headline": "Сон в зимнюю ночь, или Как победить инсомнию",
+      "alternativeHeadline": "Sleep in a Winter Night, or How to Beat Insomnia",
+      "datePublished": "2022-12-21",
+      "inLanguage": "ru",
+      "url": "https://mospravda.ru/2022/12/21/667657/",
+      "isBasedOn": "https://mospravda.ru/2022/12/21/667657/",
+      "archivedAt": "https://web.archive.org/web/20250623093944/https://mospravda.ru/2022/12/21/667657/",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Московская правда",
+       "url": "https://mospravda.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/mospravda-chatgpt-2023-02-08#publication",
+      "name": "Нейросеть ChatGPT – удобный инструмент или угроза для человечества?",
+      "headline": "Нейросеть ChatGPT – удобный инструмент или угроза для человечества?",
+      "alternativeHeadline": "ChatGPT Neural Network: A Convenient Tool or a Threat to Humanity?",
+      "datePublished": "2023-02-08",
+      "inLanguage": "ru",
+      "url": "https://mospravda.ru/2023/02/08/673220/",
+      "isBasedOn": "https://mospravda.ru/2023/02/08/673220/",
+      "archivedAt": "https://web.archive.org/web/20260817134332/https://mospravda.ru/2023/02/08/673220/",
+      "author": "Алёна Бодриенко",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Московская правда",
+       "url": "https://mospravda.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/mospravda-chatgpt-2023-02-08",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church#publication",
+      "name": "Слово Божье в смартфоне. IT поможет верующим быть ближе к церкви?",
+      "headline": "Слово Божье в смартфоне. IT поможет верующим быть ближе к церкви?",
+      "alternativeHeadline": "The Word of God on a Smartphone. Will IT Help Believers Get Closer to the Church?",
+      "datePublished": "2023-02-08",
+      "inLanguage": "ru",
+      "url": "https://samara.aif.ru/society/slovo_bozhe_v_smartfone_it_pomozhet_veruyushchim_byt_blizhe_k_cerkvi",
+      "isBasedOn": "https://samara.aif.ru/society/slovo_bozhe_v_smartfone_it_pomozhet_veruyushchim_byt_blizhe_k_cerkvi",
+      "archivedAt": "https://web.archive.org/web/20260516142032/https://samara.aif.ru/society/slovo_bozhe_v_smartfone_it_pomozhet_veruyushchim_byt_blizhe_k_cerkvi",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Аргументы и факты — Самара",
+       "url": "https://samara.aif.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm#publication",
+      "name": "Бессонница не приговор. Что делать, если не получается заснуть?",
+      "headline": "Бессонница не приговор. Что делать, если не получается заснуть?",
+      "alternativeHeadline": "Insomnia is not a sentence. What to do if you can't fall asleep?",
+      "datePublished": "2023-02-28",
+      "inLanguage": "ru",
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm#publication",
+      "name": "Research on methods of inducing lucid dreaming in the framework of \"Banchenko Algorithm\"",
+      "headline": "Research on methods of inducing lucid dreaming in the framework of \"Banchenko Algorithm\"",
+      "alternativeHeadline": "Исследование методов индукции осознанных сновидений в рамках «Алгоритма Банченко»",
+      "datePublished": "2023-03-24",
+      "inLanguage": "en",
+      "url": "https://www.oatext.com/research-on-methods-of-inducing-lucid-dreaming-in-the-framework-of-banchenko-algorithm.php",
+      "isBasedOn": "https://www.oatext.com/research-on-methods-of-inducing-lucid-dreaming-in-the-framework-of-banchenko-algorithm.php",
+      "archivedAt": "https://web.archive.org/web/20260422191759/https://www.oatext.com/research-on-methods-of-inducing-lucid-dreaming-in-the-framework-of-banchenko-algorithm.php",
+      "author": "Banchenko D.Y.; Burilova T.V.; Saveliev L.V.; Shishkin L.K.",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "oatext.com",
+       "url": "https://oatext.com"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby#publication",
+      "name": "Эксперт рассказал, что поможет уснуть в полярный день",
+      "headline": "Эксперт рассказал, что поможет уснуть в полярный день",
+      "alternativeHeadline": "Expert Reveals What Helps to Fall Asleep on a Polar Day",
+      "datePublished": "2023-04-27",
+      "inLanguage": "ru",
+      "url": "https://m.severpost.ru/read/152876/",
+      "isBasedOn": "https://m.severpost.ru/read/152876/",
+      "publisher": {
+       "@type": "Organization",
+       "name": "СеверПост",
+       "url": "https://severpost.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/why-does-the-intelligence-iq-level-decrease#publication",
+      "name": "Почему снижается уровень IQ?",
+      "headline": "Почему снижается уровень IQ?",
+      "alternativeHeadline": "Why is the IQ Level Decreasing?",
+      "datePublished": "2023-05-17",
+      "inLanguage": "ru",
+      "url": "https://mospravda.ru/2023/05/17/686367/",
+      "isBasedOn": "https://mospravda.ru/2023/05/17/686367/",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Московская правда",
+       "url": "https://mospravda.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/why-does-the-intelligence-iq-level-decrease",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/why-does-the-intelligence-iq-level-decrease/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/why-does-the-intelligence-iq-level-decrease/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams#publication",
+      "name": "Как ИИ помогает изучать осознанные сновидения",
+      "headline": "Как ИИ помогает изучать осознанные сновидения",
+      "alternativeHeadline": "How AI Helps to Study Lucid Dreaming",
+      "datePublished": "2023-06-16",
+      "inLanguage": "ru",
+      "url": "https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej",
+      "isBasedOn": "https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej",
+      "archivedAt": "https://web.archive.org/web/20260715043719/https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej",
+      "author": "Капустин Михаил",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "Типичный программист",
+       "url": "https://tproger.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams",
+      "genre": "ASRP publication",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/frequent-interior-design-mistakes#publication",
+      "name": "Частые ошибки проектирования дизайна интерьера",
+      "headline": "Частые ошибки проектирования дизайна интерьера",
+      "alternativeHeadline": "Frequent Interior Design Mistakes",
+      "datePublished": "2023-07-25",
+      "inLanguage": "ru",
+      "url": "https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/",
+      "isBasedOn": "https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/",
+      "archivedAt": "https://web.archive.org/web/20260511001531/https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/",
+      "publisher": {
+       "@type": "Organization",
+       "name": "decornews.ru",
+       "url": "https://decornews.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/frequent-interior-design-mistakes",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them#publication",
+      "name": "Биржа: что это такое, виды торговых площадок, как на них можно заработать",
+      "headline": "Биржа: что это такое, виды торговых площадок, как на них можно заработать",
+      "alternativeHeadline": "Exchange: What Is It, Types of Trading Platforms, How to Make Money on Them",
+      "datePublished": "2023-08-18",
+      "inLanguage": "ru",
+      "url": "https://1prime.ru/articles/20230718/841076462.html",
+      "isBasedOn": "https://1prime.ru/articles/20230718/841076462.html",
+      "archivedAt": "https://web.archive.org/web/20231001043737/https://1prime.ru/articles/20230718/841076462.html",
+      "publisher": {
+       "@type": "Organization",
+       "name": "РИА Новости / ПРАЙМ",
+       "url": "https://1prime.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin#publication",
+      "name": "Сон и код: как яркие сны вдохновляют программистов",
+      "headline": "Сон и код: как яркие сны вдохновляют программистов",
+      "alternativeHeadline": "Dream and Code: How Vivid Dreams Inspire Programmers",
+      "datePublished": "2023-09-02",
+      "inLanguage": "ru",
+      "url": "https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov",
+      "isBasedOn": "https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov",
+      "author": "Капустин Михаил",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "Типичный программист",
+       "url": "https://tproger.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
+      "genre": "ASRP publication",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/4-future-technologies-that-will-change-the-world#publication",
+      "name": "4 технологии будущего, которые изменят мир",
+      "headline": "4 технологии будущего, которые изменят мир",
+      "alternativeHeadline": "4 Future Technologies That Will Change the World",
+      "datePublished": "2023-09-03",
+      "inLanguage": "ru",
+      "url": "https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
+      "isBasedOn": "https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
+      "archivedAt": "https://web.archive.org/web/20260715041657/https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
+      "author": "Капустин Михаил",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "Типичный программист",
+       "url": "https://tproger.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/4-future-technologies-that-will-change-the-world",
+      "genre": "ASRP publication",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/4-future-technologies-that-will-change-the-world/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/4-future-technologies-that-will-change-the-world/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation#publication",
+      "name": "От пет-проекта до научного исследования: путь к настоящей инновации",
+      "headline": "От пет-проекта до научного исследования: путь к настоящей инновации",
+      "alternativeHeadline": "From Pet Project to Scientific Research: The Path to Real Innovation",
+      "datePublished": "2023-09-05",
+      "inLanguage": "ru",
+      "url": "https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
+      "isBasedOn": "https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
+      "archivedAt": "https://web.archive.org/web/20260818075754/https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
+      "author": "Капустин Михаил",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "Типичный программист",
+       "url": "https://tproger.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation",
+      "genre": "ASRP publication",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat#publication",
+      "name": "Два реальных кейса неудачных поисков инвестиций",
+      "headline": "Два реальных кейса неудачных поисков инвестиций",
+      "alternativeHeadline": "Two Real Cases of Unsuccessful Investment Searches",
+      "datePublished": "2023-09-15",
+      "inLanguage": "ru",
+      "url": "https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij",
+      "isBasedOn": "https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij",
+      "archivedAt": "https://web.archive.org/web/20260717044019/https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij",
+      "author": "Денис Банченко; Константин Зусманович",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "get-investor.ru",
+       "url": "https://get-investor.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat",
+      "genre": "ASRP publication",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha#publication",
+      "name": "Товары и услуги на рынке осознанных снов",
+      "headline": "Товары и услуги на рынке осознанных снов",
+      "alternativeHeadline": "Goods and Services on the Lucid Dream Market",
+      "datePublished": "2023-09-22",
+      "inLanguage": "ru",
+      "url": "https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/",
+      "isBasedOn": "https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Московский экономический журнал",
+       "url": "https://qje.su"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh#publication",
+      "name": "Инвестор: в чем суть деятельности, как вложить капитал, чтобы заработать?",
+      "headline": "Инвестор: в чем суть деятельности, как вложить капитал, чтобы заработать?",
+      "alternativeHeadline": "Investor: What is the Nature of the Activity, How to Invest Capital to Make a Profit?",
+      "datePublished": "2023-10-01",
+      "inLanguage": "ru",
+      "url": "https://1prime.ru/articles/20230731/841226220.html",
+      "isBasedOn": "https://1prime.ru/articles/20230731/841226220.html",
+      "archivedAt": "https://web.archive.org/web/20231213154448/https://1prime.ru/articles/20230731/841226220.html",
+      "publisher": {
+       "@type": "Organization",
+       "name": "РИА Новости / ПРАЙМ",
+       "url": "https://1prime.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies#publication",
+      "name": "Пробуждение Искусства: творчество через осознанные сны и новые технологии",
+      "headline": "Пробуждение Искусства: творчество через осознанные сны и новые технологии",
+      "alternativeHeadline": "Awakening of Art: Creativity through Lucid Dreams and New Technologies",
+      "datePublished": "2024",
+      "inLanguage": "ru",
+      "url": "https://panor.ru/articles/probuzhdenie-iskusstva-tvorchestvo-cherez-osoznannye-sny-i-novye-tekhnologii/108111.html",
+      "isBasedOn": "https://panor.ru/articles/probuzhdenie-iskusstva-tvorchestvo-cherez-osoznannye-sny-i-novye-tekhnologii/108111.html",
+      "archivedAt": "https://web.archive.org/web/20250312131527/https://panor.ru/articles/probuzhdenie-iskusstva-tvorchestvo-cherez-osoznannye-sny-i-novye-tekhnologii/108111.html",
+      "publisher": {
+       "@type": "Organization",
+       "name": "panor.ru",
+       "url": "https://panor.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en#publication",
+      "name": "Creative Awakening: Art through Lucid Dreams and New Technologies",
+      "headline": "Creative Awakening: Art through Lucid Dreams and New Technologies",
+      "alternativeHeadline": "Творческое пробуждение: искусство через осознанные сны и новые технологии",
+      "datePublished": "2024",
+      "inLanguage": "en",
+      "url": "https://panor.ru/en/articles/creative-awakening-art-through-lucid-dreams-and-new-technologies/108111.html",
+      "isBasedOn": "https://panor.ru/en/articles/creative-awakening-art-through-lucid-dreams-and-new-technologies/108111.html",
+      "publisher": {
+       "@type": "Organization",
+       "name": "panor.ru",
+       "url": "https://panor.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-does-sleep-quality-affect-health#publication",
+      "name": "Как качество сна влияет на здоровье",
+      "headline": "Как качество сна влияет на здоровье",
+      "alternativeHeadline": "How Sleep Quality Affects Health",
+      "datePublished": "2024-01-10",
+      "inLanguage": "ru",
+      "url": "https://postnews.ru/a/28162",
+      "isBasedOn": "https://postnews.ru/a/28162",
+      "archivedAt": "https://web.archive.org/web/20260718080933/https://postnews.ru/a/28162",
+      "publisher": {
+       "@type": "Organization",
+       "name": "postnews.ru",
+       "url": "https://postnews.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-does-sleep-quality-affect-health",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/how-does-sleep-quality-affect-health/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/how-does-sleep-quality-affect-health/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/how-does-sleep-quality-affect-health/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming#publication",
+      "name": "Синхронизация биоритмов мозга позволит попасть в общий сон?",
+      "headline": "Синхронизация биоритмов мозга позволит попасть в общий сон?",
+      "alternativeHeadline": "Will synchronizing brain biorhythms allow for entering a shared dream?",
+      "datePublished": "2024-01-18",
+      "inLanguage": "ru",
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/tproger-pet-projects-2024-03-25#publication",
+      "name": "Пет-проекты, которые выстрелят в 2025 году: идеи и советы",
+      "headline": "Пет-проекты, которые выстрелят в 2025 году: идеи и советы",
+      "alternativeHeadline": "Pet Projects That Will Shoot in 2025: Ideas and Advice",
+      "datePublished": "2024-03-25",
+      "inLanguage": "ru",
+      "url": "https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei",
+      "isBasedOn": "https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei",
+      "archivedAt": "https://web.archive.org/web/20260711171650/https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Типичный программист",
+       "url": "https://tproger.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/tproger-pet-projects-2024-03-25",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets#publication",
+      "name": "Экономика сновидений. Как наши сны влияют на мировые рынки?",
+      "headline": "Экономика сновидений. Как наши сны влияют на мировые рынки?",
+      "alternativeHeadline": "The Economy of Dreams. How do our dreams influence global markets?",
+      "datePublished": "2024-06-10",
+      "inLanguage": "ru",
+      "url": "https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki",
+      "isBasedOn": "https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki",
+      "archivedAt": "https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Аргументы и факты — Самара",
+       "url": "https://samara.aif.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets",
+      "genre": "third-party material, kept for the record",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/magnetic-storms-september-2024-izvestia#publication",
+      "name": "Магнитные бури в сентябре 2024-го: ужасные дни для метеозависимых",
+      "headline": "Магнитные бури в сентябре 2024-го: ужасные дни для метеозависимых",
+      "alternativeHeadline": "Magnetic Storms of September 2024: Terrible Days for Weather-Sensitive People",
+      "datePublished": "2024-09-04",
+      "inLanguage": "ru",
+      "url": "https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh",
+      "isBasedOn": "https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh",
+      "archivedAt": "https://web.archive.org/web/20251109111837/https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh",
+      "author": "Naina Kurbanova",
+      "publisher": {
+       "@type": "Organization",
+       "name": "iz.ru",
+       "url": "https://iz.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/magnetic-storms-september-2024-izvestia",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav#publication",
+      "name": "Психокинетик Банченко: Вишня помогает нормализовать режим сна",
+      "headline": "Психокинетик Банченко: Вишня помогает нормализовать режим сна",
+      "alternativeHeadline": "Psychokinetic Banchenko: Cherry Helps Normalize Sleep Schedule",
+      "datePublished": "2024-09-04",
+      "inLanguage": "ru",
+      "url": "https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/",
+      "isBasedOn": "https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/",
+      "archivedAt": "https://web.archive.org/web/20260810052920/https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/",
+      "author": "Inga Lanskaya",
+      "publisher": {
+       "@type": "Organization",
+       "name": "medzdrav.info",
+       "url": "https://medzdrav.info"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/psychokinetic-banchenko-cherry-affects-sleep-normalization-osn#publication",
+      "name": "Психокинетик Банченко: вишня влияет на нормализацию сна",
+      "headline": "Психокинетик Банченко: вишня влияет на нормализацию сна",
+      "alternativeHeadline": "Psychokinetic Banchenko: Cherry Affects Sleep Normalization",
+      "datePublished": "2024-09-05",
+      "inLanguage": "ru",
+      "url": "https://www.osnmedia.ru/obshhestvo/psihokinetik-banchenko-vishnya-vliyaet-na-normalizatsiyu-sna/",
+      "isBasedOn": "https://www.osnmedia.ru/obshhestvo/psihokinetik-banchenko-vishnya-vliyaet-na-normalizatsiyu-sna/",
+      "author": "Anastasia Mishkina (OSN)",
+      "publisher": {
+       "@type": "Organization",
+       "name": "osnmedia.ru",
+       "url": "https://osnmedia.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/psychokinetic-banchenko-cherry-affects-sleep-normalization-osn",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 39,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/psychokinetic-banchenko-quitting-sugar-improves-sleep-quality#publication",
+      "name": "Психокинетик Банченко: отказ от сахара улучшает качество сна",
+      "headline": "Психокинетик Банченко: отказ от сахара улучшает качество сна",
+      "alternativeHeadline": "Psychokinetic Banchenko: Quitting Sugar Improves Sleep Quality",
+      "datePublished": "2024-10-22",
+      "inLanguage": "ru",
+      "url": "https://medzdrav.info/2024/10/22/psihokinetik-banchenko-otkaz-ot-sahara-uluchshaet-kachestvo-sna/",
+      "isBasedOn": "https://medzdrav.info/2024/10/22/psihokinetik-banchenko-otkaz-ot-sahara-uluchshaet-kachestvo-sna/",
+      "author": "Inga Lanskaya",
+      "publisher": {
+       "@type": "Organization",
+       "name": "medzdrav.info",
+       "url": "https://medzdrav.info"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/psychokinetic-banchenko-quitting-sugar-improves-sleep-quality",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 40,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/tproger-neurointerfaces-hr-2024-12-05#publication",
+      "name": "Нейроинтерфейсы в HR: как технологии меняют подбор персонала",
+      "headline": "Нейроинтерфейсы в HR: как технологии меняют подбор персонала",
+      "alternativeHeadline": "Neurointerfaces in HR: How Technology Is Changing Recruitment",
+      "datePublished": "2024-12-05",
+      "inLanguage": "ru",
+      "url": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij",
+      "isBasedOn": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij",
+      "archivedAt": "https://web.archive.org/web/20260716174315/https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij",
+      "author": "Mykhailo Kapustin; Александра Карл Бернадотт",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "Типичный программист",
+       "url": "https://tproger.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/tproger-neurointerfaces-hr-2024-12-05",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 41,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/tproger-vr-lucid-dreams-2024-12-09#publication",
+      "name": "Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне",
+      "headline": "Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне",
+      "alternativeHeadline": "Lucid Dreams and VR: Swiss Olympic Team Training in Sleep",
+      "datePublished": "2024-12-09",
+      "inLanguage": "ru",
+      "url": "https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne",
+      "isBasedOn": "https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne",
+      "archivedAt": "https://web.archive.org/web/20260716102646/https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne",
+      "author": "Mykhailo Kapustin",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "Типичный программист",
+       "url": "https://tproger.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/tproger-vr-lucid-dreams-2024-12-09",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 42,
+     "item": {
+      "@type": "VideoObject",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/asrpmedia-lucid-dreaming-induction-video#publication",
+      "name": "#ASRPmedia Осознанные сновидения, методы индукции, эффективность применения рекомендации.",
+      "headline": "#ASRPmedia Осознанные сновидения, методы индукции, эффективность применения рекомендации.",
+      "alternativeHeadline": "#ASRPmedia Lucid Dreams, Induction Methods, Effectiveness, Recommendations (video)",
+      "datePublished": "2025-02-05",
+      "inLanguage": "ru",
+      "url": "https://www.youtube.com/watch?v=MoAdXQxly0k",
+      "isBasedOn": "https://www.youtube.com/watch?v=MoAdXQxly0k",
+      "author": "ASRPmedia (channel)",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/asrpmedia-lucid-dreaming-induction-video",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 43,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets#publication",
+      "name": "Осознанные сновидения: методы индукции, эффективность их применения в медицине, формирование новых рынков и практические рекомендации",
+      "headline": "Осознанные сновидения: методы индукции, эффективность их применения в медицине, формирование новых рынков и практические рекомендации",
+      "alternativeHeadline": "Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations",
+      "datePublished": "2025-03-06",
+      "inLanguage": "ru",
+      "url": "https://asrp.media/ru/interviews/osoznannye-snovideniya-metody-induktsii-effektivnost-v-meditsine-novye-rynki-i-prakticheskie-rekomendatsii",
+      "isBasedOn": "https://asrp.media/ru/interviews/osoznannye-snovideniya-metody-induktsii-effektivnost-v-meditsine-novye-rynki-i-prakticheskie-rekomendatsii",
+      "author": "Oksana Golovina (ASRP.media)",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 44,
+     "item": {
+      "@type": "VideoObject",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/first-public-lecture-cyprus-lucid-dreams-banchenko-methods#publication",
+      "name": "Первая публичная лекция на Кипре: осознанные сны, внетелесные опыты и тайные методы Дениса Банченко",
+      "headline": "Первая публичная лекция на Кипре: осознанные сны, внетелесные опыты и тайные методы Дениса Банченко",
+      "alternativeHeadline": "First Public Lecture in Cyprus: Lucid Dreams, Out-of-Body Experiences and Denis Banchenko's Secret Methods",
+      "datePublished": "2025-03-28",
+      "inLanguage": "ru",
+      "url": "https://www.youtube.com/watch?v=erozYdxz0YQ",
+      "isBasedOn": "https://www.youtube.com/watch?v=erozYdxz0YQ",
+      "author": "Altai Dreamer channel; lecturer Tatyana Burilova",
+      "publisher": {
+       "@type": "Organization",
+       "name": "youtube.com — канал «Altai Dreamer: АлтайскаЯсновидящая»",
+       "url": "https://youtube.com"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/first-public-lecture-cyprus-lucid-dreams-banchenko-methods",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 45,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness#publication",
+      "name": "Как научные исследования осознанных сновидений формируют представления о сознании",
+      "headline": "Как научные исследования осознанных сновидений формируют представления о сознании",
+      "alternativeHeadline": "How Scientific Research on Lucid Dreams Shapes Ideas about Consciousness",
+      "datePublished": "2025-05-07",
+      "inLanguage": "ru",
+      "url": "https://dzen.ru/a/aBpwVdaRIgERSKBK",
+      "isBasedOn": "https://dzen.ru/a/aBpwVdaRIgERSKBK",
+      "author": "Denis Banchenko (channel)",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "dzen.ru — авторский канал «Денис Банченко»",
+       "url": "https://dzen.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 46,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/ria-fazy-luny-2025-06-20#publication",
+      "name": "Фазы Луны: что это такое, как определить, влияние на человека",
+      "headline": "Фазы Луны: что это такое, как определить, влияние на человека",
+      "alternativeHeadline": "Moon Phases: What They Are, How to Tell Them, Effect on People",
+      "datePublished": "2025-06-20",
+      "inLanguage": "ru",
+      "url": "https://ria.ru/20250620/luna-2020740324.html",
+      "isBasedOn": "https://ria.ru/20250620/luna-2020740324.html",
+      "archivedAt": "https://web.archive.org/web/20261103131948/https://ria.ru/20250620/luna-2020740324.html",
+      "publisher": {
+       "@type": "Organization",
+       "name": "РИА Новости",
+       "url": "https://ria.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/ria-fazy-luny-2025-06-20",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 47,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-to-integrate-google-adk-with-custom-interface#publication",
+      "name": "Как интегрировать Google ADK с кастомным интерфейсом: пошаговое руководство с примерами",
+      "headline": "Как интегрировать Google ADK с кастомным интерфейсом: пошаговое руководство с примерами",
+      "alternativeHeadline": "How to integrate Google ADK with a custom interface: step-by-step guide with examples",
+      "datePublished": "2025-08-04",
+      "inLanguage": "ru",
+      "url": "https://habr.com/ru/articles/933804/",
+      "isBasedOn": "https://habr.com/ru/articles/933804/",
+      "archivedAt": "https://web.archive.org/web/20251213030912/https://habr.com/ru/articles/933804/",
+      "author": "Mykhailo Kapustin",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "habr.com",
+       "url": "https://habr.com"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-to-integrate-google-adk-with-custom-interface",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 48,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/docling-in-working-with-texts-languages-and-knowledge#publication",
+      "name": "Docling in working with texts, languages, and knowledge",
+      "headline": "Docling in working with texts, languages, and knowledge",
+      "alternativeHeadline": "Docling в работе с текстами, языками и знаниями",
+      "datePublished": "2025-08-09",
+      "inLanguage": "en",
+      "url": "https://habr.com/en/articles/935584/",
+      "isBasedOn": "https://habr.com/en/articles/935584/",
+      "archivedAt": "https://web.archive.org/web/20260216041741/https://habr.com/en/articles/935584/",
+      "author": "Mykhailo Kapustin",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "habr.com",
+       "url": "https://habr.com"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/docling-in-working-with-texts-languages-and-knowledge",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 49,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/from-dark-side-of-the-force-to-light-of-new-knowledge-banchenko#publication",
+      "name": "От «тёмной стороны силы» к свету знаний нового времени: интервью с Денисом Банченко",
+      "headline": "От «тёмной стороны силы» к свету знаний нового времени: интервью с Денисом Банченко",
+      "alternativeHeadline": "From the \"Dark Side of the Force\" to the Light of Knowledge of the New Era: Interview with Denis Banchenko",
+      "datePublished": "2025-08-10",
+      "inLanguage": "ru",
+      "url": "https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko",
+      "isBasedOn": "https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko",
+      "author": "Marina Kutsina",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/from-dark-side-of-the-force-to-light-of-new-knowledge-banchenko",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 50,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk#publication",
+      "name": "Мой личный экзамен: как я разработал MVP LLM-агента на Google ADK",
+      "headline": "Мой личный экзамен: как я разработал MVP LLM-агента на Google ADK",
+      "alternativeHeadline": "My personal exam: how I built an MVP LLM agent on Google ADK",
+      "datePublished": "2025-09-01",
+      "inLanguage": "ru",
+      "url": "https://habr.com/ru/articles/942696/",
+      "isBasedOn": "https://habr.com/ru/articles/942696/",
+      "archivedAt": "https://web.archive.org/web/20250902120141/https://habr.com/ru/articles/942696/",
+      "author": "Mykhailo Kapustin",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "habr.com",
+       "url": "https://habr.com"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 51,
+     "item": {
+      "@type": "SocialMediaPosting",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/asrp-gfs-theta-network-hackathon-linkedin#publication",
+      "name": "ASRP at the Theta Network European Conference & Hackathon, Berlin 2025",
+      "headline": "ASRP at the Theta Network European Conference & Hackathon, Berlin 2025",
+      "alternativeHeadline": "ASRP на Theta Network European Conference & Hackathon, Берлин 2025",
+      "datePublished": "2025-09-14",
+      "inLanguage": "en",
+      "url": "https://www.linkedin.com/posts/asrptech_eurothetanetwork-hackathon-globalforecastingsystem-activity-7373070252735111168-csez",
+      "isBasedOn": "https://www.linkedin.com/posts/asrptech_eurothetanetwork-hackathon-globalforecastingsystem-activity-7373070252735111168-csez",
+      "author": "ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC (company page)",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/asrp-gfs-theta-network-hackathon-linkedin",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 52,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon#publication",
+      "name": "Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине",
+      "headline": "Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине",
+      "alternativeHeadline": "My first AI & blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin",
+      "datePublished": "2025-09-17",
+      "inLanguage": "ru",
+      "url": "https://habr.com/ru/articles/947040/",
+      "isBasedOn": "https://habr.com/ru/articles/947040/",
+      "archivedAt": "https://web.archive.org/web/20251008213233/https://habr.com/ru/articles/947040/",
+      "author": "Mykhailo Kapustin",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "habr.com",
+       "url": "https://habr.com"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 53,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue#publication",
+      "name": "Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины",
+      "headline": "Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины",
+      "alternativeHeadline": "Voice AI systems powered by Jambonz: from telephony to human-machine dialogue",
+      "datePublished": "2025-10-21",
+      "inLanguage": "ru",
+      "url": "https://habr.com/ru/articles/958670/",
+      "isBasedOn": "https://habr.com/ru/articles/958670/",
+      "archivedAt": "https://web.archive.org/web/20251126190923/https://habr.com/ru/articles/958670/",
+      "author": "Mykhailo Kapustin",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "habr.com",
+       "url": "https://habr.com"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 54,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems#publication",
+      "name": "Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам",
+      "headline": "Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам",
+      "alternativeHeadline": "Building AI agent infrastructure: three paths from chaos to scalable systems",
+      "datePublished": "2025-10-26",
+      "inLanguage": "ru",
+      "url": "https://habr.com/ru/articles/960154/",
+      "isBasedOn": "https://habr.com/ru/articles/960154/",
+      "archivedAt": "https://web.archive.org/web/20251026004547/https://habr.com/ru/articles/960154/",
+      "author": "Mykhailo Kapustin; thanks to Kyryl Zmiienko, Senior AI Engineer",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "habr.com",
+       "url": "https://habr.com"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 55,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-ai-helps-study-lucid-dreams#publication",
+      "name": "Как ИИ помогает изучать осознанные сновидения",
+      "headline": "Как ИИ помогает изучать осознанные сновидения",
+      "alternativeHeadline": "How AI helps study lucid dreams",
+      "datePublished": "2025-10-29",
+      "inLanguage": "ru",
+      "url": "https://astanahub.com/ru/blog/kak-ii-pomogaet-izuchat-osoznannye-snovideniia1761496278",
+      "isBasedOn": "https://astanahub.com/ru/blog/kak-ii-pomogaet-izuchat-osoznannye-snovideniia1761496278",
+      "author": "Mykhailo Kapustin, CTO",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "astanahub.com",
+       "url": "https://astanahub.com"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-ai-helps-study-lucid-dreams",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 56,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/my-ai-blockchain-berlin-hackathon-global-forecasting-system#publication",
+      "name": "Мой AI & Blockchain Berlin хакатон: создание Global Forecasting System",
+      "headline": "Мой AI & Blockchain Berlin хакатон: создание Global Forecasting System",
+      "alternativeHeadline": "My AI & Blockchain Berlin Hackathon: Building the Global Forecasting System",
+      "datePublished": "2025-10-29",
+      "inLanguage": "ru",
+      "url": "https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system",
+      "isBasedOn": "https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system",
+      "author": "Mykhailo Kapustin, CTO and co-founder",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "astanahub.com",
+       "url": "https://astanahub.com"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/my-ai-blockchain-berlin-hackathon-global-forecasting-system",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 57,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep#publication",
+      "name": "Преодолеть социальный джетлаг: как опыт «Формулы-1» может научить нас управлять сном",
+      "headline": "Преодолеть социальный джетлаг: как опыт «Формулы-1» может научить нас управлять сном",
+      "alternativeHeadline": "Overcoming social jetlag: what Formula 1 experience can teach us about managing sleep",
+      "datePublished": "2026-02-26",
+      "inLanguage": "ru",
+      "url": "https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom",
+      "isBasedOn": "https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom",
+      "archivedAt": "https://web.archive.org/web/20260228154640/https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom",
+      "author": "Olga Kustova-Krolombi, Maria Blinova",
+      "publisher": {
+       "@type": "Organization",
+       "name": "forbes.ru",
+       "url": "https://forbes.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 58,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026#publication",
+      "name": "Как запускать LLM локально с LM Studio: Полное руководство 2026",
+      "headline": "Как запускать LLM локально с LM Studio: Полное руководство 2026",
+      "alternativeHeadline": "How to run LLMs locally with LM Studio: complete guide 2026",
+      "datePublished": "2026-02-28",
+      "inLanguage": "ru",
+      "url": "https://habr.com/ru/articles/1005054/",
+      "isBasedOn": "https://habr.com/ru/articles/1005054/",
+      "archivedAt": "https://web.archive.org/web/20260301221242/https://habr.com/ru/articles/1005054/",
+      "author": "Mikhail Kapustin",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "habr.com",
+       "url": "https://habr.com"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 59,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint#publication",
+      "name": "Как запускать LLM локально с LM Studio: Полное руководство 2026",
+      "headline": "Как запускать LLM локально с LM Studio: Полное руководство 2026",
+      "alternativeHeadline": "How to run LLMs locally with LM Studio: complete guide 2026 (reprint)",
+      "datePublished": "2026-02-28",
+      "inLanguage": "ru",
+      "url": "https://www.braintools.ru/article/26391",
+      "isBasedOn": "https://www.braintools.ru/article/26391",
+      "author": "Mikhail Kapustin (reprint from Habr)",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "braintools.ru",
+       "url": "https://braintools.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint",
+      "genre": "ASRP publication"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 60,
+     "item": {
+      "@type": "NewsArticle",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house#publication",
+      "name": "Как обустроить веранду или террасу в частном доме: идеи по оформлению с фото",
+      "headline": "Как обустроить веранду или террасу в частном доме: идеи по оформлению с фото",
+      "alternativeHeadline": "How to arrange a veranda or terrace in a private house: design ideas with photos",
+      "datePublished": "2026-09-10",
+      "inLanguage": "ru",
+      "url": "https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/",
+      "isBasedOn": "https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/",
+      "publisher": {
+       "@type": "Organization",
+       "name": "hoff.ru",
+       "url": "https://hoff.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house",
+      "genre": "third-party material, kept for the record"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 61,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/camerton-wikipedia#publication",
+      "name": "CAMERTON",
+      "headline": "CAMERTON",
+      "alternativeHeadline": "CAMERTON (Википедия)",
+      "inLanguage": "en",
+      "url": "https://en.wikipedia.org/wiki/CAMERTON",
+      "isBasedOn": "https://en.wikipedia.org/wiki/CAMERTON",
+      "archivedAt": "https://web.archive.org/web/20260708200617/https://en.wikipedia.org/wiki/CAMERTON",
+      "publisher": {
+       "@type": "Organization",
+       "name": "en.wikipedia.org",
+       "url": "https://en.wikipedia.org"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/camerton-wikipedia",
+      "genre": "third-party material, kept for the record"
+     }
+    }
+   ]
+  }
+ ]
+}

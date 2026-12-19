@@ -11,7 +11,7 @@ because of this repository's base, none loosens a check:
     Every old link / image target (H6) must be in both new READMEs.
   * H4 also accepts the standard repository files added next to the READMEs (STANDARD_FILES): README.ru.md,
     AGENTS.md, CLAUDE.md, SECURITY(.ru).md, CONTRIBUTING(.ru).md, CITATION.cff, llms.txt, .asrp/project.yaml,
-    .asrp/knowledge-views.yaml, and the licence files LICENSE, LICENSE-code, NOTICE.md.
+    .asrp/knowledge-views.yaml, data/press.jsonld, and the licence files LICENSE, LICENSE-code, NOTICE.md.
   * H8 checks the press archive's own computed numbers (tools/showcase/showcase_facts.py).
   * Base: commit showcase_facts.BASE_SHA (main after the knowledge corner and the 61 entries). No tag is needed.
   * metadata.yaml (the passport) is generated as well; it and README.md are archived byte for byte (H5), after one
@@ -57,7 +57,7 @@ CONFIG = (".asrp/knowledge-views.yaml",)
 ADDED_OK = ("archive/", "guide/", "tools/", "tests/")
 STANDARD_FILES = ("README.ru.md", "AGENTS.md", "CLAUDE.md", "SECURITY.md", "SECURITY.ru.md", "CONTRIBUTING.md",
                   "CONTRIBUTING.ru.md", ".asrp/project.yaml", ".asrp/knowledge-views.yaml", ".github/workflows/checks.yml",
-                  "CITATION.cff", "llms.txt",
+                  "CITATION.cff", "llms.txt", "data/press.jsonld",  # data/press.jsonld: tools/build_jsonld.py
                   "LICENSE", "LICENSE-code", "NOTICE.md")  # licence files (CC BY 4.0, MIT, third-party notice)
 ARCHIVE = {"README.md": f"archive/README_pre-showcase_{F.BASE_SHORT}.md",
            "metadata.yaml": f"archive/metadata_pre-showcase_{F.BASE_SHORT}.yaml"}

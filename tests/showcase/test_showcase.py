@@ -129,8 +129,9 @@ class ShowcaseTests(unittest.TestCase):
 
 class PublicTextTests(unittest.TestCase):
     """What a public reader sees: no private repository links, no sibling paths, the facts as documented."""
+    # ASRP_Research_Hub is public since 2026-12 (gh repo view: visibility PUBLIC) and is linked; its _Sensitive twin is not.
     PRIVATE = ("asrp.memory", "ASRP_All_Memory", "asrp-portfolio-public", "ASRP_Research_Hub_Sensitive", "ASRP_Agents_Hierarchy", "Model_Vault",
-               "Models_Vault", "ASRP_Research_Hub", "asrp.research-hub", "Banchenko_Dream_Research_Study")
+               "Models_Vault", "asrp.research-hub", "Banchenko_Dream_Research_Study")
 
     def public_files(self):
         out = ["README.md", "README.ru.md", "metadata.yaml", "AGENTS.md", "CLAUDE.md", "SECURITY.md", "SECURITY.ru.md",

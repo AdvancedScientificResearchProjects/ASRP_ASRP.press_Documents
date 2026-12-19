@@ -353,10 +353,12 @@ def build_readme(lang, f):
         p.append(f"- [guide/CATALOG.md](guide/CATALOG.md): all {f['pieces']} entries by date, with outlet, link status and what the archive keeps; built from each entry's `meta.yaml`.")
         p.append(f"- [`press-mentions/README.md`](press-mentions/README.md): the registry, kept by hand; {f['registered']} entries are listed in its machine-readable twin [`press-mentions/meta.yaml`](press-mentions/meta.yaml). The checked status of each piece is in the piece's own `meta.yaml`.")
         p.append("- [`press-mentions/`](press-mentions/): one folder per entry. [`press-mentions/index.json`](press-mentions/index.json): machine index written by `scripts/build-index.mjs`; [`metadata.yaml`](metadata.yaml): the repository passport.")
+        p.append(f"- [`data/press.jsonld`](data/press.jsonld): schema.org JSON-LD (Dataset and ItemList of all {f['pieces']} entries), written by `tools/build_jsonld.py`.")
     else:
         p.append(f"- [guide/CATALOG.ru.md](guide/CATALOG.ru.md): все записи ({f['pieces']}) по датам, с изданием, состоянием ссылки и тем, что хранит архив; собрано из `meta.yaml` каждой записи.")
         p.append(f"- [`press-mentions/README.md`](press-mentions/README.md): реестр, который ведётся вручную; в его машиночитаемом двойнике [`press-mentions/meta.yaml`](press-mentions/meta.yaml) записей: {f['registered']}. Проверенное состояние каждого материала — в его собственном `meta.yaml`.")
         p.append("- [`press-mentions/`](press-mentions/): по папке на запись. [`press-mentions/index.json`](press-mentions/index.json): машинный индекс, его пишет `scripts/build-index.mjs`; [`metadata.yaml`](metadata.yaml): паспорт репозитория.")
+        p.append(f"- [`data/press.jsonld`](data/press.jsonld): JSON-LD schema.org (Dataset и ItemList всех записей, {f['pieces']}), его пишет `tools/build_jsonld.py`.")
     p.append("")
 
     # -- status
@@ -390,6 +392,7 @@ def build_readme(lang, f):
         tree = [f"{REPO}/",
                 "├── README.md, README.ru.md      # this page and its Russian twin (generated)",
                 "├── metadata.yaml                # repository passport (generated)",
+                "├── data/press.jsonld            # schema.org JSON-LD (generated)",
                 "├── press-mentions/",
                 "│   ├── README.md, meta.yaml     # the registry, kept by hand",
                 "│   ├── index.json               # machine index (scripts/build-index.mjs)",
@@ -407,6 +410,7 @@ def build_readme(lang, f):
         tree = [f"{REPO}/",
                 "├── README.md, README.ru.md      # эта страница и её английский двойник (генерируются)",
                 "├── metadata.yaml                # паспорт репозитория (генерируется)",
+                "├── data/press.jsonld            # JSON-LD schema.org (генерируется)",
                 "├── press-mentions/",
                 "│   ├── README.md, meta.yaml     # реестр, ведётся вручную",
                 "│   ├── index.json               # машинный индекс (scripts/build-index.mjs)",
@@ -441,6 +445,9 @@ def build_readme(lang, f):
            ("ASRP_UAP_Reverse_Engineering_Study", "UAP research hub", "Хаб исследований НАЯ"),
            ("ASRP_Hyperbolic_Field_Agricultural_Study", "Hyperbolic-field plant and seed study", "Исследование влияния гиперболических полей на растения и семена")]
     p += [f"- [{r}]({ORG_URL}/{r}): {a if en else b}" for r, a, b in rel]  # a list: the long names do not fit a phone table
+    p.append("")
+    p.append(f"Related: [ASRP Research Hub]({ORG_URL}/ASRP_Research_Hub), the registry of ASRP studies. Its JSON-LD and [`data/press.jsonld`](data/press.jsonld) name ASRP by the same ROR id, so the two graphs join." if en else
+             f"Связанный репозиторий: [ASRP Research Hub]({ORG_URL}/ASRP_Research_Hub), реестр исследований ASRP. Его JSON-LD и [`data/press.jsonld`](data/press.jsonld) называют ASRP одним и тем же ROR-идентификатором, поэтому графы связываются.")
     p.append("")
     p.append("Other ASRP repositories (research studies, hubs, knowledge bases) exist within the organization; those that are private are not listed here. No private repository is implied to be open." if en else
              "Внутри организации есть и другие репозитории ASRP (исследования, хабы, базы знаний); приватные здесь не перечислены. Ни один приватный репозиторий не выдаётся за открытый.")

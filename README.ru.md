@@ -48,6 +48,7 @@
 - [guide/CATALOG.ru.md](guide/CATALOG.ru.md): все записи (61) по датам, с изданием, состоянием ссылки и тем, что хранит архив; собрано из `meta.yaml` каждой записи.
 - [`press-mentions/README.md`](press-mentions/README.md): реестр, который ведётся вручную; в его машиночитаемом двойнике [`press-mentions/meta.yaml`](press-mentions/meta.yaml) записей: 61. Проверенное состояние каждого материала — в его собственном `meta.yaml`.
 - [`press-mentions/`](press-mentions/): по папке на запись. [`press-mentions/index.json`](press-mentions/index.json): машинный индекс, его пишет `scripts/build-index.mjs`; [`metadata.yaml`](metadata.yaml): паспорт репозитория.
+- [`data/press.jsonld`](data/press.jsonld): JSON-LD schema.org (Dataset и ItemList всех записей, 61), его пишет `tools/build_jsonld.py`.
 
 ## Состояние
 
@@ -108,6 +109,7 @@
 ASRP_ASRP.press_Documents/
 ├── README.md, README.ru.md      # эта страница и её английский двойник (генерируются)
 ├── metadata.yaml                # паспорт репозитория (генерируется)
+├── data/press.jsonld            # JSON-LD schema.org (генерируется)
 ├── press-mentions/
 │   ├── README.md, meta.yaml     # реестр, ведётся вручную
 │   ├── index.json               # машинный индекс (scripts/build-index.mjs)
@@ -150,6 +152,8 @@ ASRP_ASRP.press_Documents/
 - [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): Архив прессы (этот репозиторий)
 - [ASRP_UAP_Reverse_Engineering_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study): Хаб исследований НАЯ
 - [ASRP_Hyperbolic_Field_Agricultural_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study): Исследование влияния гиперболических полей на растения и семена
+
+Связанный репозиторий: [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), реестр исследований ASRP. Его JSON-LD и [`data/press.jsonld`](data/press.jsonld) называют ASRP одним и тем же ROR-идентификатором, поэтому графы связываются.
 
 Внутри организации есть и другие репозитории ASRP (исследования, хабы, базы знаний); приватные здесь не перечислены. Ни один приватный репозиторий не выдаётся за открытый.
 
