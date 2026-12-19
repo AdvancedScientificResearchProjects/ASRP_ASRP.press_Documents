@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0304
+date: '2026-12-09'
+corner: press
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat
+  sha256: null
+- path: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams
+  sha256: null
+outputs:
+- path: knowledge/findings/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat.yaml
+  sha256: null
+- path: knowledge/findings/how-does-artificial-intelligence-help-in-studying-lucid-dreams.yaml
+  sha256: null
+counts:
+  findings: 46
+notes: Writer run; the model is not recorded in `origin`.

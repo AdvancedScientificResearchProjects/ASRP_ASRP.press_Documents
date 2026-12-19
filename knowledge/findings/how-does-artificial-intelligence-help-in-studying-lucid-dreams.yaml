@@ -1,0 +1,1176 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-ai-dream-model-ai-potential-trend
+  claim_en: The article says that in recent years more and more researchers pay attention to the potential of artificial intelligence
+    for studying and analysing dreams.
+  claim_ru: Статья говорит, что в последние годы всё больше исследователей обращают внимание на потенциал искусственного интеллекта
+    в изучении и анализе сновидений.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: ai-dream-literature-implicit
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:7
+    quote: все больше исследователей обращают внимание на потенциал искусственного интеллекта
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-model-presented
+  claim_en: The article presents a "unique" AI-based model developed by ASRP (Advanced Scientific Research Projects & Association
+    of Sleep Research Projects) that, it says, allows dreams to be explored more deeply and used in various fields.
+  claim_ru: Статья представляет «уникальную» модель на базе искусственного интеллекта, разработанную компанией ASRP (Advanced
+    Scientific Research Projects & Association of Sleep Research Projects), которая, по её словам, позволяет исследовать сны
+    глубже и использовать их в разных областях.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:13
+    quote: уникальную модель на базе искусственного интеллекта, разработанную компанией ASRP
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-ecosystem-based-on-study
+  claim_en: The article says the ecosystem it describes is based on the study "Research on methods of inducing lucid dreaming
+    in the framework of «Banchenko Algorithm»" (DOI link given) and is an innovative tool for deep dream research.
+  claim_ru: Статья говорит, что описываемая экосистема основана на исследовании «Research on methods of inducing lucid dreaming
+    in the framework of «Banchenko Algorithm»» (дана ссылка с DOI) и является инновационным инструментом глубокого исследования
+    сновидений.
+  type: observation
+  polarity: null
+  scope_en: The cited study is about inducing lucid dreams; the described tool analyses dream texts. The article does not
+    say how the study underlies the tool.
+  scope_ru: Цитируемое исследование — об индукции осознанных снов; описанный инструмент анализирует тексты снов. Статья не
+    объясняет, как исследование лежит в основе инструмента.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-algorithm-paper
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:25
+    quote: основанная на исследовании
+    relation: supports
+  - source: banchenko-algorithm-paper
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:25
+    quote: https://doi.org/10.15761/JBN.1000134
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-trained-on-database
+  claim_en: The article says the model was trained on an extensive database of dreams and can reveal hidden patterns and the
+    most interesting themes. The database, its size and the validation of the patterns are not described.
+  claim_ru: Статья говорит, что модель обучена на обширной базе данных сновидений и может раскрывать скрытые паттерны и наиболее
+    интересные темы. База, её размер и проверка паттернов не описаны.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: dream-database
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:45
+    quote: Обучена на обширной базе данных сновидений
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source dream-database:
+      not-checkable - Dataset not identified; training and pattern claims unverifiable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-indispensable-claim
+  claim_en: The article states with "full confidence" that it offers the innovation as an indispensable tool for everyone
+    who wants to unlock the potential of dreams and open new horizons of knowledge.
+  claim_ru: Статья заявляет «с полной уверенностью», что предлагает инновацию как незаменимый инструмент для всех, кто стремится
+    раскрыть потенциал сновидений и открыть новые горизонты познания.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:51
+    quote: С полной уверенностью мы предлагаем инновацию в качестве незаменимого инструмента
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-microservice-architecture
+  claim_en: The article says the project is built on a microservice architecture that lets the team manage and process dream
+    data efficiently.
+  claim_ru: Статья говорит, что проект построен на микросервисной архитектуре, позволяющей эффективно управлять данными о
+    сновидениях и обрабатывать их.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:63
+    quote: Проект основан на микросервисной архитектуре
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-pinecone-role
+  claim_en: The article says the vector-search service Pinecone is used to vectorise dream data and quickly and accurately
+    find similar dreams and common patterns.
+  claim_ru: Статья говорит, что сервис векторного поиска Pinecone используется для векторизации данных о снах и быстрого и
+    точного поиска схожих сновидений и общих паттернов.
+  type: observation
+  polarity: null
+  scope_en: A named product in the stack; no performance or accuracy figure is shown.
+  scope_ru: Названный продукт в стеке; показателей производительности или точности нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: pinecone
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:71
+    quote: Сервис векторного поиска Pinecone
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote is only the service name (line 71); what Pinecone is used for (vectorising, finding similar dreams and
+      patterns) is stated in the rest of the item, not in the quote.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-elasticsearch-role
+  claim_en: The article says Elasticsearch is used to store and index the dream database and to run complex queries and aggregations.
+  claim_ru: Статья говорит, что Elasticsearch используется для хранения и индексации базы снов и выполнения сложных запросов
+    и агрегаций.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: elasticsearch
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:72
+    quote: Сервис хранения и индексации данных Elasticsearch
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote is only the service name (line 72); the storage, indexing and query role is stated in the rest of the
+      item, not in the quote.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-chatgpt-role
+  claim_en: The article says the language-processing and dream-analysis service is built on OpenAI and the ChatGPT-3.5 language
+    model, which analyses text descriptions of dreams, recognises symbolic meaning and highlights important moments.
+  claim_ru: Статья говорит, что сервис обработки языка и анализа сновидений основан на OpenAI и языковой модели ChatGPT-3.5,
+    которая анализирует текстовые описания снов, распознаёт символическое значение и выделяет важные моменты.
+  type: observation
+  polarity: null
+  scope_en: The claim that the model recognises symbolic meaning is the article's; no test is shown.
+  scope_ru: Утверждение, что модель распознаёт символическое значение, принадлежит статье; проверки нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: openai-chatgpt-3-5
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:73
+    quote: основан на OpenAI и языковой модели ChatGPT3.5
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: that the service analyses
+      text descriptions of dreams, recognises symbolic meaning and highlights important moments is the next sentence (line
+      73).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-data-flow
+  claim_en: 'The article describes the data flow: dream data are saved and indexed in Elasticsearch, Pinecone then uses them
+    to find similar dreams, results pass through the language-analysis service, and are returned to the user through the model''s
+    interface.'
+  claim_ru: 'Статья описывает поток данных: данные о снах сохраняются и индексируются в Elasticsearch, затем Pinecone использует
+    их для поиска похожих снов, результаты проходят через сервис языкового анализа и возвращаются пользователю через интерфейс
+    модели.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:79
+    quote: данные о сновидениях сохраняются и индексируются в Elasticsearch
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: the quote is the first
+      clause only (line 79); Pinecone search, passing through the language service and return through the interface are in
+      lines 79-87.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-typescript-use
+  claim_en: The article says TypeScript is used in developing the model, explaining that TypeScript adds static typing to
+    JavaScript and that this gives static type checking and more reliable development of large projects.
+  claim_ru: Статья говорит, что в разработке модели используется TypeScript, поясняя, что он добавляет статическую типизацию
+    к JavaScript и даёт статическую проверку типов и более надёжную разработку больших проектов.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: typescript-docs-implicit
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:99
+    quote: TypeScript — это современный язык программирования
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: that TypeScript is used
+      in the model (line 99), static type checking and more reliable development (line 121) are other sentences than the quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-api-docker
+  claim_en: The article says access to the model is provided through an API built on a microservice approach using Docker
+    and containerisation. The article gives no API address, documentation or access terms.
+  claim_ru: Статья говорит, что доступ к модели предоставляется через API, построенный на микросервисном подходе с использованием
+    Docker и контейнеризации. Адрес API, документация и условия доступа не указаны.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:129
+    quote: используя технологии Docker и контейнеризации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: that access to the model
+      is provided through an API is the sentence at line 121; the quote sentence states only that the API is built on microservices
+      with Docker.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-use-self-research
+  claim_en: The article says the model can be used by people who want to study their own dreams more deeply and understand
+    their symbolic meaning.
+  claim_ru: Статья говорит, что модель могут использовать люди, желающие глубже изучать свои сновидения и понимать их символическое
+    значение.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:148
+    quote: Она может быть использована людьми, желающими более глубоко изучать свои сновидения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-use-therapy
+  claim_en: The article says the model may be useful in therapy, helping people overcome fears and problems revealed in their
+    dreams, and that analysis and interpretation of dreams broadens self-awareness and aids healing. No clinical use or trial
+    is mentioned.
+  claim_ru: Статья говорит, что модель может быть полезна в терапии, помогая преодолевать страхи и проблемы, выявленные в
+    снах, а анализ и интерпретация снов расширяют самосознание и способствуют исцелению. Клиническое применение или испытание
+    не упомянуты.
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A trial in which people use the model's dream analysis for fears or emotional problems and are compared
+    with a control group shows no reduction in symptoms or self-awareness.
+  falsifiable_by_ru: Испытание, где люди используют анализ снов моделью при страхах или эмоциональных проблемах и сравниваются
+    с контрольной группой, не показывает снижения симптомов или роста самосознания.
+  alternatives_en:
+  - Any benefit comes from ordinary reflection on dreams, not from the model.
+  - Expectation and placebo effects.
+  alternatives_ru:
+  - Любая польза идёт от обычного осмысления снов, а не от модели.
+  - Эффекты ожидания и плацебо.
+  assumptions_en:
+  - The model's patterns reflect real structure in dreams.
+  - Interpreting dreams has therapeutic value.
+  assumptions_ru:
+  - Паттерны модели отражают реальную структуру снов.
+  - Толкование снов имеет терапевтическую ценность.
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:154
+    quote: может быть полезна в терапии
+    relation: supports
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:173
+    quote: Анализ и интерпретация сновидений помогает расширить самосознание и способствует процессу исцеления
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-use-art
+  claim_en: The article says the model can serve artists and writers as a source of inspiration, helping to find special ideas,
+    themes and images in the world of dreams.
+  claim_ru: Статья говорит, что модель может служить художникам и писателям источником вдохновения, помогая находить особые
+    идеи, темы и образы в мире снов.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:154
+    quote: инструментом для художников и писателей
+    relation: supports
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:174
+    quote: Может служить источником вдохновения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-dreams-studied-for-centuries
+  claim_en: The article says humanity has studied and interpreted dreams for many centuries but until recently was limited
+    in the possibilities of deep dream research.
+  claim_ru: Статья говорит, что человечество изучает и интерпретирует сны на протяжении многих веков, но до недавнего времени
+    было ограничено в возможностях глубокого их исследования.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: ai-dream-literature-implicit
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:166
+    quote: который человечество изучает и интерпретирует на протяжении многих веков
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: that until recently research
+      possibilities were limited is the next sentence (line 166).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-hidden-patterns
+  claim_en: The article says that thanks to the extensive dream database the model reveals hidden patterns and links between
+    dream elements, and this opens new ways to understand the symbolic meaning of dreams and their link to the subconscious
+    and emotional sphere. No example pattern is given.
+  claim_ru: Статья говорит, что благодаря обширной базе снов модель обнаруживает скрытые паттерны и связи между элементами
+    сновидений, что открывает новые возможности понимания символического значения снов и их связи с подсознательной и эмоциональной
+    сферой. Примеров паттернов не приведено.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:172
+    quote: модель позволяет обнаруживать скрытые паттерны и взаимосвязи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: the new ways to understand
+      symbolic meaning and the link to the subconscious are the next sentence (line 172).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-automation-advantage
+  claim_en: The article says the model speeds up dream research by automatically processing and classifying dreams and highlighting
+    important moments and images instead of manual analysis of huge data volumes.
+  claim_ru: Статья говорит, что модель ускоряет исследование снов, автоматически обрабатывая и классифицируя сны и выделяя
+    важные моменты и образы вместо ручного анализа огромных объёмов данных.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:192
+    quote: модель может автоматически обрабатывать и классифицировать сны
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-beyond-traditional-methods
+  claim_en: The article says the model finds patterns, links and themes that can go unnoticed with traditional methods of
+    analysis. No comparison with traditional methods is shown.
+  claim_ru: Статья говорит, что модель находит паттерны, связи и темы, которые могут остаться незамеченными при традиционных
+    методах анализа. Сравнение с традиционными методами не показано.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:193
+    quote: которые могут быть незамеченными при традиционных методах анализа
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-personalisation
+  claim_en: The article says the system is tuned to the individual features of each user, taking into account preferences,
+    interests and goals, to create a personalised experience of dream exploration.
+  claim_ru: Статья говорит, что система настроена на индивидуальные особенности каждого пользователя и учитывает предпочтения,
+    интересы и цели, создавая персонализированный опыт исследования снов.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:194
+    quote: система настроена на индивидуальные особенности каждого пользователя
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: taking account of preferences,
+      interests and goals to create a personalised experience is the next sentence (line 194).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-market-study
+  claim_en: 'The article says the study "Funding for fundamental science research based on blockchain technologies: «Banchenko
+    Market» (Lucid Dreams Market)" presents a new market of lucid dreams that is forecast for the near future, based on blockchain
+    technologies, as a platform for exchanging research, data and creative ideas about lucid dreams.'
+  claim_ru: 'Статья говорит, что исследование «Funding for fundamental science research based on blockchain technologies:
+    «Banchenko Market» (Lucid Dreams Market)» представляет новый рынок осознанных сновидений, прогнозируемый в ближайшем будущем,
+    на основе блокчейн-технологий, как платформу обмена исследованиями, данными и творческими идеями об осознанных снах.'
+  type: prediction
+  polarity: null
+  scope_en: Retelling of an ASRP study; the article gives no data or timeline for the forecast.
+  scope_ru: Пересказ исследования ASRP; данных и сроков прогноза статья не даёт.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-market-paper
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:206
+    quote: представлен новый рынок осознанных сновидений, который прогнозируется в ближайшем будущем
+    relation: supports
+  - source: banchenko-market-paper
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:206
+    quote: http://osf.io/a26jp
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: that the market is based
+      on blockchain and is a platform for exchanging research, data and ideas is the next sentence (line 206).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-market-blockchain-benefits
+  claim_en: The article says that blockchain transparency, security and independence could turn the market into a place where
+    researchers, therapists and artists exchange discoveries, run joint studies, and offer knowledge and experience as digital
+    assets.
+  claim_ru: Статья говорит, что прозрачность, безопасность и независимость блокчейна могут сделать рынок местом, где исследователи,
+    терапевты и художники обмениваются открытиями, проводят совместные исследования и предлагают знания и опыт как цифровые
+    активы.
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-market-paper
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:240
+    quote: Благодаря прозрачности, безопасности и независимости, которые предлагает блокчейн
+    relation: supports
+  - source: banchenko-market-paper
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:246
+    quote: в виде цифровых активов
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-model-role-in-market
+  claim_en: The article says the AI model has the potential to become an important tool on the future lucid-dream market,
+    as a valuable resource for researchers, specialists and enthusiasts.
+  claim_ru: Статья говорит, что модель на базе ИИ может стать важным инструментом будущего рынка осознанных сновидений, ценным
+    ресурсом для исследователей, специалистов и энтузиастов.
+  type: prediction
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: No lucid-dream market operates, or it operates without any use of the model, by the time the article's
+    "future market" should exist.
+  falsifiable_by_ru: Рынок осознанных снов не работает или работает без какого-либо использования модели к моменту, когда
+    «будущий рынок» должен существовать.
+  alternatives_en:
+  - Other tools, not the ASRP model, become the instruments of such a market.
+  - The market is never launched.
+  alternatives_ru:
+  - Инструментами такого рынка становятся другие средства, а не модель ASRP.
+  - Рынок так и не запускается.
+  assumptions_en:
+  - The proposed blockchain lucid-dream market comes into being.
+  - The model works as described.
+  assumptions_ru:
+  - Предлагаемый блокчейн-рынок осознанных снов возникает.
+  - Модель работает так, как описано.
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:264
+    quote: Модель на базе искусственного интеллекта обладает потенциалом стать важным инструментом на будущем рынке осознанных
+      сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-conclusion-new-horizons
+  claim_en: The conclusion says the technology developed by ASRP opens new horizons in the study and understanding of dreams,
+    offers a unique approach to analysing and interpreting dreams, and inspires the creation of unique artificial works.
+  claim_ru: Заключение говорит, что технология ASRP открывает новые горизонты в изучении и понимании сновидений, предлагает
+    уникальный подход к анализу и интерпретации снов и вдохновляет на создание неповторимых искусственных произведений.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:276
+    quote: Технология, разработанная компанией ASRP, открывает новые горизонты
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: the unique approach and
+      inspiring unique artificial works are the next sentence (line 276).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-invitation
+  claim_en: The article invites researchers, specialists and enthusiasts to join ASRP in expanding knowledge of dreams.
+  claim_ru: Статья приглашает исследователей, специалистов и энтузиастов присоединиться к ASRP в расширении знаний о мире
+    сновидений.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:292
+    quote: Мы приглашаем исследователей, специалистов и энтузиастов присоединиться к нам
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-ai-dream-model-byline
+  claim_en: The piece is signed by Mikhail Kapustin, introduced as CTO of the department of AI-based project development,
+    representing ASRP.
+  claim_ru: Материал подписан Михаилом Капустиным, представленным как CTO департамента развития проектов на базе искусственного
+    интеллекта, представляющий ASRP.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.ru.md:298
+    quote: Капустин Михаил, CTO департамента развития проектов на базе искусственного интеллекта, представляющий компанию
+      ASRP
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author

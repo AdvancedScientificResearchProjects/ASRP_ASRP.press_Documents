@@ -1,0 +1,62 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-my-first-ai-blockchain-hackathon-global-forecastin-fcbf
+  title_en: 'My first AI & blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin'
+  title_ru: 'Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине'
+  genre: memoir
+  topic: habr-com
+  outlet: habr.com
+  published: '2025-09-17'
+  url: https://habr.com/ru/articles/947040/
+  byline_asrp: 'yes'
+  asrp_role_en: The author speaks for ASRP as its CTO; own Habr column, not independent.
+  asrp_role_ru: Автор говорит от лица ASRP как её технический директор; собственная колонка на Хабре, не независимое упоминание.
+  thesis_en: The ASRP CTO recounts presenting the Global Forecasting System at the Theta EuroCon hackathon in Berlin and describes
+    it as a system that analyses dreams and collective-unconscious data against news, market quotes and other signals.
+  thesis_ru: Технический директор ASRP рассказывает о представлении Global Forecasting System на хакатоне Theta EuroCon в
+    Берлине и описывает её как систему, сопоставляющую сны и данные коллективного бессознательного с новостями, котировками
+    и другими сигналами.
+  rests_on:
+  - finding: f-pm-my-first-ai-blockchain-h-fcbf-gfs
+    relation: supports
+  - finding: f-pm-my-first-ai-blockchain-h-fcbf-meaning
+    relation: supports
+  source_base_en: The product description is the author's own; no accuracy figure or result is given in the archived lines.
+  source_base_ru: Описание продукта — слова самого автора; показателя точности и результата в архивных строках нет.
+  author_en: Mykhailo Kapustin (kapustinomm)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/asrp-gfs-theta-network-hackathon-linkedin
+    relation: related
+    note_en: ASRP's LinkedIn post tells of the same event.
+    note_ru: Пост ASRP в LinkedIn рассказывает о том же событии.
+    evidence: thematic
+  - document: press-mentions/my-ai-blockchain-berlin-hackathon-global-forecasting-system
+    relation: repeats_idea
+    note_en: The same column appears on a startup-hub blog.
+    note_ru: Та же колонка в блоге стартап-хаба.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'research: asrp-drift:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  open_questions_en:
+  - No accuracy figure for the system is quoted.
+  open_questions_ru:
+  - Показатель точности системы не приведён.
+  path: press-mentions/my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

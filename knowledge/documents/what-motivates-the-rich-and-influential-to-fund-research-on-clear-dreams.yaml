@@ -1,0 +1,115 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-digital-report-what-motivates-the-rich-fund-lucid-dreams
+  title_en: What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?
+  title_ru: Что побуждает богатых и влиятельных финансировать исследования осознанного сна?
+  genre: opinion
+  topic: digital-report
+  outlet: Digital Report (digital-report.ru)
+  published: '2022-01-25'
+  url: https://digital-report.ru/chto-pobuzhdaet-bogatyh-i-vlijatelnyh-finansirovat-issledovanija-osoznannogo-sna/
+  byline_asrp: 'yes'
+  asrp_role_en: 'Subject and, per the metadata, author: the piece presents Denis Banchenko and his joint project with the
+    institute as the Russian example of the trend, describes the author''s own methods, and promotes an NFT token tied to
+    the research; the metadata status note names Denis Banchenko as author, the text itself prints no byline and speaks of
+    ''the author of this article''.'
+  asrp_role_ru: 'Герой и, по метаданным, автор: материал представляет Дениса Банченко и его совместный проект с институтом
+    как российский пример тенденции, описывает методики автора и продвигает NFT-токен, связанный с исследованием; в примечании
+    статуса в метаданных автором назван Денис Банченко, в самом тексте подписи нет, есть слова «автор данной статьи».'
+  thesis_en: Rich and influential people increasingly fund lucid-dream research, a topic the author describes as shrouded
+    in secrecy and hard for outsiders to follow; the author presents the Russian joint project of the institute and Banchenko,
+    with a parallel NFT token, as an example of how science and finance meet, and suggests lucid dreaming may offer more than
+    awareness of sleep.
+  thesis_ru: Богатые и влиятельные люди всё чаще финансируют исследования осознанного сна — тему, которую автор описывает
+    как окутанную тайной и трудную для постороннего; российский совместный проект института и Банченко с параллельным NFT-токеном
+    автор приводит как пример встречи науки и финансов и предполагает, что осознанный сон может дать больше, чем осознание
+    сна.
+  rests_on:
+  - finding: f-mot-influential-invest
+    relation: supports
+  - finding: f-mot-analysts-puzzled
+    relation: supports
+  - finding: f-mot-equipment-costly-alliance
+    relation: supports
+  - finding: f-mot-lead-methods
+    relation: supports
+  - finding: f-mot-forbidden-topic-aura
+    relation: supports
+  - finding: f-mot-hidden-information
+    relation: supports
+  - finding: f-mot-more-than-awareness
+    relation: supports
+  source_base_en: An opinion piece in the author's own voice. Named supports are historical (Nietzsche, a French work of 1867,
+    Freud 1900, Carroy, van Eeden 1913, Devereux, LaBerge) and are retold in a sentence each; two DOI links and two web links
+    are printed but the works were not opened. The central claims (influential investors, analysts in bewilderment, guarded
+    information, 'more than awareness') name no data. The author's own methods and the NFT token are the author's own project,
+    not independent evidence.
+  source_base_ru: Публицистика от лица автора. Названные опоры исторические (Ницше, французский труд 1867 года, Фрейд 1900,
+    Карруа, ван Эден 1913, Деверо, ЛаБерж), каждая пересказана одной фразой; напечатаны две ссылки на DOI и две веб-ссылки,
+    но работы не открывались. Центральные утверждения (влиятельные инвесторы, аналитики в недоумении, охраняемая информация,
+    «больше, чем осознание») данных не называют. Методики автора и NFT-токен — собственный проект автора, а не независимое
+    свидетельство.
+  author_en: Denis Banchenko (named as author in the metadata status note; no byline in the text)
+  series: null
+  shielding_en: The piece frames the lack of public information as deliberate guarding of a 'forbidden topic', which protects
+    its claims from being checked against sources.
+  shielding_ru: Материал объясняет нехватку публичной информации намеренной охраной «запретной темы», что защищает его утверждения
+    от проверки по источникам.
+  links_internal:
+  - document: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+    relation: related
+    note_en: Same speaker; the interview retells the market paper and the NFT funding model for research that this piece introduces
+      as a token.
+    note_ru: Тот же герой; интервью пересказывает статью о рынке и модель NFT-финансирования исследований, которую эта публикация
+      подаёт как токен.
+    evidence: thematic
+  - document: press-mentions/study-of-clear-dreams-in-russia
+    relation: related
+    note_en: Another press piece on lucid-dream research in Russia.
+    note_ru: Другая публикация о исследованиях осознанных снов в России.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'product: NFT token on rarible.com'
+    relation: promotes
+    note_en: Presented as a financial project parallel to the research (line 17).
+    note_ru: Подан как финансовый проект, параллельный исследованию (строка 17).
+  - target: 'institution: Institute of Higher Nervous Activity and Neurophysiology, Russian Academy of Sciences'
+    relation: mentions
+    note_en: Named as partner of the joint project (lines 3 and 17), in two different abbreviations.
+    note_ru: Назван партнёром совместного проекта (строки 3 и 17), двумя разными сокращениями.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  - target: 'research: axionetic-art:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  open_questions_en:
+  - 'Who wrote the piece: the text prints no byline; the metadata status note names Denis Banchenko as author. The lead is
+    third-person about Banchenko while line 17 speaks of ''the author of this article''.'
+  - Is a joint project of the institute and Banchenko documented by the institute? The piece gives only the soc-ecol.ru link.
+  - Which works stand behind the DOIs 10.1371/journal.pone.0201246 and 10.1016/j.cub.2021.01.026, and do they say what the
+    sentences claim?
+  - What were the price and terms of the NFT token, and was the token sold? Terms are not given.
+  - Which analysts and which investors are meant in the lead? None is named.
+  - '''Ночи мудрецов'' and the 1867 work: author and edition are not given; identification is from background knowledge.'
+  open_questions_ru:
+  - 'Кто автор материала: подписи в тексте нет; в примечании статуса в метаданных автором назван Денис Банченко. Вводка говорит
+    о Банченко в третьем лице, а в строке 17 есть «автор данной статьи».'
+  - Задокументирован ли совместный проект института и Банченко самим институтом? В материале только ссылка на soc-ecol.ru.
+  - Какие работы стоят за DOI 10.1371/journal.pone.0201246 и 10.1016/j.cub.2021.01.026 и говорят ли они то, что заявлено?
+  - Какими были цена и условия NFT-токена и продавался ли он? Условия не названы.
+  - Какие аналитики и какие инвесторы имеются в виду во вводке? Не названо ни одного.
+  - '«Ночи мудрецов» и труд 1867 года: автор и издание не указаны; опознание — по фоновым знаниям.'
+  path: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    notes: '[assemble] privacy sweep 2026-12-09: 1 rests_on (removed content: personal data / funding / legal-entity).'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+  author_ru: Денис Банченко (назван автором в примечании статуса в метаданных; подписи в тексте нет)

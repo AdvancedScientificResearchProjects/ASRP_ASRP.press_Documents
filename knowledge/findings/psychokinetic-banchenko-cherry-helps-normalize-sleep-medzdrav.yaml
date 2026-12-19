@@ -1,0 +1,92 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-psychokinetic-banchenko-fda7-speaker-role
+  claim_en: The piece says Medzdrav.Info asked the 'psychokinetic and inventor' Denis Banchenko how the berry affects sleep;
+    ASRP is not named.
+  claim_ru: Материал говорит, что Medzdrav.Info спросил «психокинетика и изобретателя» Дениса Банченко о влиянии ягоды на
+    сон; ASRP не названа.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav/README.md:18
+    quote: Как влияет эта ягода на сон, Медздрав.Инфо рассказал психокинетик, изобретатель Денис Банченко.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-psychokinetic-banchenko-fda7-cherry-sleep
+  claim_en: Quoted, Banchenko says cherry can indeed help improve sleep, but not through melatonin, although the berry contains
+    it; no study is named.
+  claim_ru: В цитате Банченко говорит, что вишня действительно может способствовать улучшению сна, но не благодаря мелатонину,
+    хотя он есть в составе ягоды; исследование не названо.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-denis
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav/README.md:20
+    quote: «Вишня действительно может способствовать улучшению сна. Но не благодаря мелатонину, хотя он и есть в составе ягоды»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled trial in which cherry intake does not change sleep measures.
+  falsifiable_by_ru: Контролируемое исследование, в котором приём вишни не меняет показателей сна.
+  alternatives_en:
+  - Expectation, placebo or other changes in routine.
+  alternatives_ru:
+  - Ожидание, плацебо или другие изменения режима.
+  assumptions_en:
+  - The speaker's statement reflects a tested result.
+  assumptions_ru:
+  - Слова спикера отражают проверенный результат.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

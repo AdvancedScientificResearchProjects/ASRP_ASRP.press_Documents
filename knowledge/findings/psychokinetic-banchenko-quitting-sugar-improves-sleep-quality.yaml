@@ -1,0 +1,97 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-psychokinetic-banchenko-eff0-conclusion
+  claim_en: The piece says Banchenko concluded that a proper daily routine and giving up sugar help to set up sleep and that
+    his developed diet has a positive effect on sleep quality.
+  claim_ru: Материал говорит, что Банченко пришёл к выводу, что правильный режим дня и отказ от сахара помогают наладить сон,
+    а разработанная им диета положительно влияет на качество сна.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/psychokinetic-banchenko-quitting-sugar-improves-sleep-quality/README.md:12
+    quote: Правильный режим дня и отказ от сахара помогают наладить сон. К такому выводу пришёл исследователь, психокинетик
+      и изобретатель Денис Банченко.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled trial of the routine and sugar abstinence in which sleep quality does not change.
+  falsifiable_by_ru: Контролируемое исследование режима и отказа от сахара, в котором качество сна не меняется.
+  alternatives_en:
+  - Expectation, placebo or other changes in routine.
+  alternatives_ru:
+  - Ожидание, плацебо или другие изменения режима.
+  assumptions_en:
+  - The speaker's statement reflects a tested result.
+  assumptions_ru:
+  - Слова спикера отражают проверенный результат.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-psychokinetic-banchenko-eff0-algorithm
+  claim_en: The piece says that within the 'Banchenko Algorithm', spirulina and cocoa combined with giving up sugar and keeping
+    a daily routine help optimise conditions for sleep and quality dreams.
+  claim_ru: Материал говорит, что в рамках «Алгоритма Банченко» спирулина и какао в сочетании с отказом от сахара и режимом
+    дня помогают оптимизировать условия для сна и качественных сновидений.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-algorithm-paper
+    locator: press-mentions/psychokinetic-banchenko-quitting-sugar-improves-sleep-quality/README.md:18
+    quote: В рамках “Алгоритма Банченко” использование спирулины и какао в сочетании с отказом от сахара и соблюдением режима
+      дня помогает оптимизировать условия для сна и качественных сновидений.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Dreams and sleep measured with and without the diet show no difference.
+  falsifiable_by_ru: Сон и сновидения, измеренные с диетой и без неё, не различаются.
+  alternatives_en:
+  - Expectation, placebo or other changes in routine.
+  alternatives_ru:
+  - Ожидание, плацебо или другие изменения режима.
+  assumptions_en:
+  - The speaker's statement reflects a tested result.
+  assumptions_ru:
+  - Слова спикера отражают проверенный результат.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

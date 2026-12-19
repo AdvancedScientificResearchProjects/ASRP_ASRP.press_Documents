@@ -1,0 +1,24 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0502
+date: '2026-12-09'
+corner: press
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams
+  sha256: null
+- path: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
+  sha256: null
+- path: press-mentions/why-does-the-intelligence-iq-level-decrease
+  sha256: null
+outputs:
+- path: knowledge/findings/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams.yaml
+  sha256: null
+- path: knowledge/findings/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement.yaml
+  sha256: null
+- path: knowledge/findings/why-does-the-intelligence-iq-level-decrease.yaml
+  sha256: null
+counts:
+  findings: 79
+notes: Writer run; the model is not recorded in `origin`.

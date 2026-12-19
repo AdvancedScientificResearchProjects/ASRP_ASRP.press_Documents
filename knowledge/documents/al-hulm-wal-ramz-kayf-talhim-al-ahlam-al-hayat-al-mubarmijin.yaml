@@ -1,0 +1,83 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmij
+  path: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin
+  title_en: 'Dream and Code: How Vivid Dreams Inspire Programmers'
+  title_ru: 'Сон и код: как яркие сны вдохновляют программистов'
+  genre: opinion
+  topic: tipichnyj-programmist-tproger-ru
+  outlet: Типичный программист (tproger.ru)
+  published: '2023-09-02'
+  url: https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov
+  byline_asrp: 'yes'
+  asrp_role_en: The piece is authored by an ASRP representative (introduced as CTO) and cites an ASRP-affiliated study, the
+    Banchenko Algorithm, as its only named evidence.
+  asrp_role_ru: Материал написан представителем ASRP (представлен как CTO) и в качестве единственного названного доказательства
+    ссылается на связанное с ASRP исследование «Алгоритм Банченко».
+  author_en: Капустин Михаил (Mykhailo Kapustin), as printed in the byline
+  series: null
+  thesis_en: An ASRP author argues that good sleep and vivid dreams feed programmers' creativity, citing the Banchenko Algorithm
+    study in which programmers reportedly entered lucid dreams more often and had longer, brighter dreams, and adds general
+    advice on sleep for programmers.
+  thesis_ru: Автор от ASRP доказывает, что хороший сон и яркие сны питают творчество программистов, ссылаясь на исследование
+    «Алгоритм Банченко», где программисты, по словам статьи, чаще входили в осознанные сны и видели более долгие и яркие сны;
+    добавляет общие советы по сну.
+  rests_on:
+  - finding: f-tproger-banchenko-algorithm-professions
+    relation: supports
+  - finding: f-tproger-programmers-lucid-more-often
+    relation: supports
+  - finding: f-tproger-programmers-dreams-vivid-longer
+    relation: supports
+  - finding: f-tproger-workload-explains-vivid-dreams
+    relation: hypothesis_source
+  - finding: f-tproger-sleep-builds-creative-connections
+    relation: supports
+  - finding: f-tproger-dream-activates-creative-areas
+    relation: supports
+  - finding: f-tproger-sleep-secret-of-genius
+    relation: hypothesis_source
+  source_base_en: 'One named source: the ASRP-affiliated Banchenko Algorithm study, linked by URL but given with no numbers.
+    Two further ''research shows'' passages name nothing. The rest (sleep builds creative connections, REM creativity, night-coding
+    advice) is the author''s own voice with no citation. The piece admits no limits or caveats beyond hedged ''may'' phrasing.'
+  source_base_ru: 'Один названный источник: связанное с ASRP исследование «Алгоритм Банченко», данное по ссылке без чисел.
+    Ещё два места «исследования показывают» ничего не называют. Остальное (сон строит креативные связи, творчество в быстром
+    сне, советы о ночном программировании) — собственный голос автора без ссылок. Ограничений и оговорок, кроме осторожного
+    «может», статья не признаёт.'
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/4-future-technologies-that-will-change-the-world
+    relation: related
+    note_en: Also names the Banchenko algorithm (as evidence for neuroplasticity); no textual link between the pieces.
+    note_ru: Тоже называет алгоритм Банченко (как подтверждение нейропластичности); текстовой связи между материалами нет.
+    evidence: thematic
+  - document: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams
+    relation: related
+    note_en: Same ASRP lucid-dreaming theme and author circle.
+    note_ru: Та же тема осознанных снов ASRP и тот же круг авторов.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  open_questions_en:
+  - Does the Banchenko Algorithm paper (oatext JBN-8-134) actually report a profession breakdown with programmers leading,
+    and with what numbers?
+  - Which studies stand behind the two unnamed 'research shows' passages?
+  - Is 'CTO' in the byline a documented ASRP role? (title, for owner)
+  open_questions_ru:
+  - Приводит ли работа «Алгоритм Банченко» (oatext JBN-8-134) разбивку по профессиям с лидерством программистов и с какими
+    числами?
+  - Какие исследования стоят за двумя безымянными «исследования показывают»?
+  - Подтверждена ли должность «CTO» в подписи как роль в ASRP? (должность, для владельца)
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+  author_ru: Капустин Михаил (Mykhailo Kapustin), как напечатано в подписи

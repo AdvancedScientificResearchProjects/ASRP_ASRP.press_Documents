@@ -1,0 +1,24 @@
+id: docling-in-working-with-texts-languages-and-knowledge
+type: media_mention
+title: Docling in working with texts, languages, and knowledge
+title_ru: Docling в работе с текстами, языками и знаниями
+date: '2025-08-09'
+original_source_url: https://habr.com/en/articles/935584/
+archive_url: null
+outlet: habr.com
+language: en
+uuid: 56fa89f4-e604-4534-af69-224e4c223092
+status: live
+status_note: Opened in a browser on 2026-12-14 and re-checked by script. Author column by the ASRP CTO about the ASRP.science
+  journal project and the Docling pipeline.
+tags:
+- docling
+- asrp-science
+- academic-journal
+- document-parsing
+company: asrp
+source_confidence: confirmed
+translations: []
+kind: column-by-asrp
+author: Mykhailo Kapustin (kapustinomm)
+initiated_by: asrp

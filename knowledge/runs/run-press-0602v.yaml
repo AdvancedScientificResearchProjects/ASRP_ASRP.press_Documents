@@ -1,0 +1,91 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0602v
+date: '2026-12-09'
+corner: press
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh
+  sha256: null
+- path: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
+  sha256: null
+- path: press-mentions/alimentation-based-on-genetic-code
+  sha256: null
+outputs:
+- path: knowledge/findings/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh.yaml
+  sha256: null
+- path: knowledge/findings/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha.yaml
+  sha256: null
+- path: knowledge/findings/alimentation-based-on-genetic-code.yaml
+  sha256: null
+counts:
+  findings_checked: 51
+  passed: 44
+  failed: 7
+  promoted_core: 21
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh
+  findings_checked: 11
+  passed: 11
+  failed: 0
+  failed_ids: []
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: Eleven findings checked against article.ru.md (a 1prime.ru explainer mirrored in Russian); all pass, with speaker
+    attribution confirmed in context (lines 97, 107, 140, 163, 175, 179). Own-text passes set to proven. The investor definition
+    was added to rests_on because the thesis is the general explainer. The internal link to the failed-investment-search piece
+    holds as related (same ASRP person, investment theme). No research links in the catalog fit.
+  notes_ru: Одиннадцать находок проверены по article.ru.md (пояснительный материал 1prime.ru, зеркало на русском); все проходят,
+    атрибуция выступающих подтверждена в контексте (строки 97, 107, 140, 163, 175, 179). Проходы own-text отмечены proven.
+    Определение инвестора добавлено в rests_on, потому что тезис — общий пояснительный. Внутренняя связь с материалом о неудачном
+    поиске инвестиций держится как related (тот же человек из ASRP, тема инвестиций). Связей с исследованиями в каталоге,
+    которые подходили бы, нет.
+- path: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
+  findings_checked: 15
+  passed: 10
+  failed: 5
+  failed_ids:
+  - f-ldmarket-drugs-affect-lucidity
+  - f-ldmarket-herbs-used
+  - f-ldmarket-herbs-sleep-effect-general
+  - f-ldmarket-diet-nutrients
+  - f-ldmarket-diet-foods
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Fifteen findings checked against article.ru.md. Five failed: the drug, herb, nutrient and food paragraphs are
+    tied to the Banchenko review only by inference, because the text never says those paragraphs retell it. Core is limited
+    to the market statement, the common-items list, the review credit, the aromatherapists'' claim, the entertainment layer
+    and the safety caveat. No research links.'
+  notes_ru: 'Пятнадцать находок проверены по article.ru.md. Пять не прошли: абзацы о лекарствах, травах, нутриентах и еде
+    связаны с обзором Банченко только по умозаключению, потому что текст нигде не говорит, что эти абзацы пересказывают его.
+    Ядро ограничено утверждением о рынке, списком общих предметов, указанием на обзор, утверждением ароматерапевтов, развлекательным
+    слоем и предостережением о безопасности. Связей с исследованиями нет.'
+- path: press-mentions/alimentation-based-on-genetic-code
+  findings_checked: 25
+  passed: 23
+  failed: 2
+  failed_ids:
+  - f-geneticfood-inconsistency-half-of-deaths-nutrition
+  - f-geneticfood-byline-banchenko
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Twenty-five findings checked against article.ru.md. Two failed: the derived ''half of deaths'' inconsistency
+    needs arithmetic the text does not state, and the byline finding merges the byline with an unquoted provenance note. Own-text
+    passes set to proven (the document says it). Core covers the WHO figures, the nutrition-heart claim, the Mediterranean
+    claim, BFS, the nutrigenetics caveat, the Hayflick limit, the ageing-business claim and the ecosystem need; causal and
+    prediction core findings got falsifiability, alternatives and assumptions. Links checked: economy-of-dreams does describe
+    BFS (line 73). No research links in the catalog fit.'
+  notes_ru: 'Двадцать пять находок проверены по article.ru.md. Две не прошли: выведенное несоответствие «половина смертей»
+    требует арифметики, которой в тексте нет, а находка о подписи сливает подпись с непроцитированной заметкой о происхождении.
+    Проходы own-text отмечены proven (документ сам это говорит). Ядро охватывает цифры ВОЗ, утверждение о питании и сердце,
+    средиземноморское утверждение, BFS, оговорку о нутригенетике, предел Хейфлика, утверждение о бизнесе на старении и потребность
+    экосистемы; причинные и прогностические находки ядра получили опровержимость, альтернативы и допущения. Связи проверены:
+    economy-of-dreams действительно описывает BFS (строка 73). Подходящих связей с исследованиями в каталоге нет.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0603v
+date: '2026-12-09'
+corner: press
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
+  sha256: null
+- path: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+  sha256: null
+- path: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat
+  sha256: null
+outputs:
+- path: knowledge/findings/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq.yaml
+  sha256: null
+- path: knowledge/findings/economy-of-dreams-how-do-our-dreams-affect-the-global-markets.yaml
+  sha256: null
+- path: knowledge/findings/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat.yaml
+  sha256: null
+counts:
+  findings_checked: 106
+  passed: 97
+  failed: 9
+  promoted_core: 22
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
+  findings_checked: 37
+  passed: 33
+  failed: 4
+  failed_ids:
+  - f-mp-insomnia-donozology
+  - f-mp-insomnia-insomnia-symptom-of-disease
+  - f-mp-insomnia-sidebar-repeats-daylight
+  - f-mp-insomnia-uv-tension
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: Strict semantic pass. Four findings failed (split attribution, mistranslated term, uncited comparison, inferred
+    inconsistency). Six core findings promoted; falsifiability, alternatives and assumptions filled for three causal/mechanism
+    ones. All four internal links and both research links hold (checked in the target texts and the catalog).
+  notes_ru: Строгий семантический проход. Четыре находки не прошли (расщеплённая атрибуция, неверно переведённый термин, непроцитированное
+    сравнение, выведенное несоответствие). Шесть находок повышены до ядра; опровержимость, альтернативы и допущения заполнены
+    для трёх причинных/механистических. Все четыре внутренние связи и обе связи с исследованиями держатся (проверены в целевых
+    текстах и каталоге).
+- path: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+  findings_checked: 49
+  passed: 45
+  failed: 4
+  failed_ids:
+  - f-ed-econ-market-growth-claim
+  - f-ed-econ-banchenko-algorithm-paper
+  - f-ed-econ-dreams-no-price-yet
+  - f-ed-econ-blokhin-cube-dual-use
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Strict semantic pass. Four findings failed (mistyped present-tense claim, title reconstructed from a URL, two
+    merged claims). Ten core findings promoted with falsifiability filled for three. The cocoa-share finding was moved to
+    study-text because it leans on the market paper; a private-person real name was dropped from one claim. Links: one internal
+    cites downgraded to related; two research links explains/direct downgraded to same_topic; one finding reference dropped
+    because its finding failed. Note: f-ed-econ-nutrients-diet is a teaching at E1 (standard K21 expects E0); evidence_level
+    not changed.'
+  notes_ru: 'Строгий семантический проход. Четыре находки не прошли (неверное утверждение в настоящем времени, название, восстановленное
+    из URL, два слитых утверждения). Десять находок повышены до ядра, опровержимость заполнена для трёх. Находка о доле какао
+    переведена в study-text, так как опирается на рыночную статью; настоящее имя частного лица убрано из одного утверждения.
+    Связи: одна внутренняя cites понижена до related; две связи с исследованиями explains/direct понижены до same_topic; одна
+    ссылка на находку убрана, потому что находка не прошла. Примечание: f-ed-econ-nutrients-diet — teaching на E1 (стандарт
+    K21 ожидает E0); evidence_level не менялся.'
+- path: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat
+  findings_checked: 20
+  passed: 19
+  failed: 1
+  failed_ids:
+  - f-invest-fail-case2-single-market
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: Strict semantic pass; one finding failed as a merge of three statements. Links to two related articles checked
+    (both name the BFS nutrition-by-genetic-code system). No research-catalog link applies.
+  notes_ru: Строгий семантический проход; одна находка не прошла как слияние трёх утверждений. Связи с двумя родственными
+    статьями проверены (обе называют систему BFS питания по генетическому коду). Подходящей связи с каталогом исследований
+    нет.
+notes: Strict default-reject semantic verifier; not the writer of the records.

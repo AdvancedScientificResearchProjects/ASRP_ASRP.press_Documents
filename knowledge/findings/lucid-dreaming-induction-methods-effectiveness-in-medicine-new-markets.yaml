@@ -1,0 +1,127 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-lucid-dreaming-induction-c232-method
+  claim_en: The lead says Denis Banchenko developed a method for inducing lucid dreams.
+  claim_ru: Лид говорит, что Денис Банченко разработал методику индукции осознанных сновидений.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/README.md:12
+    quote: Узнайте, как Денис Банченко разработал методику для индукции осознанных сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-lucid-dreaming-induction-c232-izvestia
+  claim_en: The lead names the interviewer as Denis Gritsenko of Izvestia; the independent check found no such publication,
+    and the page lists him as an ASRP.media journalist.
+  claim_ru: Лид называет интервьюера Денисом Гриценко из «Известий»; независимая проверка такой публикации не нашла, а страница
+    называет его журналистом ASRP.media.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/README.md:12
+    quote: в интервью с Денисом Гриценко из «Известий»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-lucid-dreaming-induction-c232-effectiveness
+  claim_en: The lead promises scientific research that confirms the effectiveness of lucid dreams in psychotherapy, sport
+    and learning; no study is named.
+  claim_ru: Лид обещает научные исследования, подтверждающие эффективность осознанных снов в психотерапии, спорте и обучении;
+    исследование не названо.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pm-induction-literature-implicit
+    locator: press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/README.md:12
+    quote: Откройте для себя научные исследования, подтверждающие эффективность осознанных снов в психотерапии, спорте и обучении.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

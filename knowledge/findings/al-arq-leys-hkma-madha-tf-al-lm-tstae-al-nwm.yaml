@@ -1,0 +1,1238 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-insomnia-intro-psychokinetic
+  claim_en: The introduction says the piece works through insomnia 'with psychokinetic Denis Banchenko'.
+  claim_ru: Во введении сказано, что бессонницу разбирают «с психокинетиком Денисом Банченко».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:3
+    quote: Разбираемся в этом важном вопросе с психокинетиком Денисом Банченко.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-bylines
+  claim_en: 'The piece ends ''Author of the material: Denis Banchenko'' and ''Translation and editing: Mykhailo Kapustin''.'
+  claim_ru: 'Материал заканчивается строками «Автор материала: Денис Банченко» и «Перевод и редактирование: Mykhailo Kapustin».'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:74
+    quote: 'Автор материала: Денис Банченко'
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:76
+    quote: 'Перевод и редактирование: Mykhailo Kapustin'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-sleep-underrated-quote
+  claim_en: Denis Banchenko is quoted saying that sleep is so important and underrated by humanity that it should be talked
+    about constantly and everywhere.
+  claim_ru: 'Денис Банченко цитируется: сон настолько важная и недооценённая человечеством вещь, что о нём надо говорить постоянно
+    и везде.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-denis
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:5
+    quote: «Вообще сон настолько важная и недооцененная человечеством вещь, что о нём надо говорить постоянно и везде!»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-internal-clock
+  claim_en: 'The text says the human body has invisible internal clocks that set the day regime: wakefulness by day, sleep
+    by night.'
+  claim_ru: 'Текст говорит, что у организма есть невидимые внутренние часы, задающие режим дня: днём бодрствование, ночью
+    сон.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:3
+    quote: Человеческий организм обладает невидимыми внутренними часами, которые чётко формируют режим дня
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-definition
+  claim_en: The text defines insomnia as a state where a person has trouble falling asleep or with sleep duration or quality.
+  claim_ru: Текст определяет бессонницу как состояние, когда у человека трудности с засыпанием, продолжительностью или качеством
+    сна.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:9
+    quote: бессонница (или научным языком инсомния) – это состояние, когда человек испытывает трудности с засыпанием, продолжительностью
+      сна или его качеством
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-three-types
+  claim_en: 'The text divides insomnia into three types: short-term (from stress or a small change of routine, usually passes
+    by itself), chronic (weeks or months, can worsen quality of life) and insomnia attached to another disease such as depression.'
+  claim_ru: 'Текст делит бессонницу на три типа: кратковременную (от стресса или небольшого изменения режима, обычно проходит
+    сама), хроническую (недели или месяцы, может ухудшить качество жизни) и присоединённую к другому заболеванию, например
+    депрессии.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:11
+    quote: 'Бессонницу можно разделить на три типа: *кратковременная*, *хроническая* и *присоединенная к другому заболеванию*.'
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:11
+    quote: Кратковременная бессонница возникает в результате стресса или небольшого изменения в режиме дня.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative or definitional; the record is wrong only if the quote does not stand at the locator
+    or is not said by the named voice
+  falsifiable_by_ru: нет — нормативное или определяющее утверждение; запись неверна, только если цитаты нет по указанному
+    месту или её произносит не названный голос
+  alternatives_en:
+  - This is the author's position; other authors or sources may hold a different view.
+  alternatives_ru:
+  - Это позиция автора; другие авторы или источники могут придерживаться иного взгляда.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-heritable
+  claim_en: The text says that research has proven that some genetic factors can affect the ability to get quality sleep,
+    so insomnia can be a hereditary problem.
+  claim_ru: Текст говорит, что исследования доказали влияние некоторых генетических факторов на способность к качественному
+    сну, поэтому бессонница может быть наследственной проблемой.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: insomnia-literature-implicit
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:15
+    quote: В ходе исследований было доказано, что некоторые генетические факторы могут влиять на способность к получению качественного
+      сна.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source insomnia-literature-implicit:
+      not-checkable - No work identified. Note, as a general remark not a verdict: heritability of insomnia and light-exposure
+      effects are topics with published literature, but this was not searched, so the article''s strength (''has been proven'')
+      and the retina mechanism are unchecked.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-causes-list
+  claim_en: The text lists main causes of insomnia as stress, depression, past injuries and diseases, an irregular sleep schedule,
+    alcohol and other prohibited substances, and some medications.
+  claim_ru: Текст называет основными причинами бессонницы стресс, депрессию, перенесённые травмы и заболевания, неправильный
+    график сна, алкоголь и другие запрещённые вещества, некоторые медикаменты.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:17
+    quote: Среди основных причин бессонницы выделяют стресс, депрессию, перенесенные травмы и заболевания, неправильный график
+      сна, употребление алкоголя и других запрещённых веществ, а также использование некоторых медикаментов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-harmful-factors-uv
+  claim_en: 'The text lists as factors that harm sleep: light from electronic devices, loud music, ultraviolet light, an uncomfortable
+    bed and pillow.'
+  claim_ru: 'Текст называет факторами, вредящими сну: свет электронных устройств, громкую музыку, ультрафиолетовый свет, неудобные
+    постель и подушку.'
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:17
+    quote: свет от электронных устройств, громкая музыка, ультрафиолетовый свет, неудобные постель и подушка
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-symptom-of-disease
+  claim_en: 'The text says insomnia may be only a symptom of a chronic neurological or mental disease: sleep complaints are
+    typical for patients with stroke, dementia, Parkinson''s, Alzheimer''s, depression, schizophrenia and bipolar-type states,
+    and diabetes can affect sleep quality.'
+  claim_ru: 'Текст говорит, что бессонница может быть лишь симптомом хронического неврологического или психического заболевания:
+    жалобы на сон характерны для пациентов с инсультом, деменцией, болезнями Паркинсона и Альцгеймера, депрессией, шизофренией,
+    тревожно-маниакальным состоянием; на сон может влиять и диабет.'
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:19
+    quote: жалобы на плохой сон характерны для пациентов с инсультом, деменцией, болезнью Паркинсона, Альцгеймера, а также
+      депрессией, шизофренией и тревожно-маниакальным состоянием
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:19
+    quote: может сказываться и наличие у человека сахарного диабета
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim joins the disease-symptom statement (line 19, first sentence) with a separate sentence on diabetes (introduced
+      by "Помимо этого"); two statements merged.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-main-feature-short-slow-wave
+  claim_en: The text says the main feature of insomnia is a missing restorative stage, a too short slow-wave sleep phase,
+    so a person feels tired even after a full night's sleep.
+  claim_ru: Текст говорит, что главная черта бессонницы — отсутствие восстановительной стадии, слишком короткая фаза медленного
+    сна, поэтому человек устаёт даже после полноценной ночи.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:23
+    quote: Главной чертой бессонницы является отсутствие восстановительной стадии
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:23
+    quote: человек чувствуют себя уставшим даже после ночи полноценного сна
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Sleep recordings of people with insomnia show normal slow-wave sleep duration.
+  falsifiable_by_ru: Записи сна людей с бессонницей показывают нормальную длительность медленного сна.
+  alternatives_en:
+  - Daytime tiredness may stem from fragmented sleep, other sleep stages or other disorders rather than a short slow-wave
+    phase.
+  alternatives_ru:
+  - Дневная усталость может быть следствием прерывистого сна, других фаз или других нарушений, а не короткой фазы медленного
+    сна.
+  assumptions_en:
+  - Slow-wave sleep is the restorative stage, as the text says.
+  assumptions_ru:
+  - Медленный сон — восстановительная стадия, как сказано в тексте.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-symptoms
+  claim_en: 'The text lists symptoms: hard falling asleep, sudden waking at night without further sleep, daytime sleepiness
+    with irritability and anxiety, and waking more than half an hour early without being able to return to sleep when sleep
+    lasted no more than 6.5 hours.'
+  claim_ru: 'Текст перечисляет симптомы: трудное засыпание, внезапное пробуждение ночью без последующего сна, дневная сонливость
+    с раздражительностью и тревожностью, пробуждение более чем на полчаса раньше срока без возможности уснуть при длительности
+    сна не более 6,5 часа.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:25
+    quote: трудное засыпание – вечный поиск удобной позы
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:26
+    quote: внезапное пробуждение среди ночи и последующее отсутствие сна
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:28
+    quote: к моменту пробуждения она не превышает 6,5 часа
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-risk-groups
+  claim_en: 'The text names risk groups: people over 60, women in pregnancy or menopause, people with nervous-system diseases
+    and night-shift workers; time-zone changes and emotional events can also trigger insomnia.'
+  claim_ru: 'Текст называет группы риска: люди старше 60, женщины при беременности или менопаузе, люди с заболеваниями нервной
+    системы, работающие в ночные смены; бессонницу могут вызвать смена часовых поясов и эмоциональные события.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:32
+    quote: старшее поколение (60+), женщин во время беременности или менопаузы, людей с заболеваниями нервной системы, а также
+      тех, кто работает в ночные смены
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:34
+    quote: при смене часовых поясов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-apnea
+  claim_en: The text says ordinary snoring is harmless apart from inconvenience, but its complicated form, apnea syndrome,
+    interrupts breathing in sleep, lowers sleep quality, causes oxygen shortage and in rare undiagnosed or untreated cases
+    leads to death.
+  claim_ru: Текст говорит, что обычный храп безвреден (кроме неудобства для окружающих), а его осложнённая форма, синдром
+    апноэ, прерывает дыхание во сне, снижает качество сна, вызывает нехватку кислорода и в редких недиагностированных или
+    нелеченых случаях ведёт к смерти.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:38
+    quote: обычный храп не представляет никакой опасности для здоровья
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:40
+    quote: в редких случаях, особенно если синдром остается не диагностированным или нелеченым, даже к смерти
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-tip-dont-force
+  claim_en: The text advises not to try hard to fall asleep again and not to scold oneself for waking, because this adds tension.
+  claim_ru: Текст советует не пытаться изо всех сил снова заснуть и не ругать себя за пробуждение, так как это добавляет напряжение.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:44
+    quote: Не старайтесь изо всех сил снова погрузиться в сон и не ругайте себя за то, что проснулись
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-tip-toilet-trick
+  claim_en: The text advises getting up and going to the toilet, then going back to bed, claiming that such simple tricks
+    may help fool the brain so the body believes it got up out of need and falls asleep calmly.
+  claim_ru: 'Текст советует встать, сходить в туалет и снова лечь, утверждая, что такие простые уловки могут обмануть мозг:
+    организм поверит, что вставал по нужде, и спокойно заснёт.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:46
+    quote: Первое, что стоит попробовать – встать и сходить в туалет, даже если не хочется.
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:46
+    quote: Такие простые махинации могут помочь обмануть мозг
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-tip-anapanasati
+  claim_en: The text advises that if sleep does not come within 15-20 minutes one can meditate focusing on breathing, a technique
+    it says is widely used in yoga and called anapanasati.
+  claim_ru: Текст советует, если сон не приходит в течение 15-20 минут, помедитировать, сосредоточившись на дыхании — приём,
+    который, по тексту, широко применяется в йоге и называется анапанасати.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: anapanasati-yoga-tradition
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:48
+    quote: можно помедитировать, сконцентрировавшись на своём дыхании – этот приём широко применяется в йоге и называется
+      анапанасати
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-tip-rise-no-nap
+  claim_en: The text advises getting up at once after the morning alarm and not allowing a 30-minute daytime lie-down to make
+    up lost sleep, so the body learns that night is the only time for sleep.
+  claim_ru: Текст советует вставать сразу после будильника и не позволять себе получасовое дневное «поваляться» ради компенсации
+    недосыпа, чтобы организм привык, что для сна есть только ночь.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:50
+    quote: Сразу вставать с постели утром после будильника
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:50
+    quote: Таким образом можно приучить организм к тому, что у него есть только одно время для сна – ночь.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-sleeping-pills
+  claim_en: The text says sleeping pills can be a temporary solution, but using them without a doctor's prescription or examination
+    is dangerous (dependence, overdose), and long use can bring relapse with worse symptoms after stopping.
+  claim_ru: Текст говорит, что снотворные могут быть временным решением, но приём без назначения врача и обследования опасен
+    (зависимость, передозировка), а длительное применение может привести к рецидиву с более тяжёлыми симптомами после отмены.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:54
+    quote: использовать их без назначения врача или без надлежащего медицинского обследования может быть опасно
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:54
+    quote: длительное использование снотворных может привести к рецидиву бессонницы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Studies show that using sleeping pills without prescription does not lead to dependence or overdose,
+    and stopping long use does not worsen insomnia.
+  falsifiable_by_ru: Исследования показывают, что приём снотворных без назначения не ведёт к зависимости или передозировке,
+    а прекращение длительного приёма не ухудшает бессонницу.
+  alternatives_en:
+  - Worse symptoms after stopping may reflect the underlying insomnia returning rather than an effect of the drug.
+  alternatives_ru:
+  - Ухудшение после отмены может отражать возврат самой бессонницы, а не действие препарата.
+  assumptions_en:
+  - Unsupervised and long-term use is meant.
+  assumptions_ru:
+  - Имеется в виду приём без контроля и длительный приём.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-vitamins-natural-remedies
+  claim_en: The text says vitamins and natural remedies may help some people with insomnia, but one should consult a doctor
+    before starting any new treatment.
+  claim_ru: Текст говорит, что витамины и натуральные средства могут помочь некоторым людям с бессонницей, но перед новым
+    лечением лучше проконсультироваться с врачом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:56
+    quote: витамины и натуральные средства могут помочь некоторым людям с бессонницей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-sleep-hygiene-caffeine
+  claim_en: The text says that following sleep-hygiene rules and giving up caffeine can improve sleep and reduce insomnia
+    symptoms, and calls behaviour and lifestyle change the most harmless and universally available treatment.
+  claim_ru: Текст говорит, что соблюдение гигиены сна и отказ от кофеина могут улучшить сон и уменьшить симптомы бессонницы,
+    и называет изменения поведения и образа жизни самым безобидным и доступным способом лечения.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:58
+    quote: Самым безобидным, а самое главное доступным всем способом лечения бессонницы служат изменения в поведении и образе
+      жизни.
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:58
+    quote: соблюдение правил гигиены сна и отказ от кофеина могут улучшить сон и уменьшить симптомы бессонницы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Controlled studies in which people with insomnia follow sleep-hygiene rules and give up caffeine show
+    no improvement in sleep or symptoms compared with controls.
+  falsifiable_by_ru: Контролируемые исследования, где люди с бессонницей соблюдают гигиену сна и отказываются от кофеина,
+    не показывают улучшения сна или симптомов по сравнению с контролем.
+  alternatives_en:
+  - Improvement could reflect regression to the mean, concurrent treatment or expectation rather than the hygiene rules or
+    caffeine withdrawal.
+  alternatives_ru:
+  - Улучшение может объясняться возвратом к среднему, параллельным лечением или ожиданием, а не гигиеной сна или отказом от
+    кофеина.
+  assumptions_en:
+  - The advice concerns ordinary (non-secondary) insomnia in adults.
+  assumptions_ru:
+  - Совет относится к обычной (не вторичной) бессоннице у взрослых.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-healthy-lifestyle-and-doctors
+  claim_en: The text says a healthy lifestyle, proper nutrition and a regular bedtime and wake-up routine help prevent sleep
+    problems; if the problem persists, go first to a general practitioner, then to specialists, and if no obvious cause exists,
+    to somnologists.
+  claim_ru: Текст говорит, что здоровый образ жизни, правильное питание и регулярный режим помогают предотвратить проблемы
+    со сном; при затяжной проблеме идти сначала к терапевту, затем к узким специалистам, а если явных причин нет — к сомнологам.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:62
+    quote: Здоровый образ жизни, правильное питание и регулярный режим отхода ко сну/подъема могут помочь улучшить качество
+      сна
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:64
+    quote: то обращаться нужно к узконаправленным специалистам
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative; the record is wrong only if the quote does not stand at the locator
+  falsifiable_by_ru: нет — нормативное; запись неверна только если цитаты нет по указанному месту
+  alternatives_en:
+  - This is the author's position; other authors or sources may hold a different view.
+  alternatives_ru:
+  - Это позиция автора; другие авторы или источники могут придерживаться иного взгляда.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-child-insomnia
+  claim_en: The text says children also suffer from insomnia (psychological shocks, daytime events, fear of the dark), that
+    treatment should include a relaxing pre-sleep setting, and recommends limiting phones, tablets, computers and TV at least
+    2 hours before bed; medication may sometimes be needed after consulting a paediatrician or sleep specialist.
+  claim_ru: Текст говорит, что бессонницей страдают и дети (потрясения, события дня, страх темноты), лечение включает расслабляющую
+    обстановку перед сном, рекомендует ограничить телефоны, планшеты, компьютеры и телевизор минимум за 2 часа до сна; иногда
+    нужны лекарства после консультации педиатра или сомнолога.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:68
+    quote: Психологические потрясения, события произошедшие днём или страх темноты оказывают серьёзное влияние на сон ребёнка.
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:68
+    quote: рекомендуется ограничить использование телефонов/планшетов/компьютеров и просмотр телевизора минимум за 2 часа
+      до отхода ко сну
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-daylight-determines-sleep
+  claim_en: The text says night-sleep quality depends directly on daytime natural light and time spent in it, even in cloudy
+    weather.
+  claim_ru: Текст говорит, что качество ночного сна напрямую зависит от дневного естественного освещения и времени, проведённого
+    под ним, даже в пасмурную погоду.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: insomnia-literature-implicit
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:72
+    quote: Качество ночного сна напрямую зависит от дневного естественного освещения и продолжительности нахождения под воздействием
+      этого освещения
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Measuring daytime natural-light exposure and later night-sleep quality in the same people shows no association,
+    or changing light exposure leaves night sleep unchanged.
+  falsifiable_by_ru: Измерение дневного естественного освещения и качества ночного сна у одних и тех же людей не показывает
+    связи, либо изменение освещения не меняет ночной сон.
+  alternatives_en:
+  - Both light exposure and sleep quality may depend on season, activity or occupation rather than light acting on sleep.
+  alternatives_ru:
+  - И освещённость, и качество сна могут зависеть от сезона, активности или профессии, а не от действия света на сон.
+  assumptions_en:
+  - Sleep quality can be measured and natural light is what is meant, not artificial light.
+  assumptions_ru:
+  - Качество сна можно измерить; имеется в виду естественный, а не искусственный свет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source insomnia-literature-implicit:
+      not-checkable - No work identified. Note, as a general remark not a verdict: heritability of insomnia and light-exposure
+      effects are topics with published literature, but this was not searched, so the article''s strength (''has been proven'')
+      and the retina mechanism are unchecked.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-retina-nir-uv-serotonin
+  claim_en: The text says that special areas of the retina respond to the near-infrared and near-ultraviolet spectrum and
+    as signal sources take part in serotonin and melatonin synthesis; the longer one is in natural light, especially in autumn-winter,
+    the more serotonin is made and converted to melatonin, which is crucial for good night sleep.
+  claim_ru: Текст говорит, что особые области сетчатки реагируют на ближний инфракрасный и ближний ультрафиолетовый спектр
+    и участвуют в синтезе серотонина и мелатонина; чем дольше человек находится при естественном свете, особенно осенью и
+    зимой, тем больше серотонина, который переходит в мелатонин, важный для ночного сна.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: insomnia-literature-implicit
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:72
+    quote: на сетчатке глаз есть специальные области, которые реагируют на ближний инфракрасный и ближний ультрафиолетовый
+      спектр
+    relation: supports
+  - source: insomnia-literature-implicit
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:72
+    quote: чем дольше Вы находитесь в условиях естественного освещения в течение дня, особенно в осенне-зимний период, тем
+      больше у вас вырабатывается серотонина, который синтезируется в мелатонин
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Measurements of retinal responses to near-infrared and near-ultraviolet light show no role in serotonin
+    or melatonin synthesis, or longer daytime natural light does not raise serotonin or melatonin.
+  falsifiable_by_ru: Измерения ответа сетчатки на ближний ИК и ближний УФ свет не показывают роли в синтезе серотонина и мелатонина,
+    либо более долгий дневной свет не повышает серотонин и мелатонин.
+  alternatives_en:
+  - Light may affect melatonin through other retinal pathways than the ones the text names.
+  alternatives_ru:
+  - Свет может влиять на мелатонин через другие пути сетчатки, чем названные в тексте.
+  assumptions_en:
+  - The unnamed source behind the mechanism exists and is reported accurately.
+  assumptions_ru:
+  - Безымянный источник механизма существует и передан точно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source insomnia-literature-implicit:
+      not-checkable - No work identified. Note, as a general remark not a verdict: heritability of insomnia and light-exposure
+      effects are topics with published literature, but this was not searched, so the article''s strength (''has been proven'')
+      and the retina mechanism are unchecked.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-insomnia-uv-harmful-vs-uv-helpful
+  claim_en: The piece lists ultraviolet light among factors that negatively affect sleep, and elsewhere says retinal areas
+    responding to near-ultraviolet light take part in the synthesis of serotonin and melatonin that supports night sleep.
+    The text does not reconcile these two statements.
+  claim_ru: Текст относит ультрафиолетовый свет к факторам, негативно влияющим на сон, и в другом месте говорит, что области
+    сетчатки, реагирующие на ближний ультрафиолет, участвуют в синтезе серотонина и мелатонина, поддерживающих ночной сон.
+    Текст не согласует эти утверждения.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:17
+    quote: ультрафиолетовый свет
+    relation: supports
+  - source: self
+    locator: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:72
+    quote: реагируют на ближний инфракрасный и ближний ультрафиолетовый спектр
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The inconsistency is inferred, not stated: the text lists UV among harmful factors and, in another section, near-UV
+      as a retinal signal; the context may differ (electronic/loud-night factors vs daytime natural light) and the article
+      never says these conflict.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301

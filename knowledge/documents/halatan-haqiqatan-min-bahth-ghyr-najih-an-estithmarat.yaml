@@ -1,0 +1,85 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat
+  path: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat
+  title_en: Two Real Cases of Unsuccessful Investment Searches
+  title_ru: Два реальных кейса неудачных поисков инвестиций
+  outlet: get-investor.ru
+  published: '2023-09-15'
+  url: https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij
+  byline_asrp: 'yes'
+  asrp_role_en: ASRP's founder is a bylined co-author and case one is, in the first person, the story of the investment search
+    for ASRP's BFS (Body Food System) concept.
+  asrp_role_ru: Основатель ASRP указан соавтором, а первый кейс — рассказ от первого лица о поиске инвестиций для концепции
+    BFS (Body Food System) ASRP.
+  genre: memoir
+  topic: get-investor-ru
+  author_en: Denis Banchenko, entrepreneur, founder of Advanced Scientific Research Projects & Association of Sleep Research
+    Projects; Konstantin Zusmanovich, financial analyst, entrepreneur (as printed)
+  series: null
+  thesis_en: Two founder cases of failed investor search teach that unprotected word-of-mouth outreach with a vision document,
+    and a business model tied to a single market with an unsecured investor, lead to loss of the idea or of control; the first
+    case is the story of ASRP's BFS nutrition concept.
+  thesis_ru: Два кейса основателей о неудачных поисках инвестора учат, что рассылка «документа виденья» по сарафанному радио
+    без защиты и бизнес-модель, привязанная к одному рынку при незакреплённом инвесторе, ведут к потере идеи или контроля;
+    первый кейс — история концепции питания BFS компании ASRP.
+  rests_on:
+  - finding: f-invest-fail-bfs-idea
+    relation: supports
+  - finding: f-invest-fail-vision-doc-registered
+    relation: supports
+  - finding: f-invest-fail-year-of-mailing
+    relation: supports
+  - finding: f-invest-fail-weinvest-failed
+    relation: supports
+  source_base_en: 'Two anecdotes told by the authors: case one is a first-person account whose narrator is not named separately
+    from the two authors, case two is an anonymous third-person story. The Finnish diet intervention is retold without a reference;
+    the only checkable pointer is a US Copyright Office record URL. No documents, contracts, names of the billionaire, investors
+    or the second company are shown, and the piece does not say whether case two concerns ASRP.'
+  source_base_ru: 'Два рассказа авторов: первый кейс — рассказ от первого лица, рассказчик отдельно от двух авторов не назван;
+    второй — анонимная история в третьем лице. Финское диетическое вмешательство пересказано без ссылки; единственная проверяемая
+    ссылка — адрес записи Бюро авторских прав США. Документы, договоры, имена миллиардера, инвесторов и второй компании не
+    показаны; статья не говорит, относится ли второй кейс к ASRP.'
+  links_internal:
+  - document: press-mentions/alimentation-based-on-genetic-code
+    relation: related
+    note_en: Another piece that presents the BFS (Body Food System) concept, nutrition by genetic code.
+    note_ru: Другая статья, представляющая концепцию BFS (Body Food System) — питание по генетическому коду.
+    evidence: thematic
+  - document: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+    relation: related
+    note_en: Also mentions a nutrition system by human and microbiome genetic code developed by the same company (line 73
+      of that piece).
+    note_ru: Тоже упоминает систему питания по генетическому коду человека и микробиома, разработанную той же компанией (строка
+      73 той статьи).
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'record: US Copyright Office public record 30445851'
+    relation: cites
+    note_en: Linked as the registration of the BFS vision document.
+    note_ru: Приведена как регистрация документа виденья BFS.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Which of the two authors narrates case one, and does case two concern ASRP?
+  - What exactly the US Copyright Office record 30445851 registers (the text says "library of Congress"); the record was not
+    opened.
+  - Whether the Finnish diet intervention is a specific published study.
+  - Case one says a billionaire launched genetic-analysis food delivery in St. Petersburg; no evidence is shown and no name
+    given.
+  open_questions_ru:
+  - Кто из двух авторов рассказчик первого кейса и относится ли второй кейс к ASRP?
+  - Что именно регистрирует запись 30445851 Бюро авторских прав США (в тексте — «библиотека конгрессов»); запись не открывалась.
+  - Является ли финское диетическое вмешательство конкретным опубликованным исследованием.
+  - Первый кейс говорит, что миллиардер запустил в Санкт-Петербурге доставку еды по генетическим анализам; доказательств и
+    имени нет.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] privacy sweep 2026-12-09: 2 rests_on; links_other_hubs entry dropped (removed content: personal data
+      / funding / legal-entity).'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304

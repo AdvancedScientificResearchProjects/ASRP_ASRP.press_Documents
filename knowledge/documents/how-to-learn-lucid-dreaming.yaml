@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-howto-learn-lucid-dreaming
+  title_en: How to Learn Lucid Dreaming
+  title_ru: Как научиться видеть осознанные сны
+  genre: interview
+  topic: not-found-self-hosted-only
+  outlet: not found (self-hosted only); text says an interview for Pravda.Ru
+  published: '2022-01-24'
+  url: null
+  byline_asrp: unknown
+  asrp_role_en: Denis Banchenko is one of two interviewees, introduced as psychokinetic and inventor working with an RAS laboratory
+    researcher; the text credits Mykhailo Kapustin with translation and editing. ASRP is not named.
+  asrp_role_ru: Денис Банченко — один из двух собеседников, представлен как психокинетик и изобретатель, работающий вместе
+    с исследовательницей лаборатории РАН; в тексте Mykhailo Kapustin указан как автор перевода и редактирования. ASRP не названа.
+  thesis_en: Lucid dreaming is explained as the waking of the prefrontal cortex in sleep, and an RAS laboratory researcher
+    gives beginner techniques (diary, reality checks, dream plan, suggestion, waking after 4.5 hours); Banchenko defines lucid
+    dreams, tells a personal story and warns the field is serious and can become dangerous.
+  thesis_ru: Осознанный сон объяснён как пробуждение префронтальной коры во сне; исследовательница лаборатории РАН даёт техники
+    для новичков (дневник, проверки реальности, план сна, внушение, пробуждение через 4,5 часа); Банченко определяет осознанный
+    сон, рассказывает личную историю и предупреждает, что область серьёзна и может стать опасной.
+  rests_on:
+  - finding: f-ld-learn-pfc-awakens
+    relation: supports
+  - finding: f-ld-learn-blokhina-levels
+    relation: supports
+  - finding: f-ld-learn-banchenko-definition
+    relation: supports
+  - finding: f-ld-learn-blokhina-diary
+    relation: supports
+  - finding: f-ld-learn-blokhina-reality-checks
+    relation: supports
+  - finding: f-ld-learn-blokhina-alarm
+    relation: supports
+  - finding: f-ld-learn-blokhina-caution
+    relation: qualifies
+  - finding: f-ld-learn-banchenko-serious
+    relation: qualifies
+  source_base_en: Interview of two speakers. The lead rests on unnamed current scientific research; the technique advice and
+    definitions are the speakers own teaching and experience with no references; one personal story. No study is named.
+  source_base_ru: Интервью с двумя собеседниками. Вступление опирается на безымянные современные научные исследования; советы
+    по техникам и определения — собственное учение и опыт собеседников без ссылок; одна личная история. Ни одно исследование
+    не названо.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/study-of-clear-dreams-in-russia
+    relation: related
+    note_en: Same IHNA RAS sleep and wakefulness laboratory and the same lucid-dream researcher, Banchenko, working with it.
+    note_ru: Та же лаборатория сна и бодрствования ИВНД РАН и тот же исследователь осознанных снов Банченко, работающий с
+      ней.
+    evidence: thematic
+  - document: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
+    relation: related
+    note_en: Same topic (what lucid dreams are and how to have them) and the same laboratory (sleep and wakefulness neurobiology,
+      IHNA RAS); that piece names its head, this interview names an employee.
+    note_ru: Та же тема (что такое осознанные сны и как их видеть) и та же лаборатория (нейробиология сна и бодрствования,
+      ИВНД РАН); та заметка называет её заведующего, это интервью — сотрудницу.
+    evidence: thematic
+  - document: press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming
+    relation: related
+    note_en: Same lucid-dream topic; by its metadata that piece references the IHNA RAS and is co-bylined by Banchenko. No
+      full text is archived, so the overlap is thematic only.
+    note_ru: Та же тема осознанных снов; по метаданным та заметка упоминает ИВНД РАН и подписана Банченко. Полный текст не
+      заархивирован, поэтому совпадение только тематическое.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Is there an external publication (Pravda.Ru interview) of this text? The metadata found none.
+  - Which scientific research is meant in line 5?
+  - What danger does Banchenko mean in line 44, and what is the advice announced there? The text ends without it.
+  - The balcony story (line 26) is a personal account with no corroboration.
+  open_questions_ru:
+  - Есть ли внешняя публикация этого текста (интервью Pravda.Ru)? По метаданным не найдена.
+  - Какие научные исследования имеются в виду в строке 5?
+  - Какую опасность имеет в виду Банченко в строке 44 и каков анонсированный совет? Текст заканчивается без него.
+  - История с балконом (строка 26) — личный рассказ без подтверждения.
+  path: press-mentions/how-to-learn-lucid-dreaming
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501

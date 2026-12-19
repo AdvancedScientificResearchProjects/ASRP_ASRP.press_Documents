@@ -1,0 +1,71 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-ria-moon-phases-and-human-influence
+  title_en: 'Moon phases: what they are, how to tell them, the effect on people'
+  title_ru: 'Фазы Луны: что это такое, как определить, влияние на человека'
+  genre: explainer
+  topic: ria-novosti
+  outlet: РИА Новости
+  published: '2025-06-20'
+  byline_asrp: unknown
+  asrp_role_en: A general explainer in which Denis Banchenko is quoted as an expert beside a Roshydromet public-council chairman.
+    He reports ASRP's own findings on full moon and lucid dreaming (+34-37%) and a first confirmed dream-synchronisation case,
+    and names the Banchenko algorithm.
+  asrp_role_ru: Общий справочный материал, где Денис Банченко цитируется как эксперт наряду с председателем общественного
+    совета Росгидромета. Он приводит собственные результаты ASRP о полнолунии и осознанных снах (+34–37%) и первый подтверждённый
+    случай синхронизации снов, называет алгоритм Банченко.
+  thesis_en: Lunar phases are an astronomical cycle with measurable tidal and small biological effects; the expert from Roshydromet
+    says the effect on humans is modest and light-mediated, while Banchenko adds ASRP claims that full moon raises lucid-dream
+    entry by 34-37%.
+  thesis_ru: Фазы Луны — астрономический цикл с измеримыми приливными и небольшими биологическими эффектами; эксперт Росгидромета
+    говорит, что влияние на человека скромное и опосредовано светом, а Банченко добавляет утверждения ASRP, что полнолуние
+    повышает вход в осознанный сон на 34–37%.
+  rests_on:
+  - finding: f-rfl-b-lucid-34
+    relation: hypothesis_source
+  source_base_en: Two speakers carry the piece. Petrov leans on a 2021 meta-analysis, New York police statistics and agricultural
+    tests, none identified. Banchenko leans on a 2013 Swiss study (named, year only), unnamed ASRP protocols said to be on
+    ResearchGate, and ASRP's own algorithm; the 34-37% figure has no sample, control description or link. The editorial astronomy
+    text is uncited.
+  source_base_ru: Материал держат два спикера. Петров опирается на мета-анализ 2021 года, статистику полиции Нью-Йорка и агротесты,
+    ничего не опознано. Банченко опирается на швейцарское исследование 2013 года (названо только по году), безымянные протоколы
+    ASRP на ResearchGate и собственный алгоритм ASRP; у цифры 34–37% нет выборки, описания контроля и ссылки. Редакционный
+    астрономический текст без ссылок.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/how-to-learn-lucid-dreaming
+    relation: related
+    note_en: Another press piece on lucid dreaming with ASRP involvement; no textual link.
+    note_ru: Другой материал прессы об осознанных снах с участием ASRP; текстовой связи нет.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'publication: ASRP protocol on ResearchGate (not identified)'
+    relation: cites
+    note_en: Banchenko says the full protocol is on ResearchGate.
+    note_ru: Банченко говорит, что полный протокол размещён на ResearchGate.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  open_questions_en:
+  - Which ResearchGate protocol is meant, and does it hold the 34-37% figure, its sample and controls?
+  - Is the 22 October 2023 case documented outside the piece?
+  - Authorship of the editorial text is not printed. Date and outlet come from the folder name; no URL is stored.
+  - The piece sets Petrov's modest effect against Banchenko's 20-minute figure without reconciling them.
+  open_questions_ru:
+  - Какой протокол на ResearchGate имеется в виду и есть ли в нём цифра 34–37%, выборка и контроль?
+  - Задокументирован ли случай 22 октября 2023 года вне материала?
+  - Автор редакционного текста не указан. Дата и издание взяты из имени папки; URL не сохранён.
+  - Материал ставит скромный эффект Петрова рядом с цифрой Банченко в 20 минут, не сопоставляя их.
+  path: press-mentions/ria-fazy-luny-2025-06-20
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:2026-12-11:run-press-0801

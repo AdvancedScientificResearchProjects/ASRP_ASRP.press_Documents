@@ -1,0 +1,48 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-psychokinetic-banchenko-cherry-affects-sleep-norma-0a19
+  title_en: 'Psychokinetic Banchenko: Cherry Affects Sleep Normalization'
+  title_ru: 'Психокинетик Банченко: вишня влияет на нормализацию сна'
+  genre: news
+  topic: osnmedia-ru
+  outlet: osnmedia.ru (Общественная служба новостей, ОСН)
+  published: '2024-09-05'
+  url: https://www.osnmedia.ru/obshhestvo/psihokinetik-banchenko-vishnya-vliyaet-na-normalizatsiyu-sna/
+  byline_asrp: 'no'
+  asrp_role_en: Banchenko is the quoted expert; ASRP is not named (initiated_by unknown, independent outlet).
+  asrp_role_ru: Банченко — цитируемый эксперт; ASRP не названа (initiated_by unknown, независимое издание).
+  thesis_en: A news rewrite says cherry contains trace elements, vitamins and antioxidants that help health and credits the
+    details to Medzdrav.Info and to a 'psychokinetic and inventor' Denis Banchenko.
+  thesis_ru: Новостной рерайт говорит, что вишня содержит микроэлементы, витамины и антиоксиданты, полезные для здоровья,
+    и приписывает подробности Medzdrav.Info и «психокинетику и изобретателю» Денису Банченко.
+  rests_on:
+  - finding: f-pm-psychokinetic-banchenko-0a19-credit
+    relation: supports
+  - finding: f-pm-psychokinetic-banchenko-0a19-cherry-health
+    relation: supports
+  source_base_en: The health statement is general and unsourced; the piece is a rewrite of another outlet's text.
+  source_base_ru: Утверждение о здоровье общее и без источника; материал — рерайт текста другого издания.
+  author_en: Anastasia Mishkina (OSN)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav
+    relation: cites
+    note_en: The lead points to Medzdrav.Info as the outlet where the details were told.
+    note_ru: Лид указывает Medzdrav.Info как издание, где были рассказаны подробности.
+    evidence: README.md:12
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - The speaker's own words are not in this rewrite.
+  open_questions_ru:
+  - Собственных слов спикера в рерайте нет.
+  path: press-mentions/psychokinetic-banchenko-cherry-affects-sleep-normalization-osn
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

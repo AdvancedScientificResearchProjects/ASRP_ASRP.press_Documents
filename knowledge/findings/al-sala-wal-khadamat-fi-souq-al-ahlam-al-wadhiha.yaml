@@ -1,0 +1,688 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-ldmarket-market-exists
+  claim_en: The piece says lucid dreaming is popular enough to speak of a lucid-dream market with a huge number of goods and
+    services for enthusiasts.
+  claim_ru: В материале сказано, что осознанные сны достаточно популярны, чтобы говорить о рынке ОС с огромным числом товаров
+    и услуг для энтузиастов.
+  type: observation
+  polarity: positive
+  scope_en: No market size, revenue or count is given.
+  scope_ru: Размер рынка, выручка и число не указаны.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:3
+    quote: 'можно уже говорить про рынок ОС: он включает огромное количество различных товаров и услуг'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-common-items
+  claim_en: The piece lists masks, courses, trainings, tutorial videos and books as the items most often recalled, and says
+    they are only a small part of the market.
+  claim_ru: В материале названы маски, курсы, тренинги, обучающие ролики и книги как чаще всего вспоминаемое, и сказано, что
+    это лишь малая часть рынка.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:3
+    quote: Чаще всего вспоминают различные маски, курсы, тренинги, обучающие ролики и книги. Но это лишь малая часть
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-review-by-banchenko-group
+  claim_en: The piece says a large market review was carried out by a group of researchers led by Denis Banchenko.
+  claim_ru: В материале сказано, что большой обзор рынка провела группа исследователей под руководством Дениса Банченко.
+  type: observation
+  polarity: positive
+  scope_en: Title, date, method and numbers of the review are not given.
+  scope_ru: Название, дата, метод и числа обзора не приведены.
+  tier: core
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-lucid-dream-market-review
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:3
+    quote: Большой обзор рынка провела группа исследователей под руководством Дениса Банченко
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review:
+      not-checkable - Source not located, so nothing in it could be compared to the article''s statements; the article attributes
+      only the review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to
+      it only by the corner''s evidence link.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-drugs-affect-lucidity
+  claim_en: The piece says scientists have repeatedly noted that pharmaceuticals affect the ability to become lucid in a dream;
+    most popular are galantamine, rivastigmine, memantine and donepezil.
+  claim_ru: В материале сказано, что учёные не раз отмечали влияние фармпрепаратов на способность осознаться во сне; самые
+    популярные — галантамин, ривастигмин, мемантин и донепезил.
+  type: causal
+  polarity: positive
+  scope_en: Unclear whether this paragraph retells the review or outside literature; no study named.
+  scope_ru: Неясно, пересказывает ли абзац обзор или внешнюю литературу; исследование не названо.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sala-pharma-literature-implicit
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:5
+    quote: учёные не раз отмечали влияние фармацевтических препаратов на способность осознаться во сне
+    relation: supports
+  - source: banchenko-lucid-dream-market-review
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:5
+    quote: Среди наиболее популярных – галантамин, ривастигмин, мемантин и донепезил
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merged and inferred: the second quote (most popular drugs) is attributed to the Banchenko review, which the text
+      does not say; the first quote names no source, and the claim joins two statements. [assemble] independence.asrp_affiliated
+      → yes: rests on asrp-affiliated source(s) [''banchenko-lucid-dream-market-review''] (K10). [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review: not-checkable
+      - Source not located, so nothing in it could be compared to the article''s statements; the article attributes only the
+      review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to it only
+      by the corner''s evidence link.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-herbs-used
+  claim_en: 'The piece says herbs are also used: pushong tea, common mugwort and galangal tea.'
+  claim_ru: 'В материале сказано, что используют и травы: чай пушонг, полынь обыкновенная и чай галангал.'
+  type: observation
+  polarity: positive
+  scope_en: Whether this comes from the review is not stated.
+  scope_ru: Происходит ли это из обзора, не сказано.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-lucid-dream-market-review
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:5
+    quote: 'Используют и травы: чай пушонг (известен в традиционной тибетской медицине), полынь обыкновенная и чай галангал'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
+      that review; the link is inferred from the preceding sentence. Attribution not shown. [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review: not-checkable
+      - Source not located, so nothing in it could be compared to the article''s statements; the article attributes only the
+      review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to it only
+      by the corner''s evidence link.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-herbs-sleep-effect-general
+  claim_en: The piece says green tea, Calea zacatechichi ('dream herb' of the Maya), sage of the diviners and valerian may
+    have a positive effect, 'at least on sleep in general'.
+  claim_ru: В материале сказано, что зелёный чай, калея закатечичи («трава снов» майя), шалфей предсказателей и валериана
+    могут положительно влиять «по крайней мере, в целом на сон».
+  type: causal
+  polarity: positive
+  scope_en: 'Self-limiting: the effect named is on sleep in general, not on lucidity.'
+  scope_ru: 'Самоограничение: назван эффект на сон в целом, не на осознанность.'
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-lucid-dream-market-review
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:5
+    quote: Положительное воздействие – по крайней мере, в целом на сон – могут иметь также зелёный чай
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
+      that review; the link is inferred from the preceding sentence. Attribution not shown. [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review: not-checkable
+      - Source not located, so nothing in it could be compared to the article''s statements; the article attributes only the
+      review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to it only
+      by the corner''s evidence link.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-cocoa-hypothesis
+  claim_en: The piece says a hypothesis exists that cocoa influences lucid-dream induction.
+  claim_ru: В материале сказано, что существует гипотеза о влиянии какао на индукцию ОС.
+  type: hypothesis
+  polarity: positive
+  scope_en: Whose hypothesis is not stated.
+  scope_ru: Чья гипотеза, не сказано.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sala-pharma-literature-implicit
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:5
+    quote: Существует гипотеза и о влиянии какао на индукцию ОС
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-aromatherapists-oils
+  claim_en: The piece says aromatherapists claim certain essential oils help produce brighter, more memorable dreams.
+  claim_ru: В материале сказано, что ароматерапевты утверждают, будто определённые эфирные масла помогают видеть более яркие
+    и запоминающиеся сны.
+  type: causal
+  polarity: positive
+  scope_en: Attributed to a group, not tested; no study named.
+  scope_ru: Приписано группе, не проверено; исследование не названо.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sala-aromatherapists
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:7
+    quote: Ароматерапевты утверждают, что определённые эфирные масла тоже помогают добиться более ярких и запоминающихся снов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: A blinded, placebo-scent-controlled study in which evening exposure to the named oils does not change
+    reported dream vividness or recall.
+  falsifiable_by_ru: Слепое исследование с контролем плацебо-запахом, в котором вечернее воздействие названных масел не меняет
+    сообщаемую яркость или запоминание снов.
+  alternatives_en:
+  - Expectation (placebo) effect of believing in the oils
+  - General sleep improvement rather than a dream-specific effect
+  alternatives_ru:
+  - Эффект ожидания (плацебо) от веры в масла
+  - Общее улучшение сна, а не специфический эффект на сны
+  assumptions_en:
+  - Dream vividness and recall can be measured by self-report
+  - The claim is the aromatherapists' own and has not been tested in the piece
+  assumptions_ru:
+  - Яркость и запоминание снов можно измерить самоотчётом
+  - Утверждение принадлежит самим ароматерапевтам и в материале не проверялось
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source sala-aromatherapists:
+      not-checkable - No identifiable work exists to open; the article itself marks it as a claim of practitioners.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-lavender-peppermint
+  claim_en: The piece says lavender reduces stress and anxiety, which promotes deeper sleep, and peppermint relaxes and improves
+    sleep.
+  claim_ru: В материале сказано, что лаванда уменьшает стресс и беспокойство, что способствует более глубокому сну, а мята
+    перечная расслабляет и улучшает сон.
+  type: causal
+  polarity: positive
+  scope_en: Effects named are on sleep, not on lucidity.
+  scope_ru: Названы эффекты на сон, не на осознанность.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sala-aromatherapists
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:7
+    quote: лаванда уменьшит стресс и беспокойство, что, в свою очередь, способствует более глубокому и спокойному сну
+    relation: supports
+  - source: sala-aromatherapists
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:7
+    quote: Мята перечная также расслабляет и улучшает сон
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source sala-aromatherapists:
+      not-checkable - No source identified. Note the article states these as plain facts in the same passage, not clearly
+      as the aromatherapists'' claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-oils-help-recall-some-people
+  claim_en: The piece says some people claim evening use of essential oils helps them remember dreams better.
+  claim_ru: В материале сказано, что некоторые люди утверждают, что вечернее использование эфирных масел помогает лучше запоминать
+    сны.
+  type: personal-account
+  polarity: positive
+  scope_en: Anecdotal wording.
+  scope_ru: Анекдотическая формулировка.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sala-aromatherapists
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:7
+    quote: Некоторые люди утверждают, что использование эфирных масел вечером помогает им лучше запоминать сновидения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source sala-aromatherapists:
+      not-checkable - Anonymous "some people"; no work.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-diet-nutrients
+  claim_en: The piece describes a diet aimed at supplying vitamin B6, potassium, magnesium, choline and tryptophan, said to
+    improve brain activity and regulate sleep and mood.
+  claim_ru: В материале описана диета, цель которой — дать организму витамин B6, калий, магний, холин и триптофан, которые,
+    как сказано, улучшают мозговую активность и регулируют сон и настроение.
+  type: causal
+  polarity: positive
+  scope_en: No source for the nutrient-lucidity link; only sleep and mood effects are asserted.
+  scope_ru: Источника связи нутриентов с осознанностью нет; утверждены лишь эффекты на сон и настроение.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-lucid-dream-market-review
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:9
+    quote: Основная цель – дать организму витамин В6, калий, магний, холин и триптофан. Они улучшают мозговую активность и
+      регулируют сон и настроение
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
+      that review; the link is inferred from the preceding sentence. Attribution not shown. [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review: not-checkable
+      - Source not located, so nothing in it could be compared to the article''s statements; the article attributes only the
+      review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to it only
+      by the corner''s evidence link.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-diet-foods
+  claim_en: The piece recommends egg yolks, bananas, milk, yoghurt, oatmeal and nuts (such as walnuts or almonds) to experience
+    lucid dreams.
+  claim_ru: В материале рекомендованы яичные желтки, бананы, молоко, йогурт, овсянка и орехи (грецкие или миндаль), чтобы
+    испытать ОС.
+  type: teaching
+  polarity: positive
+  scope_en: Stated as advice; no evidence that these foods induce lucidity.
+  scope_ru: Подано как совет; доказательств, что продукты вызывают осознанность, нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-lucid-dream-market-review
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:9
+    quote: Яичные желтки, бананы, молоко, йогурт, овсянку и орехи
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The record attributes this paragraph to the Banchenko market review, but the text never says the paragraph retells
+      that review; the link is inferred from the preceding sentence. Attribution not shown. [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source banchenko-lucid-dream-market-review: not-checkable
+      - Source not located, so nothing in it could be compared to the article''s statements; the article attributes only the
+      review''s existence at line 3, while the claims on drugs, herbs and diet at lines 5 and 9 are attributed to it only
+      by the corner''s evidence link.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-entertainment-layer
+  claim_en: The piece says the lucid-dream market is also a large layer of entertainment, from fiction to films and games.
+  claim_ru: 'В материале сказано, что рынок осознанных сновидений — это также огромный пласт развлечений: от художественной
+    литературы до фильмов и игр.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:11
+    quote: 'рынок осознанных сновидений – это уже и огромный пласт развлечений: от художественной литературы до фильмов и
+      игр'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-safety-disclaimer
+  claim_en: The piece warns that drugs or herbal substances can have side effects, must be agreed with a doctor, and that
+    the article does not call for self-experiments.
+  claim_ru: В материале предупреждено, что препараты и травы могут иметь побочные эффекты, их применение нужно согласовать
+    с врачом, и статья не призывает к самостоятельным экспериментам.
+  type: teaching
+  polarity: positive
+  scope_en: Self-limiting caveat.
+  scope_ru: Самоограничивающая оговорка.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:17
+    quote: Применение препаратов или растительных веществ может иметь побочные эффекты и должно быть согласовано с врачом
+    relation: supports
+  - source: self
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:17
+    quote: Данная статья не призывает к самостоятельным экспериментам
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-ldmarket-published-aug-2023
+  claim_en: The piece states it was published in August 2023 in the Moscow Economic Journal (issue 8-2023).
+  claim_ru: В материале сказано, что он опубликован в августе 2023 года в «Московском экономическом журнале» (выпуск 8-2023).
+  type: observation
+  polarity: positive
+  scope_en: Publication statement; the qje.su original is recorded in meta.yaml as not retrievable.
+  scope_ru: Заявление о публикации; оригинал qje.su в meta.yaml помечен как недоступный.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: moscow-economic-journal-2023-8
+    locator: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:15
+    quote: Статья опубликована в августе 2023 года в
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302

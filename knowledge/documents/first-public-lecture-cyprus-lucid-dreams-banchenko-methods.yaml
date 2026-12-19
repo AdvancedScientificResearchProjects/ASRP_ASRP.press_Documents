@@ -1,0 +1,41 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-first-public-lecture-cyprus-lucid-dreams-banchenko-e33b
+  title_en: 'First Public Lecture in Cyprus: Lucid Dreams, Out-of-Body Experiences and Denis Banchenko''s Secret Methods'
+  title_ru: 'Первая публичная лекция на Кипре: осознанные сны, внетелесные опыты и тайные методы Дениса Банченко'
+  genre: explainer
+  topic: youtube-altai-dreamer
+  outlet: 'youtube.com — канал «Altai Dreamer: АлтайскаЯсновидящая» (третье лицо)'
+  published: '2025-03-28'
+  url: https://www.youtube.com/watch?v=erozYdxz0YQ
+  byline_asrp: 'no'
+  asrp_role_en: A third party; Banchenko is named, not a speaker; ASRP is not named (initiated_by unknown).
+  asrp_role_ru: Третья сторона; Банченко назван, но не выступает; ASRP не названа (initiated_by unknown).
+  thesis_en: A third-party YouTube lecture video uses Denis Banchenko's name in its title; its description names him in connection
+    with a public study, but he does not speak and ASRP is not named.
+  thesis_ru: Лекция на стороннем YouTube-канале использует имя Дениса Банченко в заголовке; описание называет его в связи
+    с публичным исследованием, но он не выступает и ASRP не названа.
+  rests_on:
+  - finding: f-pm-first-public-lecture-cyp-e33b-named
+    relation: supports
+  source_base_en: Only the video description was read; the lecture content was not reviewed.
+  source_base_ru: Читалось только описание видео; содержание лекции не просматривалось.
+  author_en: Altai Dreamer channel; lecturer Tatyana Burilova
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - The title speaks of 'secret methods' of Banchenko; the description quoted here does not describe any.
+  open_questions_ru:
+  - Заголовок говорит о «тайных методах» Банченко; цитируемое описание ни одного не описывает.
+  path: press-mentions/first-public-lecture-cyprus-lucid-dreams-banchenko-methods
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

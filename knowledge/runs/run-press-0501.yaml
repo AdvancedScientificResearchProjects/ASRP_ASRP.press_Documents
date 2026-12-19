@@ -1,0 +1,28 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0501
+date: '2026-12-09'
+corner: press
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation
+  sha256: null
+- path: press-mentions/how-does-sleep-quality-affect-health
+  sha256: null
+- path: press-mentions/how-to-learn-lucid-dreaming
+  sha256: null
+- path: press-mentions/study-of-clear-dreams-in-russia
+  sha256: null
+outputs:
+- path: knowledge/findings/from-side-project-to-scientific-research-the-road-to-real-innovation.yaml
+  sha256: null
+- path: knowledge/findings/how-does-sleep-quality-affect-health.yaml
+  sha256: null
+- path: knowledge/findings/how-to-learn-lucid-dreaming.yaml
+  sha256: null
+- path: knowledge/findings/study-of-clear-dreams-in-russia.yaml
+  sha256: null
+counts:
+  findings: 73
+notes: Writer run; the model is not recorded in `origin`.

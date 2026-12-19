@@ -1,0 +1,71 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-1001
+date: '2026-12-11'
+corner: press
+step: sources
+models:
+  main: claude-opus-5-5
+prompt_version: deep-source-reading/1.0 (integrate.py; readings by SCIENTIFIC_LITERATURE_SCOUT subagents, verification by
+  EVIDENCE_REVIEWER subagents; no hierarchy receipt)
+inputs:
+- path: run/deep/readings/src-27.yaml
+  sha256: 0c8b676822a6c0823b4667f6d7fa99f48df2cfbfa2cda0580c358bdbe0a53612
+- path: run/deep/verify/src-27.yaml
+  sha256: 3a118770ed2b3af606d109868cbba4e36b2741a985e213aaa642786f256e6f46
+- path: run/deep/readings/src-28.yaml
+  sha256: c16423c894ea77e9ecd0e9534e59a2548fafecd7399bea439e11fdff7d0ab0f4
+- path: run/deep/verify/src-28.yaml
+  sha256: ea3bc2aeb406059c70aea26c7a47ccecb9ffcd9b83ca1da4c0c19a8d2094ca3a
+- path: run/deep/readings/src-29.yaml
+  sha256: 8e683634edbd48f4e31798d27727fd3fcc28c6e86225b0d7257186384b6dca57
+- path: run/deep/verify/src-29.yaml
+  sha256: 9587313e6cb947f7f9cf2283dbed9e17099d71ed5c32b6a3e99692544917246a
+- path: run/deep/readings/src-30.yaml
+  sha256: 5a0ec428b5b07e571713debf44eb2f451dc671f1ec994ec7181528fbb2418a0f
+- path: run/deep/verify/src-30.yaml
+  sha256: 41ed8a4652e5512e835731e812768bbdbf48722494f5ebd6954a95e0263a4bce
+- path: run/deep/integrate/press/integrate.py
+  sha256: 3ccfcadb8778985ce0177b780653e5464cb8712fcbbd72155466105013eb3d69
+outputs:
+- path: knowledge/sources.yaml
+  sha256: null
+- path: knowledge/findings
+  sha256: null
+- path: knowledge/hub.md
+  sha256: null
+counts:
+  sources_read: 37
+  access:
+    full-text: 5
+    abstract-only: 1
+    metadata-only: 4
+    not-found: 27
+  attributions: 104
+  passed: 98
+  failed_open: 6
+  verdicts_passed:
+    supported: 8
+    partly: 8
+    not-in-text-read: 0
+    contradicted: 0
+    not-checkable: 82
+  claim_check_findings: 16
+  findings_noted: 111
+  metadata_corrected: 5
+  appraisals_from_reading: 6
+  record_status_raised: 0
+notes: 'First opening of the press sources of batches src-27, src-28, src-29, src-30 (37 sources). Only attributions the verifier
+  passed are recorded; corrected_verdict used where given on a pass (none in these batches). Checks with a source quote became
+  claim-check findings (study-text, stated, semantic pending); check.result maps supported -> consistent, partly -> unconfirmed
+  (closed list has no ''partly''). Every passed check is written on the citing finding''s verification.notes. No record_status
+  was raised (K13). Metadata corrected only where the verifier re-opened the work: pn-rhinovirus-study, who-causes-of-death-statistics,
+  pr-preprint, iqdrop-stanford, ldru-nft-token. Open (failed verification, not recorded as results): tnh-interview #0 (f-tnh-inspired-interview,
+  f-tnh-inspired-r1): verifier says ''supported for existence/title (page found); content claim still to be read''; tnh-interview
+  #1 (f-tnh-sync-basis, f-tnh-inspired-r2): verifier says ''unread - open copy exists; re-read''; tvl-interview #0 (f-tvl-inspired,
+  f-tvl-inspired-r1): verifier says ''supported for existence/title''; tvl-interview #1 (f-tvl-thesis, f-tvl-thesis-r1, f-tvl-thesis-r2):
+  verifier says ''unread - open copy exists; re-read''; tvl-interview #2 (f-tvl-injury-use, f-tvl-injury-r1, f-tvl-injury-r2):
+  verifier says ''unread - possibly partly (interviewer, not professor)''; tvl-interview #3 (f-tvl-no-universal-method, f-tvl-incons-stable,
+  f-tvl-stable-r1): verifier says ''unread - possibly partly''. The verifier found asrp.media pages for tnh-interview and
+  tvl-interview; they need a proper reading. Verifier side notes not turned into records: nrev-soviet-biocomm-implicit line
+  50 also names a 1981 Kaznacheev/Mikhailova book (not found); the 60% hypertension figure has no matching study (nearest
+  PubMed hit reports HR 2.10).'

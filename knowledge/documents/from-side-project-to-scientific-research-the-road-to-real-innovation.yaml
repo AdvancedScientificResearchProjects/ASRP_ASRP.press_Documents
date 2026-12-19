@@ -1,0 +1,95 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-tproger-from-pet-project-to-research
+  title_en: 'From Pet Project to Scientific Research: The Path to Real Innovation'
+  title_ru: 'От пет-проекта до научного исследования: путь к настоящей инновации'
+  genre: opinion
+  topic: tipichnyj-programmist-tproger-ru
+  outlet: Типичный программист (tproger.ru)
+  published: '2023-09-05'
+  url: https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii
+  byline_asrp: 'yes'
+  asrp_role_en: 'Author piece by the ASRP CTO: ASRP and its own dream-synchronisation study are the subject; the author presents
+    the study and the Kapustin AI model he is named for.'
+  asrp_role_ru: 'Авторская статья технического директора ASRP: предмет статьи — ASRP и собственное исследование синхронизации
+    снов; автор представляет исследование и ИИ-модель, названную его именем.'
+  thesis_en: A hobby project on synchronising dreams between people grew into a scientific study in which, the author says,
+    dreams synchronised and an AI model matched dream elements with statistically significant accuracy; the lesson is that
+    small programmer projects can become innovation.
+  thesis_ru: Хобби-проект по синхронизации снов между людьми, по словам автора, вырос в научное исследование, где сны синхронизировались,
+    а ИИ-модель находила совпадения в снах со статистически значимой точностью; урок — маленькие проекты программистов могут
+    стать инновацией.
+  rests_on:
+  - finding: f-tp-pet-result-one
+    relation: supports
+  - finding: f-tp-pet-result-accuracy
+    relation: supports
+  - finding: f-tp-pet-result-ai-recognises
+    relation: supports
+  - finding: f-tp-pet-hypothesis-one
+    relation: hypothesis_source
+  - finding: f-tp-pet-hypothesis-memes
+    relation: hypothesis_source
+  - finding: f-tp-pet-model-built
+    relation: supports
+  - finding: f-tp-pet-conclusion-discovery
+    relation: supports
+  - finding: f-tp-pet-origin-pet
+    relation: supports
+  - finding: f-tp-pet-pet-lesson
+    relation: supports
+  source_base_en: The piece rests on ASRP own study (an OSF record linked by title) and on the author own account of the project;
+    the hypothesis leans on an unnamed meme theory, the Blokhin concept and unnamed brain-rhythm science. Results are stated
+    without numbers, sample, control or test; the only checkable pointers are the OSF link and an earlier tproger article.
+  source_base_ru: Статья опирается на собственное исследование ASRP (запись OSF, данная по названию) и на рассказ самого автора
+    о проекте; гипотеза опирается на безымянную теорию мемов, концепцию Блохина и безымянную науку о ритмах мозга. Результаты
+    даны без чисел, выборки, контроля и критерия; проверяемые ориентиры — ссылка OSF и более ранняя статья tproger.
+  author_en: Капустин Михаил (CTO, ASRP)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams
+    relation: cites
+    note_en: Line 67 links this earlier tproger article for how the model works.
+    note_ru: В строке 67 дана ссылка на эту более раннюю статью tproger о работе модели.
+    evidence: article.ru.md:67
+  - document: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+    relation: related
+    note_en: Both retell the dream-synchronisation study and the Kapustin AI model.
+    note_ru: Обе пересказывают исследование синхронизации снов и ИИ-модель Капустина.
+    evidence: thematic
+  - document: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming
+    relation: related
+    note_en: 'Same theme: synchronising dreams between people.'
+    note_ru: 'Та же тема: синхронизация снов между людьми.'
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'osf: https://osf.io/bkfhx'
+    relation: cites
+    note_en: OSF record of the dream-synchronisation study, linked in line 13.
+    note_ru: Запись OSF об исследовании синхронизации снов, ссылка в строке 13.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  open_questions_en:
+  - Is the OSF record the same paper as the hub pilot, and does it contain the confirmation and the significant accuracy increase
+    the article states?
+  - How many participants, how long, which test gave statistical significance (lines 103, 109)?
+  - What are tag-memes and which meme theory is meant (line 43)?
+  - Who is the Blokhin of the Blokhin Dream Network Concept and where is it published?
+  open_questions_ru:
+  - Та ли это работа, что и пилот в хабе, и есть ли в записи OSF подтверждение и значимый рост точности, о которых пишет статья?
+  - Сколько участников, какой срок, какой критерий дал статистическую значимость (строки 103, 109)?
+  - Что такое тег-мемы и какая теория мемов имеется в виду (строка 43)?
+  - Кто такой Блохин из «Blokhin Dream Network Concept» и где это опубликовано?
+  path: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501

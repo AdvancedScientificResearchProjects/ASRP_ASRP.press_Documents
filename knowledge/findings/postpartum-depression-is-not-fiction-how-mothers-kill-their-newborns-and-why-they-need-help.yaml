@@ -1,0 +1,526 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-ppd-arg-thesis-serious-illness
+  claim_en: The article's lead says that in most cases a mother who harms or kills her newborn has developed a serious disease
+    which, without timely help, will likely end tragically.
+  claim_ru: Вводный абзац говорит, что в большинстве случаев мать, навредившая новорождённому или лишившая его жизни, перенесла
+    серьёзное заболевание, которое без вовремя оказанной помощи, скорее всего, закончится трагично.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:5
+    quote: В большинстве случаев у нее развилось серьезное заболевание, которое без вовремя оказанной помощи, скорее всего,
+      закончится трагично.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-ppd-arg-prevalence-10-20
+  claim_en: The article says that according to various statistics postpartum depression affects 10% to 20% of recently delivered
+    women worldwide; no statistics are named.
+  claim_ru: Статья говорит, что по разным статистическим данным послеродовая депрессия затрагивает от 10% до 20% недавно родивших
+    женщин во всём мире; статистика не названа.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: ppd-arg-literature-implicit
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:7
+    quote: По разным статистическим данным, послеродовая депрессия затрагивает от 10% до 20% недавно родивших женщин во всем
+      мире.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source ppd-arg-literature-implicit:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open. (Not
+      verified against any publication.)'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-ppd-arg-onset-3-5-weeks
+  claim_en: The article says postpartum depression usually appears 3-5 weeks after birth and lasts from 3 weeks to 6 months,
+    unlike short-lived 'baby blues'.
+  claim_ru: Статья говорит, что послеродовая депрессия обычно возникает через 3-5 недель после родов и длится от 3 недель
+    до 6 месяцев, в отличие от кратковременного «материнского блюза».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:11
+    quote: 'Послеродовая депрессия возникает, как правило, спустя 3-5 недель после родов и длится довольно долго: от 3-х недель
+      до 6-ти месяцев.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote (line 11) states onset and duration; the contrast with short-lived baby blues is stated in the preceding
+      sentence of the paragraph and is not in the quote, so the claim merges two statements.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-ppd-arg-suicide-risk-20x
+  claim_en: The article states that postpartum depression raises suicide risk 20 times; no source is given.
+  claim_ru: Статья утверждает, что послеродовая депрессия повышает риск суицида в 20 раз; источник не указан.
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A cohort of women with and without postpartum depression shows suicide risk that differs from a 20-fold
+    increase.
+  falsifiable_by_ru: Когорта женщин с послеродовой депрессией и без неё показывает риск суицида, не равный 20-кратному повышению.
+  alternatives_en:
+  - The 20-fold figure comes from a selected clinical group and does not hold for all women with postpartum depression.
+  alternatives_ru:
+  - Цифра в 20 раз получена на отобранной клинической группе и не верна для всех женщин с послеродовой депрессией.
+  assumptions_en:
+  - The depression itself, not other circumstances, raises the risk.
+  assumptions_ru:
+  - Риск повышает сама депрессия, а не иные обстоятельства.
+  evidence:
+  - source: self
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:38
+    quote: Послеродовая депрессия повышает риск суицида в 20 раз
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-ppd-arg-titareva-edinburgh-scale
+  claim_en: Titareva, introduced as a psychologist, says specialists often use the Edinburgh Postnatal Depression Scale and
+    a postpartum depression screening scale to detect emotional disorders.
+  claim_ru: Титарева, представленная как психолог, говорит, что специалисты часто используют Эдинбургскую шкалу послеродовой
+    депрессии, шкалу скрининга послеродовой депрессии и другие методики для выявления нарушений эмоциональной сферы.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: titareva-speaker-ppd-arg
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: edinburgh-scale-ppd-arg
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:40
+    quote: Специалисты часто используют Эдинбургскую шкалу послеродовой (постнатальной) депрессии
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-ppd-arg-banchenko-intro
+  claim_en: The article introduces Denis Banchenko as a researcher, psychokinetic and author of self-development courses;
+    ASRP is not named.
+  claim_ru: Статья представляет Дениса Банченко как исследователя, психокинетика и автора курсов по саморазвитию; ASRP не
+    названа.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    quote: исследователь, психокинетик и автор курсов по саморазвитию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-ppd-arg-men-also-ppd
+  claim_en: Banchenko says it is a surprising fact that postpartum depression occurs even in men, although very little research
+    is done on this topic.
+  claim_ru: Банченко говорит, что удивительный факт — послеродовая депрессия встречается даже у мужчин, хотя на эту тему проводится
+    очень мало исследований.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: banchenko-speaker-ppd-arg
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: ppd-arg-literature-implicit
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    quote: Удивительный факт, но послеродовая депрессия встречается даже у мужчин, несмотря на то что на эту тему проводится
+      очень мало исследований
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source ppd-arg-literature-implicit:
+      not-checkable - Mostly the speaker''s own statement. No identifiable work: the corner record has no title, link or DOI,
+      so there is nothing to open.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-ppd-arg-women-more-often
+  claim_en: Banchenko says the disease affects women much more often and more strongly than men.
+  claim_ru: Банченко говорит, что заболевание затрагивает женщину куда чаще и сильнее.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-ppd-arg
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    quote: Тем не менее женщину заболевание затрагивает куда чаще и сильнее.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-ppd-arg-care-for-mother
+  claim_en: Banchenko says it is extremely important after birth to care not only for the baby but also for the mother.
+  claim_ru: Банченко говорит, что после родов крайне важно заботиться не только о младенце, но и о роженице.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-ppd-arg
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    quote: крайне важно после родов заботиться не только о младенце, но и о роженице
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-ppd-arg-child-needs-resourceful-adult
+  claim_en: Banchenko says the child needs a person nearby who is in a resourceful state and ready to respond to its needs.
+  claim_ru: Банченко говорит, что ребёнку рядом нужен человек в ресурсном состоянии, готовый откликаться на его потребности.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-ppd-arg
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    quote: ребенку рядом нужен человек в ресурсном состоянии, который готов откликаться на его потребности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-ppd-arg-father-may-not-be-resource
+  claim_en: Banchenko says that, regrettably, the father cannot always be that person because the father's disorder can affect
+    him in exactly the same way.
+  claim_ru: Банченко говорит, что, увы, таким человеком не всегда может быть отец, так как его расстройство может затронуть
+    абсолютно так же.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-ppd-arg
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    quote: Увы, это не всегда может быть папа
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-ppd-arg-recognise-both-parents
+  claim_en: Banchenko says that is why it is important to recognise the disorder in both parents in time.
+  claim_ru: Банченко говорит, что поэтому так важно вовремя распознать расстройство у обоих родителей.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-ppd-arg
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:19
+    quote: расстройство у обоих родителей так важно распознать вовремя
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305

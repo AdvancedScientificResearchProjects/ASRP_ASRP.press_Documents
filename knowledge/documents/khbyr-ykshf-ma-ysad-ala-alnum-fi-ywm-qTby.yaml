@@ -1,0 +1,66 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-severpost-expert-on-what-helps-to-sleep-in-polar-day
+  path: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby
+  title_en: Expert Reveals What Helps to Fall Asleep on a Polar Day
+  title_ru: Эксперт рассказал, что поможет уснуть в полярный день
+  genre: news
+  topic: severpost
+  outlet: СеверПост (severpost.ru)
+  published: '2023-04-27'
+  url: https://m.severpost.ru/read/152876/
+  byline_asrp: unknown
+  asrp_role_en: 'Expert quote: ASRP''s founder, introduced under the name of the research group, is the only source and the
+    advice-giver.'
+  asrp_role_ru: 'Цитата эксперта: основатель ASRP, представленный под названием исследовательской группы, — единственный источник
+    и автор советов.'
+  thesis_en: A short news item on white nights and polar day in which Denis Banchenko, introduced as head of the research
+    group Advanced Scientific Research Projects, advises red lamps to imitate sunset and warns that pharmacy melatonin lowers
+    the body's own melatonin and may lead to cancer.
+  thesis_ru: Короткая новость о белых ночах и полярном дне, в которой Денис Банченко, представленный как руководитель исследовательской
+    группы Advanced Scientific Research Projects, советует красные лампы, имитирующие закат, и предупреждает, что аптечный
+    мелатонин снижает собственный мелатонин организма и может привести к онкологии.
+  rests_on:
+  - finding: f-polar-sleep-red-lamps-better-sleep
+    relation: hypothesis_source
+  - finding: f-polar-sleep-nir-triggers-melatonin
+    relation: hypothesis_source
+  - finding: f-polar-sleep-pharmacy-melatonin-cancer
+    relation: hypothesis_source
+  - finding: f-polar-sleep-pharmacy-melatonin-dangerous
+    relation: qualifies
+  source_base_en: 'One expert, quoted directly. Nothing is cited: no study, trial, product or dose; the reader is given the
+    speaker''s authority only. The outlet adds a seasonal frame (white nights begin) and nothing else.'
+  source_base_ru: 'Один эксперт, цитируемый напрямую. Ничего не цитируется: нет исследования, испытания, продукта или дозы;
+    читателю даётся только авторитет говорящего. Издание добавляет сезонную рамку (начинаются белые ночи) и ничего более.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/how-does-sleep-quality-affect-health
+    relation: related
+    note_en: Another piece with Banchenko on sleep and health.
+    note_ru: Другой материал с Банченко о сне и здоровье.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  open_questions_en:
+  - No byline is printed; the author of the news item is unknown.
+  - The melatonin-to-cancer statement has no source; any later reading would need independent medical literature.
+  - The text says 'near-infrared light' as the sunset signal but advises red lamps; whether these are the same is not explained.
+  open_questions_ru:
+  - Подпись не напечатана; автор новости неизвестен.
+  - Утверждение «мелатонин — онкология» не имеет источника; для проверки нужна независимая медицинская литература.
+  - Текст называет сигналом заката ближний инфракрасный свет, а советует красные лампы; совпадают ли они, не объясняется.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305

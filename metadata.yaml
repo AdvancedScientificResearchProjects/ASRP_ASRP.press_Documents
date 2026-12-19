@@ -14,28 +14,33 @@ description: >-
   Curated archive of third-party press coverage of ASRP (Advanced Scientific
   Research Projects) — media mentions of the organization, its people, and its
   research (lucid dreaming, sleep science, neurotechnology) in outside
-  publications, 2021–2024.
+  publications, 2021–2026.
 description_ru: >-
   Курируемый архив стороннего освещения ASRP (Advanced Scientific Research
   Projects) в прессе — упоминаний организации, её людей и её исследований
   (осознанные сновидения, сомнология, нейротехнологии) во внешних изданиях,
-  2021–2024.
+  2021–2026.
 
 language: [en, ru]            # hub-level prose (EN+RU); per-article bodies carry ru/en/es/de
 languages_per_article: [ru, en, es, de]
 
 date_range:
   start: "2021-08-10"
-  end: "2024-06-10"
+  end: "2026-09-10"
 
 counts:
-  total_entries: 29
+  total_entries: 61
+  original_archive_entries: 29     # the figures below describe these 29
   full_text_entries: 23        # carry article.ru/en/es/de.md
   metadata_only_entries: 6     # README.md + meta.yaml only (added 2026-07-10)
   entries_with_images: 8       # of the 23 full-text entries
   live_total: 24               # 18 full-text + 6 metadata-only
   live_full_text: 18
   not_found: 5
+  unverified_text_entries_added_2026_12_11: 5   # article.ru.md only; original page not matched
+  link_only_entries_added_2026_12_14: 27        # meta.yaml + README.md only
+  link_only_own_publications: 18               # initiated_by: asrp
+  link_only_page_not_refetched: 6              # source_confidence: unverified
 
 provenance:
   original_text_source: "asrp.media production DB dump (2026-07-09)"

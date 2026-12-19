@@ -1,0 +1,46 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-overcoming-social-jetlag-f296-sleep-active
+  claim_en: The authors say ASRP research (Advanced Scientific Research Projects & Association of Sleep Research Projects)
+    shows that sleep is not only a pause but also an active phase of thinking.
+  claim_ru: Авторы говорят, что исследования ASRP (Advanced Scientific Research Projects & Association of Sleep Research Projects)
+    показывают, что сон — не только пауза, но и активная фаза мышления.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pm-forbes-asrp-sleep-research
+    locator: press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/README.md:16
+    quote: Исследования ASRP (Advanced Scientific Research Projects & Association of Sleep Research Projects) показывают,
+      что сон является не только паузой, а также активной фазой мышления.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

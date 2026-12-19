@@ -1,0 +1,389 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-polar-sleep-banchenko-intro
+  claim_en: The outlet introduces Denis Banchenko as an independent researcher, psychokinetic and head of the international
+    research group Advanced Scientific Research Projects.
+  claim_ru: Издание представляет Дениса Банченко как независимого исследователя, психокинетика и руководителя международной
+    научно-исследовательской группы Advanced Scientific Research Projects.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:3
+    quote: независимый исследователь, психокинетик, руководитель международной научно-исследовательской группы — Advanced
+      Scientific Research Projects
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-polar-sleep-topic-no-pharmacy-melatonin
+  claim_en: The lead says the expert told why one cannot fight insomnia with pharmacy melatonin and what helps to sleep properly
+    in the polar day.
+  claim_ru: Подводка сообщает, что эксперт рассказал, почему нельзя бороться с бессонницей аптечным мелатонином и что поможет
+    нормально выспаться в полярный день.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:3
+    quote: Почему нельзя бороться с бессонницей с помощью аптечного мелатонина
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-polar-sleep-body-reacts-to-light-spectrum
+  claim_en: Banchenko explains that the human body reacts to changes of illumination at different times of day, including
+    the change of light spectrum at sunset.
+  claim_ru: Банченко поясняет, что организм человека реагирует на изменение освещённости в разное время суток, в том числе
+    на изменение спектра света на закате.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-polar-sleep
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:5
+    quote: организм человека реагирует на изменение освещённости в разное время суток
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-polar-sleep-nir-triggers-melatonin
+  claim_en: Banchenko says near-infrared light is the signal that starts the synthesis of melatonin, the sleep hormone that
+    helps one fall asleep.
+  claim_ru: Банченко говорит, что ближний инфракрасный свет служит сигналом для начала синтеза мелатонина — гормона сна, помогающего
+    уснуть.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-polar-sleep
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Measurement of melatonin onset under controlled near-infrared exposure shows no dependence of synthesis
+    onset on it.
+  falsifiable_by_ru: Измерение начала синтеза мелатонина при контролируемом ближнем инфракрасном облучении не показывает зависимости
+    от него.
+  alternatives_en:
+  - Melatonin onset is driven by the fall of blue-light input to the retina, not by near-infrared signal.
+  alternatives_ru:
+  - Начало синтеза мелатонина определяется спадом синего света на сетчатке, а не инфракрасным сигналом.
+  assumptions_en:
+  - Near-infrared light acts as a timing cue for the pineal gland.
+  assumptions_ru:
+  - Ближний инфракрасный свет служит сигналом времени для эпифиза.
+  evidence:
+  - source: self
+    locator: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:5
+    quote: Ближний инфракрасный свет служит сигналом для начала синтеза мелатонина
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-polar-sleep-red-lamps-better-sleep
+  claim_en: Banchenko says that the use of red lamps helps one sleep better and recover better.
+  claim_ru: Банченко говорит, что использование красных ламп помогает лучше спать и лучше восстанавливаться.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-polar-sleep
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A controlled trial in polar-day conditions finds that evening red lamps do not improve sleep or recovery
+    compared with ordinary light.
+  falsifiable_by_ru: Контролируемое испытание в условиях полярного дня показывает, что вечерние красные лампы не улучшают
+    сон и восстановление по сравнению с обычным светом.
+  alternatives_en:
+  - Expectation effects on self-rated sleep.
+  - Reduced evening light intensity, not red colour, is what helps.
+  alternatives_ru:
+  - Эффекты ожидания на самооценку сна.
+  - Помогает снижение вечерней освещённости, а не красный цвет.
+  assumptions_en:
+  - Red lamps mimic the sunset spectrum for the body clock.
+  assumptions_ru:
+  - Красные лампы имитируют спектр заката для биологических часов.
+  evidence:
+  - source: self
+    locator: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:7
+    quote: Использование красных ламп помогает лучше спать и лучше восстанавливаться.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-polar-sleep-red-lamps-mimic-sunset
+  claim_en: Banchenko says red lamps will imitate sunset and the pre-night period in polar-day conditions and so help to establish
+    sleep effectively.
+  claim_ru: Банченко говорит, что красные лампы будут имитировать закат и предночное время в условиях полярного дня и тем
+    самым эффективно наладят сон.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-polar-sleep
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A controlled trial in polar-day conditions finds that evening red lamps do not improve sleep or recovery
+    compared with ordinary light.
+  falsifiable_by_ru: Контролируемое испытание в условиях полярного дня показывает, что вечерние красные лампы не улучшают
+    сон и восстановление по сравнению с обычным светом.
+  alternatives_en:
+  - Expectation effects on self-rated sleep.
+  - Reduced evening light intensity, not red colour, is what helps.
+  alternatives_ru:
+  - Эффекты ожидания на самооценку сна.
+  - Помогает снижение вечерней освещённости, а не красный цвет.
+  assumptions_en:
+  - Red lamps mimic the sunset spectrum for the body clock.
+  assumptions_ru:
+  - Красные лампы имитируют спектр заката для биологических часов.
+  evidence:
+  - source: self
+    locator: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:7
+    quote: Они будут имитировать закат и предночное время в условиях полярного дня.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote gives only the first sentence (red lamps will imitate sunset); the claim also states that this will help
+      establish sleep effectively, which is the next sentence (line 7), not in the quote.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-polar-sleep-pharmacy-melatonin-dangerous
+  claim_en: Banchenko draws attention to the fact that using pharmacy melatonin to improve sleep may be dangerous for health.
+  claim_ru: Банченко обращает внимание, что использование аптечного мелатонина для улучшения сна может быть опасно для здоровья.
+  type: causal
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-polar-sleep
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A follow-up of people taking pharmacy melatonin against matched non-users shows no fall in endogenous
+    melatonin synthesis and no excess of cancer.
+  falsifiable_by_ru: Наблюдение за людьми, принимающими аптечный мелатонин, в сравнении с подобранными непринимающими не показывает
+    снижения синтеза эндогенного мелатонина и избытка онкологии.
+  alternatives_en:
+  - Dose, timing and duration decide whether exogenous melatonin suppresses endogenous synthesis.
+  - Underlying disease, not melatonin, explains any cancer excess.
+  alternatives_ru:
+  - Доза, время и длительность определяют, подавляет ли внешний мелатонин собственный синтез.
+  - Любой избыток онкологии объясняется основным заболеванием, а не мелатонином.
+  assumptions_en:
+  - Exogenous melatonin reduces endogenous melatonin synthesis.
+  - Reduced synthesis raises cancer risk.
+  assumptions_ru:
+  - Внешний мелатонин снижает собственный синтез мелатонина.
+  - Сниженный синтез повышает риск онкологии.
+  evidence:
+  - source: self
+    locator: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:9
+    quote: использование аптечного мелатонина для улучшения сна может быть опасно для здоровья
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-polar-sleep-pharmacy-melatonin-cancer
+  claim_en: Banchenko warns that pharmacy melatonin will reduce synthesis of endogenous melatonin and that this is very dangerous
+    because it may lead to cancer; no study is named.
+  claim_ru: Банченко предупреждает, что аптечный мелатонин снизит синтез эндогенного мелатонина, а это очень опасно, так как
+    может привести к онкологии; исследование не названо.
+  type: causal
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-polar-sleep
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A follow-up of people taking pharmacy melatonin against matched non-users shows no fall in endogenous
+    melatonin synthesis and no excess of cancer.
+  falsifiable_by_ru: Наблюдение за людьми, принимающими аптечный мелатонин, в сравнении с подобранными непринимающими не показывает
+    снижения синтеза эндогенного мелатонина и избытка онкологии.
+  alternatives_en:
+  - Dose, timing and duration decide whether exogenous melatonin suppresses endogenous synthesis.
+  - Underlying disease, not melatonin, explains any cancer excess.
+  alternatives_ru:
+  - Доза, время и длительность определяют, подавляет ли внешний мелатонин собственный синтез.
+  - Любой избыток онкологии объясняется основным заболеванием, а не мелатонином.
+  assumptions_en:
+  - Exogenous melatonin reduces endogenous melatonin synthesis.
+  - Reduced synthesis raises cancer risk.
+  assumptions_ru:
+  - Внешний мелатонин снижает собственный синтез мелатонина.
+  - Сниженный синтез повышает риск онкологии.
+  evidence:
+  - source: self
+    locator: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.ru.md:11
+    quote: Применение аптечного мелатонина снизит синтез эндогенного мелатонина. И это очень опасно, потому что может привести
+      к онкологии
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305

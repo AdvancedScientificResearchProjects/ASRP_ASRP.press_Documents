@@ -1,0 +1,775 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-iqdrop-lead-falling-iq
+  claim_en: The editors' lead says scientists are sounding the alarm that the average IQ of humanity is falling rapidly, and
+    asks whether this is really so and whether the situation can be fixed; the editors learned this from experts.
+  claim_ru: 'Вводка редакции говорит, что учёные бьют тревогу: средний IQ человечества стремительно снижается, и спрашивает,
+    так ли это на самом деле и можно ли исправить ситуацию; редакция узнавала у экспертов.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: iqdrop-literature-implicit
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:3
+    quote: 'Ученые бьют тревогу: средний уровень IQ человечества стремительно снижается.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-literature-implicit:
+      not-checkable - No work identified.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-iqdrop-akhundov-iq-numbers
+  claim_en: Akhundov says the average IQ was about 100 in 1990, 97 in 2000, 94 in 2010 and is about 90 now, and calls this
+    a long process linked to the change of generations and quality of life; no source is named.
+  claim_ru: Ахундов говорит, что средний IQ был около 100 в 1990 году, 97 в 2000, 94 в 2010 и сейчас около 90, и называет
+    это длительным процессом, связанным со сменой поколений и качеством жизни; источник не назван.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: iqdrop-akhundov
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:11
+    quote: в 1990 году средний IQ составлял около 100 баллов, в 2000 году – 97 баллов, а в 2010 году – 94 балла. В настоящее
+      время средний показатель IQ составляет около 90 баллов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-iqdrop-tsivin-education
+  claim_en: Tsivin says that for the last 25-30 years the education systems of many countries have tried to unteach people
+    to think independently, and gives the Unified State Exam, built on memorising correct answers, as an example.
+  claim_ru: Цивин говорит, что последние 25-30 лет системы образования многих стран пытаются отучить человека думать самостоятельно,
+    и приводит как пример ЕГЭ, построенный на заучивании правильных ответов.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: iqdrop-tsivin
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:15
+    quote: Последние 25 – 30 лет системы образования большого количества стран пытаются разучить человека думать самостоятельно.
+    relation: supports
+  - source: self
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:15
+    quote: Ведь в ее основе – заучивание правильных ответов на перечень заранее известных вопросов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-iqdrop-krupchatnikova-eq
+  claim_en: Krupchatnikova says studies that measured children's intelligence and followed their later lives showed that high
+    IQ did not guarantee success and well-being, and that emotional intelligence (EQ) proved most important; she adds that
+    Harvard professor Daniel Goleman, author of 'Emotional Intelligence', proved that people with high EQ are more likely
+    to reach the top in almost all fields. No study is named.
+  claim_ru: 'Крупчатникова говорит, что исследования, где детям измеряли интеллект и следили за дальнейшей жизнью, показали:
+    высокий IQ не гарантирует успеха и благополучия, а важнее всего оказался эмоциональный интеллект (EQ); профессор Гарварда
+    Дэниэл Гоулман, автор «Эмоционального интеллекта», доказал, что люди с высоким EQ чаще поднимаются на вершины успеха почти
+    во всех сферах. Исследования не названы.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: iqdrop-krupchatnikova
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: iqdrop-literature-implicit
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:35
+    quote: И было доказано, что высокий уровень IQ не гарантировал успеха и благополучия в жизни.
+    relation: supports
+  - source: iqdrop-goleman
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:35
+    quote: Профессор Гарварда Дэниэл Гоулмэн, автор книги «Эмоциональный интеллект», доказал, что люди с высоким EQ с большей
+      вероятностью поднимутся на вершины успеха практически во всех сферах.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges two separate statements (unnamed studies on IQ vs life success, and Goleman proving that high EQ
+      predicts success) into one finding with two sources; split needed, not reworded here. [run-press-1001] Source check
+      2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-literature-implicit: not-checkable
+      - No work identified.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-iqdrop-banchenko-role
+  claim_en: The editors introduce Denis Banchenko as 'writer, inventor and entrepreneur'; no company, study or product of
+    his is named.
+  claim_ru: Редакция представляет Дениса Банченко как «писателя, изобретателя и предпринимателя»; ни компания, ни исследование,
+    ни продукт не названы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:21
+    quote: Писатель, изобретатель и предприниматель Денис Банченко
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-iqdrop-banchenko-mental-laziness
+  claim_en: The editors say Banchenko considers mental laziness the main problem of the current generation.
+  claim_ru: Редакция говорит, что Банченко считает главной проблемой нынешнего поколения леность ума.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:21
+    quote: считает главной проблемой нынешнего поколения леность ума
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-iqdrop-banchenko-global-dumbing-down
+  claim_en: Banchenko says that despite civilisation's constant accumulation of knowledge many individuals do not become more
+    intellectually developed, and that scientists observe a global 'dumbing down' of humanity; no study is named.
+  claim_ru: Банченко говорит, что несмотря на накопление знаний цивилизацией многие отдельные люди не становятся интеллектуально
+    развитее, а учёные наблюдают глобальное «оглупление» человечества; исследование не названо.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: iqdrop-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: iqdrop-literature-implicit
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+    quote: многие отдельно взятые люди не становятся более интеллектуально развитыми. Скорее наоборот, ученые наблюдают глобальное
+      оглупление человечества
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-literature-implicit:
+      not-checkable - No work identified.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-iqdrop-banchenko-lynn-2014
+  claim_en: Banchenko says the British psychologist Richard Lynn, who had IQ data of Americans, Europeans and Australians,
+    found that by 2014 the average IQ had fallen by almost 3 points from the 1950 level.
+  claim_ru: Банченко говорит, что британский психолог Ричард Линн, располагавший данными об IQ американцев, европейцев и австралийцев,
+    обнаружил, что к 2014 году средний IQ упал почти на 3 пункта по сравнению с 1950 годом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: iqdrop-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: iqdrop-lynn
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+    quote: Британский психолог Ричард Линн, в распоряжения которого были интеллектуальные показатели американцев, европейцев
+      и австралийцев, обнаружил, что к 2014 году средний уровень IQ упал почти на 3 пункта с уровня 1950 года.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-lynn:
+      not-checkable - Work not opened; identification unconfirmed; numbers unchecked.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-iqdrop-banchenko-2110-forecast
+  claim_en: Banchenko says that if the process continues at the present rate, humanity's IQ will fall below 84 points by 2110,
+    which would make it 'mentally mediocre'.
+  claim_ru: Банченко говорит, что если процесс продолжится нынешними темпами, к 2110 году IQ человечества опустится ниже 84
+    пунктов, что сделает его «умственно посредственным».
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: iqdrop-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: iqdrop-lynn
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+    quote: Если процесс продолжится нынешними темпами, то к 2110 году IQ человечества опустится ниже 84 пунктов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A measured average IQ of the same populations in 2050-2110 that stays above 84 or rises would show the
+    forecast wrong; a flat or rising trend in later data would too.
+  falsifiable_by_ru: Средний IQ тех же популяций в 2050-2110 годах, остающийся выше 84 или растущий, показал бы прогноз неверным;
+    плоский или растущий тренд в более поздних данных тоже.
+  alternatives_en:
+  - The fall may flatten or reverse (the Flynn effect has changed direction before); a linear extrapolation of a short trend
+    is not a law.
+  alternatives_ru:
+  - Простая экстраполяция короткого тренда не закон; падение может остановиться или развернуться (эффект Флинна менял направление).
+  assumptions_en:
+  - The 1950-2014 trend is real and continues at the same rate; IQ scales stay comparable over a century.
+  assumptions_ru:
+  - Тренд 1950-2014 реален и продолжается тем же темпом; шкалы IQ сопоставимы на протяжении века.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-lynn:
+      not-checkable - Attached to this source by the corner but not shown to come from Lynn; unchecked.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-iqdrop-banchenko-stanford-selection
+  claim_en: 'Banchenko says that Stanford University sees the cause of falling intelligence in the Darwinian law of natural
+    selection ceasing to work: people no longer fight for survival, are fed and content, and scientific and technical progress
+    has freed most of humanity from straining the brain to obtain food, clothing and shelter.'
+  claim_ru: 'Банченко говорит, что в Стэнфордском университете причину снижения интеллекта видят в том, что перестал работать
+    дарвиновский закон естественного отбора: людям не нужно бороться за выживание, они сыты и довольны, а научно-технический
+    прогресс избавил большую часть человечества от необходимости напрягать мозг ради еды, одежды и укрытия.'
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: iqdrop-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: iqdrop-stanford
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+    quote: В Стэндфордском университете причину снижения интеллекта видят в том, что перестал работать дарвиновский закон
+      естественного отбора.
+    relation: supports
+  - source: iqdrop-stanford
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+    quote: Они сыты и довольны.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A fall in IQ in populations still under strong survival pressure, or no fall in comfortable populations,
+    would show the selection explanation wrong; so would a fall too fast for genetic selection.
+  falsifiable_by_ru: Падение IQ в популяциях под сильным давлением выживания либо отсутствие падения в благополучных популяциях
+    показало бы объяснение отбором неверным; как и падение, слишком быстрое для генетического отбора.
+  alternatives_en:
+  - Environmental causes (education, nutrition, gadgets, reading) can explain a fall within a few decades, which natural selection
+    cannot.
+  alternatives_ru:
+  - Средовые причины (образование, питание, гаджеты, чтение) объясняют падение за несколько десятилетий, чего отбор объяснить
+    не может.
+  assumptions_en:
+  - IQ is heritable enough for relaxed selection to change the mean; the Stanford explanation is accurately retold.
+  assumptions_ru:
+  - IQ достаточно наследуем, чтобы ослабленный отбор менял среднее; объяснение Стэнфорда пересказано точно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-stanford:
+      partly - Only if the Crabtree essays are the intended work (unconfirmed). Then: the abstract says abilities are being
+      lost through accumulating mutations; relaxed selection is part of the mechanism per the press release, but the essay
+      is speculative opinion and the claim is stated more flatly as an ... See f-cc-iqdrop-banchenko-stanford-selection. |
+      source iqdrop-stanford: not-checkable - The press release read does not say people are fed or content; the full text
+      was not opened, so absence is not established.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-cc-iqdrop-banchenko-stanford-selection
+  claim_en: 'Source check (partly; the work is not confirmed): if the ''Stanford'' source is G. R. Crabtree''s essay ''Our
+    fragile intellect'' (Trends in Genetics, 2013; probable only), its abstract says humans are losing intellectual abilities
+    through accumulating mutations; weaker selection is named only in a press release, and the essay is a speculative opinion
+    piece, not a finding of the university.'
+  claim_ru: 'Проверка источника (частично; работа не подтверждена): если источник «Стэнфорда» — эссе Дж. Р. Крэбтри «Our fragile
+    intellect» (Trends in Genetics, 2013; лишь вероятно), его аннотация говорит о потере интеллектуальных способностей из-за
+    накопления мутаций; ослабление отбора названо только в пресс-релизе, а эссе — умозрительное мнение, а не вывод университета.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (abstract only); checks finding f-iqdrop-banchenko-stanford-selection against iqdrop-stanford.
+    Locator in the source: Part II abstract, Crossref/Europe PMC PMID 23153597; mechanism wording (weakened selection) from
+    ScienceDaily press release 2012-11-12 (secondary, not the paper).'
+  scope_ru: 'Источник открыт 2026-12-11 (только аннотация); вывод f-iqdrop-banchenko-stanford-selection сверен с iqdrop-stanford.
+    Место в источнике: Part II abstract, Crossref/Europe PMC PMID 23153597; mechanism wording (weakened selection) from ScienceDaily
+    press release 2012-11-12 (secondary, not the paper).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+    quote: В Стэндфордском университете причину снижения интеллекта видят в том, что перестал работать дарвиновский закон
+      естественного отбора.
+    relation: supports
+  - source: iqdrop-stanford
+    locator: Part II abstract, Crossref/Europe PMC PMID 23153597; mechanism wording (weakened selection) from ScienceDaily
+      press release 2012-11-12 (secondary, not the paper)
+    quote: Analysis of human mutation rates and the number of genes required for human intellectual and emotional fitness
+      indicates that we are almost certainly losing these abilities.
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-28.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: 'Banchenko says that Stanford University sees the cause of falling intelligence in the Darwinian law
+      of natural selection ceasing to work: people no longer fight for survival, are fed and content, and scientific and technical
+      progress has freed most of humanity from straining the brain to obtain food, clothing and shelter.'
+    repo_statement_ru: 'Банченко говорит, что в Стэнфордском университете причину снижения интеллекта видят в том, что перестал
+      работать дарвиновский закон естественного отбора: людям не нужно бороться за выживание, они сыты и довольны, а научно-технический
+      прогресс избавил большую часть человечества от необходимости напрягать мозг ради еды, одежды и укрытия.'
+    external_value: Analysis of human mutation rates and the number of genes required for human intellectual and emotional
+      fitness indicates that we are almost certainly losing these abilities.
+    result: partly
+    difference: [strength, scope, wrong-work]
+    ratio: null
+- id: f-iqdrop-banchenko-erlangen-holiday
+  claim_en: Banchenko says he agrees with German scientists who link the fall in IQ to people resting too much, and quotes
+    results of researchers of the University of Erlangen that only two weeks spent lazily by the sea can lower IQ by 20 points
+    through partial atrophy of frontal-lobe cells; no study is named.
+  claim_ru: 'Банченко говорит, что согласен с немецкими учёными, связывающими снижение IQ с тем, что люди слишком много отдыхают,
+    и приводит результаты исследователей Университета Эрлангена: всего две недели лени у моря способны снизить IQ на 20 пунктов
+    из-за частичной атрофии клеток лобных долей; исследование не названо.'
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: iqdrop-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: iqdrop-erlangen
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:25
+    quote: Согласен Денис Банченко и с выводами немецких ученых, которые считают, что снижение IQ связано с тем, что люди
+      стали слишком много отдыхать
+    relation: supports
+  - source: iqdrop-erlangen
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:27
+    quote: всего две недели, лениво проведенные у моря в праздной неге, способны снизить IQ сразу на 20 пунктов за счет частичной
+      атрофии клеток лобных долей мозга
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A controlled study in which two weeks of leisure do not lower IQ or do not shrink frontal-lobe cells
+    would show the claim wrong; failing to find any Erlangen study would show the retelling unsupported.
+  falsifiable_by_ru: Контролируемое исследование, где две недели отдыха не снижают IQ и не уменьшают клетки лобных долей,
+    показало бы утверждение неверным; отсутствие такого исследования в Эрлангене показало бы пересказ необоснованным.
+  alternatives_en:
+  - The effect, if any, may be a short-term test performance change, not atrophy; the study may not exist as retold.
+  alternatives_ru:
+  - Эффект, если он есть, может быть кратковременным изменением результата теста, а не атрофией; исследование может не существовать
+    в пересказанном виде.
+  assumptions_en:
+  - The Erlangen result exists and says what Banchenko says; a 20-point drop is a measured IQ change.
+  assumptions_ru:
+  - Результат Эрлангена существует и говорит то, что говорит Банченко; падение на 20 пунктов измерено как изменение IQ.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source iqdrop-erlangen: not-checkable - No primary study found; searches suggest the numbers and the atrophy mechanism are not documented in a peer-reviewed source. Not a verdict of contradiction. | [run-press-spot-1219] D6 spot check 2026-12-19 (independent reviewer, Opus class): partly, difference strength. evidence_level lowered E1 to E0: no study is named and none was found (iqdrop-erlangen unresolved), so no document is shown. Quote and claim text are supported.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-iqdrop-banchenko-holidays-worsen
+  claim_en: Banchenko says numerous holidays, which workers turn into additional vacations, aggravate the situation.
+  claim_ru: Банченко говорит, что ситуацию усугубляют многочисленные праздники, которые работающие превращают в дополнительные
+    отпуска.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: iqdrop-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:27
+    quote: Усугубляют ситуацию и многочисленные праздники, которые труженики превращают в дополнительные отпуска.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-iqdrop-iq-drop-size-inconsistent
+  claim_en: 'The piece gives very different sizes of the IQ fall: about 10 points between 1990 and now (Akhundov, line 11),
+    almost 3 points between 1950 and 2014 (Banchenko, line 23), and 20 points in two weeks of idleness (line 27); the editors
+    do not reconcile them.'
+  claim_ru: 'Материал даёт очень разные размеры снижения IQ: около 10 пунктов с 1990 года до сегодня (Ахундов, строка 11),
+    почти 3 пункта с 1950 по 2014 год (Банченко, строка 23) и 20 пунктов за две недели безделья (строка 27); редакция их не
+    согласует.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:11
+    quote: в 1990 году средний IQ составлял около 100 баллов
+    relation: qualifies
+  - source: self
+    locator: press-mentions/why-does-the-intelligence-iq-level-decrease/article.ru.md:23
+    quote: к 2014 году средний уровень IQ упал почти на 3 пункта с уровня 1950 года
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim adds a third figure (20 points in two weeks, line 27) that has no quote, compares an individual short-term
+      effect with population trends, and asserts the editors do not reconcile them; the quotes shown do not carry the whole
+      claim.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502

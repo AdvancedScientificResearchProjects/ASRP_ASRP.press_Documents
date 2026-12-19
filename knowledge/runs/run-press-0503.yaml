@@ -1,0 +1,16 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0503
+date: '2026-12-09'
+corner: press
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming
+  sha256: null
+outputs:
+- path: knowledge/findings/will-brainwave-synchronization-allow-for-shared-dreaming.yaml
+  sha256: null
+counts:
+  findings: 14
+notes: Writer run; the model is not recorded in `origin`.

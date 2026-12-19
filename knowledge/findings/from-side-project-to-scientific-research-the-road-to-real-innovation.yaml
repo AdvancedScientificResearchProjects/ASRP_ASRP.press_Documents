@@ -1,0 +1,810 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-tp-pet-byline
+  claim_en: The author line names Mikhail Kapustin as CTO representing ASRP and spells ASRP as Advanced Scientific Research
+    Projects & Association of Sleep Research Projects.
+  claim_ru: В подписи автором назван Капустин Михаил, CTO, представляющий компанию ASRP; ASRP расшифрована как Advanced Scientific
+    Research Projects & Association of Sleep Research Projects.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:25
+    quote: CTO представляющий компанию ASRP
+    relation: supports
+  - source: self
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:25
+    quote: Advanced Scientific Research Projects & Association of Sleep Research Projects
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-study-title
+  claim_en: 'The article names the study it is about: application of the Banchenko Dream Synchronization Mnemonics Method
+    for joint synchronisation of dream elements (including lucid dreams) within the Blokhin Dream Network Concept, with analysis
+    by the Kapustin Dream Match Search AI Model, and links it on OSF.'
+  claim_ru: 'Статья называет исследование: применение мнемонического метода синхронизации снов Банченко для совместной синхронизации
+    элементов снов (включая осознанные) в рамках концепции сетей снов Блохина с анализом ИИ-моделью поиска совпадений снов
+    Капустина; дана ссылка на OSF.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tp-osf-study
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:13
+    quote: Banchenko Dream Synchronization Mnemonics Method
+    relation: supports
+  - source: tp-osf-study
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:13
+    quote: Kapustin Dream Match Search AI Model
+    relation: supports
+  - source: tp-blokhin-concept
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:13
+    quote: Blokhin Dream Network Concept
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-origin-pet
+  claim_en: The author says the idea began as a pet project and grew into a scientific study with surprising results.
+  claim_ru: Автор говорит, что идея началась как пет-проект и переросла в научное исследование с удивительными результатами.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tp-osf-study
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:13
+    quote: началась как пет-проект, но в конечном итоге переросло в научное исследование с удивительными результатами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-founders-aim
+  claim_en: The author says the project founders decided to study sleep and the possibility of synchronising dreams between
+    different people.
+  claim_ru: Автор говорит, что основатели проекта решили исследовать сон и возможность синхронизации сновидений между разными
+    людьми.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tp-osf-study
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:37
+    quote: Основатели проекта решили исследовать сон и возможность синхронизации сновидений между разными людьми
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-hypothesis-memes
+  claim_en: The article states the hypothesis that using meme and tag-meme theory together with mechanisms of brain-rhythm
+    synchronisation can lead to synchronised dreams in participants, including lucid dreams.
+  claim_ru: 'Статья формулирует гипотезу: использование теории мемов и тег-мемов вместе с механизмами синхронизации ритмов
+    мозга может привести к синхронизации снов у участников, включая осознанные сновидения.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tp-meme-theory
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:43
+    quote: использование теории мемов и тег-мемов
+    relation: supports
+  - source: tp-literature-implicit
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:43
+    quote: механизмами синхронизации ритмов мозга
+    relation: supports
+  - source: tp-osf-study
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:43
+    quote: может привести к синхронизации сновидений у участников, включая случаи осознанных сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A trial combining meme-based tasks with brain-rhythm synchronisation that yields no more shared dream
+    elements than the same group without the combination would show the hypothesis false.
+  falsifiable_by_ru: Испытание, где сочетание мем-заданий и синхронизации ритмов мозга не даёт больше общих элементов снов,
+    чем та же группа без сочетания, показало бы гипотезу ложной.
+  alternatives_en:
+  - Shared elements come from group attention to the same material, with no role for brain-rhythm synchronisation.
+  - Tag-memes are not defined, so the hypothesis may not be testable as stated.
+  alternatives_ru:
+  - Общие элементы возникают из-за внимания группы к одному материалу, без роли синхронизации ритмов мозга.
+  - Тег-мемы не определены, поэтому гипотеза может быть непроверяемой в таком виде.
+  assumptions_en:
+  - A meme theory and tag-memes exist and can be operationalised.
+  - Brain rhythms can be synchronised between people by shared activity.
+  assumptions_ru:
+  - Теория мемов и тег-мемы существуют и могут быть операционализированы.
+  - Ритмы мозга людей можно синхронизировать общей деятельностью.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source tp-literature-implicit:
+      not-checkable - This is the authors'' own hypothesis; no literature is named that could be tested for support. | source
+      tp-meme-theory: not-checkable - No work found that defines tag-memes or links memes to dream synchronisation; the claim
+      is a stated hypothesis of the article''s subjects, not a cited finding.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-hypothesis-eccentric
+  claim_en: The author calls the hypothesis ambiguous and even eccentric.
+  claim_ru: Автор называет гипотезу неоднозначной и даже эксцентричной.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:43
+    quote: Их гипотеза была неоднозначной и даже эксцентричной
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-model-built
+  claim_en: The article says the researchers developed a new AI-based computer model, the Kapustin Dream Match Search AI Model,
+    to identify matches between dreams, and calls it a key element of the study.
+  claim_ru: Статья говорит, что исследователи разработали новую компьютерную модель на основе ИИ, Kapustin Dream Match Search
+    AI Model, для выявления соответствий между снами, и называет её ключевым элементом исследования.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tp-kapustin-model
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:61
+    quote: для идентификации соответствий между снами на основе искусственного интеллекта
+    relation: supports
+  - source: tp-kapustin-model
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:61
+    quote: Эта модель стала ключевым элементом их исследования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-model-earlier-article
+  claim_en: The article refers readers to an earlier tproger article for how the model works.
+  claim_ru: Статья отсылает читателей к более ранней статье tproger о принципе работы модели.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tp-ai-article
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:67
+    quote: можно ознакомиться с ранее опубликованной статьей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-hypothesis-one
+  claim_en: 'Hypothesis one, undirected: synchronising dreams through shared synchronous actions and neural processes leads
+    to a higher similarity of individual dream content than random coincidence.'
+  claim_ru: 'Гипотеза первая, ненаправленная: синхронизация снов через общие синхронные действия и нейропроцессы приведёт
+    к более высокой схожести содержания индивидуальных снов по сравнению со случайными совпадениями.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tp-osf-study
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:85
+    quote: синхронизация сновидений через общие синхронные действия и нейропроцессы приведет к более высокой степени схожести
+      в содержании индивидуальных снов по сравнению с случайными совпадениями
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled test in which dreams of synchronised participants are no more similar than dreams of matched
+    unsynchronised participants or random pairings would show the hypothesis false.
+  falsifiable_by_ru: Контролируемая проверка, в которой сны синхронизированных участников не более похожи, чем сны несинхронизированных
+    или случайных пар, показала бы гипотезу ложной.
+  alternatives_en:
+  - Similarity comes from shared daily context (same films, texts, chats), not from synchronisation of brain processes.
+  - Common dream themes are frequent anyway, so similarity by chance is high.
+  alternatives_ru:
+  - Сходство вызвано общим дневным контекстом (те же фильмы, тексты, чаты), а не синхронизацией процессов мозга.
+  - Общие темы снов часто встречаются и без синхронизации, поэтому случайное сходство велико.
+  assumptions_en:
+  - Dream content can be coded and compared between people.
+  - Participants really did the shared synchronous actions.
+  assumptions_ru:
+  - Содержание снов можно закодировать и сравнивать между людьми.
+  - Участники действительно выполняли общие синхронные действия.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-hypothesis-two
+  claim_en: 'Hypothesis two: dreams with synchronised content show more interrelated themes, symbols and experiences between
+    participants, indicating interconnection above random patterns.'
+  claim_ru: 'Гипотеза вторая: сны с синхронизированным содержанием покажут больше взаимосвязанных тем, символов и переживаний
+    между участниками, что указывает на взаимосвязь выше случайных паттернов.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tp-osf-study
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:91
+    quote: сон с синхронизированным содержанием будет демонстрировать более высокое количество взаимосвязанных тем, символов
+      и переживаний между участниками
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-method
+  claim_en: The article says participants were subjected to synchronous actions and their dreams were analysed daily; it gives
+    no number of participants, duration, control group or statistics.
+  claim_ru: Статья говорит, что участники выполняли синхронные действия, а их сны ежедневно анализировались; число участников,
+    срок, контрольная группа и статистика не названы.
+  type: observation
+  polarity: positive
+  scope_en: No sample size, duration, control or statistics are stated in the article.
+  scope_ru: Число участников, срок, контроль и статистика в статье не указаны.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tp-osf-study
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:103
+    quote: Участники были подвергнуты синхронным действиям, а их сновидения ежедневно анализировались
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-result-one
+  claim_en: 'The article says the first, undirected hypothesis was confirmed: dreams really synchronised between participants,
+    including lucid dreams. No numbers are given.'
+  claim_ru: 'Статья говорит, что первая ненаправленная гипотеза подтвердилась: сны действительно синхронизировались между
+    участниками, включая осознанные. Чисел не приводится.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tp-osf-study
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:103
+    quote: Первая не направленная гипотеза подтвердилась
+    relation: supports
+  - source: tp-osf-study
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:103
+    quote: сон действительно синхронизировался между участниками, включая случаи осознанных сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-result-accuracy
+  claim_en: The article says that when the model was applied to synchronised dreams it showed a statistically significant
+    increase in accuracy, and calls this the real discovery; no figure, test or p-value is given.
+  claim_ru: Статья говорит, что при применении модели к синхронизированным снам она показала статистически значимое увеличение
+    точности, и называет это настоящим открытием; цифр, критерия и p-значения нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tp-osf-study
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:109
+    quote: Но настоящим открытием стала вторая гипотеза
+    relation: supports
+  - source: tp-kapustin-model
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:109
+    quote: она продемонстрировала статистически значимое увеличение точности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-result-ai-recognises
+  claim_en: The article concludes that AI can recognise matches between dreams with high accuracy, opening new possibilities
+    for studying dreams.
+  claim_ru: Статья делает вывод, что ИИ способен распознавать совпадения между снами с высокой точностью, открывая новые возможности
+    для изучения снов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tp-kapustin-model
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:109
+    quote: искусственный интеллект способен распознавать совпадения между снами с высокой точностью
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-pet-lesson
+  claim_en: 'The author says the example shows the importance of pet projects and startups for programmers: small ideas can
+    grow into scientific research and innovation.'
+  claim_ru: 'Автор говорит, что пример показывает важность пет-проектов и стартапов для программистов: маленькие идеи могут
+    перерасти в научные исследования и инновации.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:115
+    quote: подчеркивает важность пет-проектов и стартапов для программистов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'none - normative: the record would be wrong only if the article does not give this statement'
+  falsifiable_by_ru: 'нет - нормативное утверждение: запись была бы неверной, только если статья не содержит этого утверждения'
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-programmers-discoveries
+  claim_en: The author claims programmers driven by scientific curiosity can make revolutionary discoveries even starting
+    from the most modest ideas.
+  claim_ru: Автор утверждает, что программисты, увлечённые наукой, могут сделать революционные открытия, начиная даже с самых
+    скромных идей.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:115
+    quote: могут сделать революционные открытия, даже начиная с самых скромных идей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-conclusion-discovery
+  claim_en: The conclusion calls the study a scientific discovery with potential for further research in dreams and AI.
+  claim_ru: В выводах исследование названо научным открытием с потенциалом для дальнейших исследований в области снов и ИИ.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:127
+    quote: превратилось из необычного пет-проекта в научное открытие с потенциалом для дальнейших исследований в области сновидений
+      и искусственного интеллекта
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'none - normative: the record would be wrong only if the article does not give this statement'
+  falsifiable_by_ru: 'нет - нормативное утверждение: запись была бы неверной, только если статья не содержит этого утверждения'
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-tp-pet-no-limit
+  claim_en: The author says there is no limit to what can be achieved when one is passionate and interested.
+  claim_ru: Автор говорит, что нет предела тому, что можно достичь, когда вам увлечённо и интересно.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.ru.md:133
+    quote: Нет предела тому, что можно достичь
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501

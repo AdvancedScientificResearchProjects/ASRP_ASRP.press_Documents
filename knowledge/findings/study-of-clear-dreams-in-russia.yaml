@@ -1,0 +1,282 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-aif-ldru-trigger
+  claim_en: The piece says that after the outlet published its earlier article, issue 46 of 17 November 2021, a study of lucid
+    dreaming was planned in Russia; it reports a plan, not results.
+  claim_ru: Материал говорит, что после выхода прежней статьи издания (№46 от 17 ноября 2021) в России запланировали изучение
+    осознанных снов; сообщается о плане, не о результатах.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ldru-keys-article
+    locator: press-mentions/study-of-clear-dreams-in-russia/article.ru.md:3
+    quote: №46 еженедельника «Аргументы и Факты- Самара» от 17 ноября 2021 года
+    relation: supports
+  - source: ldru-keys-article
+    locator: press-mentions/study-of-clear-dreams-in-russia/article.ru.md:3
+    quote: в нашей стране запланировали изучение феномена осознанных сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source ldru-keys-article:
+      not-checkable - Earlier article not found online and not opened; the article under review cites it only as a trigger,
+      so it cannot be compared.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-aif-ldru-agreement
+  claim_en: The editor says the Institute of Higher Nervous Activity and Neurophysiology of the RAS, through the head of its
+    laboratory of sleep and wakefulness neurobiology Vladimir Dorokhov, and the lucid-dream researcher Denis Banchenko agreed
+    to carry out a joint scientific experiment.
+  claim_ru: Редакция говорит, что Институт высшей нервной деятельности и нейрофизиологии РАН в лице заведующего лабораторией
+    нейробиологии сна и бодрствования Владимира Дорохова и исследователь осознанных сновидений Денис Банченко договорились
+    о совместном научном эксперименте.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/study-of-clear-dreams-in-russia/article.ru.md:5
+    quote: Институт высшей нервной деятельности и нейрофизиологии РАН в лице заведующего лабораторией нейробиологии сна и
+      бодрствования
+    relation: supports
+  - source: self
+    locator: press-mentions/study-of-clear-dreams-in-russia/article.ru.md:5
+    quote: договорились о проведении совместного научного эксперимента
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-aif-ldru-banchenko-role
+  claim_en: The editor calls Banchenko a lucid-dream researcher in line 5 and an enthusiast in line 7.
+  claim_ru: Редакция называет Банченко исследователем осознанных сновидений (строка 5) и энтузиастом (строка 7).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/study-of-clear-dreams-in-russia/article.ru.md:5
+    quote: исследователя осознанных сновидений
+    relation: supports
+  - source: self
+    locator: press-mentions/study-of-clear-dreams-in-russia/article.ru.md:7
+    quote: Как пояснил энтузиаст
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-aif-ldru-publication-plan
+  claim_en: Banchenko says the spending includes preparing and writing articles with the results and discoveries for a scientific
+    peer-reviewed journal; no journal is named.
+  claim_ru: Банченко говорит, что расходы включают подготовку и написание статей с результатами и открытиями для научного
+    рецензируемого издания; издание не названо.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ldru-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/study-of-clear-dreams-in-russia/article.ru.md:7
+    quote: подготовку и написание статей с результатами проделанной работы и полученными открытиями для научного рецензируемого
+      издания
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-aif-ldru-inception-tease
+  claim_en: Banchenko says that soon we will learn whether it is realistic to bring to life the technologies shown in the
+    Hollywood film Inception; the editor adds that he added intrigue.
+  claim_ru: Банченко говорит, что скоро мы узнаем, реально ли воплотить в жизнь технологии из голливудского фильма «Начало»;
+    редакция отмечает, что он добавил интриги.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ldru-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ldru-inception
+    locator: press-mentions/study-of-clear-dreams-in-russia/article.ru.md:7
+    quote: реально ли воплотить в жизнь технологии, отраженные в голливудском
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-aif-ldru-nft-release
+  claim_en: The editor says the release of an NFT token will be timed to the start of the study and describes it as a unique
+    data container that moves on the blockchain between users addresses; no purpose, price or link to funding is stated.
+  claim_ru: Редакция говорит, что к старту исследования будет приурочен выпуск NFT-токена, и описывает его как уникальный
+    контейнер данных, перемещающийся по блокчейну между адресами пользователей; назначение, цена и связь с финансированием
+    не названы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ldru-nft-token
+    locator: press-mentions/study-of-clear-dreams-in-russia/article.ru.md:9
+    quote: будет приурочен выпуск
+    relation: supports
+  - source: ldru-nft-token
+    locator: press-mentions/study-of-clear-dreams-in-russia/article.ru.md:9
+    quote: уникальный контейнер данных, который перемещается по блокчейну между адресами пользователей сети
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source ldru-nft-token:
+      not-checkable - The article''s claim concerns a planned release; the linked page is gone or never existed at this address,
+      so it neither shows nor contradicts the claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501

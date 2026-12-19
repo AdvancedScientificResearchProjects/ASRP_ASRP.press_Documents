@@ -1,0 +1,86 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-asrpmedia-lucid-dreaming-987c-definition
+  claim_en: The description says lucid dreaming is a unique state of consciousness that combines elements of sleep and waking.
+  claim_ru: Описание говорит, что осознанные сновидения — уникальное состояние сознания, сочетающее элементы сна и бодрствования.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/asrpmedia-lucid-dreaming-induction-video/README.md:12
+    quote: Осознанные сновидения (lucid dreaming) представляют собой уникальное состояние сознания, сочетающее элементы сна
+      и бодрствования.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-asrpmedia-lucid-dreaming-987c-potential
+  claim_en: The description says interest in lucid dreams comes from their potential in psychotherapy, creativity and the
+    study of cognitive processes; no study is named.
+  claim_ru: Описание говорит, что интерес к осознанным сновидениям вызван их потенциалом в психотерапии, творчестве и исследовании
+    когнитивных процессов; исследование не названо.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/asrpmedia-lucid-dreaming-induction-video/README.md:12
+    quote: Интерес к ним обусловлен их потенциалом в психотерапии, творчестве и исследовании когнитивных процессов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

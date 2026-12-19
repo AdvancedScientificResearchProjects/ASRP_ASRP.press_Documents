@@ -1,0 +1,36 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-1101
+date: '2026-12-14'
+corner: press
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: link-only-entry/1.0 (SCIENTIFIC_LITERATURE_SCOUT as archive editor and corner writer; drafts from browser reading of 2026-12-14, independent checks check-0, check-1, check-2)
+inputs:
+- path: run/mentions/press-drafts/<slug>/meta.yaml
+  sha256: null
+- path: run/mentions/press-drafts/check-0.json
+  sha256: null
+- path: run/mentions/press-drafts/check-1.json
+  sha256: null
+- path: run/mentions/press-drafts/check-2.json
+  sha256: null
+outputs:
+- path: press-mentions/<slug>/meta.yaml
+  sha256: null
+- path: press-mentions/<slug>/README.md
+  sha256: null
+- path: knowledge/documents
+  sha256: null
+- path: knowledge/findings
+  sha256: null
+- path: knowledge/sources.yaml
+  sha256: null
+counts:
+  documents: 27
+  findings: 53
+  sources: 4
+  record_status_stated: 28
+  record_status_open: 25
+  skipped_drafts: 3
+notes: 'Link-only entries for 27 drafts judged pass, pass-metadata-only or unconfirmed by the independent checkers. Each entry has meta.yaml and README.md (title, date, outlet, links, lead of at most 300 characters and kept quotes); no third-party full text is stored. Checker fixes applied: rejected quotes dropped (Cyprus lecture, CAMERTON), lecture quote replaced by the description phrase naming Banchenko, lead dropped where not found on the page (journal annotation) or equal to the title (DecorNews), date of the Brain and Nerves paper corrected to 2023-03-24, the issue year used where no day is printed, five unconfirmed drafts set to source_confidence unverified. Skipped: on-the-money-swings-mospravda-pdf (fail: 404, no archive copy, no quotes), blockjam-2025-top-ai-web3-projects-built-on-theta (the page does not mention ASRP, no quotes; checker says not to publish as a mention), denis-banchenko-interview-with-a-mystic (page cannot be opened, no lead, quotes or date, ASRP mention not established). Writer records are stated or open only, semantic verification pending.'

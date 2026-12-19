@@ -1,0 +1,50 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-asrpmedia-lucid-dreaming-induction-video
+  title_en: '#ASRPmedia Lucid Dreams, Induction Methods, Effectiveness, Recommendations (video)'
+  title_ru: '#ASRPmedia Осознанные сновидения, методы индукции, эффективность применения рекомендации.'
+  genre: interview
+  topic: youtube-asrpmedia
+  outlet: youtube.com — канал ASRPmedia
+  published: '2025-02-05'
+  url: https://www.youtube.com/watch?v=MoAdXQxly0k
+  byline_asrp: 'yes'
+  asrp_role_en: The text is written by ASRP's own channel; no speaker is named in the quoted description. Not an independent
+    mention.
+  asrp_role_ru: Текст написан собственным каналом ASRP; в цитируемом описании говорящий не назван. Не независимое упоминание.
+  thesis_en: An ASRPmedia video description introduces lucid dreaming as a state that mixes sleep and waking and says interest
+    in it comes from its potential in psychotherapy, creativity and cognitive research.
+  thesis_ru: Описание видео ASRPmedia представляет осознанные сновидения как состояние на стыке сна и бодрствования и говорит,
+    что интерес к ним связан с потенциалом в психотерапии, творчестве и исследовании познания.
+  rests_on:
+  - finding: f-pm-asrpmedia-lucid-dreaming-987c-definition
+    relation: supports
+  - finding: f-pm-asrpmedia-lucid-dreaming-987c-potential
+    relation: supports
+  source_base_en: The description names no source for the claimed potential in psychotherapy, creativity and cognitive research.
+  source_base_ru: Описание не называет источника заявленного потенциала в психотерапии, творчестве и исследовании познания.
+  author_en: ASRPmedia (channel)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets
+    relation: related
+    note_en: The page points to the text version of the interview (ASRP.media, 2026-03 entry); the quoted description is the
+      same text as that page's lead start.
+    note_ru: Страница указывает на текстовую версию интервью; цитируемое описание совпадает с началом лида той страницы.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Who speaks in the video is not stated in the quoted description.
+  open_questions_ru:
+  - Кто говорит в видео, в цитируемом описании не сказано.
+  path: press-mentions/asrpmedia-lucid-dreaming-induction-video
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

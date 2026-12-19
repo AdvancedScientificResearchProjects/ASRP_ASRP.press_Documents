@@ -1,0 +1,1445 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-geneticfood-life-expectancy-not-enough
+  claim_en: The article says average life expectancy of 50 years (Russia), 70 (Europe) or 80 (Japan) is not enough, and that
+    human effectiveness drops sharply after 30.
+  claim_ru: Статья говорит, что средней продолжительности жизни в 50 лет (Россия), 70 (Европа) или 80 (Япония) недостаточно,
+    а эффективность человека резко снижается после 30.
+  type: opinion
+  polarity: positive
+  scope_en: Numbers given without source.
+  scope_ru: Числа даны без источника.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:3
+    quote: средней продолжительности жизни в 50 лет, как в России, 70 лет, как в Европе, или 80 лет, как в Японии, недостаточно
+    relation: supports
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:3
+    quote: наша эффективность уже после 30 лет начинает резко снижаться
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-who-death-figures
+  claim_en: The article says that, by WHO data, of 56.9 million deaths worldwide more than half (54%) were caused by seven
+    causes, and lists ischaemic heart disease and stroke at 15.2 million, COPD 3.0 million, lung cancer 1.7 million and diabetes
+    1.6 million.
+  claim_ru: Статья говорит, что по данным ВОЗ из 56,9 млн смертей в мире более половины (54%) вызваны семью причинами, и перечисляет
+    ишемическую болезнь сердца и инсульт — 15,2 млн, ХОБЛ — 3,0 млн, рак лёгких — 1,7 млн, диабет — 1,6 млн.
+  type: observation
+  polarity: positive
+  scope_en: No report title or year; figures not checked against WHO.
+  scope_ru: Название отчёта и год не указаны; цифры с данными ВОЗ не сверены.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: who-causes-of-death-statistics
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    quote: из 56,9 млн случаев смерти во всём мире более половины (54%) были вызваны
+    relation: supports
+  - source: who-causes-of-death-statistics
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    quote: ишемическая болезнь сердца и инсульт, в общей сложности 15,2 млн
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source who-causes-of-death-statistics:
+      partly - Numbers match, but WHO says "top 10 causes", the article says seven. The article omits the year (2016). Figures
+      are superseded on the live WHO page (2023, 61 million). See f-cc-geneticfood-who-death-figures. | source who-causes-of-death-statistics:
+      supported - Numbers match 2016 edition. The article''s parenthetical links to lifestyle factors (diet and water quality,
+      air quality, physical activity) do not appear in this fact sheet (searched the page text for water, air quality, physical,
+      diet: 0 hits); they are the article''s own addition. Also the ... See f-cc-geneticfood-who-death-figures-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-cc-geneticfood-who-death-figures
+  claim_en: 'Source check (partly): the WHO fact sheet ''The top 10 causes of death'' (2016 data, archived 2018 edition) gives
+    56.9 million deaths and 54%, but for the top 10 causes, not seven; the article omits the year, and the live WHO page now
+    shows 2023 data.'
+  claim_ru: 'Проверка источника (частично): информационный бюллетень ВОЗ «The top 10 causes of death» (данные 2016 года, архивная
+    версия 2018) даёт 56,9 млн смертей и 54%, но для десяти ведущих причин, а не семи; статья не называет год, а живая страница
+    ВОЗ теперь показывает данные 2023 года.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-geneticfood-who-death-figures against who-causes-of-death-statistics.
+    Locator in the source: archived WHO fact sheet 2018-06-01, opening paragraph.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-geneticfood-who-death-figures сверен с who-causes-of-death-statistics.
+    Место в источнике: archived WHO fact sheet 2018-06-01, opening paragraph.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    quote: из 56,9 млн случаев смерти во всём мире более половины (54%) были вызваны
+    relation: supports
+  - source: who-causes-of-death-statistics
+    locator: archived WHO fact sheet 2018-06-01, opening paragraph
+    quote: Of the 56.9 million deaths worldwide in 2016, more than half (54%) were due to the top 10 causes.
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-30.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: The article says that, by WHO data, of 56.9 million deaths worldwide more than half (54%) were caused
+      by seven causes, and lists ischaemic heart disease and stroke at 15.2 million, COPD 3.0 million, lung cancer 1.7 million
+      and diabetes 1.6 million.
+    repo_statement_ru: Статья говорит, что по данным ВОЗ из 56,9 млн смертей в мире более половины (54%) вызваны семью причинами,
+      и перечисляет ишемическую болезнь сердца и инсульт — 15,2 млн, ХОБЛ — 3,0 млн, рак лёгких — 1,7 млн, диабет — 1,6 млн.
+    external_value: Of the 56.9 million deaths worldwide in 2016, more than half (54%) were due to the top 10 causes.
+    result: partly
+    difference: [number, missing-caveat]
+    ratio: null
+- id: f-cc-geneticfood-who-death-figures-2
+  claim_en: 'Source check (supported): the same WHO fact sheet gives 15.2 million deaths from ischaemic heart disease and
+    stroke, 3.0 million from COPD, 1.7 million from lung cancer and 1.6 million from diabetes in 2016; the article''s links
+    to diet, water, air and physical activity are not in the fact sheet and are its own addition.'
+  claim_ru: 'Проверка источника (подтверждено): тот же бюллетень ВОЗ даёт за 2016 год 15,2 млн смертей от ишемической болезни
+    сердца и инсульта, 3,0 млн от ХОБЛ, 1,7 млн от рака лёгких и 1,6 млн от диабета; связей с питанием, водой, воздухом и
+    физической активностью в бюллетене нет — это добавление статьи.'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-geneticfood-who-death-figures against who-causes-of-death-statistics.
+    Locator in the source: archived WHO fact sheet 2018-06-01, opening paragraph; next paragraph gives COPD 3.0 million, lung
+    cancer 1.7 million, diabetes 1.6 million.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-geneticfood-who-death-figures сверен с who-causes-of-death-statistics.
+    Место в источнике: archived WHO fact sheet 2018-06-01, opening paragraph; next paragraph gives COPD 3.0 million, lung
+    cancer 1.7 million, diabetes 1.6 million.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    quote: из 56,9 млн случаев смерти во всём мире более половины (54%) были вызваны
+    relation: supports
+  - source: who-causes-of-death-statistics
+    locator: archived WHO fact sheet 2018-06-01, opening paragraph; next paragraph gives COPD 3.0 million, lung cancer 1.7
+      million, diabetes 1.6 million
+    quote: Ischaemic heart disease and stroke are the world's biggest killers, accounting for a combined 15.2 million deaths
+      in 2016.
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (supported) re-opened and passed by the verifier of the reading (run/deep/verify/src-30.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: The article says that, by WHO data, of 56.9 million deaths worldwide more than half (54%) were caused
+      by seven causes, and lists ischaemic heart disease and stroke at 15.2 million, COPD 3.0 million, lung cancer 1.7 million
+      and diabetes 1.6 million.
+    repo_statement_ru: Статья говорит, что по данным ВОЗ из 56,9 млн смертей в мире более половины (54%) вызваны семью причинами,
+      и перечисляет ишемическую болезнь сердца и инсульт — 15,2 млн, ХОБЛ — 3,0 млн, рак лёгких — 1,7 млн, диабет — 1,6 млн.
+    external_value: Ischaemic heart disease and stroke are the world's biggest killers, accounting for a combined 15.2 million
+      deaths in 2016.
+    result: consistent
+    ratio: null
+- id: f-geneticfood-inconsistency-seven-three-four
+  claim_en: The same sentence says the deaths were caused by 'seven causes', calls them 'the top three', and then lists only
+    four causes (summing to 21.5 million, not 54% of 56.9 million).
+  claim_ru: В одном и том же предложении сказано, что смерти вызваны «семью причинами», названы «тройкой лидеров», а перечислены
+    лишь четыре причины (в сумме 21,5 млн, а не 54% от 56,9 млн).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: 'Arithmetic: 15.2 + 3.0 + 1.7 + 1.6 = 21.5 million.'
+  scope_ru: 'Арифметика: 15,2 + 3,0 + 1,7 + 1,6 = 21,5 млн.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    quote: следующими семью причинами (тройка лидеров)
+    relation: supports
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    quote: диабет, 1,6 млн (физические нагрузки)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-inconsistency-half-of-deaths-nutrition
+  claim_en: The article attributes more than half of deaths to poor or wrong nutrition, while its own figure for heart disease
+    and stroke (15.2 million) is about 27% of 56.9 million deaths; the 54% it cites covered seven causes, not nutrition.
+  claim_ru: Статья относит к питанию более половины смертей, тогда как её собственная цифра по сердцу и инсульту (15,2 млн)
+    — около 27% от 56,9 млн смертей; 54% относились к семи причинам, а не к питанию.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Percentage 27 is the record-writer's arithmetic (15.2 / 56.9).
+  scope_ru: Процент 27 — арифметика составителя записи (15,2 / 56,9).
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
+    quote: на некачественное или качественное, но неправильное, что чаще, питание приходиться более половины смертей
+    relation: supports
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:7
+    quote: ишемическая болезнь сердца и инсульт, в общей сложности 15,2 млн
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Not stated in the text: the inconsistency rests on the verifier-visible arithmetic (15.2 million of 56.9 million
+      is about 27 percent) and on reading the 54 percent as a claim about nutrition; the piece itself gives no two conflicting
+      numbers for the same thing.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-nutrition-drives-cardiovascular
+  claim_en: The author says the state of the cardiovascular and capillary systems depends on the type of nutrition, and that
+    a special, non-ordinary diet can help.
+  claim_ru: Автор говорит, что состояние сердечно-сосудистой и капиллярной систем зависит от типа питания и что поможет диета,
+    но необычная.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
+    quote: от типа питания зависит состояние сердечно-сосудистой и капиллярной систем человека
+    relation: supports
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:9
+    quote: И тут нам на помощь приходит диета, но не обычная
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Cohort or trial data showing that cardiovascular outcomes do not differ by diet type once smoking, activity,
+    age and income are controlled.
+  falsifiable_by_ru: Когортные данные или испытания, показывающие, что сердечно-сосудистые исходы не различаются по типу питания
+    при учёте курения, активности, возраста и дохода.
+  alternatives_en:
+  - Smoking, physical activity and income drive cardiovascular risk and correlate with diet
+  - Genetic predisposition
+  alternatives_ru:
+  - Курение, активность и доход определяют сердечно-сосудистый риск и связаны с питанием
+  - Генетическая предрасположенность
+  assumptions_en:
+  - Diet type can be measured reliably
+  - The 'special, non-ordinary diet' is not defined in this passage
+  assumptions_ru:
+  - Тип питания можно надёжно измерить
+  - «Особая, не обычная» диета в этом фрагменте не определена
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-mediterranean-only-proven
+  claim_en: The article says the Mediterranean diet is the only seriously studied diet whose research confirms that adherents
+    objectively live longer than others.
+  claim_ru: Статья говорит, что средиземноморская диета — единственная серьёзно изученная диета, исследования которой подтверждают,
+    что придерживающиеся её люди объективно живут дольше остальных.
+  type: causal
+  polarity: positive
+  scope_en: '''Only'' is a strong universal; no comparison of other diets shown.'
+  scope_ru: «Единственная» — сильное обобщение; сравнения с другими диетами не показано.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jacc-mediterranean-diet-study
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+    quote: Единственная серьёзно изученная диета, научные исследования по которой подтверждают, что люди, которые придерживаются
+      её, объективно живут дольше по сравнению с остальными, — средиземноморская
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A well-studied alternative diet with confirmed longer life in adherents, or an adjusted analysis in which
+    Mediterranean-diet adherents do not live longer.
+  falsifiable_by_ru: Хорошо изученная альтернативная диета с подтверждённым увеличением жизни её последователей либо скорректированный
+    анализ, где последователи средиземноморской диеты не живут дольше.
+  alternatives_en:
+  - Healthy-user and socioeconomic bias among adherents
+  - Other diets (for example Japanese or Nordic) with comparable evidence
+  alternatives_ru:
+  - Смещение здорового пользователя и социально-экономическое смещение среди последователей
+  - Другие диеты (например, японская или скандинавская) с сопоставимыми данными
+  assumptions_en:
+  - The unnamed JACC study actually reports longer life
+  - '''The only seriously studied diet'' is the author''s survey, not a systematic review'
+  assumptions_ru:
+  - Неназванное исследование JACC действительно сообщает о более долгой жизни
+  - «Единственная серьёзно изученная диета» — оценка автора, а не систематический обзор
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source jacc-mediterranean-diet-study:
+      not-checkable - No work identified; no source opened.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-jacc-publication
+  claim_en: The article says an official scientific study of the Mediterranean diet was published in the Journal of the American
+    College of Cardiology.
+  claim_ru: Статья говорит, что официальное научное исследование средиземноморской диеты опубликовано в Journal of the American
+    College of Cardiology.
+  type: observation
+  polarity: positive
+  scope_en: Journal name as printed (truncated); no title or year.
+  scope_ru: Название журнала как напечатано (обрезано); названия работы и года нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jacc-mediterranean-diet-study
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+    quote: Официальное научное исследование среднеземноморской диеты опубликовано Journal of the American College of Cardiolog
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source jacc-mediterranean-diet-study:
+      not-checkable - Existence of some JACC Mediterranean-diet paper is plausible but the specific study is unnamed; nothing
+      opened.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-author-teaches-diet
+  claim_en: The author says he knows the Mediterranean diet well because the nutrition system is strongly taken into account
+    and used in training on his own author courses.
+  claim_ru: Автор говорит, что хорошо знает средиземноморскую диету, потому что система питания сильно учитывается и используется
+    при обучении на его авторских курсах.
+  type: personal-account
+  polarity: positive
+  scope_en: Courses not named.
+  scope_ru: Курсы не названы.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: author-courses-nutrition
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+    quote: система питания очень сильно учитывается и используется при обучении на моих авторских курсах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-unesco-2010
+  claim_en: The article says the Mediterranean diet is the only nutrition system recognised by UNESCO as national cultural
+    heritage, in 2010.
+  claim_ru: Статья говорит, что средиземноморская диета — единственная система питания, признанная ЮНЕСКО национальным культурным
+    наследием в 2010 году.
+  type: observation
+  polarity: positive
+  scope_en: '''Only'' and ''national'' not checked.'
+  scope_ru: «Единственная» и «национальным» не проверены.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: unesco-mediterranean-diet-2010
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:13
+    quote: единственная система питания, признанная ЮНЕСКО национальным культурным наследием в 2010 году
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-vejo-model
+  claim_en: 'The article describes the German-American project Vejo, covered by Forbes and Business Insider: a doctor-led
+    analysis shows which vitamins and trace elements a person lacks, and the person gets a subscription to vitamin cocktails
+    made from vacuum-dried powdered berries plus an electric mixer with sensors.'
+  claim_ru: 'Статья описывает германо-американский проект Vejo, о котором писали Forbes и Business Insider: врач по анализам
+    определяет, каких витаминов и микроэлементов не хватает, и человеку предлагают подписку на витаминные коктейли из сушёных
+    порошковых ягод и электрический миксер с датчиками.'
+  type: observation
+  polarity: positive
+  scope_en: The article's description; no title, date or link of the coverage.
+  scope_ru: Описание статьи; названия, даты и ссылки на публикации нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vejo-press-coverage
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
+    quote: германо-американский проект Vejo, о котором писали Forbes и Business Insider
+    relation: supports
+  - source: vejo-press-coverage
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
+    quote: электрический миксер с датчиками для их приготовления и контроля
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-vejo-results-striking
+  claim_en: The author says the results of the Vejo-style approach are 'simply astounding' and available in open sources,
+    with no number or source given.
+  claim_ru: Автор говорит, что результаты подхода типа Vejo «просто поразительные» и доступны в открытых источниках; ни числа,
+    ни источника не приведено.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:15
+    quote: Результаты просто поразительные, и они доступны для ознакомления в открытых источниках
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-country-studies-correlation
+  claim_en: The article says studies in many countries, for example Finland, show a direct correlation between living standard
+    and development of chronic and life-threatening disease on one side and food quality, diet and micronutrient intake on
+    the other.
+  claim_ru: Статья говорит, что исследования во многих странах, например в Финляндии, показывают прямую корреляцию уровня
+    жизни и развития хронических и опасных для жизни болезней с качеством питания, диетой и потреблением микроэлементов и
+    витаминов.
+  type: correlation
+  polarity: positive
+  scope_en: No study named; direction and size not given.
+  scope_ru: Исследование не названо; направление и размер не указаны.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: finland-and-other-country-nutrition-studies
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:19
+    quote: существует прямая корреляция среднего уровня жизни и развития хронических заболеваний
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-sugar-salt-harm
+  claim_en: The author says sugar and salt, consumed thoughtlessly every day, damage health, often irreparably.
+  claim_ru: Автор говорит, что сахар и соль, которые потребляют бездумно каждый день, наносят урон здоровью, зачастую непоправимый.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:19
+    quote: Даже такие продукты питания, как сахар и соль, которые многие из нас потребляют бездумно и бесконтрольно, каждый
+      день наносят урон здоровью человека, зачастую непоправимый
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-bfs-2018-concept
+  claim_en: The article says that in 2018 the company Advanced Scientific Research Projects ltd developed the concept of the
+    Body Food System (BFS) and links a U.S. Copyright Office public record for it.
+  claim_ru: Статья говорит, что в 2018 году компания Advanced Scientific Research Projects ltd разработала концепцию системы
+    BFS (Body Food System) и приводит ссылку на запись Бюро авторских прав США.
+  type: observation
+  polarity: positive
+  scope_en: Concept stage; the record was not opened; copyright registration is not a patent.
+  scope_ru: Стадия концепции; запись не открывали; регистрация авторского права — не патент.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-body-food-system-record
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    quote: В 2018 году компания
+    relation: supports
+  - source: asrp-body-food-system-record
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    quote: разработала концепцию — систему
+    relation: supports
+  - source: asrp-body-food-system-record
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    quote: BFS (или Body Food System)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source asrp-body-food-system-record:
+      not-checkable - The page is a client-side (Angular) application; fetched HTML holds only the shell titled ''U.S. Copyright
+      Office Public Records System''. Title, claimant, registration type and date could not be read. Archive.org lists snapshots
+      (2023-12-08, 2025-04-24, 2025-10-07) but they were not opened. Whether ...'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-bfs-how-it-works
+  claim_en: The article says BFS rests on genetic research that determines which nutrition type suits a person and which trace
+    elements and vitamins the body needs, and that the platform sorts foods into preferred, neutral and forbidden-for-disease-risk
+    and recommends restaurant dishes or food sets and cooking methods.
+  claim_ru: Статья говорит, что BFS опирается на генетические исследования, определяющие, какой тип питания подходит человеку
+    и в каких микроэлементах и витаминах он нуждается; платформа делит продукты на предпочтительные, нейтральные и запрещённые
+    из-за риска болезней и рекомендует блюда заведений либо наборы продуктов и способы приготовления.
+  type: observation
+  polarity: positive
+  scope_en: A capability description; no data, test, user count or demonstration is shown.
+  scope_ru: Описание возможностей; данных, тестов, числа пользователей и демонстрации нет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-body-food-system-record
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    quote: Платформа определяет набор продуктов, предпочтительных для употребления конкретным человеком, нейтральных и тех,
+      которые запрещены к употреблению из-за риска развития заболеваний
+    relation: supports
+  - source: asrp-body-food-system-record
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    quote: Это стало возможным благодаря генетическим исследованиям
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source asrp-body-food-system-record:
+      not-checkable - The page is a client-side (Angular) application; fetched HTML holds only the shell titled ''U.S. Copyright
+      Office Public Records System''. Title, claimant, registration type and date could not be read. Archive.org lists snapshots
+      (2023-12-08, 2025-04-24, 2025-10-07) but they were not opened. Even if ...'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-nutrigenetics-disputed
+  claim_en: The article admits that nutrigenetics is the subject of fierce scientific dispute and is currently a pioneer at
+    the start of its path.
+  claim_ru: Статья признаёт, что вокруг нутригенетики идут ожесточённые научные споры и что она сейчас лишь в начале пути.
+  type: observation
+  polarity: negative
+  scope_en: Self-limiting statement about the field the BFS rests on.
+  scope_ru: Самоограничение относительно области, на которой стоит BFS.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nutrigenetics-wikipedia
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    quote: вокруг которой идут ожесточенные научные споры и которая является в настоящее время пионером, находящимся в начале
+      своего пути
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nutrigenetics-wikipedia:
+      partly - The page supports only ''early stage''. It has no statement about scientific disputes (searched the full text).
+      Also, an encyclopedia page cannot back the claim about the field''s status. See f-cc-geneticfood-nutrigenetics-disputed.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-cc-geneticfood-nutrigenetics-disputed
+  claim_en: 'Source check (partly): the linked Russian Wikipedia page on nutrigenetics supports only that the field is at
+    an early stage; it says nothing about fierce scientific disputes (whole text searched), and an encyclopedia page cannot
+    back a statement about the state of a field.'
+  claim_ru: 'Проверка источника (частично): страница русской Википедии «Нутригенетика» по ссылке подтверждает лишь, что область
+    в начале развития; об ожесточённых научных спорах в ней ничего нет (поиск по всему тексту), а энциклопедия не может подкрепить
+    утверждение о состоянии науки.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-geneticfood-nutrigenetics-disputed against nutrigenetics-wikipedia.
+    Locator in the source: ru.wikipedia.org Нутригенетика, intro paragraph.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-geneticfood-nutrigenetics-disputed сверен с nutrigenetics-wikipedia.
+    Место в источнике: ru.wikipedia.org Нутригенетика, intro paragraph.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:21
+    quote: вокруг которой идут ожесточенные научные споры и которая является в настоящее время пионером, находящимся в начале
+      своего пути
+    relation: supports
+  - source: nutrigenetics-wikipedia
+    locator: ru.wikipedia.org Нутригенетика, intro paragraph
+    quote: Нутригенетика находится в начале своего развития в сравнении другими ветвями медицинской науки.
+    quote_lang: ru
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: The article admits that nutrigenetics is the subject of fierce scientific dispute and is currently
+      a pioneer at the start of its path.
+    repo_statement_ru: Статья признаёт, что вокруг нутригенетики идут ожесточённые научные споры и что она сейчас лишь в начале
+      пути.
+    external_value: Нутригенетика находится в начале своего развития в сравнении другими ветвями медицинской науки.
+    result: partly
+    difference: [scope]
+    ratio: null
+- id: f-geneticfood-market-need-ecosystem
+  claim_en: The author says the world market clearly needs a product that unites state bodies, institutes, laboratories, fast-food
+    chains, suppliers and producers in one ecosystem around life extension and healthy nutrition.
+  claim_ru: Автор говорит, что мировому рынку явно нужен продукт, объединяющий госучреждения, НИИ, лаборатории, сети быстрого
+    питания, поставщиков и производителей в одной экосистеме вокруг продления жизни и здорового питания.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
+    quote: ясно видна необходимость на мировом рынке продукта
+    relation: supports
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:23
+    quote: вокруг одной экосистемы и концепции продления жизни
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-projects-add-decades
+  claim_en: The article says that projects of this kind could be a breakthrough giving everyone extra decades of full life
+    and give adopting companies a competitive edge.
+  claim_ru: Статья говорит, что подобные проекты могут стать прорывом и подарить дополнительные десятилетия полноценной жизни,
+    а применяющим их компаниям — конкурентное преимущество.
+  type: prediction
+  polarity: positive
+  scope_en: Hedged with 'могут' (may); no data.
+  scope_ru: Оговорка «могут»; данных нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:25
+    quote: подобные проекты могут стать настоящим прорывом и подарить всем нам дополнительные десятилетия полноценной жизни
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-metadata-hypothesis
+  claim_en: The article says a health system integrated into such an ecosystem would obtain a huge metadata array allowing
+    study of how products affect lifespan and health.
+  claim_ru: Статья говорит, что система здравоохранения, встроенная в такую экосистему, получила бы огромный массив метаданных
+    для изучения влияния продуктов на продолжительность жизни и здоровье.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:27
+    quote: получила бы в своё распоряжение огромный массив метаданных
+    relation: supports
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:27
+    quote: можно изучить влияние тех или иных продуктов на продолжительность жизни, здоровье граждан
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-limits-hayflick
+  claim_en: 'The article says that even with ideal nutrition and environment immortality is not yet possible because of limits:
+    the Hayflick limit, telomere shortening and a finite number of muscle contractions.'
+  claim_ru: 'Статья говорит, что даже при идеальном питании и среде бессмертие пока невозможно из-за пределов: предела Хейфлика,
+    укорочения теломер и конечного числа сокращений мышц.'
+  type: observation
+  polarity: negative
+  scope_en: Self-limiting statement.
+  scope_ru: Самоограничение.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hayflick-limit-wikipedia
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    quote: бессмертным пока что стать не получится, так как существуют различные пределы
+    relation: supports
+  - source: hayflick-limit-wikipedia
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    quote: предел
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source hayflick-limit-wikipedia:
+      partly - The link only supports the existence of a cell-division limit in cultured cells (scope). The paper says nothing
+      about organism-level immortality, telomeres (not discussed in 1961) or muscle contractions, and the cited page is an
+      encyclopedia, not the work. The ''immortality is impossible'' conclusion ... See f-cc-geneticfood-limits-hayflick.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-cc-geneticfood-limits-hayflick
+  claim_en: 'Source check (partly): the article''s Hayflick-limit link is backed only for a limit on cell division in cultured
+    cells (Hayflick and Moorhead 1961, reached through the linked page); the paper says nothing about immortality of the organism,
+    telomeres or a finite number of muscle contractions, which the article adds itself.'
+  claim_ru: 'Проверка источника (частично): ссылка статьи на предел Хейфлика подкреплена только для предела деления клеток
+    в культуре (Хейфлик и Мурхед, 1961, найдено через страницу по ссылке); о бессмертии организма, теломерах и конечном числе
+    мышечных сокращений работа ничего не говорит — это добавляет сама статья.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-geneticfood-limits-hayflick against hayflick-limit-wikipedia.
+    Locator in the source: Hayflick & Moorhead 1961, Summary section (archive copy of the paper).'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-geneticfood-limits-hayflick сверен с hayflick-limit-wikipedia.
+    Место в источнике: Hayflick & Moorhead 1961, Summary section (archive copy of the paper).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    quote: бессмертным пока что стать не получится, так как существуют различные пределы
+    relation: supports
+  - source: hayflick-limit-wikipedia
+    locator: Hayflick & Moorhead 1961, Summary section (archive copy of the paper)
+    quote: non-cumulative external factors are excluded and that the phenomenon is attributable to intrinsic factors which
+      are expressed as senescence at the cellular level
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-27.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: 'The article says that even with ideal nutrition and environment immortality is not yet possible because
+      of limits: the Hayflick limit, telomere shortening and a finite number of muscle contractions.'
+    repo_statement_ru: 'Статья говорит, что даже при идеальном питании и среде бессмертие пока невозможно из-за пределов:
+      предела Хейфлика, укорочения теломер и конечного числа сокращений мышц.'
+    external_value: non-cumulative external factors are excluded and that the phenomenon is attributable to intrinsic factors
+      which are expressed as senescence at the cellular level
+    result: partly
+    difference: [scope, population]
+    ratio: null
+- id: f-geneticfood-neurodegeneration-next
+  claim_en: The article says that surviving heart attack, stroke and cancer leads to neurodegenerative diseases such as Alzheimer's
+    and Parkinson's, which more people now live long enough to get.
+  claim_ru: Статья говорит, что пережив инфаркт, инсульт и онкологию, человек сталкивается с нейродегенеративными болезнями
+    (Альцгеймер, Паркинсон), до которых всё больше людей доживает.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    quote: если нам удается пережить инфаркты, инсульты и онкологию, то мы все равно столкнемся с целым рядом нейродегенеративных
+      болезней
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-steenblock-yeast-toxin
+  claim_en: The article says David Steenblock, introduced as president, CEO, chief scientist and physician-researcher of Personalized
+    Regenerative Medicine, has repeatedly written that one cause of neurodegenerative disorders is a toxin released by yeast
+    bacteria, which the author takes to show these diseases can be overcome.
+  claim_ru: Статья говорит, что Дэвид Стинблок, представленный как президент, генеральный директор, главный научный сотрудник
+    и врач-исследователь компании Personalized Regenerative Medicine, неоднократно писал, что одна из причин нейродегенеративных
+    расстройств — токсин, выделяемый дрожжевыми бактериями, и автор делает вывод, что эти болезни можно преодолеть.
+  type: mechanism
+  polarity: positive
+  scope_en: '''Yeast bacteria'' as printed; no publication named; the inference ''can be overcome'' is the author''s.'
+  scope_ru: «Дрожжевые бактерии» как напечатано; публикация не названа; вывод «можно преодолеть» принадлежит автору.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: steenblock-publications
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    quote: одна из них — это токсин, выделяемый дрожжевыми бактериями
+    relation: supports
+  - source: steenblock-publications
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:31
+    quote: явно говорит о том, что и эти болезни могут быть преодолены
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-aging-reversible-business
+  claim_en: The author says that abolishing ageing altogether and building a full business around it is possible, and that
+    a substantial lifespan is attainable only if business and investors pay ever more attention to this field.
+  claim_ru: Автор говорит, что полностью отменить старение и построить вокруг этого бизнес возможно, а существенная продолжительность
+    жизни достижима, только если бизнес и инвесторы будут уделять этой области всё больше внимания.
+  type: prediction
+  polarity: positive
+  scope_en: No data or argument given for 'possible'.
+  scope_ru: Данных и аргументов в пользу «возможно» нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:35
+    quote: Можно ли отменить старение вовсе — и построить вокруг этого полноценный бизнес? Да, возможно
+    relation: supports
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:35
+    quote: достижение существенной продолжительности жизни возможно, только если бизнес будет всё более и более обращать на
+      эти области внимание
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Failure of ageing-reversal interventions in trials despite heavy investment, or lifespan gains arising
+    without added business and investor attention.
+  falsifiable_by_ru: Неудача вмешательств по обращению старения в испытаниях при большом финансировании либо рост продолжительности
+    жизни без дополнительного внимания бизнеса и инвесторов.
+  alternatives_en:
+  - Public research funding, not business, drives progress
+  - Ageing may have intrinsic limits, which the article itself names (Hayflick limit)
+  alternatives_ru:
+  - Прогресс определяется государственным финансированием науки, а не бизнесом
+  - У старения могут быть внутренние пределы, которые статья сама называет (предел Хейфлика)
+  assumptions_en:
+  - Biological ageing is in principle reversible
+  - Investment attention translates into results
+  assumptions_ru:
+  - Биологическое старение в принципе обратимо
+  - Внимание инвесторов превращается в результат
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-white-black-science
+  claim_en: The author divides science into 'white' (open, peer-reviewed, reproducible) and 'black' (publication-forbidden,
+    far more significant, receiving colossal investment), and cites Google's Calico lab as having huge investment and almost
+    no open publications, 'not because there are no results'.
+  claim_ru: 'Автор делит науку на «белую» (открытую, рецензируемую, воспроизводимую) и «чёрную» (публикации запрещены, результаты
+    значительнее, вливаются колоссальные инвестиции) и приводит лабораторию Google Calico: инвестиции огромные, открытых публикаций
+    почти нет, «и это вовсе не от того, что нет результатов».'
+  type: opinion
+  polarity: positive
+  scope_en: The claim that hidden results exist is unsupported; Calico link is a pointer only.
+  scope_ru: Утверждение о существовании скрытых результатов не подкреплено; ссылка на Calico — лишь указатель.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:37
+    quote: «Черная» же наука, результаты которой намного более значимы и существенны, запрещает какие-либо публикации в принципе
+    relation: supports
+  - source: calico-wikipedia
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:37
+    quote: инвестиции получены колоссальные, но публикаций в открытых источниках практически нет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302
+- id: f-geneticfood-byline-banchenko
+  claim_en: 'The piece is bylined ''Автор материала: Денис Банченко'' with ''Перевод и редактирование: Mykhailo Kapustin'';
+    the outlet is recorded as not found (self-hosted only).'
+  claim_ru: 'Материал подписан «Автор материала: Денис Банченко», «Перевод и редактирование: Mykhailo Kapustin»; издание в
+    метаданных помечено как не найденное (только собственный сайт).'
+  type: observation
+  polarity: positive
+  scope_en: 'meta.yaml: status not-found; the summariser''s ''Invest-Forecast'' and ''IHNA'' details are dismissed there.'
+  scope_ru: 'meta.yaml: статус not-found; детали «Invest-Forecast» и «IHNA» от суммаризатора там отклонены.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:39
+    quote: 'Автор материала: Денис Банченко'
+    relation: supports
+  - source: self
+    locator: press-mentions/alimentation-based-on-genetic-code/article.ru.md:41
+    quote: 'Перевод и редактирование: Mykhailo Kapustin'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim also says the outlet is recorded as not found (self-hosted only); that part is not in the quotes, so
+      the claim is not fully stated by the evidence. Merges byline and provenance note.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302

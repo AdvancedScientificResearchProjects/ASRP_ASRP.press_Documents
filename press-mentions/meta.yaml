@@ -1,122 +1,250 @@
 id: press-mentions
 type: index
-description: "Third-party / self-hosted press mentions of ASRP, cached on asrp.media — 29 entries"
+description: "Third-party / self-hosted press mentions of ASRP, cached on asrp.media — 61 entries"
 entities:
   - id: who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
     type: media_mention
     date: "2021-08-10"
-    status: unverified
+    status: live
   - id: is-the-moon-not-ours-yenisei-rocket-development-paused
     type: media_mention
     date: "2021-09-21"
-    status: unverified
+    status: live
   - id: havana-syndrome-or-the-dark-side-of-technology
     type: media_mention
     date: "2021-10-02"
-    status: unverified
+    status: live
   - id: alimentation-based-on-genetic-code
     type: media_mention
     date: "2021-10-07"
-    status: unverified
+    status: not-found
   - id: a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region
     type: media_mention
     date: "2021-10-14"
-    status: unverified
+    status: live
   - id: postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help
     type: media_mention
     date: "2021-10-27"
-    status: unverified
+    status: live
   - id: keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
     type: media_mention
     date: "2021-11-17"
-    status: unverified
+    status: live
   - id: study-of-clear-dreams-in-russia
     type: media_mention
     date: "2022-01-18"
-    status: unverified
+    status: live
   - id: how-to-learn-lucid-dreaming
     type: media_mention
     date: "2022-01-24"
-    status: unverified
+    status: not-found
   - id: what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams
     type: media_mention
     date: "2022-01-25"
-    status: unverified
+    status: live
   - id: the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming
     type: media_mention
     date: "2022-02-22"
-    status: unverified
+    status: live
   - id: chipping-postponed-moscow-metro-switches-to-facepay
     type: media_mention
     date: "2022-03-22"
-    status: unverified
+    status: live
   - id: return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia
     type: media_mention
     date: "2022-09-23"
-    status: unverified
+    status: not-found
   - id: alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
     type: media_mention
     date: "2022-12-21"
+    status: live
+  - id: mospravda-chatgpt-2023-02-08
+    type: media_mention
+    date: "2023-02-08"
     status: unverified
   - id: the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church
     type: media_mention
     date: "2023-02-08"
-    status: unverified
+    status: live
   - id: al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
     type: media_mention
     date: "2023-02-28"
-    status: unverified
+    status: not-found
+  - id: research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm
+    type: media_mention
+    date: "2023-03-24"
+    status: live
   - id: khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby
     type: media_mention
     date: "2023-04-27"
-    status: unverified
+    status: live
   - id: why-does-the-intelligence-iq-level-decrease
     type: media_mention
     date: "2023-05-17"
-    status: unverified
+    status: live
   - id: how-does-artificial-intelligence-help-in-studying-lucid-dreams
     type: media_mention
     date: "2023-06-16"
-    status: unverified
+    status: live
+  - id: frequent-interior-design-mistakes
+    type: media_mention
+    date: "2023-07-25"
+    status: live
   - id: al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them
     type: media_mention
     date: "2023-08-18"
-    status: dead-archived
+    status: live
   - id: al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin
     type: media_mention
     date: "2023-09-02"
-    status: live-mirrored
+    status: live
   - id: 4-future-technologies-that-will-change-the-world
     type: media_mention
     date: "2023-09-03"
-    status: live-mirrored
+    status: live
   - id: from-side-project-to-scientific-research-the-road-to-real-innovation
     type: media_mention
     date: "2023-09-05"
-    status: live-mirrored
+    status: live
   - id: halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat
     type: media_mention
     date: "2023-09-15"
-    status: unverified
+    status: live
   - id: al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
     type: media_mention
     date: "2023-09-22"
-    status: live-mirrored
+    status: live
   - id: al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh
     type: media_mention
     date: "2023-10-01"
-    status: unverified
+    status: live
+  - id: awakening-art-through-lucid-dreams-and-new-technologies
+    type: media_mention
+    date: "2024"
+    status: live
+  - id: creative-awakening-art-through-lucid-dreams-new-technologies-en
+    type: media_mention
+    date: "2024"
+    status: live
   - id: how-does-sleep-quality-affect-health
     type: media_mention
     date: "2024-01-10"
-    status: unverified
+    status: live
   - id: will-brainwave-synchronization-allow-for-shared-dreaming
     type: media_mention
     date: "2024-01-18"
-    status: dead-archived
+    status: not-found
+  - id: tproger-pet-projects-2024-03-25
+    type: media_mention
+    date: "2024-03-25"
+    status: unverified
   - id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
     type: media_mention
     date: "2024-06-10"
-    status: dead-archived
+    status: live
+  - id: magnetic-storms-september-2024-izvestia
+    type: media_mention
+    date: "2024-09-04"
+    status: live
+  - id: psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav
+    type: media_mention
+    date: "2024-09-04"
+    status: live
+  - id: psychokinetic-banchenko-cherry-affects-sleep-normalization-osn
+    type: media_mention
+    date: "2024-09-05"
+    status: live
+  - id: psychokinetic-banchenko-quitting-sugar-improves-sleep-quality
+    type: media_mention
+    date: "2024-10-22"
+    status: live
+  - id: tproger-neurointerfaces-hr-2024-12-05
+    type: media_mention
+    date: "2024-12-05"
+    status: unverified
+  - id: tproger-vr-lucid-dreams-2024-12-09
+    type: media_mention
+    date: "2024-12-09"
+    status: unverified
+  - id: asrpmedia-lucid-dreaming-induction-video
+    type: media_mention
+    date: "2025-02-05"
+    status: live
+  - id: lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets
+    type: media_mention
+    date: "2025-03-06"
+    status: live
+  - id: first-public-lecture-cyprus-lucid-dreams-banchenko-methods
+    type: media_mention
+    date: "2025-03-28"
+    status: live
+  - id: how-lucid-dream-research-shapes-ideas-of-consciousness
+    type: media_mention
+    date: "2025-05-07"
+    status: live
+  - id: ria-fazy-luny-2025-06-20
+    type: media_mention
+    date: "2025-06-20"
+    status: unverified
+  - id: how-to-integrate-google-adk-with-custom-interface
+    type: media_mention
+    date: "2025-08-04"
+    status: live
+  - id: docling-in-working-with-texts-languages-and-knowledge
+    type: media_mention
+    date: "2025-08-09"
+    status: live
+  - id: from-dark-side-of-the-force-to-light-of-new-knowledge-banchenko
+    type: media_mention
+    date: "2025-08-10"
+    status: live
+  - id: my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+    type: media_mention
+    date: "2025-09-01"
+    status: live
+  - id: asrp-gfs-theta-network-hackathon-linkedin
+    type: media_mention
+    date: "2025-09-14"
+    status: live
+  - id: my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon
+    type: media_mention
+    date: "2025-09-17"
+    status: live
+  - id: voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue
+    type: media_mention
+    date: "2025-10-21"
+    status: live
+  - id: building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems
+    type: media_mention
+    date: "2025-10-26"
+    status: live
+  - id: how-ai-helps-study-lucid-dreams
+    type: media_mention
+    date: "2025-10-29"
+    status: live
+  - id: my-ai-blockchain-berlin-hackathon-global-forecasting-system
+    type: media_mention
+    date: "2025-10-29"
+    status: live
+  - id: overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep
+    type: media_mention
+    date: "2026-02-26"
+    status: live
+  - id: how-to-run-llms-locally-with-lm-studio-complete-guide-2026
+    type: media_mention
+    date: "2026-02-28"
+    status: live
+  - id: how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint
+    type: media_mention
+    date: "2026-02-28"
+    status: live
+  - id: how-to-arrange-a-veranda-or-terrace-in-a-private-house
+    type: media_mention
+    date: "2026-09-10"
+    status: live
+  - id: camerton-wikipedia
+    type: media_mention
+    date: null
+    status: live
 navigation:
   parent: ../

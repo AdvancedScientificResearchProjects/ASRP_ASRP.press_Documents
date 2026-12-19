@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-how-to-integrate-google-1074-author-role
+  claim_en: The author says he is a developer with ten years of experience, co-founder and technical director in the research
+    project Advanced Scientific Research Projects.
+  claim_ru: Автор говорит, что он разработчик с десятилетним опытом, соучредитель и технический директор в научно-исследовательском
+    проекте Advanced Scientific Research Projects.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-integrate-google-adk-with-custom-interface/README.md:16
+    quote: соучредитель и технический директор в научно-исследовательском проекте Advanced Scientific Research Projects
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-how-to-integrate-google-1074-topic
+  claim_en: The lead describes a guide to integrating Google ADK into a custom interface with code examples, sessions, FastAPI
+    and deployment on Vertex AI.
+  claim_ru: Лид описывает руководство по интеграции Google ADK в собственный интерфейс с примерами кода, сессиями, FastAPI
+    и деплоем на Vertex AI.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-integrate-google-adk-with-custom-interface/README.md:12
+    quote: 'Руководство по интеграции Google ADK в кастомный интерфейс: примеры кода, работа с сессиями, FastAPI, деплой на
+      Vertex AI и структура агента.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

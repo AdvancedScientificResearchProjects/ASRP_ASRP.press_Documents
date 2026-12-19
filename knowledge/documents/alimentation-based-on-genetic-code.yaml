@@ -1,0 +1,90 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-alimentation-based-on-genetic-code
+  path: press-mentions/alimentation-based-on-genetic-code
+  title_en: Nutrition Based on Genetic Code
+  title_ru: Питание по генетическому коду
+  genre: opinion
+  topic: not-found-self-hosted-only
+  outlet: not found (self-hosted only)
+  published: '2021-10-07'
+  url: null
+  byline_asrp: 'yes'
+  asrp_role_en: Authored by an ASRP person (Denis Banchenko); the piece presents ASRP's 2018 Body Food System concept as its
+    example of nutrition built on genetic tests. The original outlet could not be found.
+  asrp_role_ru: Автор — человек из ASRP (Денис Банченко); материал приводит концепцию Body Food System от ASRP (2018) как
+    пример питания на основе генетических тестов. Оригинальное издание найти не удалось.
+  author_en: 'Денис Банченко (Denis Banchenko); translation and editing: Mykhailo Kapustin — as printed'
+  series: null
+  thesis_en: The author argues that life expectancy is too short, that diet drives most deaths, that the Mediterranean diet
+    is the one proven diet, and that nutrition tailored to a person's genetics, as in ASRP's Body Food System concept, plus
+    an ecosystem of industry and health data, could extend healthy life, with ageing itself a possible business frontier.
+  thesis_ru: Автор доказывает, что продолжительность жизни мала, питание определяет большинство смертей, средиземноморская
+    диета — единственная доказанная, а питание по генетике человека, как в концепции Body Food System от ASRP, вместе с экосистемой
+    данных отрасли и здравоохранения может продлить здоровую жизнь, а само старение — возможная граница бизнеса.
+  rests_on:
+  - finding: f-geneticfood-who-death-figures
+    relation: supports
+  - finding: f-geneticfood-nutrition-drives-cardiovascular
+    relation: supports
+  - finding: f-geneticfood-mediterranean-only-proven
+    relation: supports
+  - finding: f-geneticfood-bfs-2018-concept
+    relation: supports
+  - finding: f-geneticfood-bfs-how-it-works
+    relation: hypothesis_source
+  - finding: f-geneticfood-nutrigenetics-disputed
+    relation: qualifies
+  - finding: f-geneticfood-limits-hayflick
+    relation: qualifies
+  - finding: f-geneticfood-aging-reversible-business
+    relation: hypothesis_source
+  - finding: f-geneticfood-market-need-ecosystem
+    relation: supports
+  source_base_en: A mix of named but unreferenced outside sources (WHO figures, a JACC study, UNESCO, Forbes/Business Insider
+    on Vejo, Steenblock, Calico), four Wikipedia pointers, an unnamed 'studies in Finland', and ASRP's own BFS record. The
+    article admits that nutrigenetics is disputed and that immortality is limited by Hayflick and telomeres. Its WHO arithmetic
+    is inconsistent and the claim that over half of deaths come from nutrition does not follow from its own figures. 'Black
+    science' and the Vejo results are asserted without support.
+  source_base_ru: Смесь названных, но не сопровождённых ссылками внешних источников (цифры ВОЗ, исследование JACC, ЮНЕСКО,
+    Forbes/Business Insider о Vejo, Стинблок, Calico), четырёх указателей на Википедию, безымянных «исследований в Финляндии»
+    и собственной записи ASRP о BFS. Статья признаёт, что нутригенетика оспаривается и что бессмертие ограничено пределом
+    Хейфлика и теломерами. Арифметика по ВОЗ внутренне противоречива, а утверждение, что более половины смертей — от питания,
+    не следует из её же цифр. «Чёрная наука» и результаты Vejo заявлены без подкрепления.
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+    relation: related
+    note_en: Describes the same Body Food System as a diet built on DNA tests of the person and microbiome, aimed at lucid-dream
+      induction and sleep quality.
+    note_ru: Описывает ту же Body Food System как диету на основе ДНК-тестов человека и микробиома для индукции осознанных
+      снов и качества сна.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'product: Body Food System (BFS), ASRP concept 2018'
+    relation: promotes
+    note_en: Presented as ASRP's concept with a U.S. Copyright Office public-record link; no patent claimed in the text.
+    note_ru: Представлена как концепция ASRP со ссылкой на запись Бюро авторских прав США; патент в тексте не заявлен.
+  - target: 'media-article: Forbes and Business Insider on Vejo'
+    relation: cites
+    note_en: Named, not linked.
+    note_ru: Названы, ссылки нет.
+  open_questions_en:
+  - 'Where and when was the piece first published (meta.yaml: not found, self-hosted only)?'
+  - What does the U.S. Copyright Office record 30445851 show (claimant, date, scope)?
+  - Which WHO report and which JACC paper are meant?
+  - Does the BFS exist beyond the concept (data, product, users)?
+  open_questions_ru:
+  - 'Где и когда материал был впервые опубликован (meta.yaml: не найден, только собственный сайт)?'
+  - Что показывает запись Бюро авторских прав США 30445851 (заявитель, дата, объём)?
+  - Какой отчёт ВОЗ и какая статья JACC имеются в виду?
+  - Существует ли BFS за пределами концепции (данные, продукт, пользователи)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302

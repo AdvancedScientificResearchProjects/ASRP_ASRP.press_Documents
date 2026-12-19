@@ -1,0 +1,85 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-how-ai-helps-study-lucid-825d-model
+  claim_en: The post presents a 'unique' AI-based model developed by ASRP that, it says, allows dreams to be studied more
+    deeply.
+  claim_ru: Пост представляет «уникальную» модель на основе ИИ, разработанную ASRP, которая, по его словам, позволяет исследовать
+    сны глубже.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pm-asrp-dream-ai-model
+    locator: press-mentions/how-ai-helps-study-lucid-dreams/README.md:16
+    quote: уникальную модель на базе искусственного интеллекта, разработанную компанией ASRP
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-how-ai-helps-study-lucid-825d-auto-translated
+  claim_en: The page says it was translated automatically from Russian.
+  claim_ru: Страница сообщает, что публикация переведена автоматически, исходный язык — русский.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-ai-helps-study-lucid-dreams/README.md:18
+    quote: 'Публикация была переведена автоматически. Исходный язык: Русский'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

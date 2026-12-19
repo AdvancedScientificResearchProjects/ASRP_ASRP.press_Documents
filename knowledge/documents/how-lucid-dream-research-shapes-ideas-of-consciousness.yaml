@@ -1,0 +1,43 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-how-lucid-dream-research-shapes-ideas-of-consciousness
+  title_en: How Scientific Research on Lucid Dreams Shapes Ideas about Consciousness
+  title_ru: Как научные исследования осознанных сновидений формируют представления о сознании
+  genre: explainer
+  topic: dzen-banchenko-channel
+  outlet: dzen.ru — авторский канал «Денис Банченко» (5 подписчиков)
+  published: '2025-05-07'
+  url: https://dzen.ru/a/aBpwVdaRIgERSKBK
+  byline_asrp: 'yes'
+  asrp_role_en: Banchenko writes under his own name on his own channel; not independent.
+  asrp_role_ru: Банченко пишет под своим именем на собственном канале; не независимое упоминание.
+  thesis_en: The founder's own overview column defines lucid dreaming and says it has been studied since ancient times but
+    that science took it up actively only in recent decades.
+  thesis_ru: Собственная обзорная колонка основателя определяет осознанные сновидения и говорит, что их изучали с древности,
+    но наука занялась ими активно лишь в последние десятилетия.
+  rests_on:
+  - finding: f-pm-how-lucid-dream-research-9109-definition
+    relation: supports
+  - finding: f-pm-how-lucid-dream-research-9109-history
+    relation: supports
+  source_base_en: An overview with no sources in the archived lines.
+  source_base_ru: Обзор без источников в архивных строках.
+  author_en: Denis Banchenko (channel)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - The page was not re-fetched by script; the statistic mentioned in the draft note was not archived.
+  open_questions_ru:
+  - Страница не перезагружена скриптом; статистика из черновой заметки не архивирована.
+  path: press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

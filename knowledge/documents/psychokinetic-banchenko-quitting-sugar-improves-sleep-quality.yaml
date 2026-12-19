@@ -1,0 +1,51 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-psychokinetic-banchenko-quitting-sugar-improves-sl-eff0
+  title_en: 'Psychokinetic Banchenko: Quitting Sugar Improves Sleep Quality'
+  title_ru: 'Психокинетик Банченко: отказ от сахара улучшает качество сна'
+  genre: news
+  topic: medzdrav-info
+  outlet: medzdrav.info (Medzdrav.info)
+  published: '2024-10-22'
+  url: https://medzdrav.info/2024/10/22/psihokinetik-banchenko-otkaz-ot-sahara-uluchshaet-kachestvo-sna/
+  byline_asrp: 'no'
+  asrp_role_en: Banchenko is the quoted expert; ASRP is not named but the 'Banchenko Algorithm' is (initiated_by unknown,
+    independent outlet).
+  asrp_role_ru: Банченко — цитируемый эксперт; ASRP не названа, но «Алгоритм Банченко» назван (initiated_by unknown, независимое
+    издание).
+  thesis_en: A health-news piece says Denis Banchenko concluded that a proper daily routine and giving up sugar help sleep
+    and describes a diet within the 'Banchenko Algorithm' using spirulina and cocoa.
+  thesis_ru: Медицинская заметка говорит, что Денис Банченко пришёл к выводу, что правильный режим дня и отказ от сахара помогают
+    сну, и описывает диету в рамках «Алгоритма Банченко» со спирулиной и какао.
+  rests_on:
+  - finding: f-pm-psychokinetic-banchenko-eff0-conclusion
+    relation: supports
+  - finding: f-pm-psychokinetic-banchenko-eff0-algorithm
+    relation: supports
+  source_base_en: The effects are stated as findings of the speaker; no study, number or design is given.
+  source_base_ru: Эффекты поданы как выводы спикера; исследования, числа и дизайна нет.
+  author_en: Inga Lanskaya
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  open_questions_en:
+  - The reprint on a blogging platform was not opened.
+  - Is the diet the same as in the ASRP paper on the algorithm?
+  open_questions_ru:
+  - Перепечатка на блог-платформе не открывалась.
+  - Совпадает ли диета с описанной в работе ASRP об алгоритме?
+  path: press-mentions/psychokinetic-banchenko-quitting-sugar-improves-sleep-quality
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

@@ -1,5 +1,562 @@
 [
   {
+    "uuid": "b19632cc-ab1e-459b-9553-8373a0f293bb",
+    "slug": "how-to-arrange-a-veranda-or-terrace-in-a-private-house",
+    "status": "live",
+    "date": "2026-09-10",
+    "outlet": "hoff.ru",
+    "language": "ru",
+    "original_source_url": "https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/",
+    "title": {
+      "en": "How to arrange a veranda or terrace in a private house: design ideas with photos",
+      "ru": "Как обустроить веранду или террасу в частном доме: идеи по оформлению с фото"
+    },
+    "tags": [
+      "red-light",
+      "biorhythms",
+      "interior",
+      "asrp-science"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "ce8d83de-1808-4220-964c-898471072ea2",
+    "slug": "how-to-run-llms-locally-with-lm-studio-complete-guide-2026",
+    "status": "live",
+    "date": "2026-02-28",
+    "outlet": "habr.com",
+    "language": "ru",
+    "original_source_url": "https://habr.com/ru/articles/1005054/",
+    "title": {
+      "en": "How to run LLMs locally with LM Studio: complete guide 2026",
+      "ru": "Как запускать LLM локально с LM Studio: Полное руководство 2026"
+    },
+    "tags": [
+      "local-llm",
+      "lm-studio",
+      "ai-infrastructure",
+      "cto"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "1e32c29d-43ac-4059-8fe5-fc67dc53d392",
+    "slug": "how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint",
+    "status": "live",
+    "date": "2026-02-28",
+    "outlet": "braintools.ru",
+    "language": "ru",
+    "original_source_url": "https://www.braintools.ru/article/26391",
+    "title": {
+      "en": "How to run LLMs locally with LM Studio: complete guide 2026 (reprint)",
+      "ru": "Как запускать LLM локально с LM Studio: Полное руководство 2026"
+    },
+    "tags": [
+      "local-llm",
+      "lm-studio",
+      "ai-infrastructure",
+      "reprint",
+      "cto"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "6c7c1380-1070-4d21-8841-735922850897",
+    "slug": "overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep",
+    "status": "live",
+    "date": "2026-02-26",
+    "outlet": "forbes.ru",
+    "language": "ru",
+    "original_source_url": "https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom",
+    "title": {
+      "en": "Overcoming social jetlag: what Formula 1 experience can teach us about managing sleep",
+      "ru": "Преодолеть социальный джетлаг: как опыт «Формулы-1» может научить нас управлять сном"
+    },
+    "tags": [
+      "sleep",
+      "jetlag",
+      "formula-1",
+      "business",
+      "asrp-science"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "aaf9b090-c683-43c4-b45d-2fad3c2661e4",
+    "slug": "how-ai-helps-study-lucid-dreams",
+    "status": "live",
+    "date": "2025-10-29",
+    "outlet": "astanahub.com (Astana Hub, блог участника)",
+    "language": "ru",
+    "original_source_url": "https://astanahub.com/ru/blog/kak-ii-pomogaet-izuchat-osoznannye-snovideniia1761496278",
+    "title": {
+      "en": "How AI helps study lucid dreams",
+      "ru": "Как ИИ помогает изучать осознанные сновидения"
+    },
+    "tags": [
+      "lucid-dreams",
+      "ai",
+      "astana-hub",
+      "press-release"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "6f53c734-7e68-447a-8cbf-819d26ee3b5c",
+    "slug": "my-ai-blockchain-berlin-hackathon-global-forecasting-system",
+    "status": "live",
+    "date": "2025-10-29",
+    "outlet": "astanahub.com (Astana Hub, блог)",
+    "language": "ru",
+    "original_source_url": "https://astanahub.com/en/blog/moi-pervyi-ai-blockchain-khakaton-sozdanie-global-forecasting-system",
+    "title": {
+      "en": "My AI & Blockchain Berlin Hackathon: Building the Global Forecasting System",
+      "ru": "Мой AI & Blockchain Berlin хакатон: создание Global Forecasting System"
+    },
+    "tags": [
+      "gfs",
+      "theta-eurocon-hackathon",
+      "blockchain",
+      "ai",
+      "berlin"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "0e5e434f-3f71-4455-ae37-cb8c185365f2",
+    "slug": "voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue",
+    "status": "live",
+    "date": "2025-10-21",
+    "outlet": "habr.com",
+    "language": "ru",
+    "original_source_url": "https://habr.com/ru/articles/958670/",
+    "title": {
+      "en": "Voice AI systems powered by Jambonz: from telephony to human-machine dialogue",
+      "ru": "Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины"
+    },
+    "tags": [
+      "voice-ai",
+      "jambonz",
+      "telephony",
+      "bci",
+      "dream-analysis"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "707b896a-a60d-48c9-9e26-6673ceab0e42",
+    "slug": "my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon",
+    "status": "live",
+    "date": "2025-09-17",
+    "outlet": "habr.com",
+    "language": "ru",
+    "original_source_url": "https://habr.com/ru/articles/947040/",
+    "title": {
+      "en": "My first AI & blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin",
+      "ru": "Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине"
+    },
+    "tags": [
+      "gfs",
+      "hackathon",
+      "theta-eurocon",
+      "blockchain",
+      "ai"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "c167104e-1f26-4381-84f2-760a21a6da5f",
+    "slug": "camerton-wikipedia",
+    "status": "live",
+    "outlet": "en.wikipedia.org",
+    "language": "en",
+    "original_source_url": "https://en.wikipedia.org/wiki/CAMERTON",
+    "title": {
+      "en": "CAMERTON",
+      "ru": "CAMERTON (Википедия)"
+    },
+    "tags": [
+      "camerton",
+      "same-name-check",
+      "wikipedia",
+      "surveillance"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "0e9b5a01-5d51-4216-b8a6-72bd5895f6e0",
+    "slug": "building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems",
+    "status": "live",
+    "date": "2025-10-26",
+    "outlet": "habr.com",
+    "language": "ru",
+    "original_source_url": "https://habr.com/ru/articles/960154/",
+    "title": {
+      "en": "Building AI agent infrastructure: three paths from chaos to scalable systems",
+      "ru": "Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам"
+    },
+    "tags": [
+      "ai-agents",
+      "infrastructure",
+      "google-adk",
+      "asrp-holding"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "86da295d-e010-4869-ac54-55020161e535",
+    "slug": "asrp-gfs-theta-network-hackathon-linkedin",
+    "status": "live",
+    "date": "2025-09-14",
+    "outlet": "linkedin.com (страница ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC)",
+    "language": "en",
+    "original_source_url": "https://www.linkedin.com/posts/asrptech_eurothetanetwork-hackathon-globalforecastingsystem-activity-7373070252735111168-csez",
+    "title": {
+      "en": "ASRP at the Theta Network European Conference & Hackathon, Berlin 2025",
+      "ru": "ASRP на Theta Network European Conference & Hackathon, Берлин 2025"
+    },
+    "tags": [
+      "gfs",
+      "theta-hackathon",
+      "berlin",
+      "linkedin-post"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "d0bbc982-aa30-40b6-9aa8-97b4f0e19023",
+    "slug": "my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk",
+    "status": "live",
+    "date": "2025-09-01",
+    "outlet": "habr.com",
+    "language": "ru",
+    "original_source_url": "https://habr.com/ru/articles/942696/",
+    "title": {
+      "en": "My personal exam: how I built an MVP LLM agent on Google ADK",
+      "ru": "Мой личный экзамен: как я разработал MVP LLM-агента на Google ADK"
+    },
+    "tags": [
+      "google-adk",
+      "llm-agents",
+      "edtech",
+      "arcanum12th"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "c300b11c-b769-45b9-817c-fdf23ca13380",
+    "slug": "from-dark-side-of-the-force-to-light-of-new-knowledge-banchenko",
+    "status": "live",
+    "date": "2025-08-10",
+    "outlet": "asrp.media (собственное издание ASRP)",
+    "language": "ru",
+    "original_source_url": "https://asrp.media/ru/articles/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko",
+    "title": {
+      "en": "From the \"Dark Side of the Force\" to the Light of Knowledge of the New Era: Interview with Denis Banchenko",
+      "ru": "От «тёмной стороны силы» к свету знаний нового времени: интервью с Денисом Банченко"
+    },
+    "tags": [
+      "banchenko",
+      "interview",
+      "social-media",
+      "consciousness"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "56fa89f4-e604-4534-af69-224e4c223092",
+    "slug": "docling-in-working-with-texts-languages-and-knowledge",
+    "status": "live",
+    "date": "2025-08-09",
+    "outlet": "habr.com",
+    "language": "en",
+    "original_source_url": "https://habr.com/en/articles/935584/",
+    "title": {
+      "en": "Docling in working with texts, languages, and knowledge",
+      "ru": "Docling в работе с текстами, языками и знаниями"
+    },
+    "tags": [
+      "docling",
+      "asrp-science",
+      "academic-journal",
+      "document-parsing"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "69b52c7c-fdfc-4d82-a75e-923062969327",
+    "slug": "how-to-integrate-google-adk-with-custom-interface",
+    "status": "live",
+    "date": "2025-08-04",
+    "outlet": "habr.com (Хабр)",
+    "language": "ru",
+    "original_source_url": "https://habr.com/ru/articles/933804/",
+    "title": {
+      "en": "How to integrate Google ADK with a custom interface: step-by-step guide with examples",
+      "ru": "Как интегрировать Google ADK с кастомным интерфейсом: пошаговое руководство с примерами"
+    },
+    "tags": [
+      "google-adk",
+      "fastapi",
+      "vertex-ai",
+      "own-column"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "413fc389-1612-4201-9b9a-2ae25606ab2e",
+    "slug": "ria-fazy-luny-2025-06-20",
+    "status": "unverified",
+    "date": "2025-06-20",
+    "outlet": "РИА Новости",
+    "language": "ru",
+    "original_source_url": "https://ria.ru/20250620/luna-2020740324.html",
+    "title": {
+      "en": "Moon Phases: What They Are, How to Tell Them, Effect on People",
+      "ru": "Фазы Луны: что это такое, как определить, влияние на человека"
+    },
+    "tags": [
+      "moon",
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [],
+    "translations": [
+      "ru"
+    ]
+  },
+  {
+    "uuid": "574470fc-a70c-4af6-b929-fcdcd2b19fd8",
+    "slug": "how-lucid-dream-research-shapes-ideas-of-consciousness",
+    "status": "live",
+    "date": "2025-05-07",
+    "outlet": "dzen.ru — авторский канал «Денис Банченко» (5 подписчиков)",
+    "language": "ru",
+    "original_source_url": "https://dzen.ru/a/aBpwVdaRIgERSKBK",
+    "title": {
+      "en": "How Scientific Research on Lucid Dreams Shapes Ideas about Consciousness",
+      "ru": "Как научные исследования осознанных сновидений формируют представления о сознании"
+    },
+    "tags": [
+      "lucid-dreams",
+      "consciousness",
+      "own-column",
+      "dzen"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "f58e598c-8ded-453a-b26b-0ae2b8167e6c",
+    "slug": "first-public-lecture-cyprus-lucid-dreams-banchenko-methods",
+    "status": "live",
+    "date": "2025-03-28",
+    "outlet": "youtube.com — канал «Altai Dreamer: АлтайскаЯсновидящая» (третье лицо)",
+    "language": "ru",
+    "original_source_url": "https://www.youtube.com/watch?v=erozYdxz0YQ",
+    "title": {
+      "en": "First Public Lecture in Cyprus: Lucid Dreams, Out-of-Body Experiences and Denis Banchenko's Secret Methods",
+      "ru": "Первая публичная лекция на Кипре: осознанные сны, внетелесные опыты и тайные методы Дениса Банченко"
+    },
+    "tags": [
+      "banchenko-methods",
+      "burilova",
+      "lucid-dreams",
+      "third-party-channel"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "4fd440c5-e4bb-4e21-9d54-dff651c9d726",
+    "slug": "lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets",
+    "status": "live",
+    "date": "2025-03-06",
+    "outlet": "asrp.media (собственное издание ASRP)",
+    "language": "ru",
+    "original_source_url": "https://asrp.media/ru/interviews/osoznannye-snovideniya-metody-induktsii-effektivnost-v-meditsine-novye-rynki-i-prakticheskie-rekomendatsii",
+    "title": {
+      "en": "Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations",
+      "ru": "Осознанные сновидения: методы индукции, эффективность их применения в медицине, формирование новых рынков и практические рекомендации"
+    },
+    "tags": [
+      "lucid-dreams",
+      "induction-methods",
+      "banchenko-algorithm",
+      "interview"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "ba2e966d-6ceb-4557-9fb3-5cac5d89c8bf",
+    "slug": "asrpmedia-lucid-dreaming-induction-video",
+    "status": "live",
+    "date": "2025-02-05",
+    "outlet": "youtube.com — канал ASRPmedia",
+    "language": "ru",
+    "original_source_url": "https://www.youtube.com/watch?v=MoAdXQxly0k",
+    "title": {
+      "en": "#ASRPmedia Lucid Dreams, Induction Methods, Effectiveness, Recommendations (video)",
+      "ru": "#ASRPmedia Осознанные сновидения, методы индукции, эффективность применения рекомендации."
+    },
+    "tags": [
+      "lucid-dreams",
+      "induction-methods",
+      "video",
+      "own-channel"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "d5c74b22-0e8d-4a74-94ff-ed11c1a693b6",
+    "slug": "tproger-vr-lucid-dreams-2024-12-09",
+    "status": "unverified",
+    "date": "2024-12-09",
+    "outlet": "Типичный программист (tproger.ru)",
+    "language": "ru",
+    "original_source_url": "https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne",
+    "title": {
+      "en": "Lucid Dreams and VR: Swiss Olympic Team Training in Sleep",
+      "ru": "Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "vr",
+      "sport"
+    ],
+    "cluster_ids": [],
+    "translations": [
+      "ru"
+    ]
+  },
+  {
+    "uuid": "cae39e90-d8a6-4c2f-8d44-f225fad34e5a",
+    "slug": "tproger-neurointerfaces-hr-2024-12-05",
+    "status": "unverified",
+    "date": "2024-12-05",
+    "outlet": "Типичный программист (tproger.ru)",
+    "language": "ru",
+    "original_source_url": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij",
+    "title": {
+      "en": "Neurointerfaces in HR: How Technology Is Changing Recruitment",
+      "ru": "Нейроинтерфейсы в HR: как технологии меняют подбор персонала"
+    },
+    "tags": [
+      "neurointerfaces",
+      "hr",
+      "gms"
+    ],
+    "cluster_ids": [],
+    "translations": [
+      "ru"
+    ]
+  },
+  {
+    "uuid": "7d7007db-594b-44f7-8817-45fe703e4ab3",
+    "slug": "psychokinetic-banchenko-quitting-sugar-improves-sleep-quality",
+    "status": "live",
+    "date": "2024-10-22",
+    "outlet": "medzdrav.info (Medzdrav.info)",
+    "language": "ru",
+    "original_source_url": "https://medzdrav.info/2024/10/22/psihokinetik-banchenko-otkaz-ot-sahara-uluchshaet-kachestvo-sna/",
+    "title": {
+      "en": "Psychokinetic Banchenko: Quitting Sugar Improves Sleep Quality",
+      "ru": "Психокинетик Банченко: отказ от сахара улучшает качество сна"
+    },
+    "tags": [
+      "banchenko",
+      "sleep",
+      "sugar",
+      "banchenko-algorithm",
+      "expert-comment",
+      "diet"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "bd9d8df3-0fad-4c10-b135-13ef5f572e23",
+    "slug": "psychokinetic-banchenko-cherry-affects-sleep-normalization-osn",
+    "status": "live",
+    "date": "2024-09-05",
+    "outlet": "osnmedia.ru (Общественная служба новостей, ОСН)",
+    "language": "ru",
+    "original_source_url": "https://www.osnmedia.ru/obshhestvo/psihokinetik-banchenko-vishnya-vliyaet-na-normalizatsiyu-sna/",
+    "title": {
+      "en": "Psychokinetic Banchenko: Cherry Affects Sleep Normalization",
+      "ru": "Психокинетик Банченко: вишня влияет на нормализацию сна"
+    },
+    "tags": [
+      "banchenko",
+      "sleep",
+      "cherry",
+      "expert-comment",
+      "rewrite"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "42ee55df-0bac-49ad-991b-4bb1c244ae72",
+    "slug": "magnetic-storms-september-2024-izvestia",
+    "status": "live",
+    "date": "2024-09-04",
+    "outlet": "iz.ru (Известия)",
+    "language": "ru",
+    "original_source_url": "https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh",
+    "title": {
+      "en": "Magnetic Storms of September 2024: Terrible Days for Weather-Sensitive People",
+      "ru": "Магнитные бури в сентябре 2024-го: ужасные дни для метеозависимых"
+    },
+    "tags": [
+      "geomagnetic-storms",
+      "neurotraining",
+      "banchenko",
+      "expert-quote"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "4e61b80c-08b3-49bf-ab37-47f7cfa36663",
+    "slug": "psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav",
+    "status": "live",
+    "date": "2024-09-04",
+    "outlet": "medzdrav.info (Medzdrav.info)",
+    "language": "ru",
+    "original_source_url": "https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/",
+    "title": {
+      "en": "Psychokinetic Banchenko: Cherry Helps Normalize Sleep Schedule",
+      "ru": "Психокинетик Банченко: Вишня помогает нормализовать режим сна"
+    },
+    "tags": [
+      "banchenko",
+      "sleep",
+      "cherry",
+      "expert-comment",
+      "melatonin"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
     "uuid": "bca4a48c-51db-4136-a1d7-9ed9f4593be8",
     "slug": "economy-of-dreams-how-do-our-dreams-affect-the-global-markets",
     "status": "live",
@@ -23,6 +580,28 @@
       "en",
       "es",
       "de"
+    ]
+  },
+  {
+    "uuid": "080134df-a94d-4fc7-b479-2058c13ee85a",
+    "slug": "tproger-pet-projects-2024-03-25",
+    "status": "unverified",
+    "date": "2024-03-25",
+    "outlet": "Типичный программист (tproger.ru)",
+    "language": "ru",
+    "original_source_url": "https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei",
+    "title": {
+      "en": "Pet Projects That Will Shoot in 2025: Ideas and Advice",
+      "ru": "Пет-проекты, которые выстрелят в 2025 году: идеи и советы"
+    },
+    "tags": [
+      "pet-projects",
+      "dreams",
+      "ai"
+    ],
+    "cluster_ids": [],
+    "translations": [
+      "ru"
     ]
   },
   {
@@ -76,6 +655,48 @@
       "es",
       "de"
     ]
+  },
+  {
+    "uuid": "5ce470b4-9de6-47b4-aff4-0efca25f9d7f",
+    "slug": "awakening-art-through-lucid-dreams-and-new-technologies",
+    "status": "live",
+    "date": "2024",
+    "outlet": "panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама»)",
+    "language": "ru",
+    "original_source_url": "https://panor.ru/articles/probuzhdenie-iskusstva-tvorchestvo-cherez-osoznannye-sny-i-novye-tekhnologii/108111.html",
+    "title": {
+      "en": "Awakening of Art: Creativity through Lucid Dreams and New Technologies",
+      "ru": "Пробуждение Искусства: творчество через осознанные сны и новые технологии"
+    },
+    "tags": [
+      "lucid-dreams",
+      "art-market",
+      "blockchain-in-art",
+      "neurointerfaces",
+      "creative-industries"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
+    "uuid": "08803895-c609-4f81-b480-5069562d4404",
+    "slug": "creative-awakening-art-through-lucid-dreams-new-technologies-en",
+    "status": "live",
+    "date": "2024",
+    "outlet": "panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама»), английская версия страницы",
+    "language": "en",
+    "original_source_url": "https://panor.ru/en/articles/creative-awakening-art-through-lucid-dreams-and-new-technologies/108111.html",
+    "title": {
+      "en": "Creative Awakening: Art through Lucid Dreams and New Technologies",
+      "ru": "Творческое пробуждение: искусство через осознанные сны и новые технологии"
+    },
+    "tags": [
+      "lucid-dreams",
+      "art-market",
+      "neurointerfaces"
+    ],
+    "cluster_ids": [],
+    "translations": []
   },
   {
     "uuid": "0e306fae-742d-4292-a1ad-67ff654cb5f8",
@@ -260,6 +881,28 @@
     ]
   },
   {
+    "uuid": "d14d41c5-d933-4365-abfa-c454bd575a48",
+    "slug": "frequent-interior-design-mistakes",
+    "status": "live",
+    "date": "2023-07-25",
+    "outlet": "decornews.ru (DecorNews, раздел «Полезные статьи»)",
+    "language": "ru",
+    "original_source_url": "https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/",
+    "title": {
+      "en": "Frequent Interior Design Mistakes",
+      "ru": "Частые ошибки проектирования дизайна интерьера"
+    },
+    "tags": [
+      "red-light",
+      "bedroom-lighting",
+      "biorhythms",
+      "sleep",
+      "seo-material"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
     "uuid": "46b101a4-5dff-499c-972d-124da3b019c0",
     "slug": "how-does-artificial-intelligence-help-in-studying-lucid-dreams",
     "status": "live",
@@ -341,6 +984,26 @@
     ]
   },
   {
+    "uuid": "29cb4608-b6b3-46e0-9dfe-8e998f213a17",
+    "slug": "research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm",
+    "status": "live",
+    "date": "2023-03-24",
+    "outlet": "oatext.com (OAText; журнал Brain and Nerves)",
+    "language": "en",
+    "original_source_url": "https://www.oatext.com/research-on-methods-of-inducing-lucid-dreaming-in-the-framework-of-banchenko-algorithm.php",
+    "title": {
+      "en": "Research on methods of inducing lucid dreaming in the framework of \"Banchenko Algorithm\"",
+      "ru": "Исследование методов индукции осознанных сновидений в рамках «Алгоритма Банченко»"
+    },
+    "tags": [
+      "banchenko-algorithm",
+      "lucid-dreams",
+      "own-publication"
+    ],
+    "cluster_ids": [],
+    "translations": []
+  },
+  {
     "uuid": "0001b882-d7cb-41ee-8278-c70634c99154",
     "slug": "al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm",
     "status": "not-found",
@@ -364,6 +1027,28 @@
       "en",
       "es",
       "de"
+    ]
+  },
+  {
+    "uuid": "8c280586-640c-474b-88f3-3dc2bd946331",
+    "slug": "mospravda-chatgpt-2023-02-08",
+    "status": "unverified",
+    "date": "2023-02-08",
+    "outlet": "Московская правда",
+    "language": "ru",
+    "original_source_url": "https://mospravda.ru/2023/02/08/673220/",
+    "title": {
+      "en": "ChatGPT Neural Network: A Convenient Tool or a Threat to Humanity?",
+      "ru": "Нейросеть ChatGPT – удобный инструмент или угроза для человечества?"
+    },
+    "tags": [
+      "ai",
+      "chatgpt",
+      "education"
+    ],
+    "cluster_ids": [],
+    "translations": [
+      "ru"
     ]
   },
   {

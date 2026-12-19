@@ -1,0 +1,18 @@
+[← Media Mentions](../README.md)
+
+# How to arrange a veranda or terrace in a private house: design ideas with photos
+*2026-09-10 — hoff.ru*
+
+**Original source:** [https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/](https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/) (live)
+
+**Status:** `live` — The page was opened in a browser on 2026-12-14 but could not be re-fetched by script (the site answers HTTP 401, no archive copy). A retail blog post that names ASRP as the source of red-light research; the journal name is misspelled in the same way as in the 2023 DecorNews entry, so a copy chain is likely.
+
+No full text is archived here — see the original source for the complete article.
+
+> Террасы и веранды, пристроенные к дому, становятся идеальными зонами для отдыха, семейных чаепитий или дружеских встреч на свежем воздухе. Разбираемся вместе с дизайнерами, какие архитектурные формы, строительные аспекты и стили актуальны в 2026 году.
+
+**Quoted passages:**
+
+> Согласно исследованиям ASRP (Advanced Scientific Research Projects & Association of Sleep Research Projects), опубликованным в британском научном издании Brain Nreves, красный свет нормализует биоритмы и благотворно влияет на нервную систему человека».
+
+Meta: [meta.yaml](meta.yaml)
