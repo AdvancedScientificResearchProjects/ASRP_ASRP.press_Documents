@@ -69,7 +69,9 @@ document:
     note_en: Another press piece on lucid-dream research in Russia.
     note_ru: Другая публикация о исследованиях осознанных снов в России.
     evidence: thematic
-  links_research: []
+  links_research:
+  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: 'axionetic-art:(private finding)', relation: same_topic}
   links_other_hubs:
   - target: 'product: NFT token on rarible.com'
     relation: promotes
@@ -79,14 +81,6 @@ document:
     relation: mentions
     note_en: Named as partner of the joint project (lines 3 and 17), in two different abbreviations.
     note_ru: Назван партнёром совместного проекта (строки 3 и 17), двумя разными сокращениями.
-  - target: 'research: banchenko-dream-research:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
-  - target: 'research: axionetic-art:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - 'Who wrote the piece: the text prints no byline; the metadata status note names Denis Banchenko as author. The lead is
     third-person about Banchenko while line 17 speaks of ''the author of this article''.'

@@ -12,7 +12,15 @@
    "thesis_en": "Banchenko says that a real neurorevolution built on wireless two-way neurointerfaces will certainly happen and will shift the balance of power between countries; that Russia holds primacy in the fundamental research on biological communication and must not declare psychokinetic research a pseudoscience; and he adds claims about laser-propelled craft, an Atlantean 'reading machine' and Mars.",
    "thesis_ru": "Банченко говорит, что настоящая нейрореволюция на беспроводных двусторонних нейроинтерфейсах безусловно произойдёт и изменит баланс сил между странами; что у России первенство в фундаментальных исследованиях биологической связи и что нельзя объявлять психокинетические исследования лженаукой; а также высказывает утверждения о лазерных аппаратах, «читающей машине Атлантов» и Марсе.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement",
+     "target": "axionetic-art: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "alimentation-based-on-genetic-code",
@@ -45,7 +53,22 @@
    "thesis_en": "In an interview, Denis Banchenko, introduced as a mystic, psychokinetic and lucid-dream researcher, presents lucid dreaming as a skill open to anyone within about two years that gives control of the body, health and learning, and says all dreams are prophetic; two invited experts qualify this, one saying the practice is harmless but its travel claims unproven, the other warning of risks.",
    "thesis_ru": "В интервью Денис Банченко, представленный как мистик, психокинетик и исследователь осознанных сновидений, подаёт осознанный сон как навык, доступный каждому примерно за два года, дающий управление телом, здоровьем и обучением, и говорит, что все сны вещие; два приглашённых эксперта это уточняют: один считает практику безвредной, а рассказы о путешествиях недоказанными, другой предупреждает о рисках.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits",
+     "target": "asrp-drift: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    },
+    {
+     "doc": "keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "study-of-clear-dreams-in-russia",
@@ -78,7 +101,22 @@
    "thesis_en": "Rich and influential people increasingly fund lucid-dream research, a topic the author describes as shrouded in secrecy and hard for outsiders to follow; the author presents the Russian joint project of the institute and Banchenko, with a parallel NFT token, as an example of how science and finance meet, and suggests lucid dreaming may offer more than awareness of sleep.",
    "thesis_ru": "Богатые и влиятельные люди всё чаще финансируют исследования осознанного сна — тему, которую автор описывает как окутанную тайной и трудную для постороннего; российский совместный проект института и Банченко с параллельным NFT-токеном автор приводит как пример встречи науки и финансов и предполагает, что осознанный сон может дать больше, чем осознание сна.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams",
+     "target": "axionetic-art: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    },
+    {
+     "doc": "what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia",
@@ -100,7 +138,15 @@
    "thesis_en": "Night-sleep quality depends directly on daytime natural light, and in the dark season artificial light that imitates the sun (red lamps) can only top it up; the piece pairs this interview with a general explainer on insomnia.",
    "thesis_ru": "Качество ночного сна напрямую зависит от дневного естественного света, а в тёмное время года искусственный свет, имитирующий солнце (красные лампы), лишь дополняет его; материал сопровождает интервью общим пояснением о бессоннице.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "mospravda-chatgpt-2023-02-08",
@@ -122,7 +168,15 @@
    "thesis_en": "Insomnia is a manageable condition with types, causes and risk groups; the piece recommends simple behavioural steps, sleep hygiene, daylight exposure, caution with sleeping pills and a visit to a doctor or somnologist when it persists.",
    "thesis_ru": "Бессонница — управляемое состояние со своими типами, причинами и группами риска; текст рекомендует простые поведенческие шаги, гигиену сна, дневной свет, осторожность со снотворными и визит к врачу или сомнологу при затяжном течении.",
    "top_level": "E0",
-   "research": []
+   "research": [
+    {
+     "doc": "al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm",
@@ -133,7 +187,15 @@
    "thesis_en": "An article by ASRP authors states that it explores methods of inducing lucid dreams developed and researched by Denis Banchenko over twenty years.",
    "thesis_ru": "Статья авторов ASRP говорит, что исследует методы индукции осознанных сновидений, разработанные и исследованные Денисом Банченко за двадцать лет.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby",
@@ -144,7 +206,15 @@
    "thesis_en": "A short news item on white nights and polar day in which Denis Banchenko, introduced as head of the research group Advanced Scientific Research Projects, advises red lamps to imitate sunset and warns that pharmacy melatonin lowers the body's own melatonin and may lead to cancer.",
    "thesis_ru": "Короткая новость о белых ночах и полярном дне, в которой Денис Банченко, представленный как руководитель исследовательской группы Advanced Scientific Research Projects, советует красные лампы, имитирующие закат, и предупреждает, что аптечный мелатонин снижает собственный мелатонин организма и может привести к онкологии.",
    "top_level": "E0",
-   "research": []
+   "research": [
+    {
+     "doc": "khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "why-does-the-intelligence-iq-level-decrease",
@@ -166,7 +236,22 @@
    "thesis_en": "ASRP presents an AI dream-analysis model (microservices on Pinecone, Elasticsearch, ChatGPT-3.5, TypeScript, Docker) as an indispensable tool for dream research, therapy and creativity, and expects it to take a role in a blockchain-based lucid-dream market proposed in an ASRP study.",
    "thesis_ru": "ASRP представляет модель ИИ для анализа снов (микросервисы на Pinecone, Elasticsearch, ChatGPT-3.5, TypeScript, Docker) как незаменимый инструмент для исследования снов, терапии и творчества и ожидает для неё роли на рынке осознанных снов на блокчейне, предложенном в исследовании ASRP.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "how-does-artificial-intelligence-help-in-studying-lucid-dreams",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    },
+    {
+     "doc": "how-does-artificial-intelligence-help-in-studying-lucid-dreams",
+     "target": "gms: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "frequent-interior-design-mistakes",
@@ -177,7 +262,15 @@
    "thesis_en": "An interior-design article tells readers to use red incandescent lamps in the bedroom in the evening, citing 2023 research attributed to ASRP and a journal named 'Brain Nreves'.",
    "thesis_ru": "Статья об интерьере советует использовать вечером в спальне красные лампы накаливания, ссылаясь на исследования 2023 года, приписанные ASRP и изданию «Brain Nreves».",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "frequent-interior-design-mistakes",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them",
@@ -199,7 +292,15 @@
    "thesis_en": "An ASRP author argues that good sleep and vivid dreams feed programmers' creativity, citing the Banchenko Algorithm study in which programmers reportedly entered lucid dreams more often and had longer, brighter dreams, and adds general advice on sleep for programmers.",
    "thesis_ru": "Автор от ASRP доказывает, что хороший сон и яркие сны питают творчество программистов, ссылаясь на исследование «Алгоритм Банченко», где программисты, по словам статьи, чаще входили в осознанные сны и видели более долгие и яркие сны; добавляет общие советы по сну.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "4-future-technologies-that-will-change-the-world",
@@ -210,7 +311,15 @@
    "thesis_en": "AI, quantum computing, quantum communications and neurointerfaces will change everyday life; ethical adoption matters. The only ASRP-related content is the byline and a neurologist's quote that an article about the Banchenko algorithm confirms lifelong neuroplasticity.",
    "thesis_ru": "ИИ, квантовые вычисления, квантовые коммуникации и нейроинтерфейсы изменят повседневную жизнь; важно этичное внедрение. Связь с ASRP — подпись и цитата невролога о том, что статья про алгоритм Банченко подтверждает нейропластичность на протяжении жизни.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "4-future-technologies-that-will-change-the-world",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "from-side-project-to-scientific-research-the-road-to-real-innovation",
@@ -221,7 +330,15 @@
    "thesis_en": "A hobby project on synchronising dreams between people grew into a scientific study in which, the author says, dreams synchronised and an AI model matched dream elements with statistically significant accuracy; the lesson is that small programmer projects can become innovation.",
    "thesis_ru": "Хобби-проект по синхронизации снов между людьми, по словам автора, вырос в научное исследование, где сны синхронизировались, а ИИ-модель находила совпадения в снах со статистически значимой точностью; урок — маленькие проекты программистов могут стать инновацией.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "from-side-project-to-scientific-research-the-road-to-real-innovation",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat",
@@ -287,7 +404,15 @@
    "thesis_en": "Sleep deficit harms memory, mood, immunity and health in general, weekend catch-up does not fix it, and good sleep depends on regular habits, daylight, a healthy pineal gland and a sleep-friendly routine; the expert supports this with unnamed team studies.",
    "thesis_ru": "Недосып вредит памяти, настроению, иммунитету и здоровью в целом, воскресное досыпание его не исправляет, а хороший сон зависит от режима, дневного света, здорового эпифиза и привычек; эксперт опирается на безымянные исследования своей команды.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "how-does-sleep-quality-affect-health",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "will-brainwave-synchronization-allow-for-shared-dreaming",
@@ -298,7 +423,22 @@
    "thesis_en": "A group led by Banchenko proposes that joint waking activity can synchronise people's dreams and reports, by its own account, more group-featuring dreams but no rise in lucid dreams; the piece itself notes the work is unreviewed and the method unconfirmed.",
    "thesis_ru": "Группа под руководством Банченко предполагает, что совместная дневная активность может синхронизировать сны и по собственным словам получила больше снов с участием группы, но без роста осознанных; сам материал отмечает, что работа не рецензировалась, а метод не подтверждён.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "will-brainwave-synchronization-allow-for-shared-dreaming",
+     "target": "axionetic-art: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    },
+    {
+     "doc": "will-brainwave-synchronization-allow-for-shared-dreaming",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "tproger-pet-projects-2024-03-25",
@@ -309,7 +449,22 @@
    "thesis_en": "A tproger expert round-up on which pet projects are worth building; Banchenko's contribution presents ASRP's dream-synchronisation research as a pet project that grew into science, with claimed positive results given without numbers.",
    "thesis_ru": "Подборка экспертов tproger о том, какие пет-проекты стоит делать; вклад Банченко подаёт исследование синхронизации снов ASRP как пет-проект, выросший в науку, с заявленными положительными результатами без цифр.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "tproger-pet-projects-2024-03-25",
+     "target": "asrp-drift: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    },
+    {
+     "doc": "tproger-pet-projects-2024-03-25",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "economy-of-dreams-how-do-our-dreams-affect-the-global-markets",
@@ -320,7 +475,29 @@
    "thesis_en": "Banchenko says a new market of lucid dreams and sleep-related goods has formed, that he and his group described it, that it already moves world markets and will boom, and that dream synchronisation, stress correction and individual nutrition are next steps; the claims rest on the group's own papers and the speaker's statements.",
    "thesis_ru": "Банченко говорит, что сформировался новый рынок осознанных снов и товаров для сна, что он с группой его описал, что рынок уже влияет на мировые рынки и ждёт бума, а синхронизация снов, коррекция стресса и индивидуальное питание — следующие шаги; утверждения опираются на собственные работы группы и слова спикера.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "economy-of-dreams-how-do-our-dreams-affect-the-global-markets",
+     "target": "asrp-drift: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    },
+    {
+     "doc": "economy-of-dreams-how-do-our-dreams-affect-the-global-markets",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    },
+    {
+     "doc": "economy-of-dreams-how-do-our-dreams-affect-the-global-markets",
+     "target": "global-forecasting-system: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "magnetic-storms-september-2024-izvestia",
@@ -364,7 +541,15 @@
    "thesis_en": "A health-news piece says Denis Banchenko concluded that a proper daily routine and giving up sugar help sleep and describes a diet within the 'Banchenko Algorithm' using spirulina and cocoa.",
    "thesis_ru": "Медицинская заметка говорит, что Денис Банченко пришёл к выводу, что правильный режим дня и отказ от сахара помогают сну, и описывает диету в рамках «Алгоритма Банченко» со спирулиной и какао.",
    "top_level": "E0",
-   "research": []
+   "research": [
+    {
+     "doc": "psychokinetic-banchenko-quitting-sugar-improves-sleep-quality",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "tproger-neurointerfaces-hr-2024-12-05",
@@ -375,7 +560,29 @@
    "thesis_en": "Hiring could be made objective and cheaper by testing candidates' cognitive synchronisation with a team through neurointerface games and storing the patterns in a database; the piece presents this as a coming practice and shows no data.",
    "thesis_ru": "Найм можно сделать объективнее и дешевле, проверяя когнитивную синхронизацию кандидата с командой в играх с нейроинтерфейсами и храня паттерны в базе данных; материал подаёт это как наступающую практику и не показывает данных.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "tproger-neurointerfaces-hr-2024-12-05",
+     "target": "axionetic-art: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    },
+    {
+     "doc": "tproger-neurointerfaces-hr-2024-12-05",
+     "target": "global-forecasting-system: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    },
+    {
+     "doc": "tproger-neurointerfaces-hr-2024-12-05",
+     "target": "gms: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "tproger-vr-lucid-dreams-2024-12-09",
@@ -386,7 +593,15 @@
    "thesis_en": "Lucid dreams can serve athletes' training but are hard to induce reliably, so VR is a stable, accessible stand-in, and the two together could give a double-practice effect.",
    "thesis_ru": "Осознанные сны могут служить тренировкам спортсменов, но их трудно вызывать надёжно, поэтому VR — стабильная и доступная замена, а вместе они могли бы дать эффект двойной практики.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "tproger-vr-lucid-dreams-2024-12-09",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "asrpmedia-lucid-dreaming-induction-video",
@@ -408,7 +623,15 @@
    "thesis_en": "ASRP.media's interview page announces that Denis Banchenko developed a method of inducing lucid dreams and promises research said to confirm the effectiveness of lucid dreams in psychotherapy, sport and learning.",
    "thesis_ru": "Страница интервью ASRP.media анонсирует, что Денис Банченко разработал методику индукции осознанных сновидений, и обещает исследования, якобы подтверждающие эффективность осознанных снов в психотерапии, спорте и обучении.",
    "top_level": "E0",
-   "research": []
+   "research": [
+    {
+     "doc": "lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "first-public-lecture-cyprus-lucid-dreams-banchenko-methods",
@@ -441,7 +664,15 @@
    "thesis_en": "Lunar phases are an astronomical cycle with measurable tidal and small biological effects; the expert from Roshydromet says the effect on humans is modest and light-mediated, while Banchenko adds ASRP claims that full moon raises lucid-dream entry by 34-37%.",
    "thesis_ru": "Фазы Луны — астрономический цикл с измеримыми приливными и небольшими биологическими эффектами; эксперт Росгидромета говорит, что влияние на человека скромное и опосредовано светом, а Банченко добавляет утверждения ASRP, что полнолуние повышает вход в осознанный сон на 34–37%.",
    "top_level": "E1",
-   "research": []
+   "research": [
+    {
+     "doc": "ria-fazy-luny-2025-06-20",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "how-to-integrate-google-adk-with-custom-interface",
@@ -507,7 +738,22 @@
    "thesis_en": "The ASRP CTO recounts presenting the Global Forecasting System at the Theta EuroCon hackathon in Berlin and describes it as a system that analyses dreams and collective-unconscious data against news, market quotes and other signals.",
    "thesis_ru": "Технический директор ASRP рассказывает о представлении Global Forecasting System на хакатоне Theta EuroCon в Берлине и описывает её как систему, сопоставляющую сны и данные коллективного бессознательного с новостями, котировками и другими сигналами.",
    "top_level": "E0",
-   "research": []
+   "research": [
+    {
+     "doc": "my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon",
+     "target": "asrp-drift: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    },
+    {
+     "doc": "my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue",
@@ -540,7 +786,15 @@
    "thesis_en": "A post under ASRP's name presents an AI model developed by ASRP as a way to study dreams more deeply.",
    "thesis_ru": "Пост от имени ASRP представляет модель ИИ, разработанную ASRP, как способ глубже исследовать сны.",
    "top_level": "E0",
-   "research": []
+   "research": [
+    {
+     "doc": "how-ai-helps-study-lucid-dreams",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "my-ai-blockchain-berlin-hackathon-global-forecasting-system",
@@ -595,7 +849,15 @@
    "thesis_en": "A retail blog on terraces says that, according to ASRP research published in a journal called 'Brain Nreves', red light normalises biorhythms and benefits the human nervous system.",
    "thesis_ru": "Блог розничной сети о верандах говорит, что, по исследованиям ASRP, опубликованным в издании «Brain Nreves», красный свет нормализует биоритмы и благотворно влияет на нервную систему человека.",
    "top_level": "E0",
-   "research": []
+   "research": [
+    {
+     "doc": "how-to-arrange-a-veranda-or-terrace-in-a-private-house",
+     "target": "banchenko-dream-research: not public",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "camerton-wikipedia",

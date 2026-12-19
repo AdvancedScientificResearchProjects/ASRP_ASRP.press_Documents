@@ -113,10 +113,10 @@ no `asrp_ref`. No ASRP study in the press is cited with a control group or a tes
 
 Visibility (D8, ADR-0007 D9; `.asrp/knowledge-views.yaml` → `hub_public: true`): every research corner these documents
 link to is a **private** study, so each link is shown only as the fact of a link — the study's name and
-"(private finding)", without the text or id of the research claim; their relation, strength and notes are not
-shown.
+"(private finding)", without the text or id of the research claim; the full relation, strength and notes are kept
+in the closed module.
 
-34 links from 24 documents to private studies (one per document and study, in `links_other_hubs`):
+34 links from 24 documents to private studies (one per document and study, in `links_research` in the ADR-0008 A14 form, relation `same_topic`):
 `banchenko-dream-research:(private finding)` 22 · `axionetic-art:(private finding)` 4 · `asrp-drift:(private finding)` 4 · `gms:(private finding)` 2 · `global-forecasting-system:(private finding)` 2.
 
 | Date | Document | Private study |

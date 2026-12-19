@@ -43,7 +43,10 @@ document:
     note_en: Same outlet (tproger), same ASRP author Kapustin, same Banchenko-driven programme.
     note_ru: То же издание (tproger), тот же автор из ASRP Капустин, та же программа Банченко.
     evidence: thematic
-  links_research: []
+  links_research:
+  - {target: 'global-forecasting-system:(private finding)', relation: same_topic}
+  - {target: 'gms:(private finding)', relation: same_topic}
+  - {target: 'axionetic-art:(private finding)', relation: same_topic}
   links_other_hubs:
   - target: 'media: interview ''У Вас – match!'' Будущее HR и синхронизация состояний'
     relation: cites
@@ -57,18 +60,6 @@ document:
     relation: cites
     note_en: Line 72.
     note_ru: Строка 72.
-  - target: 'research: global-forecasting-system:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
-  - target: 'research: gms:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
-  - target: 'research: axionetic-art:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Is there any measurement showing candidate-team synchronisation predicts fit? The piece shows none.
   - Who builds and owns бИИрёзка, and what is ASRP's role in it?

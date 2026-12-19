@@ -55,7 +55,9 @@ document:
     note_en: Same ASRP dream-research programme; no textual link found.
     note_ru: Та же программа исследований снов ASRP; текстовой связи не найдено.
     evidence: thematic
-  links_research: []
+  links_research:
+  - {target: 'gms:(private finding)', relation: same_topic}
+  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
   links_other_hubs:
   - target: 'products: Pinecone, Elasticsearch, OpenAI ChatGPT-3.5, TypeScript, Docker'
     relation: mentions
@@ -65,14 +67,6 @@ document:
     relation: cites
     note_en: ASRP study on blockchain-based funding and a lucid-dream market.
     note_ru: Исследование ASRP о финансировании на блокчейне и рынке осознанных снов.
-  - target: 'research: gms:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
-  - target: 'research: banchenko-dream-research:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   shielding_en: null
   shielding_ru: null
   open_questions_en:

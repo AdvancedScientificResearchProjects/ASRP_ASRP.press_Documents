@@ -47,16 +47,13 @@ document:
     note_en: Another press piece on lucid dreaming with ASRP involvement.
     note_ru: Другой материал прессы об осознанных снах с участием ASRP.
     evidence: thematic
-  links_research: []
+  links_research:
+  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
   links_other_hubs:
   - target: 'media: interview with Prof. Erlacher for ASRP.media'
     relation: cites
     note_en: Named as the inspiration (line 5).
     note_ru: Названо как вдохновение (строка 5).
-  - target: 'research: banchenko-dream-research:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Where in the Erlacher interview is the claim that lucid dreams activate neural circuits like real training? The quoted
     interview text speaks of behavioural results for simple movements.

@@ -42,16 +42,13 @@ document:
     note_en: Another press piece on lucid dreaming with ASRP involvement; no textual link.
     note_ru: Другой материал прессы об осознанных снах с участием ASRP; текстовой связи нет.
     evidence: thematic
-  links_research: []
+  links_research:
+  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
   links_other_hubs:
   - target: 'publication: ASRP protocol on ResearchGate (not identified)'
     relation: cites
     note_en: Banchenko says the full protocol is on ResearchGate.
     note_ru: Банченко говорит, что полный протокол размещён на ResearchGate.
-  - target: 'research: banchenko-dream-research:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Which ResearchGate protocol is meant, and does it hold the 34-37% figure, its sample and controls?
   - Is the 22 October 2023 case documented outside the piece?

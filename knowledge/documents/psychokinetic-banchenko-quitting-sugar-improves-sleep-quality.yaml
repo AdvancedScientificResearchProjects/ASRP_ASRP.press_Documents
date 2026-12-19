@@ -30,12 +30,9 @@ document:
   shielding_en: null
   shielding_ru: null
   links_internal: []
-  links_research: []
-  links_other_hubs:
-  - target: 'research: banchenko-dream-research:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  links_research:
+  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  links_other_hubs: []
   open_questions_en:
   - The reprint on a blogging platform was not opened.
   - Is the diet the same as in the ASRP paper on the algorithm?

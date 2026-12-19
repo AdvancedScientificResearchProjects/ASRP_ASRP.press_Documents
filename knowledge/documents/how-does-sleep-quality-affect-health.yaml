@@ -68,16 +68,13 @@ document:
     note_en: Another sleep advice piece with the same expert.
     note_ru: Другая публикация-совет о сне с тем же экспертом.
     evidence: thematic
-  links_research: []
+  links_research:
+  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
   links_other_hubs:
   - target: 'organization: association Sleep Research Projects (ASRP)'
     relation: mentions
     note_en: The association is named in line 7 as led by the expert.
     note_ru: Ассоциация названа в строке 7 как возглавляемая экспертом.
-  - target: 'research: banchenko-dream-research:(private finding)'
-    relation: same_topic
-    note_en: Link to a private ASRP study — fact of the link only.
-    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
   open_questions_en:
   - Which team study shows the effects of sleep deficit (line 11)? Design, sample and data are not given.
   - Is the line 27 oatext.com paper an ASRP paper, and does it say the main cause of sleep disorder in healthy elderly people
