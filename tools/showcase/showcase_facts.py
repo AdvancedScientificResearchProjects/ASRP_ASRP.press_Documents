@@ -15,7 +15,7 @@ import press_data as P  # noqa: E402
 
 # The base of the showcase layer: main after the knowledge corner and the 61 entries (PR #3, squash-merged). It is an
 # ancestor of every commit of the showcase branch; no tag is needed (a clone with full history has it).
-BASE_SHA = "7bfc845dceb9ae0836f20b8b7b178e04a597dab3"
+BASE_SHA = "52b5a7aa3897c8a8380a6a3ff903b8b76275a4c8"
 BASE_SHORT = BASE_SHA[:7]
 RASTER = (".png", ".jpg", ".jpeg", ".gif", ".webp")
 
