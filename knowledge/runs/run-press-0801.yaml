@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0801
+date: '2026-12-11'
+corner: press
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: press-mentions/mospravda-chatgpt-2023-02-08
+  sha256: null
+- path: press-mentions/ria-fazy-luny-2025-06-20
+  sha256: null
+- path: press-mentions/tproger-neurointerfaces-hr-2024-12-05
+  sha256: null
+- path: press-mentions/tproger-pet-projects-2024-03-25
+  sha256: null
+- path: press-mentions/tproger-vr-lucid-dreams-2024-12-09
+  sha256: null
+outputs:
+- path: knowledge/findings/mospravda-chatgpt-2023-02-08.yaml
+  sha256: null
+- path: knowledge/findings/ria-fazy-luny-2025-06-20.yaml
+  sha256: null
+- path: knowledge/findings/tproger-neurointerfaces-hr-2024-12-05.yaml
+  sha256: null
+- path: knowledge/findings/tproger-pet-projects-2024-03-25.yaml
+  sha256: null
+- path: knowledge/findings/tproger-vr-lucid-dreams-2024-12-09.yaml
+  sha256: null
+counts:
+  findings: 134
+notes: Writer run; the model is not recorded in `origin`.

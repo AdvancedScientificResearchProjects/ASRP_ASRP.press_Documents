@@ -1,0 +1,76 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-al-borsa-what-is-types-of-trading-platforms-and-how-to-mak
+  path: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them
+  outlet: РИА Новости / ПРАЙМ (1prime.ru)
+  published: '2023-08-18'
+  url: https://1prime.ru/articles/20230718/841076462.html
+  byline_asrp: 'no'
+  asrp_role_en: 'Expert quote: Denis Banchenko, introduced as head of the international research group ASRP, is one of about
+    seven experts and gives definitions, how to earn, risks and pros and cons of exchange trading; ASRP''s own work is not
+    mentioned.'
+  asrp_role_ru: 'Экспертная цитата: Денис Банченко, представленный как руководитель международной исследовательской группы
+    ASRP, — один из семи экспертов, даёт определения, способы заработка, риски и плюсы и минусы биржевой торговли; работы
+    ASRP не упоминаются.'
+  title_en: 'Exchange: What Is It, Types of Trading Platforms, How to Make Money on Them'
+  title_ru: 'Биржа: что это такое, виды торговых площадок, как на них можно заработать'
+  genre: explainer
+  topic: ria-novosti-prime-1prime-ru
+  thesis_en: An explainer by a news agency on what an exchange is, its types, participants, instruments, risks and how to
+    start trading, assembled from comments of several named experts; Banchenko of ASRP supplies the lists of instruments,
+    earning routes, risks and pros and cons.
+  thesis_ru: Справочный материал новостного агентства о том, что такое биржа, её виды, участники, инструменты, риски и как
+    начать торговать, собранный из комментариев нескольких экспертов; Банченко (ASRP) даёт перечни инструментов, способов
+    заработка, рисков, плюсов и минусов.
+  rests_on:
+  - finding: f-prime-banchenko-introduced
+    relation: supports
+  - finding: f-prime-banchenko-instruments
+    relation: supports
+  - finding: f-prime-banchenko-how-to-earn
+    relation: supports
+  - finding: f-prime-banchenko-risks
+    relation: supports
+  - finding: f-prime-banchenko-pros-cons
+    relation: supports
+  source_base_en: Statements of named experts quoted by the agency, with no data, studies or references. Banchenko's share
+    is generic textbook content about instruments, risks and earning; no ASRP research is cited. Historical dates in the piece
+    are unreferenced.
+  source_base_ru: Высказывания названных экспертов, процитированные агентством, без данных, исследований и ссылок. Доля Банченко
+    — общие учебные сведения об инструментах, рисках и заработке; исследования ASRP не упомянуты. Исторические даты в тексте
+    без ссылок.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh
+    relation: related
+    note_en: Another agency explainer on investing quoting Denis Banchenko.
+    note_ru: Другой справочный материал об инвестировании с цитатами Дениса Банченко.
+    evidence: thematic
+  - document: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat
+    relation: related
+    note_en: Investment-themed piece with Denis Banchenko among its named authors.
+    note_ru: Материал об инвестициях, где Денис Банченко среди названных авторов.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - 'Which date is right: 2023-08-18 (meta) or 2023-07-18 (URL, status note)?'
+  - Does the original 1prime.ru text print the 'Advaced Scientific Reserch Projects' spelling or is it a copy error?
+  - Banchenko's expertise in exchange trading is not shown in the piece; whether to keep his role as 'head of the group' in
+    memory is for the owner.
+  open_questions_ru:
+  - 'Какая дата верна: 2023-08-18 (meta) или 2023-07-18 (URL, примечание статуса)?'
+  - Печатает ли оригинал 1prime.ru написание «Advaced Scientific Reserch Projects» или это ошибка копии?
+  - Компетентность Банченко в биржевой торговле в материале не показана; сохранять ли его должность «руководитель группы»
+    в памяти — решение владельца.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+  author_ru: null

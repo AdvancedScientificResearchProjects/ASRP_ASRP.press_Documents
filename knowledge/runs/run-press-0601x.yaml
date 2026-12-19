@@ -1,0 +1,108 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0601x
+date: '2026-12-09'
+corner: press
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation
+  sha256: null
+- path: press-mentions/how-does-sleep-quality-affect-health
+  sha256: null
+- path: press-mentions/how-to-learn-lucid-dreaming
+  sha256: null
+- path: press-mentions/study-of-clear-dreams-in-russia
+  sha256: null
+outputs:
+- path: knowledge/findings/from-side-project-to-scientific-research-the-road-to-real-innovation.yaml
+  sha256: null
+- path: knowledge/findings/how-does-sleep-quality-affect-health.yaml
+  sha256: null
+- path: knowledge/findings/how-to-learn-lucid-dreaming.yaml
+  sha256: null
+- path: knowledge/findings/study-of-clear-dreams-in-russia.yaml
+  sha256: null
+counts:
+  findings_checked: 73
+  passed: 73
+  failed: 0
+  promoted_core: 31
+  sources_added: 1
+  links_removed: 1
+documents:
+- path: press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation
+  findings_checked: 18
+  passed: 18
+  failed: 0
+  failed_ids: []
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: '18 findings read in context; all pass. Two narrative findings (origin-pet, founders-aim) lean on the ASRP study
+    and were moved from own-text to study-text with source tp-osf-study. Core: results, hypotheses, model, conclusion, pet-project
+    lesson; hypothesis findings got falsifiability fields. Links: lucid-dream link changed from qualifies to disputed_by (article
+    says lucid dreams synchronised); sync-changes link downgraded to thematic because the OSF record is only probably the
+    hub pilot.'
+  notes_ru: '18 находок прочитаны в контексте; все проходят. Две повествовательные находки (origin-pet, founders-aim) опираются
+    на исследование ASRP и переведены из own-text в study-text с источником tp-osf-study. Ядро: результаты, гипотезы, модель,
+    вывод, урок пет-проекта; гипотезы получили поля опровержимости. Связи: связь об осознанных снах изменена с qualifies на
+    disputed_by (статья говорит, что осознанные сны синхронизировались); связь о синхронизации понижена до thematic, так как
+    запись OSF — лишь вероятно пилот хаба.'
+- path: press-mentions/how-does-sleep-quality-affect-health
+  findings_checked: 28
+  passed: 28
+  failed: 0
+  failed_ids: []
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: '28 findings read in context; all pass. Nine core findings carry the thesis (team-study effects, rhinovirus and
+    hypertension retellings, no banking of sleep, catch-up cycle, pineal calcification, hygiene advice) and got falsifiability
+    fields. Fixes: the internal link claimed the pineal passage repeats in the winter-night sleep piece, but only the tungsten
+    and red-lamp passage does (text corrected); PubMed 9690142 source raised from unresolved to probable because an unresolved
+    source may not carry a PMID. The team-diseases finding is kept because the quote flows from ''as the study shows''; the
+    unnamed studies stay unchecked.'
+  notes_ru: '28 находок прочитаны в контексте; все проходят. Девять находок ядра несут тезис (эффекты командного исследования,
+    пересказы о риновирусе и гипертонии, нет накопления сна, цикл восполнения, кальцификация шишковидной железы, советы по
+    гигиене) и получили поля опровержимости. Исправления: внутренняя связь утверждала, что отрывок о шишковидной железе повторяется
+    в материале о сне зимней ночью, но повторяется только отрывок о вольфраме и красной лампе (текст исправлен); источник
+    PubMed 9690142 повышен с unresolved до probable, потому что неопознанный источник не может нести PMID. Находка о болезнях
+    команды оставлена, так как цитата следует из «как показывает исследование»; безымянные исследования остаются непроверенными.'
+- path: press-mentions/how-to-learn-lucid-dreaming
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  failed_ids: []
+  promoted_core: 8
+  sources_added: 1
+  links_removed: 0
+  notes_en: '19 findings read in context; all pass. Eight core findings carry the thesis (prefrontal lead, levels of lucidity,
+    definition, main techniques and caution, the closing warning). Fixes: research link to the Banchenko algorithm claim removed
+    (the interview gives common techniques and never names the algorithm); two internal link notes corrected (the interview
+    does not name the laboratory head; metadata of the AiF piece does not name a laboratory researcher); Pravda.Ru named in
+    line 15 added as a source. Findings about speakers are own-text with voice speaker, as required.'
+  notes_ru: '19 находок прочитаны в контексте; все проходят. Восемь находок ядра несут тезис (лидерство префронтальной коры,
+    уровни осознанности, определение, основные техники и предостережение, заключительное предупреждение). Исправления: связь
+    с исследованием об утверждении про алгоритм Банченко убрана (интервью даёт общие техники и нигде не называет алгоритм);
+    исправлены две заметки внутренних связей (интервью не называет руководителя лаборатории; метаданные материала АиФ не называют
+    сотрудника лаборатории); Правда.Ру, названная в строке 15, добавлена как источник. Находки о выступающих — own-text с
+    voice speaker, как требуется.'
+- path: press-mentions/study-of-clear-dreams-in-russia
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  sources_added: 0
+  links_removed: 1
+  notes_en: '8 findings read in context; all pass. Five core findings (trigger, agreement, funding, spending, NFT release)
+    carry the thesis; the piece reports a plan, not results. The research link to global-forecasting-system:(private finding)
+    was removed: the piece never names Banchenko-Market or a funding model, only an NFT token release. Agreement and NFT findings
+    set asrp_affiliated yes (Banchenko is a named party).'
+  notes_ru: '8 находок прочитаны в контексте; все проходят. Пять находок ядра (повод, соглашение, финансирование, траты, выпуск
+    NFT) несут тезис; материал сообщает о плане, а не о результатах. Связь с исследованием global-forecasting-system:(private
+    finding) убрана: материал нигде не называет Banchenko-Market или модель финансирования, только выпуск NFT-токена. Находкам
+    о соглашении и NFT выставлено asrp_affiliated yes (Банченко — названная сторона).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

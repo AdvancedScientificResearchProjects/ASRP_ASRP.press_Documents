@@ -1,0 +1,576 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-invest-fail-rubric
+  claim_en: The piece opens a new rubric, a "library of mistakes", in which real founders share their own failed experience
+    of looking for investment, so that others can avoid the same consequences.
+  claim_ru: Материал открывает новую рубрику — «библиотеку ошибок», в которой реальные основатели делятся собственным неудачным
+    опытом поиска инвестиций, чтобы другие избежали тех же последствий.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:9
+    quote: новую рубрику — «библиотеку ошибок»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-staff-diet
+  claim_en: The narrator of case one says that, as a manager of many people, he noticed that staff effectiveness depended
+    directly on what and how employees ate. The piece does not say which of the two authors narrates; the BFS concept is later
+    tied to ASRP.
+  claim_ru: 'Рассказчик первого кейса говорит, что, руководя многими людьми, заметил: эффективность работы напрямую зависела
+    от того, что и как едят сотрудники. Статья не уточняет, кто из двух авторов рассказчик; далее концепция BFS связана с
+    ASRP.'
+  type: personal-account
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:20
+    quote: эффективность работы напрямую зависела от того
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-finland-menu
+  claim_en: The narrator says that on a trip to Finland he met the owner of a hotel and restaurant chain who, on learning
+    that the narrator's company also works in IT, offered him an electronic-menu project for the chain.
+  claim_ru: Рассказчик говорит, что в поездке в Финляндию познакомился с владельцем сети отелей и ресторанов, который, узнав,
+    что его компания работает в сфере IT, предложил проект электронного меню для сети.
+  type: personal-account
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:20
+    quote: предложил реализовать проект электронного меню для своей сети
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-finland-mortality-diet
+  claim_en: The narrator retells that Finland had a mortality problem among middle-aged and older men in one region, that
+    scientists were invited and the region became the first pilot, and that changing the diet (controlling salt, excluding
+    sugar, cutting animal fats) significantly increased life expectancy. No study, author or number is named.
+  claim_ru: Рассказчик пересказывает, что в одном регионе Финляндии была проблема смертности среди мужчин среднего и старшего
+    возраста, учёные были приглашены, регион стал первым пилотным, а изменение рациона (контроль соли, исключение сахара,
+    снижение животных жиров) значительно увеличило продолжительность жизни. Исследование, авторы и цифры не названы.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: finland-diet-studies
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:22
+    quote: изменив его, ученым удалось значительно увеличить продолжительность жизни людей
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-bfs-idea
+  claim_en: The narrator says that after studying these materials he asked whether one could go further and select food by
+    a person's genetic code and even the genetic code of the person's microbiome, and that this is how the BFS (Body Food
+    System) concept from the international holding Advanced Scientific Research Projects was born.
+  claim_ru: Рассказчик говорит, что, изучив эти материалы, задумался, нельзя ли подбирать питание по генетическому коду человека
+    и даже по генетическому коду его микробиома, и так родилась концепция BFS (Body Food System) международного холдинга Advanced
+    Scientific Research Projects.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:24
+    quote: Так родилась концепция BFS (Body Food System) от международного холдинга Advanced Scientific Research Projects
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-vision-doc-registered
+  claim_en: The narrator says he assembled an international team of specialists, wrote the idea up as a "vision document"
+    and registered it, without disclosing the main secrets, in the "library of Congress of the USA", linking a US Copyright
+    Office public record. The text calls it a registration; it does not say what kind (copyright, not patent).
+  claim_ru: Рассказчик говорит, что собрал международную команду специалистов, оформил идею в «документ виденья» и, не выдавая
+    главных секретов, зарегистрировал его в «библиотеке конгрессов США», дав ссылку на публичную запись Бюро авторских прав
+    США. Текст называет это регистрацией и не уточняет её вид (авторское право, не патент).
+  type: observation
+  polarity: null
+  scope_en: A registered document is not a granted patent; the record was not opened in this run.
+  scope_ru: Зарегистрированный документ не является выданным патентом; запись в этом прогоне не открывалась.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: asrp-body-food-system-record
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:24
+    quote: зарегистрировал его в
+    relation: supports
+  - source: asrp-body-food-system-record
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:26
+    quote: https://publicrecords.copyright.gov/detailed-record/30445851
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source asrp-body-food-system-record:
+      not-checkable - The page is a client-side (Angular) application; fetched HTML holds only the shell titled ''U.S. Copyright
+      Office Public Records System''. Title, claimant, registration type and date could not be read. Archive.org lists snapshots
+      (2023-12-08, 2025-04-24, 2025-10-07) but they were not opened. Note: ...'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-no-key-points
+  claim_en: The narrator says he left the key points out of the vision document in order to protect the know-how.
+  claim_ru: Рассказчик говорит, что ключевые моменты в документ не включил, чтобы защитить ноу-хау.
+  type: personal-account
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:32
+    quote: ключевых моментов я в документе не отразил, чтобы защитить ноу-хау
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-year-of-mailing
+  claim_en: The narrator says he spent a year in St. Petersburg sending the vision document to everyone he could with an investment
+    offer, using direct marketing and word of mouth instead of the usual startup route; many were interested and promised
+    to invest, but "something else happened".
+  claim_ru: Рассказчик говорит, что в течение года в Санкт-Петербурге рассылал «документ виденья» всем, кому мог, с предложением
+    инвестировать, используя прямой маркетинг и сарафанное радио вместо обычного пути стартапов; многие интересовались и обещали
+    вложиться, но «произошло кое-что другое».
+  type: personal-account
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:30
+    quote: в течение года я рассылал «документ виденья» всем, кому только мог
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-weinvest-failed
+  claim_en: The narrator says that after the announcement of Finland joining NATO the studio and its teams began moving to
+    the USA, project supervisors changed "like gloves", and he tired of explaining the same thing, concluding that team members
+    do not read documents. The text does not say that the investors invested; the attempt is told as unsuccessful.
+  claim_ru: Рассказчик говорит, что после объявления о вступлении Финляндии в НАТО студия и её команды начали перебираться
+    в США, кураторы проекта менялись «как перчатки», он устал объяснять одно и то же и понял, что члены команды не читают
+    документы. Текст не говорит, что инвесторы вложились; попытка рассказана как неудачная.
+  type: personal-account
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:34
+    quote: менялись как
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-third-attempt
+  claim_en: The narrator states a hope that after a short rest the third attempt will be successful.
+  claim_ru: Рассказчик выражает надежду, что после непродолжительного отдыха третья попытка будет успешной.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:34
+    quote: третья попытка будет успешной
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-lesson-word-of-mouth
+  claim_en: The heading of case one names the narrator's own mistake as a wrong bet on word of mouth ("sarafannoe radio")
+    in the search for investors.
+  claim_ru: Заголовок первого кейса называет собственной ошибкой рассказчика ошибочную ставку на «сарафанное радио» при поиске
+    инвесторов.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:15
+    quote: Ошибочная ставка на «сарафанное радио»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-case2-founders
+  claim_en: Case two describes a startup founded by two former heads of competing companies, each bringing part of a small
+    team and taking one of two key parts of the business, production or client-sales. No company or person is named, and the
+    piece does not say whether the case concerns ASRP.
+  claim_ru: Второй кейс описывает стартап, основанный двумя бывшими руководителями компаний-конкурентов; каждый привёл часть
+    небольшой команды и взял одну из двух ключевых частей бизнеса — производственную или клиентско-сбытовую. Компания и люди
+    не названы; статья не говорит, относится ли кейс к ASRP.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:38
+    quote: Основателями стартапа выступили два бывших руководителя
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author
+- id: f-invest-fail-case2-single-market
+  claim_en: Case two says the founders made a number of mistakes from excessive optimism and that the business model was vulnerable
+    because it targeted one foreign market, where a force majeure "of cosmic scale" made negotiations through all promised
+    channels practically impossible for about three months from the second month of the startup's life.
+  claim_ru: Второй кейс говорит, что основатели допустили ряд ошибок из-за излишнего оптимизма, а бизнес-модель была уязвима
+    из-за ориентации на один зарубежный рынок, где на втором месяце жизни стартапа форс-мажор «космических масштабов» примерно
+    на три месяца сделал переговоры по всем обещанным каналам практически невозможными.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:42
+    quote: основатели ориентировались только на один зарубежный рынок
+    relation: supports
+  - source: self
+    locator: press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md:42
+    quote: около трех
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges three separate statements (founders' mistakes from optimism, single-market vulnerability, force majeure
+      lasting about three months); the second quote 'около трех' is a fragment that does not state the claim, and 'cosmic
+      scale' is not a quote-level statement.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0304
+  voice: author

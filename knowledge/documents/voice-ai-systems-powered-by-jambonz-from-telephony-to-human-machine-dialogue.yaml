@@ -1,0 +1,43 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-voice-ai-systems-powered-by-jambonz-from-telephony-0275
+  title_en: 'Voice AI systems powered by Jambonz: from telephony to human-machine dialogue'
+  title_ru: 'Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины'
+  genre: explainer
+  topic: habr-com
+  outlet: habr.com
+  published: '2025-10-21'
+  url: https://habr.com/ru/articles/958670/
+  byline_asrp: 'yes'
+  asrp_role_en: The author speaks as ASRP's CTO in his own column; not independent.
+  asrp_role_ru: Автор говорит как технический директор ASRP в собственной колонке; не независимое упоминание.
+  thesis_en: The ASRP CTO introduces himself as technical director and co-founder of the ASRP holding doing applied research
+    in AI, brain-computer interfaces and cognitive technologies, before a technical article on voice AI.
+  thesis_ru: Технический директор ASRP представляется техническим директором и соучредителем холдинга ASRP, ведущего прикладные
+    исследования в области ИИ, нейроинтерфейсов и когнитивных технологий, перед технической статьёй о голосовом ИИ.
+  rests_on:
+  - finding: f-pm-voice-ai-systems-powered-0275-author-role
+    relation: supports
+  - finding: f-pm-voice-ai-systems-powered-0275-holding
+    relation: supports
+  source_base_en: A technical article; the description of ASRP's work is the author's own.
+  source_base_ru: Техническая статья; описание работы ASRP — слова самого автора.
+  author_en: Mykhailo Kapustin (Mykhailo Kapustin)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - None beyond the page itself.
+  open_questions_ru:
+  - Кроме самой страницы, нет.
+  path: press-mentions/voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

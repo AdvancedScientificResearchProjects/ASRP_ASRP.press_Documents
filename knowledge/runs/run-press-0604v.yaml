@@ -1,0 +1,170 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0604v
+date: '2026-12-09'
+corner: press
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams
+  sha256: null
+- path: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
+  sha256: null
+- path: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby
+  sha256: null
+- path: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help
+  sha256: null
+- path: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia
+  sha256: null
+outputs:
+- path: knowledge/findings/how-does-artificial-intelligence-help-in-studying-lucid-dreams.yaml
+  sha256: null
+- path: knowledge/findings/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits.yaml
+  sha256: null
+- path: knowledge/findings/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby.yaml
+  sha256: null
+- path: knowledge/findings/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help.yaml
+  sha256: null
+- path: knowledge/findings/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia.yaml
+  sha256: null
+counts:
+  findings_checked: 105
+  passed: 70
+  failed: 35
+  promoted_core: 29
+  sources_added: 2
+  links_removed: 0
+documents:
+- path: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams
+  findings_checked: 26
+  passed: 15
+  failed: 11
+  failed_ids:
+  - f-ai-dream-model-pinecone-role
+  - f-ai-dream-model-elasticsearch-role
+  - f-ai-dream-model-chatgpt-role
+  - f-ai-dream-model-data-flow
+  - f-ai-dream-model-typescript-use
+  - f-ai-dream-model-api-docker
+  - f-ai-dream-model-dreams-studied-for-centuries
+  - f-ai-dream-model-hidden-patterns
+  - f-ai-dream-model-personalisation
+  - f-ai-dream-model-market-study
+  - f-ai-dream-model-conclusion-new-horizons
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: '26 findings checked: 15 pass, 11 fail; two fail because the quote is only a service name, the others because
+    the claim summarises more than the quoted sentence. rests_on lost chatgpt-role and market-study (failed). The research
+    link to gms:(private finding) was overstated as disputed_by (the article itself calls the market a forecast and claims
+    no working market): downgraded to same_topic, thematic, finding pointer removed. The other two research links hold (the
+    algorithm paper is named at line 25; the other link is thematic). Internal links are thematic and weak but true. The article
+    carries the ASRP byline of its author; all findings are ASRP-affiliated.'
+  notes_ru: 'Проверено 26 находок: 15 проходят, 11 не прошли; две не прошли, потому что цитата — лишь название сервиса, остальные
+    — потому что утверждение обобщает больше, чем процитированное предложение. rests_on лишился chatgpt-role и market-study
+    (не прошли). Связь с исследованием gms:(private finding) была преувеличена как disputed_by (сама статья называет рынок
+    прогнозом и не заявляет о работающем рынке): понижена до same_topic, thematic, указатель на находку убран. Две другие
+    связи с исследованиями держатся (статья об алгоритме названа в строке 25; другая связь тематическая). Внутренние связи
+    тематические и слабые, но верные. Материал несёт подпись ASRP его автора; все находки связаны с ASRP.'
+- path: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
+  findings_checked: 37
+  passed: 27
+  failed: 10
+  failed_ids:
+  - f-keys-aif-lead-5d-unanswered
+  - f-keys-aif-anyone-can-with-discipline
+  - f-keys-aif-two-years-max
+  - f-keys-aif-needs-thousands-dreams-computers
+  - f-keys-aif-dorokhov-travel-unproven
+  - f-keys-aif-dorokhov-no-harm
+  - f-keys-aif-dorokhov-dreams-not-for-remembering
+  - f-keys-aif-polyakov-monroe-feedback
+  - f-keys-aif-polyakov-ptsd-data
+  - f-keys-aif-polyakov-nature-not-studied
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 0
+  notes_en: '37 findings checked: 27 pass, 10 fail; the failures are claims that summarise more than the quoted sentence (9)
+    and one absence claim about the rest of the text (5D). Dropped from rests_on: anyone-can, two-years, dorokhov-travel-unproven
+    (all failed); learn-skills added. The thesis wording still mentions the two-year skill claim, which now rests on no passing
+    finding. Research link to the Banchenko-algorithm claim kept as same_topic but its finding pointer removed because that
+    finding failed. hypothesis_source link on forecasting holds by date (article 2021-11-17, ASRP forecasting papers 2023-24).
+    Internal links hold: study-of-clear-dreams-in-russia cites this article by number and date; the other two share the theme
+    and the speaker.'
+  notes_ru: 'Проверено 37 находок: 27 проходят, 10 не прошли; сбои — утверждения, обобщающие больше, чем процитированное предложение
+    (9), и одно утверждение об отсутствии в остальном тексте (5D). Из rests_on убраны anyone-can, two-years, dorokhov-travel-unproven
+    (все не прошли); добавлена learn-skills. Формулировка тезиса всё ещё упоминает утверждение о двух годах на навык, которое
+    теперь не опирается ни на одну прошедшую находку. Связь с исследованием об утверждении про алгоритм Банченко оставлена
+    как same_topic, но указатель на находку убран, потому что находка не прошла. Связь hypothesis_source о прогнозировании
+    держится по дате (статья 2021-11-17, работы ASRP по прогнозированию 2023–24). Внутренние связи держатся: study-of-clear-dreams-in-russia
+    ссылается на эту статью по номеру и дате; две другие объединены темой и выступающим.'
+- path: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby
+  findings_checked: 8
+  passed: 7
+  failed: 1
+  failed_ids:
+  - f-polar-sleep-red-lamps-mimic-sunset
+  promoted_core: 4
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'All 8 findings checked. 7 pass, 1 fails (red-lamps-mimic-sunset: claim goes beyond the quoted sentence). The
+    article is one expert quoted without any cited study; the four findings the thesis stands on are promoted to core, all
+    E0 and own-text from a speaker. Links checked: the internal link to the Banchenko sleep-and-health piece holds (same speaker,
+    same theme); the research link is a same_topic link only.'
+  notes_ru: 'Все 8 находок проверены. 7 проходят, 1 не проходит (red-lamps-mimic-sunset: утверждение выходит за пределы процитированного
+    предложения). Статья — один эксперт, процитированный без ссылки на исследования; четыре находки, на которых стоит тезис,
+    повышены до ядра, все E0 и own-text от выступающего. Связи проверены: внутренняя связь с материалом Банченко о сне и здоровье
+    держится (тот же выступающий, та же тема); связь с исследованиями — только same_topic.'
+- path: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help
+  findings_checked: 12
+  passed: 11
+  failed: 1
+  failed_ids:
+  - f-ppd-arg-onset-3-5-weeks
+  promoted_core: 8
+  sources_added: 2
+  links_removed: 0
+  notes_en: '12 findings checked: 11 pass, 1 fails (onset-3-5-weeks: claim merges a contrast stated in another sentence).
+    Core: the lead, prevalence and suicide-risk statements plus the five Banchenko statements the ASRP side of the piece stands
+    on; the lead, prevalence and suicide-risk findings were added to rests_on because the thesis stands on them. Two named
+    expert speakers (Semenova, Popova) who carry most of the text were missing from sources and were added without findings.
+    No research or internal links exist.'
+  notes_ru: 'Проверено 12 находок: 11 проходят, 1 не проходит (onset-3-5-weeks: утверждение сливает контраст, сказанный в
+    другом предложении). Ядро: вводная часть, распространённость и риск суицида плюс пять высказываний Банченко, на которых
+    стоит сторона ASRP; вводная часть, распространённость и риск суицида добавлены в rests_on, потому что на них стоит тезис.
+    Два названных выступающих-эксперта (Семёнова, Попова), несущие большую часть текста, отсутствовали в источниках и добавлены
+    без находок. Связей с исследованиями и внутренних связей нет.'
+- path: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia
+  findings_checked: 22
+  passed: 10
+  failed: 12
+  failed_ids:
+  - f-btc-nft-nft-registers-rights-fast
+  - f-btc-nft-nft-hidden-fields-gray-markets
+  - f-btc-nft-how-to-create-nft
+  - f-btc-nft-crypto-alternative-to-state-finance
+  - f-btc-nft-states-control-via-exchanges
+  - f-btc-nft-bestchange-service
+  - f-btc-nft-entrepreneurs-crypto-settlements
+  - f-btc-nft-whales-set-value
+  - f-btc-nft-experts-forecast-bitcoin-fall
+  - f-btc-nft-not-recommend-beginners
+  - f-btc-nft-tech-orders-confrontation
+  - f-btc-nft-aksakov-mining-position
+  promoted_core: 4
+  sources_added: 0
+  links_removed: 0
+  notes_en: '22 findings checked: 10 pass, 12 fail. Failures are one pattern: the claim summarises a multi-sentence statement
+    while the quote holds one sentence, so part of the claim is not in the quote. Nothing was reworded. Five rests_on findings
+    dropped because they failed; the thesis (NFT as quick rights registration, anonymity and tax opacity of crypto, advice
+    to beginners) is now carried only by the definition, the mass-adoption prediction, the anonymity statement and the canned-food
+    advice, and two of these were added to rests_on. Internal link to the NFT-token lucid-dream experiment piece holds (that
+    piece announces an NFT token and names the same speaker).'
+  notes_ru: 'Проверено 22 находки: 10 проходят, 12 не прошли. Сбои одного рода: утверждение обобщает высказывание из нескольких
+    предложений, а цитата содержит одно предложение, поэтому часть утверждения в цитате отсутствует. Ничего не переформулировано.
+    Пять находок убраны из rests_on, потому что не прошли; тезис (NFT как быстрая регистрация прав, анонимность и налоговая
+    непрозрачность криптовалют, советы новичкам) теперь несут только определение, прогноз массового внедрения, утверждение
+    об анонимности и совет о консервах, и две из них добавлены в rests_on. Внутренняя связь с материалом об эксперименте с
+    NFT-токеном и осознанными снами держится (материал объявляет NFT-токен и называет того же выступающего).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

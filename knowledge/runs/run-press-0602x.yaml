@@ -1,0 +1,91 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0602x
+date: '2026-12-09'
+corner: press
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams
+  sha256: null
+- path: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
+  sha256: null
+- path: press-mentions/why-does-the-intelligence-iq-level-decrease
+  sha256: null
+outputs:
+- path: knowledge/findings/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams.yaml
+  sha256: null
+- path: knowledge/findings/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement.yaml
+  sha256: null
+- path: knowledge/findings/why-does-the-intelligence-iq-level-decrease.yaml
+  sha256: null
+counts:
+  findings_checked: 79
+  passed: 72
+  failed: 7
+  promoted_core: 24
+  sources_added: 0
+  links_removed: 3
+documents:
+- path: press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams
+  findings_checked: 28
+  passed: 25
+  failed: 3
+  failed_ids:
+  - f-mot-nietzsche-first
+  - f-mot-institute-project-new-study
+  - f-mot-simultaneous-lucid-dream
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 2
+  notes_en: '28 findings checked; 3 failed (Jean Paul sequence misstated; inferred author identity; merged scientists-say
+    and author forecast). Links removed: the research link on naming ambiguity (the piece never names Banchenko-Market) and
+    the internal link to the AiF-Samara piece (no full text archived, the claimed shared theme cannot be checked). The NFT
+    token promotion with a promised multiple price rise is a money item for the owner. Core = the eight rests_on findings
+    that pass.'
+  notes_ru: '28 находок проверены; 3 не прошли (последовательность Жана Поля передана неверно; выведенная личность автора;
+    слитые «учёные говорят» и прогноз автора). Связи убраны: связь с исследованием о неоднозначности названий (материал нигде
+    не называет Banchenko-Market) и внутренняя связь с материалом АиФ-Самара (полного текста в архиве нет, заявленную общую
+    тему проверить нельзя). Продвижение NFT-токена с обещанным кратным ростом цены — денежный вопрос для владельца. Ядро —
+    восемь проходящих находок из rests_on.'
+- path: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement
+  findings_checked: 38
+  passed: 36
+  failed: 2
+  failed_ids:
+  - f-nrev-neurointerface-balance-of-power
+  - f-nrev-mars-criticism-risk
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'All findings are speaker statements or retellings; the quotes state the claims in context. Two findings failed
+    (the balance-of-power prediction merges three statements; the Mars criticism finding merges three). Core = eight rests_on
+    findings. Link removed: internal link to the economy-of-dreams piece, whose note says both name a 2019 Ministry of Defence
+    article; that piece does not (no match in any language), and the evidence line points at this article only. The research
+    link (percipient and psi-style reports) kept as same_topic. Folder/slug names Dmitry Panshinco, the text names Denis Banchenko
+    (metadata mismatch).'
+  notes_ru: 'Все находки — высказывания выступающих или пересказы; цитаты в контексте говорят то, что утверждается. Две находки
+    не прошли (прогноз о балансе сил сливает три утверждения; критика миссии на Марс сливает три). Ядро — восемь находок из
+    rests_on. Связь убрана: внутренняя связь с материалом economy-of-dreams, в заметке которой сказано, что оба называют статью
+    Министерства обороны 2019 года; этот материал её не называет (совпадений нет ни на одном языке), а строка доказательства
+    указывает только на эту статью. Связь с исследованиями (отчёты о перципиентах и пси-подобных явлениях) оставлена как same_topic.
+    Папка/слаг называет Дмитрия Паншинко, текст называет Дениса Банченко (несовпадение метаданных).'
+- path: press-mentions/why-does-the-intelligence-iq-level-decrease
+  findings_checked: 13
+  passed: 11
+  failed: 2
+  failed_ids:
+  - f-iqdrop-krupchatnikova-eq
+  - f-iqdrop-iq-drop-size-inconsistent
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 0
+  notes_en: 13 findings checked; 2 failed (a merged claim and an inconsistency claim whose third figure has no quote). Core
+    = the lead, Akhundov numbers and the Banchenko statements the thesis rests on. Forecast attribution to Lynn is an inference
+    from "the process"; kept as study-text. Mitrokhin and Tsivin quotes remain recorded only as sources/Tsivin finding.
+  notes_ru: 13 находок проверены; 2 не прошли (слитое утверждение и утверждение о несоответствии, у третьей цифры которого
+    нет цитаты). Ядро — вводная часть, цифры Ахундова и высказывания Банченко, на которых стоит тезис. Приписывание прогноза
+    Линну — вывод из слов «процесс»; оставлено как study-text. Цитаты Митрохина и Цивина остаются записанными только как источники/находка
+    Цивина.
+notes: Strict default-reject semantic verifier; not the writer of the records.

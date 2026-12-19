@@ -1,0 +1,35 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0902
+date: '2026-12-11'
+corner: press
+step: semantic
+models: {}
+prompt_version: knowledge-improve/1.2 (verifier brief run-press-0902)
+inputs:
+- path: knowledge/findings
+  sha256: null
+- path: knowledge/sources.yaml
+  sha256: null
+- path: knowledge/runs
+  sha256: null
+outputs:
+- path: knowledge/findings
+  sha256: null
+- path: knowledge/sources.yaml
+  sha256: null
+counts:
+  findings_checked: 189
+  pass: 187
+  fail: 2
+  type_corrected: 4
+  proven_set: 127
+  appraisals_checked: 37
+  appraisals_corrected: 2
+  run_notes_ru_checked: 23
+  run_notes_ru_corrected: 0
+notes: 'Verifier pass over run-press-0901. All 189 quotes verbatim and on the stated line. 2 failed semantic (f-rfl-incons-sleep-r1,
+  f-tpp-b-media-r2: quote shorter than claim), set open. 4 types corrected. Own-text passes set proven, study-text kept stated.
+  No promotion to core (thesis findings of each document already core). Appraisals: all 37 read against sources.yaml fields
+  and resolution records; tvl-interview basis misdescribed and pr-preprint missing the unverified-match caveat, both corrected
+  with Russian twins. Identifications: none changed by the writer; applied set untouched. Russian twins: all 23 compared with
+  English, faithful.'

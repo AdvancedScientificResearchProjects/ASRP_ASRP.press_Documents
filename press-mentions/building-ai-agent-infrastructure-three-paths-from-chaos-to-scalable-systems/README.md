@@ -1,0 +1,22 @@
+[← Media Mentions](../README.md)
+
+# Building AI agent infrastructure: three paths from chaos to scalable systems
+*2025-10-26 — habr.com*
+
+**Original source:** [https://habr.com/ru/articles/960154/](https://habr.com/ru/articles/960154/) (live)
+
+**Status:** `live` — Opened in a browser on 2026-12-14 and re-checked by script. Author column of the ASRP CTO with a named co-contributor; ASRP named as the company behind the case study.
+
+No full text is archived here — see the original source for the complete article.
+
+> Всем здравствуйте! Меня зовут Mykhailo Kapustin, я Co-Founder & CTO трансатлантического холдинга компаний ASRP (Advanced Scientific Research Projects), AI & Blockchain энтузиаст. В работе над этой статьёй мне помогал Kyryl Zmiienko, Senior Artificial Intelligence Engineer (AI/ML) ASRP…
+
+**Quoted passages:**
+
+> Меня зовут Mykhailo Kapustin, я Co-Founder & CTO трансатлантического холдинга компаний ASRP (Advanced Scientific Research Projects), AI & Blockchain энтузиаст.
+
+> Недавно к ASRP обратился клиент, который за годы работы на немецком рынке разработал обширный набор внутренних инструментов — от библиотек для обработки PDF, изображений и данных до систем автоматизации и анализа.
+
+> На фото: Mykhailo Kapustin и Kyryl Zmiienko, команда ASRP. Berlin, Museum Island, Berlin Cathedral, August 23, 2025.
+
+Meta: [meta.yaml](meta.yaml)

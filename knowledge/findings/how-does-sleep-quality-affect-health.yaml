@@ -1,0 +1,1443 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pn-sleep-byline
+  claim_en: The material names Denis Banchenko as its author and Mykhailo Kapustin for translation and editing.
+  claim_ru: В материале автором назван Денис Банченко, переводом и редактированием — Mykhailo Kapustin.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:39
+    quote: 'Автор материала: Денис Банченко'
+    relation: supports
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:41
+    quote: 'Перевод и редактирование: Mykhailo Kapustin'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-expert-intro
+  claim_en: The editor presents Banchenko as head of the scientific group Perspective Scientific Research Developments and
+    of the association of Sleep Research Projects, and calls him an expert.
+  claim_ru: Редакция представляет Банченко как руководителя научной группы «Перспективные научно-исследовательские разработки»
+    и ассоциации «Исследовательских проектов в области сна» и называет его экспертом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:3
+    quote: Узнали у эксперта
+    relation: supports
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+    quote: руководителя научной группы «Перспективные научно-исследовательские разработки» и ассоциации «Исследовательских
+      проектов в области сна» Дениса Банченко
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-seven-eight-basis
+  claim_en: The article says the 7-8 hour recommendation rests on research and generally accepted medical recommendations
+    but is not universal.
+  claim_ru: В статье сказано, что рекомендация спать 7-8 часов основана на исследованиях и общепринятых медицинских рекомендациях,
+    но не универсальна.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pn-literature-implicit
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+    quote: Рекомендация спать 7-8 часов в сутки основана на исследованиях и общепринятых медицинских рекомендациях, но это
+      число не является универсальным для всех
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-literature-implicit:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-basis-average
+  claim_en: Banchenko says the figure is based on the average time most people need to recover and stay healthy.
+  claim_ru: Банченко говорит, что цифра основана на среднем времени, которое большинству людей нужно для восстановления и
+    поддержания здоровья.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+    quote: оно базируется на среднем времени, которое большинству людей требуется для восстановления и поддержания здоровья
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-individual-needs
+  claim_en: The article says individual needs differ with genetics, age, lifestyle and health, and that some people really
+    manage on 5-6 hours while others feel better after 9-10.
+  claim_ru: 'В статье сказано, что индивидуальные потребности различаются из-за генетики, возраста, образа жизни и здоровья:
+    одним хватает 5-6 часов, другим лучше после 9-10 часов.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+    quote: индивидуальные потребности могут различаться из-за генетики, возраста, образа жизни и здоровья
+    relation: supports
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:7
+    quote: Некоторым людям действительно хватает 5-6 часов сна
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-melatonin-70
+  claim_en: The article states that up to 70% of melatonin is synthesised during sleep.
+  claim_ru: В статье утверждается, что до 70% мелатонина синтезируется во время сна.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    quote: до 70% мелатонина синтезируется во время сна
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-somatotropin
+  claim_en: The article states that good night rest regulates somatotropic hormone, which it says slows ageing, improves memory
+    and prevents cancer, and that growth hormone controls appetite and satiety so dieters should fix night sleep first.
+  claim_ru: В статье утверждается, что качественный ночной отдых регулирует соматотропный гормон, который, по тексту, замедляет
+    старение, улучшает память и предупреждает рак; гормон роста контролирует аппетит и насыщение, поэтому худеющим надо в
+    первую очередь наладить ночной сон.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    quote: регулирует уровень соматотропного гормона, который замедляет старение, улучшает память и предупреждает раковые
+      заболевания
+    relation: supports
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    quote: худеющим в первую очередь надо наладить ночной сон
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-team-deficit-cognition
+  claim_en: 'Banchenko says a recent study by his team shows sleep deficit seriously affects the body: it impairs memory,
+    attention and reactions and raises stress and lowers mood.'
+  claim_ru: 'Банченко говорит, что недавнее исследование его команды показывает серьёзное влияние дефицита сна на организм:
+    ухудшаются память, внимание и реакции, растёт стресс, снижается настроение.'
+  type: causal
+  polarity: positive
+  scope_en: The study is not named; design, sample and data are not given.
+  scope_ru: Исследование не названо; дизайн, выборка и данные не приведены.
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: pn-team-study
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    quote: дефицит сна может оказывать серьезное влияние на организм человека
+    relation: supports
+  - source: pn-team-study
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    quote: ухудшить память, концентрацию внимания и реакции, а еще повысить уровень стресса и понизить настроение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled sleep-restriction study that shows no change in memory, attention, reaction time, stress
+    or mood against normal sleep would show it false.
+  falsifiable_by_ru: Контролируемое исследование ограничения сна, не показавшее изменений памяти, внимания, реакции, стресса
+    и настроения по сравнению с нормальным сном, показало бы утверждение ложным.
+  alternatives_en:
+  - Pre-existing stress or illness lowers both sleep and performance.
+  - The effect reflects short-term fatigue and not a lasting effect of sleep deficit.
+  alternatives_ru:
+  - Прежний стресс или болезнь ухудшают и сон, и работоспособность.
+  - Эффект отражает кратковременную усталость, а не устойчивое влияние дефицита сна.
+  assumptions_en:
+  - The unnamed team study exists and measured these outcomes.
+  - The speaker reports its result accurately.
+  assumptions_ru:
+  - Безымянное исследование команды существует и измеряло эти показатели.
+  - Говорящий точно передаёт его результат.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-team-study:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open. Own-voice
+      claim, unidentified.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-team-deficit-diseases
+  claim_en: Banchenko says sleep deficit can lead to obesity, diabetes, cardiovascular disease and even cancer.
+  claim_ru: Банченко говорит, что дефицит сна может привести к ожирению, диабету, сердечно-сосудистым заболеваниям и даже
+    раку.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: pn-team-study
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    quote: дефицит сна способен привести к развитию различных заболеваний, таких как ожирение, диабет, сердечно-сосудистые
+      заболевания и даже рак
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Cohort or trial data showing no higher incidence of obesity, diabetes, cardiovascular disease or cancer
+    in chronic short sleepers after adjustment would show it false.
+  falsifiable_by_ru: Когортные данные или испытания, показывающие, что у хронически мало спящих после поправок не выше частота
+    ожирения, диабета, сердечно-сосудистых болезней и рака, показали бы утверждение ложным.
+  alternatives_en:
+  - 'Reverse direction: the diseases disturb sleep.'
+  - Shared causes such as lifestyle, age or income.
+  alternatives_ru:
+  - 'Обратное направление: болезни нарушают сон.'
+  - 'Общие причины: образ жизни, возраст, доход.'
+  assumptions_en:
+  - The statement is a possibility (can lead), not a measured rate.
+  - The team study actually covered these diseases.
+  assumptions_ru:
+  - Утверждение — возможность (способен привести), а не измеренная частота.
+  - Исследование команды действительно охватывало эти болезни.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-team-study:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open. A one-team
+      study is unlikely to show cancer outcomes; this is a plausibility remark, not a verdict.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-team-immunity
+  claim_en: Banchenko says the study showed a possible reduction of immunity, making the body more vulnerable to infections.
+  claim_ru: Банченко говорит, что исследование показало возможное снижение иммунитета, делающее организм уязвимее к инфекциям.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pn-team-study
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:11
+    quote: Исследование показало возможность снижения иммунитета
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A study of sleep-deprived people with no reduction of immune markers or no higher infection rate would
+    show it false.
+  falsifiable_by_ru: Исследование недосыпающих людей без снижения иммунных показателей и без большей частоты инфекций показало
+    бы утверждение ложным.
+  alternatives_en:
+  - Stress and not sleep loss lowers immunity.
+  - Immune markers vary naturally.
+  alternatives_ru:
+  - Иммунитет снижает стресс, а не потеря сна.
+  - Иммунные показатели естественно колеблются.
+  assumptions_en:
+  - The team study measured immunity; the text says only a possibility was shown.
+  - The speaker reports it accurately.
+  assumptions_ru:
+  - Исследование команды измеряло иммунитет; в тексте показана лишь возможность.
+  - Говорящий передаёт его точно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-team-study: not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open. | [run-press-spot-1219] D6 spot check 2026-12-19 (independent reviewer, Opus class): partly, difference strength. evidence_level lowered E1 to E0: the ''study by our team'' is unnamed and not identified (pn-team-study unresolved), so no document is shown. Quote and claim text are supported.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-others-confirm
+  claim_en: The article says other studies confirm these results.
+  claim_ru: В статье сказано, что эти результаты подтверждают и другие исследования.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pn-literature-implicit
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    quote: Данные результаты подтверждают и другие исследования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-literature-implicit:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-cold-study
+  claim_en: 'The article retells an experiment with 153 volunteers aged 21 to 55 who were monitored for sleep, then given
+    rhinovirus nasal drops: those who slept under 7 hours had a 2.9 times higher cold risk than those who slept over 8.'
+  claim_ru: 'Статья пересказывает эксперимент со 153 добровольцами 21-55 лет: за качеством сна наблюдали, затем вводили капли
+    с риновирусом; спавшие менее 7 часов болели простудой в 2,9 раза чаще спавших более 8.'
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: cohort
+  evidence:
+  - source: pn-rhinovirus-study
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    quote: наблюдали за качеством сна 153 добровольцев от 21 до 55 лет
+    relation: supports
+  - source: pn-rhinovirus-study
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    quote: те, кто спали менее 7 часов имели риск развития простуды в 2,9 раза выше, чем любители поспать более 8 часов
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A replication with the same design that finds no difference in cold rates between people sleeping under
+    7 and over 8 hours would show it false.
+  falsifiable_by_ru: Повтор с тем же дизайном, не находящий разницы в частоте простуды между спящими менее 7 и более 8 часов,
+    показал бы утверждение ложным.
+  alternatives_en:
+  - Stress or health habits differ between short and long sleepers.
+  - Sleep was self-reported or poorly measured.
+  alternatives_ru:
+  - Стресс или привычки различаются у мало и много спящих.
+  - Сон измерялся по самоотчёту или неточно.
+  assumptions_en:
+  - The unnamed experiment exists as described.
+  - The article reports its numbers correctly.
+  assumptions_ru:
+  - Безымянный эксперимент существует так, как описан.
+  - Статья верно передаёт его числа.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-rhinovirus-study:
+      partly - Numbers and design match. But sleep was self-reported in a diary, not observed, and the one ''quality-like''
+      item (feeling rested) was not associated with colds. Participants were quarantined after the 14 days. See f-cc-pn-sleep-cold-study.
+      | source pn-rhinovirus-study: partly - Figure is an odds ratio (OR=2.94, wide CI 1.18-7.30), not a risk ratio; reference
+      group is 8 hours or more, not ''more than 8''. Observational; authors say causal inference is not allowed. Article gives
+      no caveats. See f-cc-pn-sleep-cold-study-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-cc-pn-sleep-cold-study
+  claim_en: 'Source check (partly): the study is Cohen et al. 2009 (Archives of Internal Medicine; identified by its design
+    and read in full); numbers and design match (153 volunteers aged 21-55, 14 days, then rhinovirus nasal drops), but sleep
+    was self-reported in a diary, not observed, and the volunteers were quarantined after the 14 days.'
+  claim_ru: 'Проверка источника (частично): исследование — Коэн и др., 2009 (Archives of Internal Medicine; опознано по схеме
+    и прочитано полностью); числа и схема совпадают (153 добровольца 21-55 лет, 14 дней, затем капли с риновирусом в нос),
+    но сон участники записывали сами в дневнике, его не наблюдали; после 14 дней их помещали в карантин.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-pn-sleep-cold-study against pn-rhinovirus-study. Locator
+    in the source: PMC2629403, Methods (abstract).'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-pn-sleep-cold-study сверен с pn-rhinovirus-study. Место в
+    источнике: PMC2629403, Methods (abstract).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    quote: наблюдали за качеством сна 153 добровольцев от 21 до 55 лет
+    relation: supports
+  - source: pn-rhinovirus-study
+    locator: PMC2629403, Methods (abstract)
+    quote: participants were 153 healthy men and women volunteers, ages 21–55. For 14 consecutive days, they reported their
+      sleep duration and sleep efficiency
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: 'The article retells an experiment with 153 volunteers aged 21 to 55 who were monitored for sleep,
+      then given rhinovirus nasal drops: those who slept under 7 hours had a 2.9 times higher cold risk than those who slept
+      over 8.'
+    repo_statement_ru: 'Статья пересказывает эксперимент со 153 добровольцами 21-55 лет: за качеством сна наблюдали, затем
+      вводили капли с риновирусом; спавшие менее 7 часов болели простудой в 2,9 раза чаще спавших более 8.'
+    external_value: participants were 153 healthy men and women volunteers, ages 21–55. For 14 consecutive days, they reported
+      their sleep duration and sleep efficiency
+    result: partly
+    difference: [missing-caveat]
+    ratio: null
+- id: f-cc-pn-sleep-cold-study-2
+  claim_en: 'Source check (partly): ''2.9 times'' is an odds ratio (2.94, 95% CI 1.18-7.30) from an observational design,
+    not a risk ratio; the comparison group is 8 hours or more, not ''more than 8''; the authors say the design does not allow
+    causal inference, which the article does not report.'
+  claim_ru: 'Проверка источника (частично): «в 2,9 раза» — отношение шансов (2,94; 95% ДИ 1,18-7,30) из наблюдательной схемы,
+    а не отношение рисков; группа сравнения — 8 часов и более, а не «более 8»; авторы пишут, что схема не позволяет выводов
+    о причине, — статья этого не сообщает.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (full text); checks finding f-pn-sleep-cold-study against pn-rhinovirus-study. Locator
+    in the source: PMC2629403, Abstract, Results.'
+  scope_ru: 'Источник открыт 2026-12-11 (полный текст); вывод f-pn-sleep-cold-study сверен с pn-rhinovirus-study. Место в
+    источнике: PMC2629403, Abstract, Results.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    quote: наблюдали за качеством сна 153 добровольцев от 21 до 55 лет
+    relation: supports
+  - source: pn-rhinovirus-study
+    locator: PMC2629403, Abstract, Results
+    quote: those with <7 hours sleep 2.94 times (CI[95%]=1.18–7.30) more likely to develop a cold than those with ≥ 8 hours.
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-29.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: 'The article retells an experiment with 153 volunteers aged 21 to 55 who were monitored for sleep,
+      then given rhinovirus nasal drops: those who slept under 7 hours had a 2.9 times higher cold risk than those who slept
+      over 8.'
+    repo_statement_ru: 'Статья пересказывает эксперимент со 153 добровольцами 21-55 лет: за качеством сна наблюдали, затем
+      вводили капли с риновирусом; спавшие менее 7 часов болели простудой в 2,9 раза чаще спавших более 8.'
+    external_value: those with <7 hours sleep 2.94 times (CI[95%]=1.18–7.30) more likely to develop a cold than those with
+      ≥ 8 hours.
+    result: partly
+    difference: [strength, number, missing-caveat]
+    ratio: null
+- id: f-pn-sleep-us-hypertension
+  claim_en: The article says American scientists claim that sleep under 5 hours raises the risk of arterial hypertension by
+    60%.
+  claim_ru: 'В статье сказано, что американские учёные утверждают: сон менее 5 часов повышает риск артериальной гипертензии
+    на 60%.'
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pn-literature-implicit
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:13
+    quote: длительность сна менее 5 часов повышает риск артериальной гипертензии на 60%
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Cohort studies showing no raised hypertension risk for people sleeping under 5 hours after adjustment
+    would show it false.
+  falsifiable_by_ru: Когортные исследования, не показывающие повышенного риска гипертензии при сне менее 5 часов после поправок,
+    показали бы утверждение ложным.
+  alternatives_en:
+  - Obesity or sleep apnoea causes both short sleep and hypertension.
+  - The 60 percent figure comes from one population.
+  alternatives_ru:
+  - Ожирение или апноэ сна вызывают и короткий сон, и гипертензию.
+  - Цифра 60 процентов относится к одной популяции.
+  assumptions_en:
+  - Unnamed American studies exist and report 60 percent.
+  - Risk, not proven cause, is what is reported.
+  assumptions_ru:
+  - Безымянные американские исследования существуют и дают 60 процентов.
+  - Сообщается риск, а не доказанная причина.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-literature-implicit:
+      not-checkable - Study, population and measure (risk vs odds) not named. No identifiable work: the corner record has
+      no title, link or DOI, so there is nothing to open.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-vicious-circle
+  claim_en: 'The article says sleep deficit starts a cascade forming a vicious circle: nervous exhaustion from insomnia or
+    deliberate sleep loss becomes stress and leads to more health complaints, anxiety and family conflict.'
+  claim_ru: 'В статье сказано, что недосып запускает каскад порочного круга: нервное истощение от бессонницы или осознанного
+    недосыпания становится стрессом и ведёт к росту жалоб на здоровье, тревоги и семейных конфликтов.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:15
+    quote: недостаток сна запускает целый каскад реакций, которые образуют порочный круг
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-work-errors
+  claim_en: Banchenko warns that chronic sleep deficit can reduce work capacity and lead to mistakes or accidents at work.
+  claim_ru: Банченко предупреждает, что хронический недосып может снизить работоспособность и привести к ошибкам или несчастным
+    случаям на работе.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:17
+    quote: Хронический недостаток сна может снизить работоспособность и привести к ошибкам или несчастным случаям на работе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-no-banking-sleep
+  claim_en: The article says studies show one cannot sleep in advance for a week and that making up sleep at weekends harms
+    health.
+  claim_ru: 'В статье сказано, что исследования показывают: отоспаться на неделю вперёд нельзя, а компенсация сна в выходные
+    вредит здоровью.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pn-literature-implicit
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:21
+    quote: Исследования говорят, что нельзя отоспаться на неделю вперед
+    relation: supports
+  - source: pn-literature-implicit
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:21
+    quote: попытки компенсировать ночной сон в выходные плохо влияют на здоровье
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none - the record is wrong only if the article does not say this; the underlying studies are unnamed
+    and cannot be checked from the text
+  falsifiable_by_ru: нет - запись неверна, только если статья этого не говорит; сами исследования не названы и по тексту не
+    проверяются
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-literature-implicit:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-catch-up-cycle
+  claim_en: Banchenko says so-called catching up on sleep can disrupt the internal sleep-wake cycle and cause further health
+    problems in the long run.
+  claim_ru: Банченко говорит, что так называемое досыпание может нарушить внутренний цикл сна и бодрствования и в долгосрочной
+    перспективе грозит дополнительными проблемами со здоровьем.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:21
+    quote: может нарушить внутренний цикл
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Measurement of circadian markers and health outcomes after weekend recovery sleep showing no disruption
+    of the sleep-wake cycle and no harm would show it false.
+  falsifiable_by_ru: Измерение циркадных показателей и состояния здоровья после восстановительного сна в выходные, не показывающее
+    нарушения цикла сна и бодрствования и вреда, показало бы утверждение ложным.
+  alternatives_en:
+  - The harm comes from the earlier deprivation and not from the weekend recovery.
+  - Recovery sleep helps short-term performance.
+  alternatives_ru:
+  - Вред вызван прежним недосыпом, а не восстановительным сном в выходные.
+  - Восстановительный сон помогает кратковременной работоспособности.
+  assumptions_en:
+  - Weekend catch-up shifts sleep timing enough to move the circadian cycle.
+  - The risk is long-term and stated as a possibility.
+  assumptions_ru:
+  - Досыпание в выходные сдвигает время сна достаточно, чтобы сместить циркадный цикл.
+  - Риск долгосрочный и дан как возможность.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-stimulants
+  claim_en: Banchenko says coffee and energy drinks give a temporary boost but abuse backfires with insomnia, mental disorders,
+    high blood pressure and even heart problems.
+  claim_ru: Банченко говорит, что кофе и энергетики дают временный заряд бодрости, но злоупотребление приводит к бессоннице,
+    психическим расстройствам, повышенному давлению и даже проблемам с сердцем.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:21
+    quote: 'злоупотребление таким допингом окажет обратный эффект: бессонницу, психические расстройства, повышенное артериальное
+      давление и даже сердечные проблемы'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-daylight-sleep
+  claim_en: The article says the expert notes that the latest scientific data show a link between daylight and night sleep
+    quality.
+  claim_ru: 'В статье сказано, что эксперт отмечает: последние научные данные говорят о связи дневного освещения и качества
+    ночного сна.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pn-literature-implicit
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+    quote: последние научные данные говорят о зависимости дневного освещения и качества ночного сна
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source pn-literature-implicit:
+      not-checkable - No identifiable work: the corner record has no title, link or DOI, so there is nothing to open.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-red-lamps
+  claim_en: Banchenko suggests using red lamps if one cannot walk outdoors in daytime.
+  claim_ru: Банченко предлагает использовать красные лампы, если нет возможности гулять днём.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+    quote: предлагает использовать красные лампы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-tungsten-lamp
+  claim_en: The article says Banchenko and colleagues ran studies that noted the advantages of a tungsten-filament incandescent
+    lamp, which has a smooth spectrum close to sunlight compared with other artificial sources.
+  claim_ru: В статье сказано, что Банченко с коллегами проводил исследования, где отмечены преимущества лампы накаливания
+    с вольфрамовой нитью, у которой плавный спектр, близкий к солнечному, в сравнении с другими искусственными источниками.
+  type: observation
+  polarity: positive
+  scope_en: The studies are not named; the text does not say whether the red lamp and the tungsten lamp are the same.
+  scope_ru: Исследования не названы; текст не говорит, одна ли это лампа — красная и вольфрамовая.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: pn-light-study
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+    quote: они отметили преимущества лампы накаливания с вольфрамовой нитью
+    relation: supports
+  - source: pn-light-study
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:23
+    quote: этот вариант имеет плавный спектр близкий к солнечному излучению
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-see-doctor
+  claim_en: The article advises insomnia sufferers to see a doctor because they may not cope on their own.
+  claim_ru: В статье советуется при бессоннице обращаться к врачу, так как справиться самостоятельно может не получиться.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+    quote: нужно обращаться к врачу
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-pineal-calcification
+  claim_en: Banchenko says a surprising discovery for his research group was that the main cause of sleep disorder in relatively
+    healthy elderly people is calcification of the pineal gland, linked to a paper.
+  claim_ru: Банченко говорит, что удивительным открытием для его группы стало то, что основная причина нарушения сна у относительно
+    здоровых пожилых людей — кальцификация эпифиза; дана ссылка на работу.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-algorithm-paper
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+    quote: для нашей исследовательской группы стал тот факт, что основная причина нарушения сна у относительно здоровых пожилых
+      людей является кальцификация эпифиза
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Healthy elderly people with pineal calcification who sleep no worse than those without it, after adjusting
+    for age, would show it false.
+  falsifiable_by_ru: Здоровые пожилые люди с кальцификацией эпифиза, спящие не хуже тех, у кого её нет, при поправке на возраст,
+    показали бы утверждение ложным.
+  alternatives_en:
+  - Age causes both calcification and sleep disorder.
+  - Other factors (light, medication, melatonin decline) are the main cause.
+  alternatives_ru:
+  - Возраст вызывает и кальцификацию, и нарушение сна.
+  - Главная причина иная (свет, лекарства, снижение мелатонина).
+  assumptions_en:
+  - The linked oatext paper says this; it was not opened.
+  - '''Main cause'' is the speaker''s wording.'
+  assumptions_ru:
+  - Работа oatext по ссылке это говорит; она не открывалась.
+  - «Основная причина» — формулировка говорящего.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-pineal-others
+  claim_en: The article says other studies confirm the pineal calcification fact and links a PubMed record.
+  claim_ru: В статье сказано, что этот факт подтверждают другие исследования; дана ссылка на запись PubMed.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: pn-pubmed-9690142
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+    quote: Этот факт подтверждают и
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-pineal-function
+  claim_en: Banchenko says the gland is responsible for producing melatonin, serotonin and dimethyltryptamine, which he says
+    has an anti-anxiety effect and stimulates imagination and dream vividness.
+  claim_ru: Банченко говорит, что железа отвечает за выработку мелатонина, серотонина и диметилтриптамина, который, по его
+    словам, снижает тревогу и стимулирует воображение и яркость снов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: pn-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:27
+    quote: отвечает за выработку мелатонина, серотонина и диметилтриптамина
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-hygiene-one
+  claim_en: 'The article lists sleep-hygiene advice: regular sleep schedule, quiet, cool and dark room, a comfortable bed
+    and pillow, avoiding heavy food, alcohol, nicotine and caffeine before bed.'
+  claim_ru: 'В статье перечислены правила гигиены сна: регулярный режим, тихая, прохладная и тёмная комната, удобная кровать
+    и подушка, избегать тяжёлой еды, алкоголя, никотина и кофеина перед сном.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:31
+    quote: соблюдение регулярного режима сна
+    relation: supports
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:34
+    quote: избегание тяжелой еды, алкоголя, никотина и кофеиновых напитков перед сном
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'none - normative: the record would be wrong only if the article does not give this statement'
+  falsifiable_by_ru: 'нет - нормативное утверждение: запись была бы неверной, только если статья не содержит этого утверждения'
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-hygiene-two
+  claim_en: The article also advises bedtime rituals (meditation, warm bath, reading), high physical activity in the first
+    half of the day and limiting screen time and light before bed.
+  claim_ru: Статья также советует ритуалы перед сном (медитация, тёплая ванна, чтение), высокую физическую активность в первой
+    половине дня и ограничение экранного времени и света перед сном.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:35
+    quote: установление ритуалов перед сном
+    relation: supports
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:36
+    quote: сохранение высокой физической активности в первой половине дня
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501
+- id: f-pn-sleep-screen-light
+  claim_en: The article says light before bed can slow the production of melatonin, the sleep hormone.
+  claim_ru: В статье сказано, что свет перед сном может замедлить выработку мелатонина, гормона сна.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-does-sleep-quality-affect-health/article.ru.md:37
+    quote: свет может замедлить выработку мелатонина
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501

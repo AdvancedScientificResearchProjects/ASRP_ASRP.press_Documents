@@ -1,0 +1,595 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-tproger-author-cto
+  claim_en: 'The piece is bylined ''Author: Kapustin Mikhail, CTO representing the company ASRP''.'
+  claim_ru: 'Материал подписан: «Автор: Капустин Михаил, CTO представляющий компанию ASRP».'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:13
+    quote: 'Автор: Капустин Михаил, CTO представляющий компанию ASRP'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-asrp-expansion
+  claim_en: The byline expands ASRP as 'Advanced Scientific Research Projects & Association of Sleep Research Projects'.
+  claim_ru: Подпись расшифровывает ASRP как «Advanced Scientific Research Projects & Association of Sleep Research Projects».
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:13
+    quote: ASRP (Advanced Scientific Research Projects & Association of Sleep Research Projects)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-ai-everyday-and-future
+  claim_en: The author says AI has left the bounds of fiction and is part of everyday life, and expects still more developed
+    AI capable of scientific discoveries and designing new materials.
+  claim_ru: Автор говорит, что ИИ вышел за рамки фантастики и стал частью повседневной жизни, и ожидает ещё более развитых
+    ИИ, способных к научным открытиям и дизайну новых материалов.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:25
+    quote: Искусственный интеллект (ИИ) уже давно перешагнул грани фантастики и стал частью нашей повседневной жизни.
+    relation: supports
+  - source: self
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:31
+    quote: таким как научные открытия и дизайн новых материалов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges two separate statements (AI is already part of everyday life; the author expects more developed AI
+      doing discoveries and material design). The second quote is a fragment that alone does not state an expectation.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-quantum-computing
+  claim_en: The author says quantum computing can solve tasks that current supercomputers cannot and may change the paradigm
+    in cryptography and other sciences.
+  claim_ru: Автор говорит, что квантовые вычисления способны решать задачи, недоступные современным суперкомпьютерам, и могут
+    изменить парадигму в криптографии и других науках.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:43
+    quote: способно решать задачи, недоступные для современных суперкомпьютеров
+    relation: supports
+  - source: self
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:43
+    quote: это может изменить парадигму в области криптографии и многих других наук
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges two statements (can solve tasks beyond supercomputers; may change paradigm in cryptography and other
+      sciences) taken from different sentences; not a single statement.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-quantum-comm-secure
+  claim_en: The author says quantum communications make eavesdropping or interference in quantum-protected messages impossible.
+  claim_ru: Автор говорит, что квантовые коммуникации делают невозможным подслушивание или вмешательство в квантово-защищённые
+    сообщения.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:61
+    quote: невозможно подслушивание или вмешательство в квантово-защищенные сообщения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative or definitional; the record is wrong only if the quote does not stand at the locator
+    or is not said by the named voice
+  falsifiable_by_ru: нет — нормативное или определяющее утверждение; запись неверна, только если цитаты нет по указанному
+    месту или её произносит не названный голос
+  alternatives_en:
+  - This is the author's position; other authors or sources may hold a different view.
+  alternatives_ru:
+  - Это позиция автора; другие авторы или источники могут придерживаться иного взгляда.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-neurointerface-definition
+  claim_en: The author defines neurointerfaces as technology that lets people interact with computers and devices directly
+    through brain activity, including control by thought.
+  claim_ru: Автор определяет нейроинтерфейсы как технологию взаимодействия с компьютерами и устройствами напрямую через мозговую
+    активность, включая управление силой мысли.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:79
+    quote: позволяет взаимодействовать с компьютерами и устройствами прямо через мозговую активность
+    relation: supports
+  - source: self
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:79
+    quote: управление техникой силой мысли
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative or definitional; the record is wrong only if the quote does not stand at the locator
+    or is not said by the named voice
+  falsifiable_by_ru: нет — нормативное или определяющее утверждение; запись неверна, только если цитаты нет по указанному
+    месту или её произносит не названный голос
+  alternatives_en:
+  - This is the author's position; other authors or sources may hold a different view.
+  alternatives_ru:
+  - Это позиция автора; другие авторы или источники могут придерживаться иного взгляда.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-ethics-conclusion
+  claim_en: The author concludes that only thoughtful and ethical adoption of these technologies will make the future better
+    for everyone.
+  claim_ru: Автор заключает, что только обдуманное и этичное внедрение этих технологий сделает будущее лучше для всех.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:103
+    quote: Только обдуманное и этичное внедрение этих инноваций сделает будущее лучше для всех.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative; the record is wrong only if the quote does not stand at the locator
+  falsifiable_by_ru: нет — нормативное; запись неверна только если цитаты нет по указанному месту
+  alternatives_en:
+  - This is the author's position; other authors or sources may hold a different view.
+  alternatives_ru:
+  - Это позиция автора; другие авторы или источники могут придерживаться иного взгляда.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-neuroplasticity-author
+  claim_en: The author says research in neuroplasticity confirms that the brain can adapt and learn throughout life.
+  claim_ru: Автор говорит, что исследования в области нейропластичности подтверждают способность мозга адаптироваться и учиться
+    на протяжении всей жизни.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: neuroplasticity-literature-implicit
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:79
+    quote: Исследования, проведенные в области нейропластичности, подтверждают, что мозг обладает удивительной способностью
+      к адаптации и обучению на протяжении всей жизни.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-bukach-title
+  claim_en: The quoted neurologist is introduced as 'Irina Bukach, physician-neurologist'.
+  claim_ru: Цитируемая невролог представлена как «Ирина Букач, врач-невролог».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+    quote: Ирина Букач,врач-невролог
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-bukach-lifelong-plasticity
+  claim_en: Irina Bukach, introduced as a neurologist, says that research shows the brain has neuroplasticity throughout life
+    and that opportunities for learning, adaptation and growth persist across the whole life path.
+  claim_ru: Ирина Букач, представленная как невролог, говорит, что исследования показывают нейропластичность мозга на протяжении
+    всей жизни, а возможности обучения, адаптации и роста сохраняются всю жизнь.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: bukach-irina
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: neuroplasticity-literature-implicit
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+    quote: Исследования показывают, что мозг обладает нейропластичностью на протяжении всей жизни.
+    relation: supports
+  - source: neuroplasticity-literature-implicit
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+    quote: Возможности для обучения, адаптации и роста сохраняются на протяжении всего жизненного пути.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges two separate sentences of the speaker (lifelong neuroplasticity; opportunities for learning, adaptation
+      and growth persist) into one.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-bukach-banchenko-algorithm-article
+  claim_en: Irina Bukach, introduced as a neurologist, says that an article from a British journal describing the Banchenko
+    algorithm confirms lifelong neuroplasticity. The piece gives no title, journal, authors or year, and does not say what
+    the algorithm is.
+  claim_ru: Ирина Букач, представленная как невролог, говорит, что статья из британского журнала, описывающая алгоритм Банченко,
+    подтверждает нейропластичность на протяжении всей жизни. Название, журнал, авторы и год не указаны, что такое алгоритм,
+    не сказано.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: bukach-irina
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: british-journal-banchenko-algorithm
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+    quote: Статья из британского журнала, описывающая алгоритм Банченко, тому подтверждение.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative or definitional; the record is wrong only if the quote does not stand at the locator
+    or is not said by the named voice
+  falsifiable_by_ru: нет — нормативное или определяющее утверждение; запись неверна, только если цитаты нет по указанному
+    месту или её произносит не названный голос
+  alternatives_en:
+  - The wording may be the outlet's or editor's framing rather than the named speaker's own words.
+  alternatives_ru:
+  - Формулировка может принадлежать изданию или редактору, а не названному говорящему.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source british-journal-banchenko-algorithm:
+      not-checkable - No work identified; whether such an article exists, what it describes and whether it speaks of neuroplasticity
+      are unknown.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-bukach-children-flexible
+  claim_en: Irina Bukach, introduced as a neurologist, says that the brain of children and adolescents is more flexible and
+    receptive to learning, so thinking abilities develop more easily in these age groups.
+  claim_ru: Ирина Букач, представленная как невролог, говорит, что мозг детей и подростков более гибкий и податливый к обучению,
+    поэтому в этих возрастах легче развиваются способности мышления.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: bukach-irina
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: neuroplasticity-literature-implicit
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+    quote: У детей и подростков мозг более гибкий и податливый к обучению, поэтому в этих возрастных группах легче развиваются
+      способности мышления.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-tproger-bukach-adults-progress
+  claim_en: Irina Bukach, introduced as a neurologist, says that adults can also achieve significant progress in improving
+    brain function through exercises and training.
+  claim_ru: Ирина Букач, представленная как невролог, говорит, что взрослые тоже могут достичь значительного прогресса в улучшении
+    работы мозга с помощью упражнений и тренировок.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: bukach-irina
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: neuroplasticity-literature-implicit
+    locator: press-mentions/4-future-technologies-that-will-change-the-world/article.ru.md:85
+    quote: Но взрослые также могут достичь значительного прогресса в улучшении работы мозга с помощью упражнений и тренировок.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301

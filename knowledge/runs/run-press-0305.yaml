@@ -1,0 +1,28 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0305
+date: '2026-12-09'
+corner: press
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
+  sha256: null
+- path: press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby
+  sha256: null
+- path: press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help
+  sha256: null
+- path: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia
+  sha256: null
+outputs:
+- path: knowledge/findings/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits.yaml
+  sha256: null
+- path: knowledge/findings/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby.yaml
+  sha256: null
+- path: knowledge/findings/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help.yaml
+  sha256: null
+- path: knowledge/findings/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia.yaml
+  sha256: null
+counts:
+  findings: 79
+notes: Writer run; the model is not recorded in `origin`.

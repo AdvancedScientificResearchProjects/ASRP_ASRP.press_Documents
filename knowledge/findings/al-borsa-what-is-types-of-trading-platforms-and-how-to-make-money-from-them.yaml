@@ -1,0 +1,645 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-prime-banchenko-introduced
+  claim_en: Denis Banchenko is introduced as 'head of the international research group ASRP (Advaced Scientific Reserch Projects)'
+    (spelling as printed).
+  claim_ru: Денис Банченко представлен как «руководитель международной научно-исследовательской группы ASRP (Advaced Scientific
+    Reserch Projects)» (написание как в тексте).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:69
+    quote: Денис Банченко, руководитель международной научно-исследовательской группы ASRP (Advaced Scientific Reserch Projects)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative or definitional; the record is wrong only if the quote does not stand at the locator
+    or is not said by the named voice
+  falsifiable_by_ru: нет — нормативное или определяющее утверждение; запись неверна, только если цитаты нет по указанному
+    месту или её произносит не названный голос
+  alternatives_en:
+  - This is the author's position; other authors or sources may hold a different view.
+  alternatives_ru:
+  - Это позиция автора; другие авторы или источники могут придерживаться иного взгляда.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-banchenko-instruments
+  claim_en: 'Denis Banchenko, introduced as head of an international research group, lists trading instruments: shares (ownership
+    stakes), bonds (loans to a company or government), futures (agreements to buy or sell an asset at a preset price and date),
+    options (contracts giving a right but not an obligation to trade) and the currency market including Forex.'
+  claim_ru: 'Денис Банченко, представленный как руководитель международной исследовательской группы, перечисляет инструменты
+    торговли: акции (доли владения), облигации (займы компании или государству), фьючерсы (соглашения о покупке/продаже по
+    заранее оговорённой цене и дате), опционы (право, но не обязанность) и валютный рынок, включая Forex.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-denis-prime
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:71
+    quote: 'Акции: доли владения компанией, которые можно приобрести и продать на бирже.'
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:72
+    quote: 'Облигации: финансовые инструменты, представляющие собой займы'
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:73
+    quote: 'Фьючерсы: соглашения о покупке или продаже актива в будущем по заранее оговоренной цене и дате.'
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:74
+    quote: 'Опционы: контракты, которые дают право, но не обязанность, купить или продать актив'
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:75
+    quote: Валютный рынок (в т.ч. Forex)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative or definitional; the record is wrong only if the quote does not stand at the locator
+    or is not said by the named voice
+  falsifiable_by_ru: нет — нормативное или определяющее утверждение; запись неверна, только если цитаты нет по указанному
+    месту или её произносит не названный голос
+  alternatives_en:
+  - The wording may be the outlet's or editor's framing rather than the named speaker's own words.
+  alternatives_ru:
+  - Формулировка может принадлежать изданию или редактору, а не названному говорящему.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-banchenko-indices
+  claim_en: Denis Banchenko is quoted as saying that exchange indices reflect collective price changes of a group of shares
+    or other instruments and are used to assess overall market performance, naming S&P 500, Dow Jones Industrial Average,
+    Nasdaq Composite and FTSE 100.
+  claim_ru: Денис Банченко, по тексту, говорит, что биржевые индексы отражают коллективные изменения цен группы акций или
+    иных инструментов и используются для оценки общей производительности рынка; названы S&P 500, Dow Jones Industrial Average,
+    Nasdaq Composite и FTSE 100.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-denis-prime
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:83
+    quote: По словам Дениса Банченко, биржевые индексы отражают коллективные изменения цен на группу акций или других финансовых
+      инструментов.
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:83
+    quote: S&P 500, Dow Jones Industrial Average, Nasdaq Composite и FTSE 100
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-banchenko-how-to-earn
+  claim_en: Denis Banchenko is quoted as saying that earning on an exchange is possible by trading shares, bonds, futures,
+    options or currencies, requires market study, data analysis, a strategic approach and informed decisions, and can use
+    long-term investment or short-term trading strategies.
+  claim_ru: Денис Банченко, по тексту, говорит, что заработок на бирже возможен через торговлю акциями, облигациями, фьючерсами,
+    опционами или валютами, требует изучения рынка, анализа данных, стратегии и взвешенных решений, возможны долгосрочные
+    и краткосрочные стратегии.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-denis-prime
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:89
+    quote: заработок на бирже возможен через торговлю акциями, облигациями, фьючерсами, опционами или валютами
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:89
+    quote: Это требует изучения рынка, анализа данных, стратегического подхода и принятия информированных решений.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative; the record is wrong only if the quote does not stand at the locator
+  falsifiable_by_ru: нет — нормативное; запись неверна только если цитаты нет по указанному месту
+  alternatives_en:
+  - The wording may be the outlet's or editor's framing rather than the named speaker's own words.
+  alternatives_ru:
+  - Формулировка может принадлежать изданию или редактору, а не названному говорящему.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-banchenko-risks
+  claim_en: In Denis Banchenko's opinion, exchange trading carries market risk, risk of capital loss (especially without analysis
+    and risk management), liquidity and execution risk, and psychological factors affecting decisions.
+  claim_ru: По мнению Дениса Банченко, торговля на бирже несёт рыночный риск, риск потери капитала (особенно без анализа и
+    управления рисками), риск ликвидности и исполнения и психологические факторы, влияющие на решения.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-denis-prime
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:99
+    quote: 'По мнению Дениса Банченко, торговля на бирже сопряжена с рисками:'
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:102
+    quote: Торговля на бирже может привести к потере капитала
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative; the record is wrong only if the quote does not stand at the locator
+  falsifiable_by_ru: нет — нормативное; запись неверна только если цитаты нет по указанному месту
+  alternatives_en:
+  - The wording may be the outlet's or editor's framing rather than the named speaker's own words.
+  alternatives_ru:
+  - Формулировка может принадлежать изданию или редактору, а не названному говорящему.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-banchenko-pros-cons
+  claim_en: Denis Banchenko is said to name the main advantages of exchanges as investing in different instruments, liquidity
+    and transparency, and the disadvantages as risk of financial losses and price volatility.
+  claim_ru: Денису Банченко приписано перечисление главных плюсов бирж (разные инструменты, ликвидность, прозрачность) и минусов
+    (риск финансовых потерь, волатильность).
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-denis-prime
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:114
+    quote: Денис Банченко выделил основные преимущества и недостатки бирж.
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:119
+    quote: ликвидность. Биржевые активы могут быть относительно легко куплены и проданы
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:125
+    quote: волатильность. Колебание цен на бирже может создавать неопределенность
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative or definitional; the record is wrong only if the quote does not stand at the locator
+    or is not said by the named voice
+  falsifiable_by_ru: нет — нормативное или определяющее утверждение; запись неверна, только если цитаты нет по указанному
+    месту или её произносит не названный голос
+  alternatives_en:
+  - The wording may be the outlet's or editor's framing rather than the named speaker's own words.
+  alternatives_ru:
+  - Формулировка может принадлежать изданию или редактору, а не названному говорящему.
+  assumptions_en:
+  - The text on file is a faithful copy of what was published.
+  assumptions_ru:
+  - Текст в файле — точная копия опубликованного.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-lead-agency-material
+  claim_en: The lead says the piece is a material of the 'Prime' agency that explains what an exchange is, its types, terms,
+    risks and 'experts' advice'.
+  claim_ru: Лид говорит, что материал агентства «Прайм» объясняет, что такое биржа, её виды, термины, риски и советы экспертов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:3
+    quote: в материале агентства «Прайм»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-exchange-definition
+  claim_en: Vladimir Chernov, introduced as an analyst of Freedom Finance Global, says an exchange is a platform for concluding
+    purchase and sale deals of various assets and financial instruments, online and offline.
+  claim_ru: Владимир Чернов, представленный как аналитик Freedom Finance Global, говорит, что биржа — площадка для сделок
+    купли-продажи различных активов и финансовых инструментов, онлайн и офлайн.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: chernov-vladimir
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:7
+    quote: Биржа — это площадка для заключения сделок купли-продажи различных активов и финансовых инструментов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-first-exchange-1585
+  claim_en: The piece states, in its own voice, that the first exchange was founded in 1585 in Frankfurt, that the Amsterdam
+    stock exchange opened in 1602, and that Peter I decreed an exchange in St Petersburg in 1703.
+  claim_ru: Текст от своего лица утверждает, что первая биржа основана в 1585 году во Франкфурте, Амстердамская фондовая биржа
+    открыта в 1602, а Пётр I указом основал биржу в Санкт-Петербурге в 1703.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:23
+    quote: Первая биржа основана в 1585 году во Франкфурте
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:23
+    quote: В 1602 году была открыта Амстердамская фондовая биржа
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:23
+    quote: Петр I в 1703 издал указ об основании биржи в России
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges three separate historical facts (1585 Frankfurt, 1602 Amsterdam, 1703 St Petersburg) into one finding.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-nyse-1792-tokyo-1878
+  claim_en: Natalia Timoshkina, introduced as an independent financial adviser, is quoted saying that the New York exchange
+    appeared in 1792 and the Tokyo stock exchange began in 1878.
+  claim_ru: Наталья Тимошкина, представленная как независимый финансовый советник, говорит, что Нью-Йоркская биржа появилась
+    в 1792 году, а Токийская фондовая биржа начала работу в 1878.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: timoshkina-natalia
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:25
+    quote: В 1792 году появилась крупнейшая биржа в мире — Нью-Йоркская
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:25
+    quote: в 1878 году начала деятельность Токийская фондовая биржа
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges two separate facts (New York 1792, Tokyo 1878); the second quote is cut off in the source text and
+      the two are not one statement.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-russia-two-stock-exchanges
+  claim_en: The piece states that Russia has two stock exchanges (Moscow and St Petersburg) and a commodity exchange in St
+    Petersburg.
+  claim_ru: Текст утверждает, что в России две фондовые биржи (Московская и Санкт-Петербургская) и товарно-сырьевая биржа
+    в Санкт-Петербурге.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:135
+    quote: 'В России есть две фондовые биржи: Московская и Санкт-Петербургская'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-expert-advice-no-quick-profit
+  claim_en: The experts' advice block recommends not trying to get quick profit on short deals, starting with small sums,
+    diversifying and consulting specialists.
+  claim_ru: Блок советов экспертов рекомендует не гнаться за быстрой прибылью на краткосрочных сделках, начинать с малых сумм,
+    диверсифицировать портфель и консультироваться со специалистами.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:155
+    quote: начинать с малых сумм и постепенно увеличивать объемы сделок
+    relation: supports
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:159
+    quote: не пытаться получить быструю прибыль на краткосрочных сделках
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+- id: f-prime-date-mismatch-meta
+  claim_en: The piece's metadata give publication date 2023-08-18 while the URL and the status note give 2023-07-18 (record
+    of a metadata mismatch; the article text carries no date).
+  claim_ru: В метаданных материала дата публикации 2023-08-18, а в URL и примечании статуса — 2023-07-18 (фиксация расхождения
+    метаданных; в тексте даты нет).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.ru.md:164
+    quote: https://1prime.ru/articles/20230718/841076462.html
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote is only the URL (date 20230718); the other date (2023-08-18) and the status note come from meta.yaml,
+      not the article text, so the quote does not state the claim.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301

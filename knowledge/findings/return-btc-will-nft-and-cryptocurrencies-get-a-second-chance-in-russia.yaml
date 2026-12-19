@@ -1,0 +1,979 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-btc-nft-banchenko-intro
+  claim_en: The article introduces Denis Banchenko as an inventor and software engineer; ASRP is not named.
+  claim_ru: Статья представляет Дениса Банченко как изобретателя и инженера-программиста; ASRP не названа.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:3
+    quote: изобретателем и инжинером-программистом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-interest-up-20-40
+  claim_en: The lead says experts note that since the start of the year interest in cryptocurrencies has grown 20% and in
+    NFTs 40%; no expert or measure is named.
+  claim_ru: Вводная часть говорит, что с начала года эксперты отмечают рост интереса к криптовалютам на 20%, к NFT — на 40%;
+    эксперт и мера не названы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: btc-nft-experts-implicit
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:3
+    quote: С начала года эксперты отмечают, что интерес к криптовалютам вырос на 20 %, а к NFT — на 40%.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-nft-definition
+  claim_en: The article defines an NFT, or token, as a digital registration of rights to intellectual property.
+  claim_ru: Статья определяет NFT, или токен, как цифровую регистрацию прав на интеллектуальную собственность.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:7
+    quote: NFT или токен - это цифровая регистрация прав на интеллектуальную собственность.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-nft-registers-rights-fast
+  claim_en: Banchenko says an NFT allows rapid registration of one's intellectual rights without third organisations such
+    as artists' unions or copyright societies; after tokenising and digitally signing a text, the work 'is your property'.
+  claim_ru: Банченко говорит, что NFT позволяет быстро зарегистрировать свои интеллектуальные права без третьих организаций,
+    таких как союзы художников или общества авторских прав; после оформления текста в токен и подписи произведение «является
+    твоей собственностью».
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-btc-nft
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A court or registry does not accept an NFT record as proof of authorship or ownership in the speaker's
+    jurisdiction.
+  falsifiable_by_ru: Суд или реестр не принимает запись NFT как доказательство авторства или права собственности в юрисдикции
+    говорящего.
+  alternatives_en:
+  - Legal ownership still depends on law and contract, not on the token.
+  alternatives_ru:
+  - Юридическое право собственности по-прежнему определяется законом и договором, а не токеном.
+  assumptions_en:
+  - Token registration has legal effect equal to formal registration.
+  assumptions_ru:
+  - Регистрация токеном имеет юридическую силу, равную формальной регистрации.
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:9
+    quote: NFT позволяет быстро, оперативно, без участия третьих организаций
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: the example that after
+      tokenising and signing a text the work "is your property" is the next sentence (line 9), not in the quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-nft-works-when-mass-adopted
+  claim_en: Banchenko says NFT will fully work only when as many people as possible are involved and the token becomes a value
+    by analogy with gold or precious stones.
+  claim_ru: Банченко говорит, что NFT полноценно заработает только тогда, когда будет вовлечено как можно больше людей, а
+    токен станет ценностью по аналогии с золотом или драгоценными камнями.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-btc-nft
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: NFT market stays small and illiquid after mass participation, or token value falls to zero while participation
+    stays high.
+  falsifiable_by_ru: Рынок NFT остаётся малым и неликвидным при массовом участии, либо стоимость токена падает до нуля при
+    высоком участии.
+  alternatives_en:
+  - Value is driven by speculation and hype, not by mass adoption.
+  alternatives_ru:
+  - Ценность определяется спекуляцией и ажиотажем, а не массовым внедрением.
+  assumptions_en:
+  - Mass adoption is the condition of value.
+  assumptions_ru:
+  - Массовое внедрение — условие ценности.
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:9
+    quote: Однако полноценно это заработает только тогда, когда в эту среду должно быть вовлечено как можно больше людей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-nft-hidden-fields-gray-markets
+  claim_en: The article says an NFT can be seen as a document of ownership with hidden fields opened only after purchase,
+    and that NFTs are very often used as means of payment on 'gray' and 'black' markets; no source is given.
+  claim_ru: Статья говорит, что NFT можно рассматривать как документ о праве владения со скрытыми полями, открывающимися после
+    покупки, и что очень часто NFT используют как платёжное средство на «серых» и «чёрных» рынках; источник не указан.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:11
+    quote: Очень часто NFT используют как платёжные средства на «серых» и «чёрных» рынках.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: the quote covers only
+      use as payment on gray and black markets; the document-of-ownership and hidden-fields statements are separate sentences
+      (line 11). Two statements merged.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-how-to-create-nft
+  claim_en: 'The article gives a procedure: learn how cryptocurrencies work, create a wallet (app or ''cold'' hardware wallet)
+    in a currency such as Ether, Bitcoin or Tether, register on a platform and follow its instructions to make the first token.'
+  claim_ru: 'Статья даёт порядок действий: разобраться, как работают криптовалюты, завести кошелёк (приложение или «холодный»
+    аппаратный) в валюте, например эфире, биткойне или тезере, зарегистрироваться на платформе и по инструкции создать первый
+    токен.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:15
+    quote: Сначала нужно завести кошелек в любой криптовалюте, например распространенные эфир, биткойн, тезер.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: the quote covers only
+      the wallet step (line 15); creating a platform account and the token (line 17) and learning how crypto works are other
+      sentences.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-platforms-opensea-rarible
+  claim_en: The article names OpenSea and Rarible as the platforms most often used to create and register NFTs.
+  claim_ru: Статья называет OpenSea и Rarible платформами, которые чаще всего используют для создания и регистрации NFT.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: opensea-rarible-btc-nft
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:17
+    quote: Чаще всего используют OpenSea, Rarible.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-crypto-alternative-to-state-finance
+  claim_en: 'Banchenko says the idea of cryptocurrencies is an alternative to any state financial system: a digital dollar
+    or rouble can be traced by the state, while for cryptocurrencies and tokens anonymity is the main thing.'
+  claim_ru: 'Банченко говорит, что идея криптовалют — альтернатива любой государственной финансовой системе: цифровой доллар
+    или рубль государство может отследить, а для криптовалют и токенов главное — анонимность.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-btc-nft
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:21
+    quote: Сама идея криптовалют и того же биткойна - это альтернатива любой финансовой государственной системе.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: the traceable digital
+      dollar or rouble and the anonymity of crypto are the next sentences (line 21), not in the quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-owner-cannot-be-determined
+  claim_en: Banchenko says it is quite impossible to determine who owns a crypto asset because many use pseudonyms.
+  claim_ru: Банченко говорит, что совершенно невозможно определить, кто является владельцем, так как у многих указаны псевдонимы
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-btc-nft
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:21
+    quote: Совершенно невозможно определить, кто является владельцем, ведь у многих указаны псевдонимы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-states-control-via-exchanges
+  claim_en: Banchenko says states try to control the entry and exit of cryptocurrency through exchanges such as Binance, while
+    settlements inside the blockchain stay as before with no intermediaries.
+  claim_ru: Банченко говорит, что государства через биржи, например Binance, стремятся контролировать ввод и вывод криптовалюты,
+    а расчёты внутри блокчейна остаются прежними, без посредников.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banchenko-speaker-btc-nft
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: binance-btc-nft
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:23
+    quote: Государства через биржи стремятся контролировать этот процесс, например биржа Binance.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: settlements inside the
+      blockchain staying as before, with no intermediaries, are the next sentences (line 23).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-bestchange-service
+  claim_en: According to Banchenko, the service BestChange.ru works in Russia and lists many sites for exchanging cryptocurrency
+    for money and withdrawing to bank cards of Europe and the CIS, for a percentage fee.
+  claim_ru: По словам Банченко, в России работает сервис BestChange.ru, где размещено много площадок обмена криптовалюты на
+    деньги и вывода на карты банков Европы и СНГ за процент от транзакции.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banchenko-speaker-btc-nft
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: bestchange-btc-nft
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:25
+    quote: По его словам, в России работает сервис BestChange.ru
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: the fee per transaction
+      is a separate sentence (line 25), not in the quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-entrepreneurs-crypto-settlements
+  claim_en: Banchenko says entrepreneurs worldwide offer settlements in cryptocurrency, which is advantageous because such
+    operations are hard for fiscal authorities to record.
+  claim_ru: Банченко говорит, что предприниматели по всему миру предлагают расчёты в криптовалюте, и это выгодно, потому что
+    такие операции трудно фиксируются фискальными органами.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-btc-nft
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:29
+    quote: Это выгодно, потому что такие операции трудно фиксируемы фискальными органами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: that entrepreneurs worldwide
+      offer settlements in crypto is the previous sentence (line 29); the quote states only the reason it is advantageous.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-whales-set-value
+  claim_en: The article says the value of a cryptocurrency is mostly set by 'whales', persons, organisations or states holding
+    large amounts, and that North Korea is one of the largest holders; no source is given.
+  claim_ru: Статья говорит, что ценность криптовалюты в основном определяют «киты» — лица, организации или государства с большими
+    объёмами, и что одним из крупнейших держателей является Северная Корея; источник не указан.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:31
+    quote: Определяют «ценность» криптовалюты по большей мере так называемые «киты»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: North Korea as one of
+      the largest holders is a separate sentence (line 31); two statements merged.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-bitcoin-energy-intensive
+  claim_en: The article says Bitcoin needs much electricity to generate and is therefore a very non-ecological currency.
+  claim_ru: Статья говорит, что для генерации биткойна требуется много электроэнергии, поэтому он весьма неэкологичен.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:33
+    quote: Для его генерации требуется много электроэнергии, что делает его весьма неэкологичной валютой.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-crypto-wins-if-universal
+  claim_en: The article says that in confrontation with fiat money cryptocurrency would win only if used everywhere.
+  claim_ru: Статья говорит, что в противостоянии с фиатными деньгами криптовалюта победит только в случае повсеместного использования.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:35
+    quote: В противостоянии с фиатными деньгами криптовалюта победит в том случае, если её будут использовать повсеместно.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-experts-forecast-bitcoin-fall
+  claim_en: The article says experts forecast that by year-end bitcoin may fall further and that a 'thaw' of the crypto market
+    should not be expected in 2022.
+  claim_ru: Статья говорит, что эксперты прогнозируют дальнейшее падение биткойна к концу года и что «потепления» на крипторынке
+    в 2022 году ждать не стоит.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: btc-nft-experts-implicit
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:39
+    quote: Эксперты прогнозируют, что к концу текущего года стоимость биткоина может ещё больше уйти вниз.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: no thaw to be expected
+      in 2022 is the next sentence (line 39) and is not attributed to experts there.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-not-recommend-beginners
+  claim_en: 'Banchenko says he would not recommend beginner investors to enter the market now; they should first study the
+    technology: blockchain, deal passports and how cryptocurrency is mined.'
+  claim_ru: 'Банченко говорит, что не рекомендовал бы начинающим инвесторам сейчас заходить на рынок; сначала нужно изучить
+    технологию: блокчейн, паспорта сделок, майнинг.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-btc-nft
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:41
+    quote: Начинающим инвесторам я бы не рекомендовал в настоящее время заходить на этот рынок.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: what beginners should
+      study first (blockchain, deal passports, mining) is the next sentence (line 41).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-tech-orders-confrontation
+  claim_en: Banchenko says a fierce confrontation is under way between the previous and the new technological order, that
+    cryptocurrencies belong to the new one, that it is not yet clear who wins and that the market is very unstable.
+  claim_ru: Банченко говорит, что идёт жесточайшее противостояние предыдущего и нового технологических укладов, криптовалюты
+    относятся к новому, неясно, кто победит, и рынок очень нестабилен.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-btc-nft
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:43
+    quote: Криптовалюты относятся к новому технологическому укладу. Непонятно пока, кто одержит победу.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: the fierce confrontation
+      of the two technological orders and the unstable market are other sentences (line 43); only two of the claim''s four
+      statements are in the quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-invest-in-canned-food
+  claim_en: Banchenko says it is better to invest in something material, for example food such as canned goods and buckwheat.
+  claim_ru: Банченко говорит, что лучше инвестировать во что-то материальное, например в еду — консервы и гречку.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banchenko-speaker-btc-nft
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:43
+    quote: Лучше инвестировать во что-то материальное, например, еду - консервы и гречку
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-aksakov-mining-position
+  claim_en: In an 'AiF reference' block the article reports, citing media, that the Bank of Russia and the Ministry of Finance
+    agreed a position on regulating crypto mining and that Anatoly Aksakov said mining should be allowed only in regions with
+    surplus electricity.
+  claim_ru: В блоке «Справка АиФ» статья со ссылкой на СМИ сообщает, что Банк России и Минфин согласовали позицию по регулированию
+    майнинга и что Анатолий Аксаков заявил, что майнинг стоит разрешить только в регионах с избытком электроэнергии.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: aksakov-media-btc-nft
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:47
+    quote: Банк России и Минфин согласовали позицию по регулированию майнинга криптовалют.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote stands at the locator but the claim also states content from other sentences: Aksakov''s view that mining
+      should be allowed only in energy-surplus regions is a later sentence (line 47); the quote states only the Bank of Russia
+      and Ministry of Finance position.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305
+- id: f-btc-nft-mishustin-deadline
+  claim_en: The same block says Prime Minister Mikhail Mishustin instructed the ministries and the Central Bank to agree by
+    19 December a position on legislative regulation of crypto mining.
+  claim_ru: Тот же блок говорит, что премьер-министр Михаил Мишустин поручил ведомствам и ЦБ к 19 декабря согласовать позицию
+    по законодательному регулированию майнинга.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: aksakov-media-btc-nft
+    locator: press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.ru.md:49
+    quote: Премьер-министр Михаил Мишустин поручил к 19 декабря профильным ведомствам и ЦБ согласовать позицию по законодательному
+      регулированию майнинга криптовалют.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305

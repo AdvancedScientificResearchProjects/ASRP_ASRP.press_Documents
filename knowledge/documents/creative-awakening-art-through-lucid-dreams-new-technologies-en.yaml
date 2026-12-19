@@ -1,0 +1,48 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-creative-awakening-art-through-lucid-dreams-new-te-2cf6
+  title_en: 'Creative Awakening: Art through Lucid Dreams and New Technologies'
+  title_ru: 'Творческое пробуждение: искусство через осознанные сны и новые технологии'
+  genre: reference
+  topic: panor-ru
+  outlet: panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама»), английская версия страницы
+  published: '2024'
+  url: https://panor.ru/en/articles/creative-awakening-art-through-lucid-dreams-and-new-technologies/108111.html
+  byline_asrp: unknown
+  asrp_role_en: Same article as the Russian entry; ASRP-initiated column rather than independent press; the stored quote does
+    not name ASRP.
+  asrp_role_ru: Та же статья, что в русской записи; колонка по инициативе ASRP, а не независимая пресса; сохранённая цитата
+    ASRP не называет.
+  thesis_en: The English catalogue page of the journal article carries a Russian annotation that describes Denis Banchenko
+    as an art connoisseur, investor and author of a 'unique' method of assessing artworks.
+  thesis_ru: Английская страница каталога журнальной статьи содержит русскую аннотацию, описывающую Дениса Банченко как ценителя
+    искусства, инвестора и автора «уникальной» методики оценки произведений.
+  rests_on:
+  - finding: f-pm-creative-awakening-art-t-2cf6-method
+    relation: supports
+  source_base_en: Biography-style text; the method is not described.
+  source_base_ru: Текст в форме биографии; методика не описана.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/awakening-art-through-lucid-dreams-and-new-technologies
+    relation: related
+    note_en: Language twin of the same journal article (same catalogue id).
+    note_ru: Языковая пара той же журнальной статьи (тот же id каталога).
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - The page was not re-fetched by script; confirmation rests on the browser check.
+  open_questions_ru:
+  - Страница не перезагружена скриптом; подтверждение держится на проверке в браузере.
+  path: press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

@@ -1,0 +1,86 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-voice-ai-systems-powered-0275-holding
+  claim_en: The author describes ASRP as a transatlantic holding that carries out applied research in artificial intelligence,
+    brain-computer interfaces and cognitive technologies.
+  claim_ru: Автор описывает ASRP как трансатлантический холдинг, проводящий прикладные исследования в области ИИ, нейроинтерфейсов
+    (BCI) и когнитивных технологий.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue/README.md:16
+    quote: Мы проводим прикладные исследования в области искусственного интеллекта, нейроинтерфейсов (BCI) и когнитивных технологий.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-voice-ai-systems-powered-0275-author-role
+  claim_en: The author says he is CTO and co-founder of the transatlantic holding Advanced Scientific Research Projects.
+  claim_ru: Автор говорит, что он технический директор и соучредитель трансатлантического холдинга Advanced Scientific Research
+    Projects.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue/README.md:16
+    quote: я — технический директор (CTO) и сооснователь трансатлантического холдинга Advanced Scientific Research Projects
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

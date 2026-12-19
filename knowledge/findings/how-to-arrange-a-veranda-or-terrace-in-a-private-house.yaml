@@ -1,0 +1,51 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-how-to-arrange-a-veranda-e65c-red-light
+  claim_en: The post states, citing ASRP research published in 'Brain Nreves', that red light normalises biorhythms and has
+    a beneficial effect on the human nervous system.
+  claim_ru: Пост утверждает, со ссылкой на исследования ASRP в «Brain Nreves», что красный свет нормализует биоритмы и благотворно
+    влияет на нервную систему человека.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pm-red-light-asrp-claim
+    locator: press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/README.md:16
+    quote: Согласно исследованиям ASRP (Advanced Scientific Research Projects & Association of Sleep Research Projects), опубликованным в британском научном издании Brain Nreves, красный свет нормализует биоритмы и благотворно влияет на нервную систему человека
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled study of evening red light against ordinary light that shows no change in biorhythm or nervous-system
+    measures.
+  falsifiable_by_ru: Контролируемое исследование вечернего красного света против обычного, не показывающее изменений биоритмов
+    и показателей нервной системы.
+  alternatives_en:
+  - Expectation, placebo or other changes in routine.
+  alternatives_ru:
+  - Ожидание, плацебо или другие изменения режима.
+  assumptions_en:
+  - The speaker's statement reflects a tested result.
+  assumptions_ru:
+  - Слова спикера отражают проверенный результат.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

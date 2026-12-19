@@ -1,0 +1,43 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-how-to-integrate-google-adk-with-custom-interface
+  title_en: 'How to integrate Google ADK with a custom interface: step-by-step guide with examples'
+  title_ru: 'Как интегрировать Google ADK с кастомным интерфейсом: пошаговое руководство с примерами'
+  genre: practice-guide
+  topic: habr-com
+  outlet: habr.com (Хабр)
+  published: '2025-08-04'
+  url: https://habr.com/ru/articles/933804/
+  byline_asrp: 'yes'
+  asrp_role_en: The author speaks as ASRP's CTO in his own column; not independent.
+  asrp_role_ru: Автор говорит как технический директор ASRP в собственной колонке; не независимое упоминание.
+  thesis_en: The ASRP CTO's tutorial explains how to integrate Google ADK into a custom interface and introduces himself as
+    co-founder and technical director of ASRP.
+  thesis_ru: Руководство технического директора ASRP объясняет, как встроить Google ADK в собственный интерфейс; автор представляется
+    соучредителем и техническим директором ASRP.
+  rests_on:
+  - finding: f-pm-how-to-integrate-google-1074-author-role
+    relation: supports
+  - finding: f-pm-how-to-integrate-google-1074-topic
+    relation: supports
+  source_base_en: A technical tutorial; no research claim is made in the archived lines.
+  source_base_ru: Технический туториал; в архивных строках исследовательских утверждений нет.
+  author_en: Mykhailo Kapustin (Mykhailo Kapustin)
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - None beyond the page itself.
+  open_questions_ru:
+  - Кроме самой страницы, нет.
+  path: press-mentions/how-to-integrate-google-adk-with-custom-interface
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

@@ -1,0 +1,50 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-psychokinetic-banchenko-cherry-helps-normalize-sle-fda7
+  title_en: 'Psychokinetic Banchenko: Cherry Helps Normalize Sleep Schedule'
+  title_ru: 'Психокинетик Банченко: Вишня помогает нормализовать режим сна'
+  genre: news
+  topic: medzdrav-info
+  outlet: medzdrav.info (Medzdrav.info)
+  published: '2024-09-04'
+  url: https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/
+  byline_asrp: 'no'
+  asrp_role_en: Banchenko is the quoted expert; ASRP is not named and no ASRP affiliation is printed (initiated_by unknown,
+    independent outlet).
+  asrp_role_ru: Банченко — цитируемый эксперт; ASRP не названа и аффилиация не указана (initiated_by unknown, независимое
+    издание).
+  thesis_en: A health-news piece quotes Denis Banchenko, called a 'psychokinetic and inventor', as saying cherry can help
+    improve sleep, though not through melatonin.
+  thesis_ru: Медицинская заметка цитирует Дениса Банченко, названного «психокинетиком и изобретателем», который говорит, что
+    вишня может способствовать улучшению сна, но не благодаря мелатонину.
+  rests_on:
+  - finding: f-pm-psychokinetic-banchenko-fda7-cherry-sleep
+    relation: supports
+  - finding: f-pm-psychokinetic-banchenko-fda7-speaker-role
+    relation: supports
+  source_base_en: The speaker's claim carries no study or number in the archived lines.
+  source_base_ru: Утверждение спикера не сопровождается ни исследованием, ни числом в архивных строках.
+  author_en: Inga Lanskaya
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/psychokinetic-banchenko-cherry-affects-sleep-normalization-osn
+    relation: related
+    note_en: The OSN piece is a rewrite of this text.
+    note_ru: Материал ОСН — рерайт этого текста.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - What mechanism does the speaker mean, if not melatonin?
+  open_questions_ru:
+  - Какой механизм имеет в виду спикер, если не мелатонин?
+  path: press-mentions/psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

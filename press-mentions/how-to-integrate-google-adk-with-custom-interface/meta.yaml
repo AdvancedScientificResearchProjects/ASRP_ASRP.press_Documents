@@ -1,0 +1,24 @@
+id: how-to-integrate-google-adk-with-custom-interface
+type: media_mention
+title: 'How to integrate Google ADK with a custom interface: step-by-step guide with examples'
+title_ru: 'Как интегрировать Google ADK с кастомным интерфейсом: пошаговое руководство с примерами'
+date: '2025-08-04'
+original_source_url: https://habr.com/ru/articles/933804/
+archive_url: null
+outlet: habr.com (Хабр)
+language: ru
+uuid: 69b52c7c-fdfc-4d82-a75e-923062969327
+status: live
+status_note: Opened in a browser on 2026-12-14 and re-checked by script. Author column of the ASRP CTO; ASRP is named in the
+  first-person introduction. A technical tutorial; sleep research is not touched.
+tags:
+- google-adk
+- fastapi
+- vertex-ai
+- own-column
+company: asrp
+source_confidence: confirmed
+translations: []
+kind: column-by-asrp
+author: Mykhailo Kapustin (Mykhailo Kapustin)
+initiated_by: asrp

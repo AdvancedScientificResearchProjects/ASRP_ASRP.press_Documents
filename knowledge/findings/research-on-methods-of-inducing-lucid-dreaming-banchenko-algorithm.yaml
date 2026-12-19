@@ -1,0 +1,46 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-research-on-methods-of-i-5ea3-aim
+  claim_en: The paper's first sentence says it explores methods of inducing lucid dreams (REM phase) developed and researched
+    by Denis Banchenko over twenty years.
+  claim_ru: Первое предложение работы говорит, что она исследует методы индукции осознанных сновидений (фаза REM), разработанные
+    и исследованные Денисом Банченко за двадцать лет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm/README.md:12
+    quote: methods of inducing lucid dreams (REM phase) as have been developed and researched by Denis Yurievich Banchenko
+      over a twenty-year period
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

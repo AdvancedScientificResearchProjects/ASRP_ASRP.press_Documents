@@ -1,0 +1,129 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-my-first-ai-blockchain-h-fcbf-meaning
+  claim_en: 'The author says the hackathon was, for him and the ASRP team, more than a contest: a chance to show research
+    results and test ideas.'
+  claim_ru: 'Автор говорит, что хакатон был для него и команды ASRP больше, чем соревнованием: возможностью показать результаты
+    исследований и проверить идеи.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon/README.md:12
+    quote: Для меня и моей команды Advanced Scientific Research Projects (ASRP) это было больше, чем просто соревнование.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-my-first-ai-blockchain-h-fcbf-geography
+  claim_en: The author describes ASRP as a group of companies from the Baikonur cosmodrome to the Kennedy Space Center.
+  claim_ru: Автор описывает ASRP как группу компаний от космодрома Байконур до Космического центра Кеннеди.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon/README.md:18
+    quote: ASRP — это группа компаний, чья география тянется от легендарного космодрома Байконур в Казахстане
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-my-first-ai-blockchain-h-fcbf-gfs
+  claim_en: The author says the team presented the Global Forecasting System, which, he says, analyses dreams and collective-unconscious
+    data and matches them with news flows, market quotes, anomalous animal behaviour and the DEFCON level.
+  claim_ru: Автор говорит, что команда представила Global Forecasting System, которая, по его словам, анализирует сны и данные
+    коллективного бессознательного и сопоставляет их с потоками новостей, котировками, аномальным поведением животных и уровнем
+    DEFCON.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon/README.md:20
+    quote: Это система, которая анализирует сны и данные коллективного бессознательного, сопоставляя их с потоками новостей,
+      биржевыми котировками, аномальным поведением животных и даже уровнем DEFCON.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

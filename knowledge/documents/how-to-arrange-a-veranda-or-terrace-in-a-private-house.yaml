@@ -1,0 +1,53 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-how-to-arrange-a-veranda-or-terrace-in-a-private-house
+  title_en: 'How to arrange a veranda or terrace in a private house: design ideas with photos'
+  title_ru: 'Как обустроить веранду или террасу в частном доме: идеи по оформлению с фото'
+  genre: explainer
+  topic: hoff-ru
+  outlet: hoff.ru
+  published: '2026-09-10'
+  url: https://hoff.ru/blog/terrasy-i-verandy-pristroennye-k-domu/
+  byline_asrp: 'no'
+  asrp_role_en: ASRP is cited as a source of research; not initiated by ASRP as far as is known (initiated_by unknown).
+  asrp_role_ru: ASRP названа источником исследований; насколько известно, не инициировано ASRP (initiated_by unknown).
+  thesis_en: A retail blog on terraces says that, according to ASRP research published in a journal called 'Brain Nreves',
+    red light normalises biorhythms and benefits the human nervous system.
+  thesis_ru: Блог розничной сети о верандах говорит, что, по исследованиям ASRP, опубликованным в издании «Brain Nreves»,
+    красный свет нормализует биоритмы и благотворно влияет на нервную систему человека.
+  rests_on:
+  - finding: f-pm-how-to-arrange-a-veranda-e65c-red-light
+    relation: supports
+  source_base_en: The research is attributed by name only; the journal name is misspelled and no title, link or result is
+    given.
+  source_base_ru: Исследование приписано только по имени; название издания искажено, названия, ссылки и результата нет.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/frequent-interior-design-mistakes
+    relation: repeats_idea
+    note_en: The 2023 DecorNews piece uses the same attribution and the same misspelled journal name; the copy chain is likely,
+      not shown.
+    note_ru: Материал DecorNews 2023 года использует ту же атрибуцию и то же искажённое название издания; цепочка копирования
+      вероятна, но не показана.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  open_questions_en:
+  - Does this post copy DecorNews 2023? Which ASRP work is meant?
+  open_questions_ru:
+  - Копирует ли пост DecorNews 2023? Какая работа ASRP имеется в виду?
+  path: press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+  as_of: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

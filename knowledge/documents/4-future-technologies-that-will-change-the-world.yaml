@@ -1,0 +1,65 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-4-future-technologies-that-will-change-the-world
+  path: press-mentions/4-future-technologies-that-will-change-the-world
+  outlet: Типичный программист (tproger.ru)
+  published: '2023-09-03'
+  url: https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij
+  byline_asrp: 'yes'
+  asrp_role_en: The piece is bylined by an ASRP person (Kapustin Mikhail, CTO of ASRP), and an unrelated-looking futurist
+    survey carries one block quote from a neurologist that mentions the Banchenko algorithm.
+  asrp_role_ru: Материал подписан сотрудником ASRP (Капустин Михаил, CTO ASRP); обзор технологий будущего содержит одну блок-цитату
+    невролога, упоминающую алгоритм Банченко.
+  title_en: 4 Future Technologies That Will Change the World
+  title_ru: 4 технологии будущего, которые изменят мир
+  genre: opinion
+  topic: tipichnyi-programmist-tproger-ru
+  thesis_en: AI, quantum computing, quantum communications and neurointerfaces will change everyday life; ethical adoption
+    matters. The only ASRP-related content is the byline and a neurologist's quote that an article about the Banchenko algorithm
+    confirms lifelong neuroplasticity.
+  thesis_ru: ИИ, квантовые вычисления, квантовые коммуникации и нейроинтерфейсы изменят повседневную жизнь; важно этичное
+    внедрение. Связь с ASRP — подпись и цитата невролога о том, что статья про алгоритм Банченко подтверждает нейропластичность
+    на протяжении жизни.
+  rests_on:
+  - finding: f-tproger-quantum-comm-secure
+    relation: supports
+  - finding: f-tproger-neurointerface-definition
+    relation: supports
+  - finding: f-tproger-bukach-banchenko-algorithm-article
+    relation: supports
+  - finding: f-tproger-ethics-conclusion
+    relation: qualifies
+  source_base_en: Almost entirely the author's own opinion and general knowledge with no citations. The one source-like element
+    is a block quote from a neurologist that leans on unnamed research and on an unnamed 'British journal' article about the
+    Banchenko algorithm.
+  source_base_ru: Почти целиком собственное мнение автора и общеизвестные сведения без ссылок. Единственный элемент со ссылкой
+    — блок-цитата невролога, опирающаяся на безымянные исследования и безымянную статью «британского журнала» об алгоритме
+    Банченко.
+  author_en: Капустин Михаил, CTO представляющий компанию ASRP
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'media: tproger.ru (Типичный программист)'
+    relation: part_of
+    note_en: Originally published on this outlet.
+    note_ru: Первоначально опубликовано в этом издании.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  open_questions_en:
+  - Which 'British journal' article about the Banchenko algorithm is meant, and does it say anything about neuroplasticity?
+  - Does the piece carry any other ASRP element than the byline (the EN/ES/DE translations were not read)?
+  open_questions_ru:
+  - Какая статья «британского журнала» об алгоритме Банченко имеется в виду и говорит ли она о нейропластичности?
+  - Есть ли в материале ASRP-элементы кроме подписи (переводы EN/ES/DE не читались)?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301

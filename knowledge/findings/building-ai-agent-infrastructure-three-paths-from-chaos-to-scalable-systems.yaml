@@ -1,0 +1,128 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-building-ai-agent-infras-ec70-author-role
+  claim_en: The author says he is co-founder and CTO of the transatlantic holding ASRP and an AI and blockchain enthusiast.
+  claim_ru: Автор говорит, что он сооснователь и CTO трансатлантического холдинга ASRP и энтузиаст ИИ и блокчейна.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/README.md:12
+    quote: Меня зовут Mykhailo Kapustin, я Co-Founder & CTO трансатлантического холдинга компаний ASRP (Advanced Scientific
+      Research Projects), AI & Blockchain энтузиаст.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-building-ai-agent-infras-ec70-client
+  claim_en: The author says a client who had built a large set of internal tools over years on the German market approached
+    ASRP.
+  claim_ru: Автор говорит, что к ASRP обратился клиент, за годы работы на немецком рынке создавший обширный набор внутренних
+    инструментов.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/README.md:18
+    quote: Недавно к ASRP обратился клиент, который за годы работы на немецком рынке разработал обширный набор внутренних
+      инструментов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-building-ai-agent-infras-ec70-team
+  claim_en: A photo caption names Mykhailo Kapustin and Kyryl Zmiienko as the ASRP team in Berlin on 23 August 2025.
+  claim_ru: Подпись к фото называет Mykhailo Kapustin и Kyryl Zmiienko командой ASRP, Берлин, 23 августа 2025.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/README.md:20
+    quote: 'На фото: Mykhailo Kapustin и Kyryl Zmiienko, команда ASRP. Berlin, Museum Island, Berlin Cathedral, August 23,
+      2025.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

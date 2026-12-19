@@ -1,0 +1,1963 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-nrev-intro-role
+  claim_en: The editor introduces Denis Banchenko as the head of the European representation of the international robotics
+    company SMP Robotics Systems Corp.
+  claim_ru: Редакция представляет Дениса Банченко как главу Европейского представительства международной робототехнической
+    компании SMP Robotics Systems Corp.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:6
+    quote: с главой Европейского представительства международной робототехнической компании SMP Robotiсs Systems Corp
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-russia-top-three
+  claim_en: Banchenko says Russia is among the three leaders in deep space with the USA and China, and that deep-space projects
+    are international and involve specialists from many countries.
+  claim_ru: Банченко говорит, что Россия входит в тройку лидеров по дальнему космосу вместе с США и Китаем, а проекты по исследованию
+    дальнего космоса международные и вовлекают специалистов из разных стран.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:10
+    quote: Российская Федерация входит в тройку лидеров с США и Китаем
+    relation: supports
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:10
+    quote: все проекты по исследованию дальнего космоса - международные и вовлекают в свою реализацию специалистов из разных
+      стран
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-samara-3d-printer
+  claim_en: Banchenko says he likes to compare Samara to a living 3D printer on which anything can be printed given the right
+    drawings.
+  claim_ru: Банченко говорит, что любит сравнивать Самару с живым 3D-принтером, на котором можно напечатать всё что угодно,
+    были бы правильные чертежи.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:20
+    quote: Мне нравится сравнивать Самару с живым 3D-принтером, на котором можно напечатать всё что угодно, были бы правильные
+      чертежи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-amsterdam-radar
+  claim_en: Banchenko says that at an Intertraffic Amsterdam type of exhibition he was pleasantly surprised by a radar complex
+    developed in Samara.
+  claim_ru: Банченко говорит, что на выставке типа Intertraffic Amsterdam он был приятно удивлён радарным комплексом, разработанным
+    в Самаре.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:20
+    quote: На одной из подобных выставок я был приятно удивлён радарныму комплексу, разработанному в Самаре
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-space-workers-to-uaptf
+  claim_en: Banchenko says people experienced in space and precision instrument production understand the specifics and can
+    easily begin to make, instead of rocket parts, parts for progressive aerospace transport (UAPTF).
+  claim_ru: Банченко говорит, что люди с опытом в космическом и точном приборостроении понимают специфику и легко могут начать
+    изготавливать вместо частей ракет детали для прогрессивного аэрокосмического транспорта (UAPTF).
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:20
+    quote: понимают специфику и легко могут начать изготавливать вместо частей ракет детали для прогрессивного аэрокосмического
+      транспорта (UAPTF)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-r7-premise-not-repeated
+  claim_en: Asked about his earlier statement that building technology on the legendary R-7 rocket is ineffective, Banchenko
+    does not repeat or argue it and instead tells how he and fellow students at MAI found two other technologies.
+  claim_ru: На вопрос о его прежнем утверждении, что строить технологии на основе легендарной ракеты Р-7 неэффективно, Банченко
+    это не повторяет и не обосновывает, а рассказывает, как он с однокурсниками в МАИ нашёл две другие технологии.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:28
+    quote: Вы говорили, что строить технологии на основе легендарной «семёрки»
+    relation: supports
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+    quote: Когда я учился в МАИ, нас, студентов специальности «Летательные аппараты», интересовали перспективные идеи.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-student-video
+  claim_en: 'Banchenko says that, while he studied at MAI, a classmate found a video presenting two technologies: a pulsed
+    gas-dynamic engine and a parabolic mirror craft that moves by spinning in a laser beam.'
+  claim_ru: 'Банченко говорит, что во время учёбы в МАИ однокурсник нашёл видео с двумя технологиями: импульсным газодинамическим
+    двигателем и аппаратом параболической формы с отражающей поверхностью, движущимся при вращении в луче лазера.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+    quote: Однажды однокурсник нашёл видео, где были представлены две любопытные технологии
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-laser-craft-mechanism
+  claim_en: Banchenko says the mirror shape of the craft concentrates radiation so that air micro-explosions are produced
+    at its underside, which pushes the craft up into the atmosphere and on into space without fuel; no data are given.
+  claim_ru: Банченко говорит, что зеркальная форма аппарата концентрирует излучение так, что в его нижней части производятся
+    воздушные микровзрывы, выталкивающие аппарат вверх, в атмосферу и далее в космос без топлива; данных не приводится.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: nrev-student-video
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+    quote: Зеркальная форма аппарата концентрирует излучение таким образом, что в нижней его части производятся воздушные
+      микровзрывы
+    relation: supports
+  - source: nrev-student-video
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:30
+    quote: В классических ракетах используется топливо, и оно составляет значительную часть массы, а тут его нет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-doe-article-2008
+  claim_en: Banchenko says that in 2008 an article by William Larson was published on the official site of the US Department
+    of Energy's Office of Scientific and Technical Information that tells of successfully completed research in this field,
+    and that this is the same craft he saw as a student.
+  claim_ru: Банченко говорит, что в 2008 году на официальном сайте Управления научно-технической информации Министерства энергетики
+    США опубликована статья Вильяма Ларсона об успешно завершённых исследованиях в этой области и что это тот самый аппарат,
+    который он видел студентом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nrev-larson-2008
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
+    quote: В 2008 году в Управлении научно-технической информации Министерства энергетики США на официальном сайте опубликовали
+      статью, в которой её автор Вильям Ларсон рассказывает об успешно завершенных исследованиях в этой области
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-laser-craft-promising
+  claim_en: Banchenko calls the laser-propelled craft in his view one of the promising and environmentally clean technologies
+    of the future that needs no fuel, with all energy supplied by laser radiation from Earth.
+  claim_ru: 'Банченко называет аппарат на лазерной тяге, на его взгляд, одной из перспективных и экологически чистых технологий
+    будущего, не требующей топлива: вся энергия подкачивается лазерным излучением с Земли.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:32
+    quote: На мой взгляд, это одна из перспективных и экологически чистых технологий будущего, не требует топлива, а вся подкачка
+      необходимой энергии производится лазерным излучением с Земли
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-weight-reason
+  claim_en: 'Banchenko gives equipment weight as the first reason for neurotechnology in space: less weight needs less fuel,
+    gives more payload and lower energy use.'
+  claim_ru: 'Банченко называет вес оборудования первой причиной применения нейротехнологий в космосе: меньше вес — меньше
+    топлива, больше грузоподъёмность, ниже энергопотребление.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:40
+    quote: 'Во-первых, вес оборудования: меньше вес - меньше нужно топлива и больше грузоподъёмность, ниже энергопотребление.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-biology-more-efficient
+  claim_en: Banchenko says biological systems are more efficient than electronic ones, giving fireflies, where up to 98% of
+    energy goes into light, as an example; no source is named.
+  claim_ru: Банченко говорит, что биологические системы эффективнее электронных, и приводит светлячков, у которых до 98% энергии
+    переходит в свет; источник не назван.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:42
+    quote: Биологические системы эффективней электронных. Например, у светлячков фантастический КПД - до 98% энергии переходит
+      в свет.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-brain-25-watt
+  claim_en: Banchenko says the human brain consumes about 25 watt-hours (stated as '25 Ватт/час') yet performs an incredible
+    number of functions and computations; no source is named.
+  claim_ru: Банченко говорит, что головной мозг человека потребляет порядка 25 Ватт/час (так в тексте), но выполняет невероятное
+    количество функций и вычислений; источник не назван.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:42
+    quote: Головной мозг человека потребляет порядка 25 Ватт/час, но при этом выполняет невероятное количество функций и производит
+      неимоверные вычисления.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-direct-to-brain-display
+  claim_en: Banchenko imagines dropping monitors and instrument interfaces so that all visual information is transmitted directly
+    into the brain as a virtual image that weighs nothing and uses no energy.
+  claim_ru: 'Банченко предлагает представить отказ от мониторов и приборных интерфейсов: вся визуальная информация транслируется
+    прямо в мозг как виртуальное изображение, которое ничего не весит и не потребляет энергии.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:44
+    quote: вся визуальная информация будет транслироваться напрямую в мозг - это всего лишь виртуальное изображение, которое
+      ничего не весит и не потребляет энергии
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-neuralink-pale-shadow
+  claim_en: Banchenko says the neurorevolution is mainly a consequence of Elon Musk's Neuralink project, but that Neuralink
+    is a pale shadow of the real neurorevolution, which will certainly happen; which country leads it is a big question.
+  claim_ru: Банченко говорит, что нейрореволюция в основном следствие проекта Neuralink Илона Маска, но Neuralink — бледная
+    тень настоящей нейрореволюции, которая безусловно произойдёт; какая страна её возглавит — большой вопрос.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: nrev-neuralink
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:44
+    quote: Но Neuralink - бледная тень настоящей нейрореволюции, которая, безусловно, произойдёт
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A working wireless two-way brain-to-brain or brain-to-computer interface of the kind the speaker implies
+    not appearing by a stated date, or Neuralink-type interfaces proving sufficient, would show the claim wrong; the claim
+    gives no date.
+  falsifiable_by_ru: Отсутствие к названной дате работающего беспроводного двустороннего нейроинтерфейса того рода, который
+    имеет в виду спикер, или достаточность интерфейсов типа Neuralink показали бы утверждение неверным; даты в утверждении
+    нет.
+  alternatives_en:
+  - Neuralink-type invasive interfaces may be the practical path, with no different "real" neurorevolution; the unspecified
+    "real" revolution may not occur.
+  alternatives_ru:
+  - Практическим путём могут оказаться инвазивные интерфейсы типа Neuralink, а иной «настоящей» нейрореволюции может не быть;
+    неопределённая «настоящая» революция может не наступить.
+  assumptions_en:
+  - The "real neurorevolution" refers to a definable technology (wireless two-way interfaces); countries can lead it in a
+    measurable way.
+  assumptions_ru:
+  - «Настоящая нейрореволюция» относится к определимой технологии (беспроводные двусторонние интерфейсы); лидерство стран
+    измеримо.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-neuralink: not-checkable - Forecast/opinion by the speaker; no source makes or could support it. No identifiable work: the corner record has no title, link or DOI, so there is nothing to open. | [run-press-spot-1219] D6 spot check 2026-12-19 (independent reviewer, Opus class): partly, difference strength. evidence_level lowered E1 to E0: a speaker''s forecast with no identifiable work behind it (nrev-neuralink not-checkable). Quote and claim text are supported.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-russia-leads-bio-comm
+  claim_en: Banchenko says that in wireless two-way neurointerfaces and biological radio-communication systems Russia holds
+    the palm of primacy in fundamental research, and that the first publication on biological communication systems dates
+    from 1966.
+  claim_ru: Банченко говорит, что в области беспроводных двусторонних нейроинтерфейсов и систем биологической радиосвязи пальма
+    первенства в фундаментальных исследованиях у России, а первая публикация по биологическим системам связи датирована 1966
+    годом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: nrev-soviet-biocomm-implicit
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+    quote: В области беспроводных двухсторонних нейроинтерфейсов и систем биологической радиосвязи пальма первенства в фундаментальных
+      исследованиях у России.
+    relation: supports
+  - source: nrev-soviet-biocomm-implicit
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+    quote: Первая публикация по биологическим системам связи датирована ещё 1966 годом.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-soviet-biocomm-implicit:
+      not-checkable - Priority claim by the speaker; no work to open. Not checked. | source nrev-soviet-biocomm-implicit:
+      not-checkable - Publication is not named; not located. Not checked.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-discovery-1981-book
+  claim_en: Banchenko says the results of these works were registered as a scientific discovery and published in 1981 in the
+    book of V.P. Kaznacheev and L.P. Mikhailova 'Сверхслабые излучения в межклеточных взаимодействиях'.
+  claim_ru: Банченко говорит, что результаты этих работ зарегистрированы как научное открытие и опубликованы в 1981 году в
+    книге В.П. Казначеева и Л.П. Михайловой «Сверхслабые излучения в межклеточных взаимодействиях».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nrev-kaznacheev-1981
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+    quote: Результаты этих работ были зарегистрированы в качестве научного открытия, опубликованы в 1981 году в книге В.П.
+      Казначеева и Л.П. Михайловой «Сверхслабые излучения в межклеточных взаимодействиях»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-telepathy-rabbits-1978-1984
+  claim_en: Banchenko says results of 'telepathic' (electromagnetic-biological) experiments with rabbits as inductors and
+    percipients, aimed at building a biological communication system, were published in 1978 and in 1984 in volume 1 of 'Электромагнитные
+    поля в биосфере' edited by N.V. Krasnogorskaya.
+  claim_ru: Банченко говорит, что результаты «телепатических» (электромагнитно-биологических) экспериментов с кроликами как
+    индукторами и перципиентами для построения биологической системы связи опубликованы в 1978 и 1984 годах в первом томе
+    «Электромагнитных полей в биосфере» под редакцией Н.В. Красногорской.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nrev-krasnogorskaya-1984
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+    quote: Результаты «телепатических» (электромагнитно-биологических) экспериментов с использованием кроликов в качестве
+      индукторов и перципиентов для построения биологической системы связи были опубликованы в 1978-м и в 1984 году - в первом
+      томе книги «Электромагнитные поля в биосфере» под редакцией доктора физико-математических наук Н.В. Красногорской.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-krasnogorskaya-1984:
+      not-checkable - Book not opened; neither the existence of a volume 1 chapter on rabbit experiments nor the 1978 item
+      was verified.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-rabbit-experiments-perov
+  claim_en: Banchenko says the rabbit experiments were carried out from 1965 to 1967 by a team of specialists led by Doctor
+    of Technical Sciences V.P. Perov.
+  claim_ru: Банченко говорит, что опыты на кроликах проводились с 1965 по 1967 год коллективом специалистов под руководством
+    доктора технических наук В.П. Перова.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nrev-perov-rabbit-experiments
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:50
+    quote: Опыты на кроликах проводились с 1965 по 1967 годы коллективом специалистов под руководством доктора технических
+      наук В.П. Перова.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-metacontact-article-2019
+  claim_en: Banchenko says the Ministry of Defence edition 'Армейский Вестник' published on 26 February 2019 an article about
+    so-called metacontact, a technology that allows connecting through electromagnetic biological communication systems to
+    the subconscious of other people and to biological or information systems.
+  claim_ru: Банченко говорит, что в издании Минобороны «Армейский Вестник» 26 февраля 2019 года вышла статья о так называемом
+    метаконтакте — технологии, позволяющей по электромагнитным биологическим системам связи подключаться к подсознанию других
+    людей, биологическим или информационным системам.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nrev-armeyskiy-vestnik-2019
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+    quote: А уже в издании Минобороны РФ «Армейский Вестник» от 26 февраля 2019 года вышла статья, в которой рассказывают
+      о так называемом метаконтакте - технологии, позволяющей по электромагнитным биологическим системам связи подключаться
+      к подсознанию других людей, биологическим или информационным системам.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-armeyskiy-vestnik-2019:
+      partly - Existence of a MoD-magazine article on metacontact is supported by secondary reports. Differences: magazine
+      name given as Армейский сборник in Fontanka; date 26 Feb not confirmed (only ''February issue''); described use is non-verbal
+      interrogation, the ''electromagnetic biological systems / ... See f-cc-nrev-metacontact-article-2019.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-cc-nrev-metacontact-article-2019
+  claim_en: 'Source check (partly; secondary reports only): news reports (Fontanka, 4 April 2019; Zona.media) confirm a February
+    2019 Defence Ministry magazine article on ''metacontact'', described as non-verbal interrogation of a captured soldier;
+    Fontanka names the magazine ''Армейский сборник'', neither report gives 26 February, and the electromagnetic link to other
+    people''s subconscious was not seen. The magazine text itself was not opened.'
+  claim_ru: 'Проверка источника (частично; только вторичные сообщения): новости (Фонтанка, 4 апреля 2019; Зона.медиа) подтверждают
+    статью о «метаконтакте» в февральском номере журнала Минобороны 2019 года, описанном как невербальный допрос пленного;
+    Фонтанка называет журнал «Армейский сборник», дата 26 февраля ни в одном сообщении не указана, электромагнитная связь
+    с подсознанием других людей не найдена. Текст самого журнала не открывался.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source opened 2026-12-11 (metadata only); checks finding f-nrev-metacontact-article-2019 against nrev-armeyskiy-vestnik-2019.
+    Locator in the source: Fontanka, 2019-04-04 (secondary report of the article).'
+  scope_ru: 'Источник открыт 2026-12-11 (только метаданные); вывод f-nrev-metacontact-article-2019 сверен с nrev-armeyskiy-vestnik-2019.
+    Место в источнике: Fontanka, 2019-04-04 (secondary report of the article).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+    quote: А уже в издании Минобороны РФ «Армейский Вестник» от 26 февраля 2019 года вышла статья, в которой рассказывают
+      о так называемом метаконтакте - технологии, позволяющей по электромагнитным биологическим системам связи подключаться
+      к подсознанию других людей, биологическим или информационным системам.
+    relation: supports
+  - source: nrev-armeyskiy-vestnik-2019
+    locator: Fontanka, 2019-04-04 (secondary report of the article)
+    quote: В публикации Поросков рассказывает про технологии «метаконтакта», которые позволяют вести невербальный допрос взятого
+      в плен солдата.
+    quote_lang: ru
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: Source quote and verdict (partly) re-opened and passed by the verifier of the reading (run/deep/verify/src-28.yaml,
+      2026-12-11); the wording of this record awaits a semantic pass.
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-press-1001
+  check:
+    repo_statement_en: Banchenko says the Ministry of Defence edition 'Армейский Вестник' published on 26 February 2019 an
+      article about so-called metacontact, a technology that allows connecting through electromagnetic biological communication
+      systems to the subconscious of other people and to biological or information systems.
+    repo_statement_ru: Банченко говорит, что в издании Минобороны «Армейский Вестник» 26 февраля 2019 года вышла статья о
+      так называемом метаконтакте — технологии, позволяющей по электромагнитным биологическим системам связи подключаться
+      к подсознанию других людей, биологическим или информационным системам.
+    external_value: В публикации Поросков рассказывает про технологии «метаконтакта», которые позволяют вести невербальный
+      допрос взятого в плен солдата.
+    result: partly
+    difference: [scope, wrong-work]
+    ratio: null
+- id: f-nrev-sounds-fantastic
+  claim_en: Banchenko admits the metacontact technology sounds fantastic and calls it a continuation of the history of neurointerfaces.
+  claim_ru: Банченко признаёт, что технология метаконтакта звучит фантастично, и называет её продолжением истории нейроинтерфейсов.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+    quote: Как бы фантастично это ни звучало, технология является продолжением истории с нейроинтерфейсами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-personal-use-claim
+  claim_en: Banchenko says he personally has experience of real use of this technology; no details, date or data are given.
+  claim_ru: Банченко говорит, что лично у него есть опыт реального использования этой технологии; подробности, дата и данные
+    не приводятся.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
+    quote: лично у меня имеется опыт реального использования данной технологии!
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-soli-radars
+  claim_en: Banchenko says Google's Soli micro-radars, attributed to Ivan Poupyrev, allow control of devices by gestures and
+    sensing of virtual objects, and calls such technologies 'magic out of ignorance'.
+  claim_ru: Банченко говорит, что микрорадары Soli компании Google, приписанные Ивану Пупыреву, позволяют управлять устройствами
+    жестами и ощущать виртуальные объекты, и называет такие технологии «похожими на магию по незнанию».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nrev-poupyrev-soli
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    quote: микрорадары Soli** Ивана Пупырева** от компании Google позволяют управлять устройствами с помощью жестов и ощущать
+      виртуальные объекты
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-rediscovers-old-tech
+  claim_en: Banchenko says that in essence our civilisation is rediscovering technologies that existed before us.
+  claim_ru: Банченко говорит, что, по сути, наша цивилизация заново открывает технологии, которые уже были до нас.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    quote: наша цивилизация заново открывает технологии, которые уже были до нас
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-atlantean-reading-machine
+  claim_en: Banchenko says information has survived about an artefact from the time of Atlantis in Ancient Egypt, the 'reading
+    machine of the Atlanteans' (the 'Crown of Upper Egypt'), which he describes as a wireless neurointerface; no source is
+    named.
+  claim_ru: Банченко говорит, что сохранились сведения об артефакте времён Атлантиды в Древнем Египте — «читающей машине Атлантов»
+    («Короне Верхнего Египта»), которую он описывает как беспроводной нейроинтерфейс; источник не назван.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: nrev-atlantis-tradition
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    quote: сохранились сведения об артефакте времен Атлантиды в Древнем Египте
+    relation: supports
+  - source: nrev-atlantis-tradition
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    quote: Она представляет из себя беспроводной нейроинтерфейс.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Archaeological or textual evidence that the "Crown of Upper Egypt" is only a ceremonial crown, or that
+    no source describes such a machine, would show the claim wrong; the speaker names no source, so the record cannot be tested
+    as stated.
+  falsifiable_by_ru: Археологическое или текстовое свидетельство, что «Корона Верхнего Египта» - лишь церемониальный убор,
+    либо отсутствие источников, описывающих такую машину, показало бы утверждение неверным; спикер не называет источник, поэтому
+    в таком виде запись проверить нельзя.
+  alternatives_en:
+  - The Crown of Upper Egypt is a known royal headdress; the "reading machine" reading is a modern reinterpretation without
+    sources.
+  alternatives_ru:
+  - Корона Верхнего Египта - известный царский головной убор; прочтение как «читающей машины» - современная переинтерпретация
+    без источников.
+  assumptions_en:
+  - Surviving information about an Atlantean artefact exists; Atlantis was a real advanced civilisation.
+  assumptions_ru:
+  - Сведения об артефакте Атлантиды сохранились; Атлантида была реальной развитой цивилизацией.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: '[run-press-1001] Source check 2026-12-11 (readings src-27, src-28, src-29, src-30, verifier pass): source nrev-atlantis-tradition:
+      not-checkable - No source named; nothing opened.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-brain-biological-interface
+  claim_en: Banchenko says the brain is a biological neurointerface between consciousness (a field form of life) and the physical
+    body (a biological form of life).
+  claim_ru: Банченко говорит, что головной мозг — биологический нейроинтерфейс между сознанием (полевая форма жизни) и физическим
+    телом (биологическая форма жизни).
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    quote: который, по сути, так же является биологическим нейроинтерфейсом между сознанием (полевая форма жизни) и физическим
+      телом (биологическая форма жизни)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-neurointerface-balance-of-power
+  claim_en: Banchenko predicts that neurointerfaces will change the balance of power as nuclear weapons once did, that people
+    without such devices will be uncompetitive, whole countries among them, and that Russia must succeed in creating a wireless
+    two-way neurointerface.
+  claim_ru: Банченко предсказывает, что нейроинтерфейсы изменят баланс сил так же, как ядерное оружие, что люди без таких
+    устройств окажутся неконкурентоспособными, в том числе целые страны, и что России нужно успеть создать беспроводной двусторонний
+    нейроинтерфейс.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    quote: Как это изменит баланс сил на планете? Так же, как в свое время это сделало ядерное оружие.
+    relation: supports
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:58
+    quote: Чтобы России не оказаться одной из них, нужно успеть создать беспроводной двухсторонний нейроинтерфейс.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges three distinct statements: a prediction that neurointerfaces will shift the balance of power like
+      nuclear weapons, a prediction that people and whole countries without devices will be uncompetitive, and a normative
+      demand that Russia must create a wireless two-way interface.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-bezrukov-critical-infrastructure
+  claim_en: 'Banchenko says that, as the retired intelligence colonel and MGIMO associate professor Andrey Bezrukov repeatedly
+    says in public talks, Russia''s undisputed leadership lies in so-called critical infrastructure technologies: communications
+    including satellite and quantum, weapons systems, nuclear power and fundamental research in these areas.'
+  claim_ru: 'Банченко говорит, что, как неоднократно рассказывает на публичных выступлениях разведчик в отставке, доцент МГИМО
+    Андрей Безруков, бесспорное лидерство России — в технологиях критической инфраструктуры: связь, в том числе спутниковая
+    и квантовая, системы вооружений, ядерная энергетика и фундаментальные исследования в этих областях.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nrev-bezrukov-talks
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:68
+    quote: так называемые технологии критической инфраструктуры -  технологии связи, в том числе спутниковой и квантовой,
+      также системы вооружений, ядерная энергетика и фундаментальные исследования в этой области
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-ussr-cybernetics-genetics
+  claim_en: Banchenko says the USSR once declared cybernetics and genetics pseudosciences, which is why Russia today has a
+    colossal lag in microprocessor technology and genetics.
+  claim_ru: Банченко говорит, что СССР в своё время объявил лженаукой кибернетику и генетику, из-за чего сегодня у России
+    колоссальное отставание в микропроцессорных технологиях и генетике.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:70
+    quote: В своё время СССР объявил лженаукой кибернетику и генетику, из-за чего сегодня имеется колоссальное отставание
+      в развитии микропроцессорных технологий и генетики.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-kasperskaya-us-leader
+  claim_en: Banchenko says that, as the Russian IT entrepreneur Natalya Kasperskaya fairly concludes, there is so far one
+    real leader in microprocessors on the planet, the USA.
+  claim_ru: Банченко говорит, что, как справедливо заключает российский IT-предприниматель Наталья Касперская, реальный лидер
+    в микропроцессорах пока один на планете — США.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nrev-kasperskaya
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:70
+    quote: реальный же лидер, как справедливо делает вывод российский предприниматель в сфере информационных технологий **Наталья
+      Касперская**, пока что на планете один и это - США
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-psychokinesis-pseudoscience-danger
+  claim_en: Banchenko says the main danger for Russia, in his view, is that the Russian scientific community tries to declare
+    psychokinetic research (defined by him as the ability to influence physical systems by the psyche without physical interaction)
+    a pseudoscience.
+  claim_ru: Банченко говорит, что главная опасность для России, по его мнению, в том, что научное сообщество России пытается
+    объявить лженаукой психокинетические исследования (определяемые им как способность влиять на физические системы психикой
+    без физического взаимодействия).
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
+    quote: научное сообщество России пытается объявить психокинетические исследования (способность, позволяющая человеку влиять
+      на физические системы посредствам психики без физического взаимодействия) лженаукой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-dismissal-means-catastrophe
+  claim_en: Banchenko says that if Russia 'distinguishes itself' by analogy with cybernetics and genetics in dismissing psychokinetic
+    research, catastrophe is inevitable, and recommends rereading the tale of the Pied Piper of Hamelin, with 'us' as the
+    rats.
+  claim_ru: Банченко говорит, что если Россия и здесь «отличится» по аналогии с кибернетикой и генетикой, отвергнув психокинетические
+    исследования, катастрофа неизбежна, и советует перечитать сказку о Гамельнском крысолове, где крысами окажемся «мы».
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
+    quote: Если и тут удастся отличиться по аналогии с предыдущими, то катастрофа неизбежна.
+    relation: supports
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
+    quote: порекомендую лишь перечитать сказку о Гамельнском крысолове
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-noetic-monroe-darpa
+  claim_en: Banchenko says that in the USA the Institute of Noetic Sciences and the Monroe Institute successfully conduct
+    research in this field and sign contracts for joint work with DARPA and the US Department of Defense.
+  claim_ru: Банченко говорит, что в США Институт ноэтических наук и институт Монро успешно ведут исследования в этой области
+    и заключают контракты на совместные работы с DARPA и Министерством обороны США.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nrev-noetic-monroe-darpa
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:72
+    quote: в США Институт ноэтических наук и институт Монро не только успешно ведут исследования в этой области, но заключают
+      контракты на совместные работы с DARPA и Министерством обороны США
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-mars-date-not-given
+  claim_en: Asked when the first settlements will appear on Mars and for his forecast, Banchenko gives no date or forecast
+    and speaks instead about the 1968 film 'Mars'.
+  claim_ru: На вопрос, когда на Марсе появятся первые поселения, и просьбу дать прогноз Банченко дату и прогноз не называет
+    и говорит о фильме «Марс» 1968 года.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:82
+    quote: Когда на Марсе появятся первые поселения? Ваш прогноз.
+    relation: supports
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+    quote: В 1968 году на Ленинградской студии был выпущен в прокат фильм «Марс»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-mars-film-content
+  claim_en: Banchenko says the film 'Mars' (1968), by Pavel Klushantsev, uses the scientific data of the 1960s to tell about
+    the physical conditions on Mars, the possibility of life and hypothetical vegetation, the 'canals' and 'seas'.
+  claim_ru: Банченко говорит, что фильм «Марс» (1968) Павла Клушанцева на основе научных данных 1960-х рассказывает о физических
+    условиях на Марсе, возможности жизни, гипотетической растительности, «каналах» и «морях».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nrev-klushantsev-mars
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+    quote: рассказывается о физических условиях на планете Марс, возможности жизни и гипотетических формах растительности
+      на ней
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-mars-race-for-trophies
+  claim_en: Banchenko says the film should in fact be regarded as a documentary and that the only real reason for the fierce
+    race for Mars among world powers is the trophies, the remains of cities and high technologies of a previous civilisation,
+    which will reward whoever begins 'colonisation' first.
+  claim_ru: Банченко говорит, что фильм на самом деле нужно считать документальным и что единственная реальная причина ожесточённой
+    гонки за Марс среди мировых держав — трофеи, остатки городов и высоких технологий предыдущей цивилизации, награда тем,
+    кто первым начнёт «колонизацию».
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: nrev-klushantsev-mars
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+    quote: фильм этот на самом деле необходимо рассматривать как документальный, и единственная реальная причина ожесточённой
+      гонки и битвы за Марс среди мировых держав - это трофеи, остатки городов и высоких технологий предыдущей цивилизации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502
+- id: f-nrev-mars-criticism-risk
+  claim_en: Banchenko says he risks running into criticism for the claim about the film, calls it 'probably the most honest
+    film' he has seen, and leaves open what the elites of countries will agree on.
+  claim_ru: Банченко говорит, что рискует нарваться на критику за утверждение о фильме, называет его «пожалуй, самым честным
+    кино» из виденных и оставляет открытым вопрос, о чём договорятся элиты стран.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: nrev-banchenko
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+    quote: Рискую нарваться на критику, но правда в том, что
+    relation: supports
+  - source: self
+    locator: press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:84
+    quote: Открытым остаётся вопрос - о чём договорятся элиты стран между собой.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-press-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges the speaker's anticipation of criticism, a judgement that the film is probably the most honest he
+      has seen, and an open question about what elites will agree on; the third is not an epistemic stance and the quotes
+      do not carry the second.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0502

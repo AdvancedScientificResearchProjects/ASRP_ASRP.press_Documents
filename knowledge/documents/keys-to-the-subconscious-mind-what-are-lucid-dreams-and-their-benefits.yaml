@@ -1,0 +1,102 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-keys-to-the-subconscious-mind-lucid-dreams-and-benefits
+  path: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
+  title_en: Keys to the Subconscious. What are Lucid Dreams and What Are They For?
+  title_ru: Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?
+  genre: interview
+  topic: argumenty-i-fakty-samara
+  outlet: Аргументы и факты — Самара
+  published: '2021-11-17'
+  url: https://samara.aif.ru/society/klyuchi_k_podsoznaniyu_chto_takoe_osoznannye_snovideniya_i_dlya_chego_oni_nuzhny
+  byline_asrp: 'no'
+  asrp_role_en: ASRP is not named; Denis Banchenko (the ASRP founder in the corpus) is the interviewee and main speaker, introduced
+    as a mystic, psychokinetic and lucid-dream researcher.
+  asrp_role_ru: ASRP не названа; Денис Банченко (основатель ASRP по корпусу) — интервьюируемый и главный говорящий, представлен
+    как мистик, психокинетик и исследователь осознанных сновидений.
+  thesis_en: In an interview, Denis Banchenko, introduced as a mystic, psychokinetic and lucid-dream researcher, presents
+    lucid dreaming as a skill open to anyone within about two years that gives control of the body, health and learning, and
+    says all dreams are prophetic; two invited experts qualify this, one saying the practice is harmless but its travel claims
+    unproven, the other warning of risks.
+  thesis_ru: 'В интервью Денис Банченко, представленный как мистик, психокинетик и исследователь осознанных сновидений, подаёт
+    осознанный сон как навык, доступный каждому примерно за два года, дающий управление телом, здоровьем и обучением, и говорит,
+    что все сны вещие; два приглашённых эксперта это уточняют: один считает практику безвредной, а рассказы о путешествиях
+    недоказанными, другой предупреждает о рисках.'
+  rests_on:
+  - finding: f-keys-aif-control-interface
+    relation: hypothesis_source
+  - finding: f-keys-aif-health-rejuvenation-memory
+    relation: hypothesis_source
+  - finding: f-keys-aif-learn-skills-in-ld
+    relation: hypothesis_source
+  - finding: f-keys-aif-all-dreams-prophetic
+    relation: hypothesis_source
+  - finding: f-keys-aif-no-large-research-russia
+    relation: supports
+  - finding: f-keys-aif-polyakov-may-provoke-disorders
+    relation: undermines
+  - finding: f-keys-aif-harm-speakers-disagree
+    relation: qualifies
+  source_base_en: 'The article is an interview: ASRP''s Banchenko speaks from his own opinion and experience and names no
+    study, device or number source. Two invited experts add their views, also without references; one names the Monroe institute
+    and Dorokhov refers to ''our research'' unnamed. Freud, Dali and Pushkin appear as cultural references. Nothing in the
+    piece is data; the only open link is a related AiF article.'
+  source_base_ru: 'Материал — интервью: Банченко говорит из собственного мнения и опыта и не называет ни исследований, ни
+    приборов, ни источников чисел. Два приглашённых эксперта высказываются также без ссылок; один называет институт Монро,
+    Дорохов ссылается на неназванные «наши исследования». Фрейд, Дали и Пушкин — культурные отсылки. Данных в материале нет;
+    единственная открытая ссылка — связанная статья АиФ.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/study-of-clear-dreams-in-russia
+    relation: related
+    note_en: A later piece says a joint experiment was planned after this article; it cites this article by its number and
+      date.
+    note_ru: Более поздний материал говорит, что после этой статьи запланирован совместный эксперимент; он ссылается на неё
+      по номеру и дате.
+    evidence: thematic
+  - document: press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming
+    relation: related
+    note_en: Follow-up lucid-dreaming piece in the same outlet, co-bylined by Banchenko; its URL equals the one of study-of-clear-dreams-in-russia.
+    note_ru: Продолжение темы в том же издании, соавтор Банченко; его URL совпадает с URL study-of-clear-dreams-in-russia.
+    evidence: thematic
+  - document: press-mentions/how-to-learn-lucid-dreaming
+    relation: related
+    note_en: Same theme and same named speaker (how lucid dreaming is learned).
+    note_ru: Та же тема и тот же говорящий (как осваивают осознанные сны).
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: ASRP lucid-dreaming courses (not named in the text)'
+    relation: same_topic
+    note_en: The piece promotes no course explicitly.
+    note_ru: Материал явно не рекламирует курс.
+  - target: 'research: asrp-drift:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  open_questions_en:
+  - Statements about biathletes, unofficial military use and a 'sleep 5D' have no source and no answer in the text.
+  - Dorokhov's 'our research' (answering questions in lucid dreams) is not named; a later run could try to resolve it.
+  - The article cites a title 'Где хранятся ключи к подсознанию?' in the later piece, while this piece is titled 'Ключи к
+    подсознанию...'; confirm that they are the same item.
+  - The speakers' titles are as printed; not verified.
+  open_questions_ru:
+  - Утверждения о биатлонистах, неофициальном военном применении и «сне 5D» не имеют источника и ответа в тексте.
+  - «Наши исследования» Дорохова (ответы на вопросы в осознанных снах) не названы; позднее можно попытаться их определить.
+  - В более позднем материале статья названа «Где хранятся ключи к подсознанию?», а этот материал — «Ключи к подсознанию...»;
+    подтвердить, что это один материал.
+  - Звания говорящих даны как напечатано; не проверялись.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0305

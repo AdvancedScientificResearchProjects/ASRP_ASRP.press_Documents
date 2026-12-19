@@ -1,0 +1,78 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
+  path: press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
+  outlet: not found (self-hosted only)
+  published: '2023-02-28'
+  url: ''
+  byline_asrp: 'yes'
+  asrp_role_en: The piece is bylined by an ASRP person (Denis Banchenko, introduced as a psychokinetic) and edited by an ASRP
+    person; ASRP itself is not named, and no ASRP study or product appears in the text.
+  asrp_role_ru: Материал подписан сотрудником ASRP (Денис Банченко, представлен как психокинетик) и отредактирован сотрудником
+    ASRP; сама ASRP в тексте не названа, исследования и продукты ASRP не упоминаются.
+  title_en: Insomnia is not a sentence. What to do if you can't fall asleep?
+  title_ru: Бессонница не приговор. Что делать, если не получается заснуть?
+  genre: practice-guide
+  topic: not-found-self-hosted-only
+  thesis_en: Insomnia is a manageable condition with types, causes and risk groups; the piece recommends simple behavioural
+    steps, sleep hygiene, daylight exposure, caution with sleeping pills and a visit to a doctor or somnologist when it persists.
+  thesis_ru: Бессонница — управляемое состояние со своими типами, причинами и группами риска; текст рекомендует простые поведенческие
+    шаги, гигиену сна, дневной свет, осторожность со снотворными и визит к врачу или сомнологу при затяжном течении.
+  rests_on:
+  - finding: f-insomnia-sleep-hygiene-caffeine
+    relation: supports
+  - finding: f-insomnia-daylight-determines-sleep
+    relation: supports
+  - finding: f-insomnia-retina-nir-uv-serotonin
+    relation: hypothesis_source
+  - finding: f-insomnia-main-feature-short-slow-wave
+    relation: supports
+  - finding: f-insomnia-three-types
+    relation: supports
+  - finding: f-insomnia-healthy-lifestyle-and-doctors
+    relation: supports
+  - finding: f-insomnia-sleeping-pills
+    relation: supports
+  source_base_en: General-audience health advice with almost no references. 'Research has proven' appears once (heredity);
+    the rest is stated in the author's voice. One practice is attributed to yoga (anapanasati). The retina and light paragraph
+    states a mechanism without naming a study.
+  source_base_ru: Популярный текст о здоровье почти без ссылок. «Исследования доказали» встречается один раз (наследственность),
+    остальное — от лица автора. Одна практика отнесена к йоге (анапанасати). Абзац о сетчатке и свете излагает механизм без
+    названия исследования.
+  author_en: Денис Банченко
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
+    relation: related
+    note_en: Another piece on insomnia by the same named author.
+    note_ru: Другой материал о бессоннице того же названного автора.
+    evidence: thematic
+  - document: press-mentions/how-does-sleep-quality-affect-health
+    relation: related
+    note_en: Sleep-health piece quoting the same person.
+    note_ru: Материал о здоровье и сне с цитатами того же человека.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'research: banchenko-dream-research:(private finding)'
+    relation: same_topic
+    note_en: Link to a private ASRP study — fact of the link only.
+    note_ru: Связь с закрытым исследованием ASRP — только факт связи.
+  open_questions_en:
+  - The original publication was not found; is this text identical to what was published (EN/ES/DE translations were not read)?
+  - Does 'psychokinetic' as a title of the author belong in memory (owner decision)?
+  - Which research stands behind the heredity claim and the retina near-infrared and near-ultraviolet mechanism?
+  open_questions_ru:
+  - Первоисточник публикации не найден; совпадает ли этот текст с опубликованным (переводы EN/ES/DE не читались)?
+  - Уместно ли «психокинетик» как титул автора в памяти (решение владельца)?
+  - Какие исследования стоят за утверждением о наследственности и механизмом ближнего ИК/УФ на сетчатке?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0301
+  author_ru: Денис Банченко

@@ -1,0 +1,87 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-asrp-gfs-theta-network-h-8151-presented
+  claim_en: The post says the ASRP team presented one of its most ambitious projects, the Global Forecasting System (GFS),
+    at the event.
+  claim_ru: Пост говорит, что команда ASRP представила один из самых амбициозных проектов — Global Forecasting System (GFS).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md:16
+    quote: The ASRP team presented one of its most ambitious projects — the Global Forecasting System (GFS).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-asrp-gfs-theta-network-h-8151-third-place
+  claim_en: The post says that on 12 September the third-place winner was announced and that ASRP's expectations were confirmed;
+    the quoted line does not say that ASRP took a place, and no independent source confirms it.
+  claim_ru: Пост говорит, что 12 сентября объявлен победитель третьего места и что ожидания ASRP подтвердились; цитируемая
+    строка не говорит, что ASRP заняла место, независимого подтверждения нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md:18
+    quote: 'On September 12, the third-place winner was announced — and ASRP''s expectations were confirmed: the fight for
+      victory continues.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

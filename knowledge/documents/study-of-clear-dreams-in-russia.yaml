@@ -1,0 +1,79 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-aif-samara-lucid-dreams-study-russia
+  title_en: Lucid Dreams Will Be Studied in Russia
+  title_ru: В России будут изучать осознанные сны
+  genre: news
+  topic: argumenty-i-fakty-samara
+  outlet: Аргументы и факты — Самара
+  published: '2022-01-18'
+  url: https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya
+  byline_asrp: unknown
+  asrp_role_en: 'Denis Banchenko is a named party and quoted source: he is to co-run a planned experiment with an RAS institute
+    laboratory, and a token release is tied to its start.'
+  asrp_role_ru: 'Денис Банченко — названная сторона и цитируемый источник: он должен вместе с лабораторией института РАН вести
+    планируемый эксперимент, к старту которого приурочен выпуск токена.'
+  thesis_en: After the outlet earlier article, a joint experiment on lucid dreams was agreed between an RAS neurophysiology
+    institute and Denis Banchenko, timed with an NFT token release; the piece reports a plan, not results.
+  thesis_ru: После прежней статьи издания институт нейрофизиологии РАН и Денис Банченко договорились о совместном эксперименте
+    по осознанным снам; к старту приурочен выпуск NFT-токена; материал сообщает о плане, не о результатах.
+  rests_on:
+  - finding: f-aif-ldru-trigger
+    relation: supports
+  - finding: f-aif-ldru-agreement
+    relation: supports
+  - finding: f-aif-ldru-nft-release
+    relation: supports
+  source_base_en: A short news item. Almost everything is the editor statement of an agreement with no named document; one
+    explanation of spending is attributed to Banchenko. The only pointers are the earlier article of the outlet and a token
+    link. The match of this text with the URL in metadata is probable, not confirmed (title and date differ).
+  source_base_ru: Короткая новость. Почти всё — утверждение редакции о договорённости без названного документа; одно пояснение
+    о расходах приписано Банченко. Ориентиры — прежняя статья издания и ссылка на токен. Соответствие текста адресу из метаданных
+    вероятно, не подтверждено (название и дата различаются).
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits
+    relation: continues
+    note_en: The piece continues the earlier Argumenty i Fakty Samara article of 17 November 2021 that it names as its trigger.
+    note_ru: Материал продолжает прежнюю статью «Аргументов и фактов — Самара» от 17 ноября 2021, названную как повод.
+    evidence: article.ru.md:3
+  - document: press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming
+    relation: related
+    note_en: The metadata of this item says it may be the same piece under another title; same outlet and topic.
+    note_ru: В метаданных этой публикации сказано, что это может быть тот же материал под другим названием; то же издание
+      и тема.
+    evidence: thematic
+  - document: press-mentions/how-to-learn-lucid-dreaming
+    relation: related
+    note_en: Another piece where the same IHNA RAS laboratory and Banchenko speak about lucid dreams.
+    note_ru: Другой материал, где о осознанных снах говорят та же лаборатория ИВНД РАН и Банченко.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'product: NFT token on Rarible tied to the study start'
+    relation: mentions
+    note_en: Token link printed in line 9.
+    note_ru: Ссылка на токен в строке 9.
+  open_questions_en:
+  - Did the joint experiment with the IHNA RAS laboratory take place and what came of it? The piece gives no date, design
+    or sample.
+  - 'The title and date in metadata (The Future Belongs to Dreams, 2022-02-22) differ from this text: is this the same piece?'
+  - What does the NFT token page show and what is the token for?
+  - Who wrote the item (no byline)?
+  open_questions_ru:
+  - Состоялся ли совместный эксперимент с лабораторией ИВНД РАН и чем закончился? В материале нет даты, дизайна и выборки.
+  - 'Название и дата в метаданных («Будущее за снами», 2022-02-22) отличаются от этого текста: тот же ли это материал?'
+  - Что показывает страница токена и для чего он нужен?
+  - Кто автор заметки (подписи нет)?
+  path: press-mentions/study-of-clear-dreams-in-russia
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0601x
+    verified_at: '2026-12-09'
+    notes: '[assemble] privacy sweep 2026-12-09: 2 rests_on (removed content: personal data / funding / legal-entity).'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0501

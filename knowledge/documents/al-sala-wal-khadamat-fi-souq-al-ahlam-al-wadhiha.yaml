@@ -1,0 +1,76 @@
+standard: asrp-knowledge/1.2
+corner: press
+document:
+  id: d-al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
+  path: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
+  title_en: Goods and Services on the Lucid Dream Market
+  title_ru: Товары и услуги на рынке осознанных снов
+  genre: explainer
+  topic: moskovskij-ekonomicheskij-zhurnal-qje-su
+  outlet: Московский экономический журнал (qje.su) — mirrored live at phasetoday.com
+  published: '2023-09-22'
+  url: https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/
+  byline_asrp: unknown
+  asrp_role_en: 'ASRP appears as the subject of a passing mention: a market review is credited to a group led by Denis Banchenko;
+    the piece has no byline.'
+  asrp_role_ru: 'ASRP присутствует как предмет попутного упоминания: обзор рынка приписан группе под руководством Дениса Банченко;
+    подписи автора у материала нет.'
+  author_en: null
+  series: null
+  thesis_en: Lucid dreaming has grown into a market of masks, courses, books, drugs, herbs, essential oils, diet and entertainment;
+    a review by a group led by Denis Banchenko is credited with mapping it, and the piece warns against self-experiment with
+    drugs and herbs.
+  thesis_ru: Осознанные сны выросли в рынок масок, курсов, книг, препаратов, трав, эфирных масел, диеты и развлечений; обзор
+    группы под руководством Дениса Банченко назван картой этого рынка; материал предостерегает от самостоятельных опытов с
+    препаратами и травами.
+  rests_on:
+  - finding: f-ldmarket-market-exists
+    relation: supports
+  - finding: f-ldmarket-review-by-banchenko-group
+    relation: supports
+  - finding: f-ldmarket-aromatherapists-oils
+    relation: supports
+  - finding: f-ldmarket-safety-disclaimer
+    relation: qualifies
+  - finding: f-ldmarket-common-items
+    relation: supports
+  - finding: f-ldmarket-entertainment-layer
+    relation: supports
+  source_base_en: 'The piece is a short digest. One named source: a market review by a group under Denis Banchenko, with no
+    title, year or numbers. Drug, herb and cocoa statements cite ''scientists'' or ''a hypothesis'' with no name; essential-oil
+    statements cite aromatherapists and ''some people''. It is unclear which paragraphs retell the review. The safety disclaimer
+    is the only caveat.'
+  source_base_ru: 'Короткий обзор. Один названный источник: обзор рынка группой под руководством Дениса Банченко без названия,
+    года и чисел. Утверждения о препаратах, травах и какао ссылаются на «учёных» или «гипотезу» без имён; о маслах — на ароматерапевтов
+    и «некоторых людей». Неясно, какие абзацы пересказывают обзор. Предупреждение о безопасности — единственная оговорка.'
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams
+    relation: related
+    note_en: Has a section on the new lucid-dream market and cites the ASRP 'Banchenko Market (Lucid Dreams Market)' paper;
+      the present piece names a market review by the same group's leader but not that paper.
+    note_ru: Содержит раздел о новом рынке осознанных снов и ссылается на работу ASRP «Banchenko Market (Lucid Dreams Market)»;
+      здесь назван обзор рынка под руководством того же человека, но не эта работа.
+    evidence: thematic
+  - document: press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+    relation: related
+    note_en: Same 'market of lucid dreams' theme and the same ASRP person.
+    note_ru: Та же тема «рынка осознанных снов» и тот же человек из ASRP.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Which review is meant ('Большой обзор рынка') — is it the ASRP Banchenko Market paper or a separate text?
+  - Which paragraphs (drugs, herbs, diet) retell that review and which retell outside literature?
+  - Original qje.su issue 8-2023 is not retrievable; is the phasetoday.com mirror complete?
+  open_questions_ru:
+  - Какой обзор имеется в виду («Большой обзор рынка») — работа ASRP «Banchenko Market» или отдельный текст?
+  - Какие абзацы (препараты, травы, диета) пересказывают этот обзор, а какие — внешнюю литературу?
+  - Оригинал qje.su (выпуск 8-2023) недоступен; полон ли дубль на phasetoday.com?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-press-0602v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-press-0302

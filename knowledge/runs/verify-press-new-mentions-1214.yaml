@@ -1,0 +1,29 @@
+standard: asrp-knowledge/1.2
+run_id: verify-press-new-mentions-1214
+date: '2026-12-14'
+corner: press
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-verify/1.2 (EVIDENCE_REVIEWER as corner verifier; link-only press entries)
+inputs:
+- path: knowledge/findings
+  sha256: null
+- path: press-mentions
+  sha256: null
+- path: run/mentions/press-drafts
+  sha256: null
+outputs:
+- path: knowledge/findings
+  sha256: null
+counts:
+  findings_checked: 53
+  passed: 53
+  failed: 0
+  entries_checked: 27
+  entries_passed: 27
+  entries_fixed: 1
+  record_status_raised: 0
+notes: 'Verified every finding of run-press-1101 against its locator line in press-mentions/<slug>/README.md: each quote is verbatim at the cited line and each claim says no more than the quote and the entry status note (53 of 53). Quotes only restate what the entry stores; the third-party pages themselves were not re-opened here, they rest on the independent checks check-0..2 of 2026-12-14. No record_status was raised (stated and open stay; no proven, since the stored lines are the entry copy and not the page). Open findings stay open for their stated limit (unnamed study, unconfirmed identity, unconfirmed outlet). One fix: the red-light quote of the hoff.ru finding extended to the full sentence so that it carries the ASRP and journal named in the claim. Entries: 27 of 27 have only meta.yaml and README.md, lead and each quote at most 300 characters, fields agree with the drafts and the checker files (title taken from title_orig where the page title differs, dropped quotes absent, date and source_confidence fixes applied), no e-mail, phone or price. Changed outside scope: none; stray counts.json at the repository root removed. Not rebuilt: press-mentions/index.json (not changed by the writer, noted in press-mentions/README.md).'
+documents:
+- {path: press-mentions, findings_checked: 53, passed: 53, failed: 0, failed_ids: [], promoted_core: 0}

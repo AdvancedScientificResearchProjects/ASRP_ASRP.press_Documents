@@ -1,0 +1,28 @@
+standard: asrp-knowledge/1.2
+run_id: run-press-0302
+date: '2026-12-09'
+corner: press
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin
+  sha256: null
+- path: press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh
+  sha256: null
+- path: press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
+  sha256: null
+- path: press-mentions/alimentation-based-on-genetic-code
+  sha256: null
+outputs:
+- path: knowledge/findings/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin.yaml
+  sha256: null
+- path: knowledge/findings/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh.yaml
+  sha256: null
+- path: knowledge/findings/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha.yaml
+  sha256: null
+- path: knowledge/findings/alimentation-based-on-genetic-code.yaml
+  sha256: null
+counts:
+  findings: 68
+notes: Writer run; the model is not recorded in `origin`.

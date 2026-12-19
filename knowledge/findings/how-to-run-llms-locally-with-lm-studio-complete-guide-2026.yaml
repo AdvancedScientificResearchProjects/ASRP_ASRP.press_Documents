@@ -1,0 +1,129 @@
+standard: asrp-knowledge/1.2
+corner: press
+findings:
+- id: f-pm-how-to-run-llms-locally-aba2-role
+  claim_en: The author says he is co-founder and CTO of ASRP, where the team builds a transatlantic research infrastructure
+    for AI, blockchain and consciousness research.
+  claim_ru: Автор говорит, что он соучредитель и CTO ASRP, где строится трансатлантическая исследовательская инфраструктура
+    для ИИ, блокчейна и исследований сознания.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md:16
+    quote: Меня зовут Михаил Капустин. Я сооснователь и CTO в ASRP, где мы строим трансатлантическую исследовательскую инфраструктуру
+      для AI, блокчейна и исследований сознания.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-how-to-run-llms-locally-aba2-workflow
+  claim_en: The author says he shows how he uses LM Studio in his own workflow at ASRP.
+  claim_ru: Автор говорит, что показывает, как использует LM Studio в своём рабочем процессе в ASRP.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md:18
+    quote: Позвольте провести вас через то, как я использую LM Studio в своём рабочем процессе в ASRP.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101
+- id: f-pm-how-to-run-llms-locally-aba2-licence
+  claim_en: The author states that, for ASRP research projects, LM Studio can be used freely for development and internal
+    deployments; the licence terms were not checked.
+  claim_ru: Автор утверждает, что исследовательские проекты ASRP могут свободно использовать LM Studio для разработки и внутренних
+    развёртываний; условия лицензии не проверялись.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md:20
+    quote: 'Почему это важно: Для исследовательских проектов ASRP это означает, что мы можем свободно использовать LM Studio
+      для разработки и внутренних развёртываний.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:verify-press-new-mentions-1214
+    verified_at: '2026-12-14'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-14'
+  checked: '2026-12-14'
+  origin: agent:2026-12-14:run-press-1101

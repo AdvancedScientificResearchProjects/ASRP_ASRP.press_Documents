@@ -1,0 +1,24 @@
+id: my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+type: media_mention
+title: 'My personal exam: how I built an MVP LLM agent on Google ADK'
+title_ru: 'Мой личный экзамен: как я разработал MVP LLM-агента на Google ADK'
+date: '2025-09-01'
+original_source_url: https://habr.com/ru/articles/942696/
+archive_url: null
+outlet: habr.com
+language: ru
+uuid: d0bbc982-aa30-40b6-9aa8-97b4f0e19023
+status: live
+status_note: Opened in a browser on 2026-12-14 and re-checked by script. Author column of the ASRP CTO; ASRP named as his
+  company (EdTech, Arcanum12th platform).
+tags:
+- google-adk
+- llm-agents
+- edtech
+- arcanum12th
+company: asrp
+source_confidence: confirmed
+translations: []
+kind: column-by-asrp
+author: Mykhailo Kapustin (Mykhailo Kapustin)
+initiated_by: asrp
