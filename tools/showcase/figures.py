@@ -197,9 +197,9 @@ T = {
         "asof": lambda f: f"As of {f['as_of']}: {f['pieces']} entries in the archive",
         "tp": "third-party", "ap": "ASRP publication", "tp_n": lambda n: f"{n} third-party pieces",
         "ap_n": lambda n: f"{n} ASRP publications",
-        "venue": {"third-party": "Independent press", "asrp-channel": "ASRP's own channels",
+        "venue": {"third-party": "Third-party entries", "asrp-channel": "ASRP's own channels",
                   "asrp-author-platform": "ASRP authors on third-party platforms", None: "ASRP publication, site unknown"},
-        "venue_short": {"third-party": "independent press: a piece by another outlet", "asrp-channel": "ASRP's own channel",
+        "venue_short": {"third-party": "third-party entries: a piece by another outlet", "asrp-channel": "ASRP's own channel",
                         "asrp-author-platform": "ASRP author on a third-party platform", None: "ASRP publication, site unknown"},
         "venue_note": {"third-party": "Written by other outlets about ASRP; kept as they wrote it.",
                        "asrp-channel": "ASRP's own sites and accounts.",
@@ -218,9 +218,9 @@ T = {
         "asof": lambda f: f"На {f['as_of']}: в архиве {f['pieces']} {plural_ru(f['pieces'], 'запись', 'записи', 'записей')}",
         "tp": "третьи лица", "ap": "публикация ASRP", "tp_n": lambda n: f"материалов третьих лиц: {n}",
         "ap_n": lambda n: f"публикаций ASRP: {n}",
-        "venue": {"third-party": "Независимая пресса", "asrp-channel": "Собственные каналы ASRP",
+        "venue": {"third-party": "Сторонние записи", "asrp-channel": "Собственные каналы ASRP",
                   "asrp-author-platform": "Авторы ASRP на сторонних платформах", None: "Публикация ASRP, сайт неизвестен"},
-        "venue_short": {"third-party": "независимая пресса: материал другого издания", "asrp-channel": "собственный канал ASRP",
+        "venue_short": {"third-party": "сторонние записи: материал другого издания", "asrp-channel": "собственный канал ASRP",
                         "asrp-author-platform": "автор ASRP на сторонней платформе", None: "публикация ASRP, сайт неизвестен"},
         "venue_note": {"third-party": "Написано другими изданиями об ASRP; хранится так, как они написали.",
                        "asrp-channel": "Собственные сайты и аккаунты ASRP.",
@@ -584,7 +584,7 @@ OL = {
            "notfound": "outlet of the original not found",
            "n": lambda n: f"{n} {'piece' if n == 1 else 'pieces'}",
            "one_each": lambda k: f"One piece each ({k} outlets)", "total": lambda f: (
-               f"Independent press {f['venue']['third-party']} · ASRP's own channels {f['venue']['asrp-channel']} · "
+               f"Third-party entries {f['venue']['third-party']} · ASRP's own channels {f['venue']['asrp-channel']} · "
                f"ASRP authors on third-party platforms {f['venue']['asrp-author-platform']}"),
            "two_sections": lambda lst: f"An outlet can sit in two sections: {lst}.",
            "platform_note": lambda lst: f"Platforms where many authors publish, one row each: {lst}.",
@@ -596,7 +596,7 @@ OL = {
            "notfound": "издание оригинала не найдено",
            "n": lambda n: f"{n} {plural_ru(n, 'материал', 'материала', 'материалов')}",
            "one_each": lambda k: f"По одному материалу ({k} {plural_ru(k, 'издание', 'издания', 'изданий')})", "total": lambda f: (
-               f"Независимая пресса {f['venue']['third-party']} · собственные каналы ASRP {f['venue']['asrp-channel']} · "
+               f"Сторонние записи {f['venue']['third-party']} · собственные каналы ASRP {f['venue']['asrp-channel']} · "
                f"авторы ASRP на сторонних платформах {f['venue']['asrp-author-platform']}"),
            "two_sections": lambda lst: f"Одно издание может стоять в двух разделах: {lst}.",
            "platform_note": lambda lst: f"Площадки, где публикуется много авторов, — одной строкой каждая: {lst}.",
