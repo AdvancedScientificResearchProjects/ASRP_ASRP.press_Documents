@@ -22,7 +22,7 @@ A piece is counted when all of this holds:
 2. `origin` is journalism or analysis, decided from the saved text or the original page, not from the title;
 3. the original (or its web-archive copy) was opened and the date of that check is recorded;
 4. it is not a reprint, rewrite or translation of another entry;
-5. the ASRP part is not just the ASRP person's own statements in interview form.
+5. the ASRP person is not the only speaker in the piece, and the section about ASRP is not their own contribution.
 
 Interviews and press releases are never counted as independent confirmation. Several pieces by one outlet count as several publications and one outlet.
 
