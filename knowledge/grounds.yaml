@@ -1439,7 +1439,7 @@ edges:
   - rel: cites
     target: memory:public-claims.dream-sync-confirmed-2023
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:kg-review', at: 2026-12-24, verdict: holds}
     note_en: 'Covers only: synchronisation and lucid dreams.'
   - rel: qualifies
     target: memory:pub-dream-synchronisation.own-alternative-explanation
@@ -1454,7 +1454,7 @@ edges:
   - rel: cites
     target: memory:public-claims.dream-sync-confirmed-2023
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:kg-review', at: 2026-12-24, verdict: holds}
     note_en: 'Covers only: accuracy increase; not recognition or correlation.'
 - id: f-tpp-b-aims-r2
   grounds:
@@ -1549,7 +1549,7 @@ edges:
   - rel: cites
     target: memory:public-claims.dream-sync-confirmed-2023
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:kg-review', at: 2026-12-24, verdict: holds}
     note_en: 'Covers only: synchronisation and lucid dreams.'
   - rel: qualifies
     target: memory:pub-dream-synchronisation.own-alternative-explanation
@@ -1564,7 +1564,7 @@ edges:
   - rel: cites
     target: memory:public-claims.dream-sync-confirmed-2023
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:kg-review', at: 2026-12-24, verdict: holds}
     note_en: 'Covers only: model accuracy increase only.'
 - id: f-tpp-b-res2-r2
   grounds:
@@ -1905,7 +1905,7 @@ edges:
   - rel: cites
     target: memory:public-claims.dream-sync-confirmed-2023
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    checked: {by: 'agent:kg-review', at: 2026-12-24, verdict: holds}
     note_en: 'Covers only: synchronisation only; not lucid dreams or model.'
   - rel: qualifies
     target: memory:pub-dream-synchronisation.own-alternative-explanation
