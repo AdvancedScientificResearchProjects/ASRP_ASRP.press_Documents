@@ -25,7 +25,7 @@ Edit the piece's `meta.yaml` (`status`, `status_note`, `original_source_url`), t
 (`guide/CATALOG.md`), counts and pictures follow from it; the hand-kept registry `press-mentions/README.md` and
 `press-mentions/meta.yaml` are edited by hand.
 
-`tools/showcase/verify_no_loss.py` proves the showcase layer against its base commit (`BASE_SHA` in
+`tools/showcase/verify_no_loss.py` checks the showcase layer against its base commit (`BASE_SHA` in
 `tools/showcase/showcase_facts.py`; needs full git history). New or changed files in the content folders
 `press-mentions/` and `knowledge/` do not fail it; a deleted or renamed content file, or a changed file outside them,
 does. After adding a piece, rebuild the pages so the computed numbers match (check H8).
