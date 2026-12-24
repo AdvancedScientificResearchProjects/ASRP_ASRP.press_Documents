@@ -69,7 +69,7 @@ document:
     note_ru: Другая публикация-совет о сне с тем же экспертом.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
   links_other_hubs:
   - target: 'organization: association Sleep Research Projects (ASRP)'
     relation: mentions

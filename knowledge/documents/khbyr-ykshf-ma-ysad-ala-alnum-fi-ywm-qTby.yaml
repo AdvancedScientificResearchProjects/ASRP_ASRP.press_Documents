@@ -45,7 +45,7 @@ document:
     note_ru: Другой материал с Банченко о сне и здоровье.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
   links_other_hubs: []
   open_questions_en:
   - No byline is printed; the author of the news item is unknown.

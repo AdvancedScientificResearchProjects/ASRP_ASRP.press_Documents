@@ -56,8 +56,8 @@ document:
     note_ru: Та же программа исследований снов ASRP; текстовой связи не найдено.
     evidence: thematic
   links_research:
-  - {target: 'gms:(private finding)', relation: same_topic}
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: 'gms:(closed ASRP materials)', relation: same_topic}
+  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
   links_other_hubs:
   - target: 'products: Pinecone, Elasticsearch, OpenAI ChatGPT-3.5, TypeScript, Docker'
     relation: mentions

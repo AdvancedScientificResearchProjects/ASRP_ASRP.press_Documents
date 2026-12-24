@@ -35,7 +35,7 @@ document:
       вероятна, но не показана.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
   links_other_hubs: []
   open_questions_en:
   - Does this post copy DecorNews 2023? Which ASRP work is meant?

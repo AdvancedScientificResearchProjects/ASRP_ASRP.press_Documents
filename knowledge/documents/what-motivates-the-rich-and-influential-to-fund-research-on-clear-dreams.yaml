@@ -70,8 +70,8 @@ document:
     note_ru: Другая публикация о исследованиях осознанных снов в России.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
-  - {target: 'axionetic-art:(private finding)', relation: same_topic}
+  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
+  - {target: 'axionetic-art:(closed ASRP materials)', relation: same_topic}
   links_other_hubs:
   - target: 'product: NFT token on rarible.com'
     relation: promotes
