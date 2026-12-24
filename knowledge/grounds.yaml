@@ -37,7 +37,7 @@ statements:
 - id: s-press-app-drift
   at: README.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:drift-patent.application-number
@@ -52,7 +52,7 @@ statements:
 - id: s-press-app-gfs
   at: README.md
   kind: number
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:gfs.idea-first-text-2024-10-06
