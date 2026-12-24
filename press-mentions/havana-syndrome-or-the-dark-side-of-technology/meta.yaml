@@ -17,3 +17,5 @@ translations: []
 author: "Денис Банченко"
 archive_url: "https://web.archive.org/web/20260310182734/https://digital-report.ru/gavanskij-sindrom-ili-tjomnaja-storona-tehnologij/"
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: '"byline Денис Банченко" meta.yaml status_note'

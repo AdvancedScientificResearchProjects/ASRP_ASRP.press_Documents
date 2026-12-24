@@ -25,3 +25,8 @@ kind: other
 author: Olga Kustova-Krolombi, Maria Blinova
 initiated_by: unknown
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: analysis
+origin_basis: 'web-archive copy of the original (2026-12-24): forbes.ru, guest column by Ольга Кустова-Кроломби and Мария Блинова, cites ASRP research'
+original_checked: '2026-12-24'
+original_checked_via: web-archive
+names_asrp: true

@@ -23,3 +23,8 @@ kind: interview
 author: ASRPmedia (channel)
 initiated_by: asrp
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: interview
+origin_basis: '«kind: interview» meta.yaml:22'
+same_text:
+- id: lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets
+  relation: same-interview

@@ -780,6 +780,7 @@ def build_sitemap(lang, f):
         L += ["## Every page", "",
               f"- {r('README', 'README')}: the front page; banner, start here, status and the rules of the archive.",
               f"- {r('guide/CATALOG', 'Catalog')}: all {f['pieces']} entries by year.",
+              f"- {r('guide/ORIGINS', 'How many independent sources')}: which entries count and how.",
               f"- {r('press-mentions/README', 'Registry')}: the entries by status and by number; machine-readable [`press-mentions/meta.yaml`](../press-mentions/meta.yaml) and [`press-mentions/index.json`](../press-mentions/index.json).",
               f"- One page per entry: `press-mentions/<slug>/README.md` with its label, and `article.<lang>.md` where the text is kept.",
               f"- {r('guide/knowledge/README', 'Knowledge views')} and their [change feed](knowledge/changes.md); the records: [`knowledge/README.md`](../knowledge/README.md), [`knowledge/hub.md`](../knowledge/hub.md).",
@@ -791,6 +792,7 @@ def build_sitemap(lang, f):
         L += ["## Все страницы", "",
               f"- {r('README', 'README')}: главная страница; баннер, с чего начать, состояние и правила архива.",
               f"- {r('guide/CATALOG', 'Каталог')}: все записи ({f['pieces']}) по годам.",
+              f"- {r('guide/ORIGINS', 'Сколько независимых источников')}: какие записи засчитаны и как.",
               f"- {r('press-mentions/README', 'Реестр')}: записи по состоянию и по номерам; машиночитаемо: [`press-mentions/meta.yaml`](../press-mentions/meta.yaml) и [`press-mentions/index.json`](../press-mentions/index.json).",
               f"- Страница каждой записи: `press-mentions/<slug>/README.md` с её меткой и `article.<lang>.md`, где текст сохранён.",
               f"- {r('guide/knowledge/README', 'Виды уголка знаний')} и их [лента изменений](knowledge/changes.md); записи: [`knowledge/README.md`](../knowledge/README.md), [`knowledge/hub.md`](../knowledge/hub.md).",
@@ -851,11 +853,11 @@ def build_registry(lang, f):
     if en:
         L += [f"{f['pieces']} entries, {f['date_first']} to {f['date_last']}: {at['third-party']} third-party pieces and {at['asrp-publication']} ASRP publications ({f['venue']['asrp-channel']} on ASRP's own channels, {f['venue']['asrp-author-platform']} by ASRP authors on third-party platforms, not independent editorial coverage); link to the original as of {f['as_of']}: "
               f"{st['live']} live, {st['not-found']} not found, {st['unverified']} not checked yet. Each entry is a folder `press-mentions/<slug>/` with a short `README.md` and a structured `meta.yaml`; "
-              f"the machine-readable lists are [`meta.yaml`](meta.yaml) ({f['registered']} entries) and [`index.json`](index.json). The same entries by year: {N.link(page, 'guide/CATALOG', lang, 'catalog')}.", ""]
+              f"the machine-readable lists are [`meta.yaml`](meta.yaml) ({f['registered']} entries) and [`index.json`](index.json). The same entries by year: {N.link(page, 'guide/CATALOG', lang, 'catalog')}. {N.link(page, 'guide/ORIGINS', lang, 'How many of them are independent sources')}.", ""]
     else:
         L += [f"Записей: {f['pieces']}, с {f['date_first']} по {f['date_last']}: материалов третьих лиц — {at['third-party']}, публикаций ASRP — {at['asrp-publication']} (на собственных каналах ASRP — {f['venue']['asrp-channel']}, авторов ASRP на сторонних платформах, не независимых редакционных публикаций — {f['venue']['asrp-author-platform']}); ссылка на оригинал на {f['as_of']}: "
               f"жива — {st['live']}, не найдена — {st['not-found']}, ещё не проверена — {st['unverified']}. Каждая запись — папка `press-mentions/<slug>/` с кратким `README.md` и структурированным `meta.yaml`; "
-              f"машиночитаемые списки — [`meta.yaml`](meta.yaml) (записей: {f['registered']}) и [`index.json`](index.json). Те же записи по годам: {N.link(page, 'guide/CATALOG', lang, 'каталог')}.", ""]
+              f"машиночитаемые списки — [`meta.yaml`](meta.yaml) (записей: {f['registered']}) и [`index.json`](index.json). Те же записи по годам: {N.link(page, 'guide/CATALOG', lang, 'каталог')}. {N.link(page, 'guide/ORIGINS', lang, 'Сколько из них независимых источников')}.", ""]
     pieces = F.pieces()
     L += ["## By status" if en else "## По состоянию", ""]
     for key, h_en, h_ru in REG_GROUPS:

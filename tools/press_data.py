@@ -18,6 +18,20 @@ KNOW = ROOT / "knowledge"
 
 STATUSES = ("live", "not-found", "unverified")  # order used everywhere
 ATTRIBUTIONS = ("third-party", "asrp-publication")
+# What kind of text a piece is (`origin:` in meta.yaml, with `origin_basis:`). not-established is a normal value.
+ORIGINS = ("journalism", "analysis", "interview", "press-release", "reprint", "translation", "asrp-text", "not-established")
+# `same_text[].relation` values that make a piece a copy of another one: it adds no source.
+COPY_RELATIONS = ("reprint-of", "rewrite-of", "probable-translation-of")
+RELATIONS = COPY_RELATIONS + ("reprinted-as", "rewritten-as", "probable-translation", "version-of", "same-interview",
+                              "shares-passage", "quoted-in", "quotes")
+
+
+def independent(attribution, origin, checked, not_counted, same_text) -> bool:
+    """True when a piece is counted as an independent publication (guide/ORIGINS.md): another outlet's journalism or
+    analysis, original opened, not a copy. Interviews and press releases never count. It says nothing about whether the
+    claims in the piece are true."""
+    return (attribution == "third-party" and origin in ("journalism", "analysis") and bool(checked) and not not_counted
+            and not any(x["relation"] in COPY_RELATIONS for x in same_text))
 # Where a piece sits, computed from `attribution` and the host of `original_source_url` in meta.yaml (no other source):
 #   third-party           independent press (attribution: third-party)
 #   asrp-channel          an ASRP publication on a domain ASRP runs (ASRP_HOSTS)
@@ -135,8 +149,23 @@ def load_pieces() -> list[dict]:
         images = sorted(x for x in (d / "images").glob("image-*") if x.is_dir()) if (d / "images").is_dir() else []
         date = m.get("date")
         date = None if date in (None, "") else str(date)
+        same = m.get("same_text") or []
+        if m.get("origin") not in ORIGINS or not m.get("origin_basis"):
+            raise ValueError(f"{d.name}/meta.yaml: origin must be one of {ORIGINS} and carry origin_basis")
+        for x in same:
+            if x.get("relation") not in RELATIONS or not (PRESS / str(x.get("id")) / "meta.yaml").exists():
+                raise ValueError(f"{d.name}/meta.yaml: bad same_text entry {x}")
         pieces.append({
             "slug": d.name,
+            "origin": m["origin"],
+            "same_text": same,
+            "original_checked": str(m.get("original_checked") or "") or None,
+            "checked_via": m.get("original_checked_via"),
+            "names_asrp": m.get("names_asrp"),
+            "not_counted": m.get("not_counted"),
+            "not_counted_ru": m.get("not_counted_ru"),
+            "page_date": str(m.get("page_date") or "") or None,
+            "independent": independent(m.get("attribution"), m["origin"], m.get("original_checked"), m.get("not_counted"), same),
             "title_en": str(m.get("title") or d.name),
             "title_ru": str(m.get("title_ru") or m.get("title") or d.name),
             "date": date,  # "YYYY-MM-DD", "YYYY" (the source gives the year only) or None (no date on the page)

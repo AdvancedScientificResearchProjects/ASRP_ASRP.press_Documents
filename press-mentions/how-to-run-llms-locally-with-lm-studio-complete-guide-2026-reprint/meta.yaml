@@ -24,3 +24,8 @@ kind: press-release-reprint
 author: Mikhail Kapustin (reprint from Habr)
 initiated_by: asrp
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: reprint
+origin_basis: «Aggregator reprint of the Habr article» meta.yaml:12
+same_text:
+- id: how-to-run-llms-locally-with-lm-studio-complete-guide-2026
+  relation: reprint-of

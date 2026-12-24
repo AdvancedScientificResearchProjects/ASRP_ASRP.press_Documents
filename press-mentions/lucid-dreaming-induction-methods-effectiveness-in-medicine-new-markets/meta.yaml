@@ -26,3 +26,8 @@ kind: interview
 author: Oksana Golovina (ASRP.media)
 initiated_by: asrp
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: interview
+origin_basis: «ASRP.media's own interview» meta.yaml:13
+same_text:
+- id: asrpmedia-lucid-dreaming-induction-video
+  relation: same-interview

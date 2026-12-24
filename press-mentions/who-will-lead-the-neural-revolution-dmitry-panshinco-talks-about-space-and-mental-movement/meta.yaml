@@ -17,3 +17,7 @@ translations: [ru, en, es, de]
 author: "Марина Куцина"
 archive_url: "https://web.archive.org/web/20260415001256/https://samara.aif.ru/society/kto_vozglavit_neyrorevolyuciyu_denis_banchenko_o_kosmose_i_psihokinetike"
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: interview
+origin_basis: '"наш корреспондент побеседовал" article.ru.md:8'
+original_checked: '2026-12-24'
+original_checked_via: publisher

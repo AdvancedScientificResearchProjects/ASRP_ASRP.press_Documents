@@ -24,3 +24,8 @@ kind: column-by-asrp
 author: Mykhailo Kapustin
 initiated_by: asrp
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: «Author column of the ASRP CTO» meta.yaml:12
+same_text:
+- id: my-ai-blockchain-berlin-hackathon-global-forecasting-system
+  relation: probable-translation

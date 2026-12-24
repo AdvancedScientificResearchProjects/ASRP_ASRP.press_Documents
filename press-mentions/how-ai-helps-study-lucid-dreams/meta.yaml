@@ -24,3 +24,8 @@ kind: press-release-reprint
 author: Mykhailo Kapustin, CTO
 initiated_by: asrp
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: translation
+origin_basis: «Marked as auto-translated from Russian.» meta.yaml:14
+same_text:
+- id: how-does-artificial-intelligence-help-in-studying-lucid-dreams
+  relation: probable-translation-of

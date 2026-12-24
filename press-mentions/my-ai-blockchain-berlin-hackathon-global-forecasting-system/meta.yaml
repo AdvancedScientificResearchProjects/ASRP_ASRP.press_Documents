@@ -25,3 +25,8 @@ kind: column-by-asrp
 author: Mykhailo Kapustin, CTO and co-founder
 initiated_by: asrp
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: translation
+origin_basis: «machine-translated page» meta.yaml:13
+same_text:
+- id: my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon
+  relation: probable-translation-of

@@ -17,3 +17,8 @@ source_confidence: confirmed
 translations: []
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
 asrp_role: mentioned   # subject (default) | mentioned: ASRP is not the subject (data/press.jsonld: "mentions", not "about")
+origin: journalism
+origin_basis: 'web-archive copy of the original (2026-12-24): kp.ru, authors Александр Ефанов, Оксана Крученко; Banchenko gives a side comment'
+original_checked: '2026-12-24'
+original_checked_via: web-archive
+names_asrp: false

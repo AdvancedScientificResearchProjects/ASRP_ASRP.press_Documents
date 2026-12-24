@@ -17,3 +17,8 @@ translations: []
 archive_url: "https://web.archive.org/web/20260614135459/https://www.rzd-partner.ru/logistics/comments/chipirovanie-otkladyvaetsya-moskovskiy-metropoliten-perekhodit-na-facepay-/"
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
 asrp_role: mentioned   # subject (default) | mentioned: ASRP is not the subject (data/press.jsonld: "mentions", not "about")
+origin: journalism
+origin_basis: 'original page (2026-12-24): rzd-partner.ru, "Автор: Алена Алешина", 22.03.2022; expert comment by Banchenko'
+original_checked: '2026-12-24'
+original_checked_via: publisher
+names_asrp: false

@@ -21,3 +21,12 @@ source_confidence: unverified
 translations:
 - ru
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: journalism
+origin_basis: «Мы спросили мидл и синьор разработчиков» article.ru.md:5
+original_checked: '2026-12-24'
+original_checked_via: publisher
+not_counted: the section about ASRP is the founder's own contribution to the compilation
+same_text:
+- id: from-side-project-to-scientific-research-the-road-to-real-innovation
+  relation: quotes
+not_counted_ru: раздел об ASRP — собственный ответ основателя внутри подборки

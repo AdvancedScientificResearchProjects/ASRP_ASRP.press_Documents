@@ -23,3 +23,5 @@ kind: interview
 author: Marina Kutsina
 initiated_by: asrp
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: interview
+origin_basis: «ASRP.media's own interview» meta.yaml:12

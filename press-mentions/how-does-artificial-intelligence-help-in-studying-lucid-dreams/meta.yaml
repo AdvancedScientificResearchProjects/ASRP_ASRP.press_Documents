@@ -17,3 +17,8 @@ translations: [ru, en, es, de]
 author: "Капустин Михаил"
 archive_url: "https://web.archive.org/web/20260715043719/https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej"
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: '"представляющий компанию ASRP" article.ru.md:300'
+same_text:
+- id: how-ai-helps-study-lucid-dreams
+  relation: probable-translation

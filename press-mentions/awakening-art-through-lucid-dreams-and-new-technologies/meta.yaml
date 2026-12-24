@@ -25,3 +25,8 @@ kind: column-by-asrp
 author: null
 initiated_by: asrp
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: not-established
+origin_basis: '"Appears to be an ASRP-initiated column" meta.yaml status_note'
+same_text:
+- id: creative-awakening-art-through-lucid-dreams-new-technologies-en
+  relation: version-of

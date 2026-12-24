@@ -23,3 +23,8 @@ kind: other
 author: null
 initiated_by: asrp
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: not-established
+origin_basis: 'card only: English page of the same catalogue entry as the Russian one; no translated text is shown (status_note)'
+same_text:
+- id: awakening-art-through-lucid-dreams-and-new-technologies
+  relation: version-of

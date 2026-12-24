@@ -12,6 +12,7 @@
 
 - [README](../README.ru.md): главная страница; баннер, с чего начать, состояние и правила архива.
 - [Каталог](CATALOG.ru.md): все записи (61) по годам.
+- [Сколько независимых источников](ORIGINS.ru.md): какие записи засчитаны и как.
 - [Реестр](../press-mentions/README.ru.md): записи по состоянию и по номерам; машиночитаемо: [`press-mentions/meta.yaml`](../press-mentions/meta.yaml) и [`press-mentions/index.json`](../press-mentions/index.json).
 - Страница каждой записи: `press-mentions/<slug>/README.md` с её меткой и `article.<lang>.md`, где текст сохранён.
 - [Виды уголка знаний](knowledge/README.ru.md) и их [лента изменений](knowledge/changes.md); записи: [`knowledge/README.md`](../knowledge/README.md), [`knowledge/hub.md`](../knowledge/hub.md).

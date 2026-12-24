@@ -23,3 +23,5 @@ kind: column-by-asrp
 author: Denis Banchenko (channel)
 initiated_by: asrp
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: «Author column of the ASRP founder» meta.yaml:13

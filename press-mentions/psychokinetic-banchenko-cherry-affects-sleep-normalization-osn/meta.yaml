@@ -26,3 +26,10 @@ author: Anastasia Mishkina (OSN)
 initiated_by: unknown
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
 asrp_role: mentioned   # subject (default) | mentioned: ASRP is not the subject (data/press.jsonld: "mentions", not "about")
+origin: reprint
+origin_basis: «a rewrite of the Medzdrav.Info piece it points to» meta.yaml:13
+original_checked: '2026-12-24'
+original_checked_via: publisher
+same_text:
+- id: psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav
+  relation: rewrite-of

@@ -18,7 +18,7 @@ ROOT_TITLE = {"en": "ASRP press archive", "ru": "Архив прессы ASRP"}
 SECTIONS = [("guide/CATALOG", "Catalog", "Каталог"), ("press-mentions/README", "Registry", "Реестр"),
             ("guide/knowledge/README", "Knowledge views", "Виды знаний"), ("guide/FIGURES", "Figures", "Рисунки"),
             ("guide/README", "Site map", "Карта сайта"), ("NOTICE", "Rights", "Права")]
-HAS_RU = {"README", "guide/CATALOG", "guide/FIGURES", "guide/README", "guide/knowledge/README", "press-mentions/README",
+HAS_RU = {"README", "guide/ORIGINS", "guide/CATALOG", "guide/FIGURES", "guide/README", "guide/knowledge/README", "press-mentions/README",
           "guide/qa/PHONE_CHECK", "SECURITY", "CONTRIBUTING"}
 
 

@@ -16,3 +16,9 @@ source_confidence: confirmed
 translations: [ru, en, es, de]
 archive_url: "https://web.archive.org/web/20231001043737/https://1prime.ru/articles/20230718/841076462.html"
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: journalism
+origin_basis: '"в материале агентства «Прайм»" article.ru.md:5'
+original_checked: '2026-12-24'
+original_checked_via: publisher
+names_asrp: true
+page_date: '2023-07-18'

@@ -22,3 +22,5 @@ translations:
 - ru
 author: Mykhailo Kapustin
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: «CTO, Advanced Scientific Research Projects» article.ru.md:86

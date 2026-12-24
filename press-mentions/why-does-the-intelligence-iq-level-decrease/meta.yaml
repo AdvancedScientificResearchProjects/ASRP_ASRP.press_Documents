@@ -15,3 +15,8 @@ company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: journalism
+origin_basis: '"«Московская правда» узнала у экспертов" article.ru.md:5'
+original_checked: '2026-12-24'
+original_checked_via: publisher
+names_asrp: false

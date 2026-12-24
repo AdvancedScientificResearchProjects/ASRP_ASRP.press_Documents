@@ -24,3 +24,5 @@ kind: press-release-reprint
 author: ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC (company page)
 initiated_by: asrp
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: press-release
+origin_basis: «ASRP's own LinkedIn company post, press-release» meta.yaml:12
