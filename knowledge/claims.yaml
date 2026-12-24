@@ -1190,7 +1190,7 @@ claims:
   notes_ru: 'вид: basis · документов: 4 · сила: 4 документа, 2021-08 — 2024-01; тематически. · основание: Неназванная наука
     о ритмах мозга, теория мемов (probable), концепция Блохина, собственный голос спикера. · против: axionetic-art
     (закрыто) · record_status: open (semantic fail, agent:sonnet:run-press-0702; narrower wording in verification.notes) ·
-    evidence_level: E0 (наибольший уровень членов — E0) · связанные закрытые исследования: axionetic-art (closed)'
+    evidence_level: E0 (наибольший уровень членов — E0) · связанные закрытые исследования: axionetic-art (закрыто)'
   same_as: null
   verification:
     semantic: fail
