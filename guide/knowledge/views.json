@@ -284,25 +284,6 @@
    "research": []
   },
   {
-   "doc": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
-   "date": "2023-09-02",
-   "outlet": "Типичный программист (tproger.ru)",
-   "link": "live",
-   "byline_asrp": "yes",
-   "thesis_en": "An ASRP author argues that good sleep and vivid dreams feed programmers' creativity, citing the Banchenko Algorithm study in which programmers reportedly entered lucid dreams more often and had longer, brighter dreams, and adds general advice on sleep for programmers.",
-   "thesis_ru": "Автор от ASRP утверждает, что хороший сон и яркие сны питают творчество программистов, ссылаясь на исследование «Алгоритм Банченко», где программисты, по словам статьи, чаще входили в осознанные сны и видели более долгие и яркие сны; добавляет общие советы по сну.",
-   "top_level": "E1",
-   "research": [
-    {
-     "doc": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
-     "target": "closed ASRP materials",
-     "relation": "same_topic",
-     "strength": null,
-     "finding": null
-    }
-   ]
-  },
-  {
    "doc": "4-future-technologies-that-will-change-the-world",
    "date": "2023-09-03",
    "outlet": "Типичный программист (tproger.ru)",
@@ -372,6 +353,25 @@
    "thesis_ru": "Общий разъясняющий материал о том, кто такой инвестор, какие бывают типы инвесторов, инструменты, риски и советы, составленный из слов нескольких экспертов; Денис Банченко из ASRP — один из них, он говорит о роли инвестора, рисках, обучении и четырёх правилах дисциплины и диверсификации.",
    "top_level": "E1",
    "research": []
+  },
+  {
+   "doc": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
+   "date": "2023-10-02",
+   "outlet": "Типичный программист (tproger.ru)",
+   "link": "live",
+   "byline_asrp": "yes",
+   "thesis_en": "An ASRP author argues that good sleep and vivid dreams feed programmers' creativity, citing the Banchenko Algorithm study in which programmers reportedly entered lucid dreams more often and had longer, brighter dreams, and adds general advice on sleep for programmers.",
+   "thesis_ru": "Автор от ASRP утверждает, что хороший сон и яркие сны питают творчество программистов, ссылаясь на исследование «Алгоритм Банченко», где программисты, по словам статьи, чаще входили в осознанные сны и видели более долгие и яркие сны; добавляет общие советы по сну.",
+   "top_level": "E1",
+   "research": [
+    {
+     "doc": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
+     "target": "closed ASRP materials",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
   },
   {
    "doc": "awakening-art-through-lucid-dreams-and-new-technologies",
@@ -1024,8 +1024,8 @@
    "holds": true,
    "en": "Three press pieces retell ASRP's dream-synchronisation pilot: the CTO's 2023 column states more than the study concludes (hypothesis 'confirmed', including lucid dreams, 'a discovery'); the 2024 interview matches the study's own conclusion ('learned to partially synchronise dreams') but drops its caveats; the January 2024 news item keeps 'according to the authors'.",
    "ru": "Три материала пересказывают пилот ASRP по синхронизации снов: колонка CTO 2023 года говорит больше, чем заключает исследование (гипотеза «подтвердилась», включая осознанные сны, «открытие»); интервью 2024 года совпадает с собственным выводом исследования («научились частично синхронизировать сны»), но без его оговорок; новость января 2024 года сохраняет «по словам авторов».",
-   "narrower_en": "Three documents confirmed (2023-09 'confirmed, including lucid dreams, a discovery'; 2024-06 'learned to partially synchronise'; 2024-01 'according to the authors'). Member banchenko-dream-research:(closed ASRP materials) removed: its relation 'same' does not describe a claim about retellings.",
-   "narrower_ru": "Член banchenko-dream-research:(closed ASRP materials) убран (отношение same неверно)."
+   "narrower_en": "Three documents confirmed (2023-09 'confirmed, including lucid dreams, a discovery'; 2024-06 'learned to partially synchronise'; 2024-01 'according to the authors'). Member banchenko-dream-research (closed) removed: its relation 'same' does not describe a claim about retellings.",
+   "narrower_ru": "Член banchenko-dream-research (закрыто) убран (отношение same неверно)."
   },
   {
    "id": "c-dreams-carry-hidden-information",
@@ -1129,8 +1129,8 @@
    "holds": true,
    "en": "When Banchenko supports a sleep or dream statement with his team's work, the work is not identifiable: an unnamed recent team study, unnamed lamp studies, an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data and a forthcoming joint study with Grivtsova.",
    "ru": "Когда Банченко подкрепляет утверждение о сне или снах работой своей команды, эту работу нельзя идентифицировать: неназванное недавнее исследование команды, неназванные исследования ламп, доклад на SPCN 2022 без ссылки, «подтверждённая» гипотеза о какао без данных и готовящаяся совместная работа с Гривцовой.",
-   "narrower_en": "Five press members hold (unnamed team study, lamp studies, SPCN 2022 report, cocoa confirmation without data, forthcoming Grivtsova work); 3 documents. Research member asrp-drift:(closed ASRP materials) removed: the press does not name the method.",
-   "narrower_ru": "5 членов из прессы подтверждены; связь с asrp-drift:(closed ASRP materials) убрана (пресса не называет метод)."
+   "narrower_en": "Five press members hold (unnamed team study, lamp studies, SPCN 2022 report, cocoa confirmation without data, forthcoming Grivtsova work); 3 documents. Research member asrp-drift (closed) removed: the press does not name the method.",
+   "narrower_ru": "5 членов из прессы подтверждены; связь с asrp-drift (закрыто) убрана (пресса не называет метод)."
   },
   {
    "id": "c-ras-joint-experiment-announced-only",
@@ -1159,7 +1159,7 @@
    "holds": true,
    "en": "Red lamps are the corpus's recurring practical sleep advice: they imitate sunset, help one sleep and recover, and stand in when daylight is short; the speaker's own team is said to use them, and one piece limits them (useless without enough daylight). No piece names a study or data.",
    "ru": "Красные лампы — повторяющийся практический совет корпуса о сне: они имитируют закат, помогают спать и восстанавливаться и заменяют недостающий дневной свет; сказано, что ими пользуется команда спикера, и в одном материале их действие ограничено (бесполезны без достаточного дневного света). Исследование или данные не названы ни разу.",
-   "narrower_en": "Press members hold (3 documents, 2022-12 to 2024-01; limit by the same speaker). Two research members removed (banchenko-dream-research:(closed ASRP materials), inspira-x:(closed ASRP materials)); the link is topical only.",
+   "narrower_en": "Press members hold (3 documents, 2022-12 to 2024-01; limit by the same speaker). Two research members removed (banchenko-dream-research (closed), inspira-x (closed)); the link is topical only.",
    "narrower_ru": "Члены из прессы подтверждены (3 документа). Две связи с исследованиями убраны: связь только тематическая."
   },
   {
@@ -1317,8 +1317,8 @@
    "holds": true,
    "en": "Banchenko's psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works: rabbit 'telepathy' experiments (1965-1967, published 1978 and 1984), a 1981 book on ultra-weak emissions registered as a discovery, and Ministry of Defence journal articles of 2019; he also claims personal use of 'metacontact' with no details.",
    "ru": "Утверждения Банченко о пси и нейроинтерфейсах опираются на советскую и российскую традицию названных, но не открытых работ: опыты по «телепатии» с кроликами (1965–1967, опубликованы в 1978 и 1984), книга 1981 года о сверхслабых излучениях, зарегистрированная как открытие, и статьи журналов Министерства обороны 2019 года; он также заявляет о личном применении «метаконтакта» без подробностей.",
-   "narrower_en": "Both documents cite the works named in the claim; one speaker. Research member axionetic-art:(closed ASRP materials) removed: the tie was topical.",
-   "narrower_ru": "Связь с axionetic-art:(closed ASRP materials) убрана (тематическая)."
+   "narrower_en": "Both documents cite the works named in the claim; one speaker. Research member axionetic-art (closed) removed: the tie was topical.",
+   "narrower_ru": "Связь с axionetic-art (закрыто) убрана (тематическая)."
   },
   {
    "id": "c-asrp-named-from-2023",
@@ -1418,8 +1418,8 @@
    "holds": false,
    "en": "The mechanism offered for linking minds is a field or rhythm hypothesis throughout: a biological medium, a kind of field, forming a collective consciousness, and brain-rhythm coordination (2024); meme theory plus brain-rhythm synchronisation (2023); the brain synchronising with natural radio emission and the Schumann resonance (2022); the brain as interface to consciousness as a field form of life (2021). No piece measures a signal.",
    "ru": "Механизм связи между сознаниями везде — гипотеза поля или ритма: биологическая среда, некое поле, образующее коллективное сознание, и координация ритмов мозга (2024); теория мемов плюс синхронизация ритмов мозга (2023); мозг синхронизируется с естественным радиоизлучением и резонансом Шумана (2022); мозг как интерфейс к сознанию — полевой форме жизни (2021). Ни один материал не измеряет сигнал.",
-   "narrower_en": "Member banchenko-dream-research:(closed ASRP materials) removed: the 2022-12 press statement about the Schumann resonance concerns day-night sleep, not dream synchronisation. Narrower wording that holds: the 2023-09 and 2024-01 pieces offer brain-rhythm coordination (with meme theory, a field or biological medium) as the mechanism of dream synchronisation; the 2022-12 statement is about sleep, and the 2021 statement is about the brain as interface to consciousness, so 'the mechanism offered for linking minds ... throughout' does not hold across 4 documents.",
-   "narrower_ru": "Член banchenko-dream-research:(closed ASRP materials) убран. Узкая формулировка: механизм синхронизации снов (ритмы мозга, мемы, поле) — в материалах 2023-09 и 2024-01; заявления 2022 и 2021 о другом."
+   "narrower_en": "Member banchenko-dream-research (closed) removed: the 2022-12 press statement about the Schumann resonance concerns day-night sleep, not dream synchronisation. Narrower wording that holds: the 2023-09 and 2024-01 pieces offer brain-rhythm coordination (with meme theory, a field or biological medium) as the mechanism of dream synchronisation; the 2022-12 statement is about sleep, and the 2021 statement is about the brain as interface to consciousness, so 'the mechanism offered for linking minds ... throughout' does not hold across 4 documents.",
+   "narrower_ru": "Член banchenko-dream-research (закрыто) убран. Узкая формулировка: механизм синхронизации снов (ритмы мозга, мемы, поле) — в материалах 2023-09 и 2024-01; заявления 2022 и 2021 о другом."
   },
   {
    "id": "c-bfs-purpose-drifts",
@@ -2527,19 +2527,6 @@
    "refuted": 0
   },
   {
-   "doc": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
-   "date": "2023-09-02",
-   "findings": 17,
-   "core": 7,
-   "E0": 14,
-   "E1": 3,
-   "E2plus": 0,
-   "proven": 9,
-   "stated": 6,
-   "open": 2,
-   "refuted": 0
-  },
-  {
    "doc": "4-future-technologies-that-will-change-the-world",
    "date": "2023-09-03",
    "findings": 13,
@@ -2602,6 +2589,19 @@
    "proven": 10,
    "stated": 1,
    "open": 0,
+   "refuted": 0
+  },
+  {
+   "doc": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
+   "date": "2023-10-02",
+   "findings": 17,
+   "core": 7,
+   "E0": 14,
+   "E1": 3,
+   "E2plus": 0,
+   "proven": 9,
+   "stated": 6,
+   "open": 2,
    "refuted": 0
   },
   {
@@ -3295,8 +3295,8 @@
     "holds": true,
     "en": "When Banchenko supports a sleep or dream statement with his team's work, the work is not identifiable: an unnamed recent team study, unnamed lamp studies, an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data and a forthcoming joint study with Grivtsova.",
     "ru": "Когда Банченко подкрепляет утверждение о сне или снах работой своей команды, эту работу нельзя идентифицировать: неназванное недавнее исследование команды, неназванные исследования ламп, доклад на SPCN 2022 без ссылки, «подтверждённая» гипотеза о какао без данных и готовящаяся совместная работа с Гривцовой.",
-    "narrower_en": "Five press members hold (unnamed team study, lamp studies, SPCN 2022 report, cocoa confirmation without data, forthcoming Grivtsova work); 3 documents. Research member asrp-drift:(closed ASRP materials) removed: the press does not name the method.",
-    "narrower_ru": "5 членов из прессы подтверждены; связь с asrp-drift:(closed ASRP materials) убрана (пресса не называет метод)."
+    "narrower_en": "Five press members hold (unnamed team study, lamp studies, SPCN 2022 report, cocoa confirmation without data, forthcoming Grivtsova work); 3 documents. Research member asrp-drift (closed) removed: the press does not name the method.",
+    "narrower_ru": "5 членов из прессы подтверждены; связь с asrp-drift (закрыто) убрана (пресса не называет метод)."
    },
    {
     "id": "c-finland-diet-story-unreferenced",

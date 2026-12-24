@@ -36,7 +36,7 @@
    "usageInfo": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/NOTICE.md",
    "conditionsOfAccess": "CC BY 4.0 covers ASRP's own texts, metadata, indexes and README files. Third-party press texts and images are excluded: they are not licensed by ASRP; rights stay with each author and outlet (NOTICE.md).",
    "temporalCoverage": "2021-08-10/2026-09-10",
-   "dateModified": "2026-12-14",
+   "dateModified": "2026-12-19",
    "distribution": [
     {
      "@type": "DataDownload",
@@ -928,55 +928,6 @@
      "position": 24,
      "item": {
       "@type": "Article",
-      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin#publication",
-      "name": "Сон и код: как яркие сны вдохновляют программистов",
-      "headline": "Сон и код: как яркие сны вдохновляют программистов",
-      "alternativeHeadline": "Dream and Code: How Vivid Dreams Inspire Programmers",
-      "datePublished": "2023-09-02",
-      "inLanguage": "ru",
-      "url": "https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov",
-      "isBasedOn": "https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov",
-      "author": "Капустин Михаил",
-      "creator": {
-       "@id": "https://ror.org/03v7hjb52"
-      },
-      "publisher": {
-       "@type": "Organization",
-       "name": "Типичный программист",
-       "url": "https://tproger.ru"
-      },
-      "about": {
-       "@id": "https://ror.org/03v7hjb52"
-      },
-      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
-      "genre": "ASRP publication",
-      "workTranslation": [
-       {
-        "@type": "CreativeWork",
-        "inLanguage": "en",
-        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md",
-        "description": "machine translation"
-       },
-       {
-        "@type": "CreativeWork",
-        "inLanguage": "es",
-        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.es.md",
-        "description": "machine translation"
-       },
-       {
-        "@type": "CreativeWork",
-        "inLanguage": "de",
-        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.de.md",
-        "description": "machine translation"
-       }
-      ]
-     }
-    },
-    {
-     "@type": "ListItem",
-     "position": 25,
-     "item": {
-      "@type": "Article",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/4-future-technologies-that-will-change-the-world#publication",
       "name": "4 технологии будущего, которые изменят мир",
       "headline": "4 технологии будущего, которые изменят мир",
@@ -1024,7 +975,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 26,
+     "position": 25,
      "item": {
       "@type": "Article",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation#publication",
@@ -1074,7 +1025,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 27,
+     "position": 26,
      "item": {
       "@type": "Article",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat#publication",
@@ -1124,7 +1075,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 28,
+     "position": 27,
      "item": {
       "@type": "NewsArticle",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha#publication",
@@ -1169,7 +1120,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 29,
+     "position": 28,
      "item": {
       "@type": "NewsArticle",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh#publication",
@@ -1208,6 +1159,55 @@
         "@type": "CreativeWork",
         "inLanguage": "de",
         "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin#publication",
+      "name": "Сон и код: как яркие сны вдохновляют программистов",
+      "headline": "Сон и код: как яркие сны вдохновляют программистов",
+      "alternativeHeadline": "Dream and Code: How Vivid Dreams Inspire Programmers",
+      "datePublished": "2023-10-02",
+      "inLanguage": "ru",
+      "url": "https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov",
+      "isBasedOn": "https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov",
+      "author": "Капустин Михаил",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "Типичный программист",
+       "url": "https://tproger.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
+      "genre": "ASRP publication",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.de.md",
         "description": "machine translation"
        }
       ]

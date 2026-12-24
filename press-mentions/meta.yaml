@@ -94,10 +94,6 @@ entities:
     type: media_mention
     date: "2023-08-18"
     status: live
-  - id: al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin
-    type: media_mention
-    date: "2023-09-02"
-    status: live
   - id: 4-future-technologies-that-will-change-the-world
     type: media_mention
     date: "2023-09-03"
@@ -117,6 +113,10 @@ entities:
   - id: al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh
     type: media_mention
     date: "2023-10-01"
+    status: live
+  - id: al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin
+    type: media_mention
+    date: "2023-10-02"
     status: live
   - id: awakening-art-through-lucid-dreams-and-new-technologies
     type: media_mention
