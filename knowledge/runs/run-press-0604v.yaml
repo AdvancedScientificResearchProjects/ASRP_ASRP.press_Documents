@@ -57,13 +57,13 @@ documents:
   links_removed: 0
   notes_en: '26 findings checked: 15 pass, 11 fail; two fail because the quote is only a service name, the others because
     the claim summarises more than the quoted sentence. rests_on lost chatgpt-role and market-study (failed). The research
-    link to gms (closed) was overstated as disputed_by (the article itself calls the market a forecast and claims
+    link to gms:(closed ASRP materials) was overstated as disputed_by (the article itself calls the market a forecast and claims
     no working market): downgraded to same_topic, thematic, finding pointer removed. The other two research links hold (the
     algorithm paper is named at line 25; the other link is thematic). Internal links are thematic and weak but true. The article
     carries the ASRP byline of its author; all findings are ASRP-affiliated.'
   notes_ru: 'Проверено 26 находок: 15 проходят, 11 не прошли; две не прошли, потому что цитата — лишь название сервиса, остальные
     — потому что утверждение обобщает больше, чем процитированное предложение. rests_on лишился chatgpt-role и market-study
-    (не прошли). Связь с исследованием gms (closed) была преувеличена как disputed_by (сама статья называет рынок
+    (не прошли). Связь с исследованием gms:(closed ASRP materials) была преувеличена как disputed_by (сама статья называет рынок
     прогнозом и не заявляет о работающем рынке): понижена до same_topic, thematic, указатель на находку убран. Две другие
     связи с исследованиями держатся (статья об алгоритме названа в строке 25; другая связь тематическая). Внутренние связи
     тематические и слабые, но верные. Материал несёт подпись ASRP его автора; все находки связаны с ASRP.'

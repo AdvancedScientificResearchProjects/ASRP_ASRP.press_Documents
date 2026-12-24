@@ -263,7 +263,7 @@ class PublicTextTests(unittest.TestCase):
         for p in sorted((ROOT / "guide/knowledge").glob("*")):
             text = p.read_text(encoding="utf-8")
             for m in re.finditer(r"\b(research-hub|banchenko-dream-research|[a-z0-9-]+-study):(\S+)", text):
-                self.assertTrue(m.group(2).startswith("(private") or m.group(2).startswith("not"), f"{p.name}: {m.group(0)}")
+                self.assertTrue(m.group(2).startswith("(closed") or m.group(2).startswith("not"), f"{p.name}: {m.group(0)}")
 
 
 class DateHandlingTests(unittest.TestCase):

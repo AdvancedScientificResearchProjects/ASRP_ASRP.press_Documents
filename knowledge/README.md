@@ -34,7 +34,7 @@ Two axes. `record_status` says whether the **record** is right; `evidence_level`
 ## Known limits
 
 - Sources used by core findings are mostly not appraised (checker warning K15): a content hub retells; appraisal of the named works belongs to the research corners.
-- Visibility: `.asrp/knowledge-views.yaml` → `hub_public: true`. All research corners these texts link to are private studies, so links to them appear in `links_research` only as `target: closed` with a random `key` (knowledge standard 1.4 §15.5: relation only), without claim text or ids.
+- Visibility: `.asrp/knowledge-views.yaml` → `hub_public: true`. All research corners these texts link to are private studies, so links to them appear only as `target: closed` with a key in `links_research` (ADR-0018, ADR-0008 A14: relation only, no strength or note) and in claim notes, without claim text or ids.
 - `stated` means the record is checked but the claim rests on a retelling; `open` means the verifier rejected the record — it stays raw, is kept for audit and no document rests on it. Records and hub claims that failed verification are not shown in `hub.md` (ADR-0007 O4); they stay in the YAML files for audit only.
 - Personal data, funding, valuation and legal-entity content were removed in a privacy sweep (ids only in the assembly log, outside this repository). Patent records are applications, never granted patents.
 - Six press items have no text of record and are listed in `manifest.yaml` `not_extracted`.
