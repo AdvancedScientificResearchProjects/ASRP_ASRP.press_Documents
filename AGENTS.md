@@ -10,7 +10,7 @@ to work here: every check below runs from this repository alone.
 
 ## Never
 - Never invent an outlet, date, byline, link or status. Unknown stays unknown: `not-found`, `unverified`, `null`.
-- Never present a press statement as an ASRP result or as true. A finding records what a piece says; `proven` means
+- Never present a press statement as an ASRP result or as true. A finding records what a piece says; *documented* (stored as `proven`) means
   only that a second agent confirmed the piece says it.
 - Never correct a third-party text; it is kept as the outlet wrote it ("Third-party material, kept for the record").
 - Never call a patent application a patent, never write "the company's patent". Applicants are individuals.
