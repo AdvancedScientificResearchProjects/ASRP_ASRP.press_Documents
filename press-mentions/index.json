@@ -698,6 +698,32 @@
     "translations": []
   },
   {
+    "uuid": "6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2",
+    "slug": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
+    "status": "live",
+    "date": "2023-10-02",
+    "outlet": "Типичный программист (tproger.ru)",
+    "language": "ru",
+    "original_source_url": "https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov",
+    "title": {
+      "en": "Dream and Code: How Vivid Dreams Inspire Programmers",
+      "ru": "Сон и код: как яркие сны вдохновляют программистов"
+    },
+    "tags": [
+      "lucid-dreaming",
+      "dreams"
+    ],
+    "cluster_ids": [
+      "consciousness"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
     "uuid": "0e306fae-742d-4292-a1ad-67ff654cb5f8",
     "slug": "al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh",
     "status": "live",
@@ -818,32 +844,6 @@
     ],
     "cluster_ids": [
       "rnd"
-    ],
-    "translations": [
-      "ru",
-      "en",
-      "es",
-      "de"
-    ]
-  },
-  {
-    "uuid": "6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2",
-    "slug": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
-    "status": "live",
-    "date": "2023-09-02",
-    "outlet": "Типичный программист (tproger.ru)",
-    "language": "ru",
-    "original_source_url": "https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov",
-    "title": {
-      "en": "Dream and Code: How Vivid Dreams Inspire Programmers",
-      "ru": "Сон и код: как яркие сны вдохновляют программистов"
-    },
-    "tags": [
-      "lucid-dreaming",
-      "dreams"
-    ],
-    "cluster_ids": [
-      "consciousness"
     ],
     "translations": [
       "ru",
