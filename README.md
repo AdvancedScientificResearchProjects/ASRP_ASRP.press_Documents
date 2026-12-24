@@ -103,7 +103,7 @@ The knowledge corner (`knowledge/`) reads the pieces as a body: what each one st
 |---|---:|
 | Pieces with a document record<br>`knowledge/documents/*.yaml` | 55 |
 | Findings: what a piece says, one statement each<br>`knowledge/findings/*.yaml` | 875 |
-| Record status proven / stated / open<br>`record_status`; `proven` means a second agent confirmed the piece says it, not that it is true | 411 / 288 / 176 |
+| Record status documented / stated / open<br>`record_status`; documented (stored as `proven`) means a second agent confirmed the piece says it, not that it is true | 411 / 288 / 176 |
 | Evidence level E0 / E1 / E2–E4<br>`evidence_level` | 684 / 191 / 0 |
 | Sources the pieces cite<br>`knowledge/sources.yaml` | 188 (84 resolved, 31 probable, 73 unresolved) |
 | Hub claims about the whole corpus<br>`knowledge/claims.yaml`, `verification.semantic` | 48 (29 hold as worded, 19 open) |
