@@ -1436,7 +1436,7 @@ edges:
     target: research-hub:f-p1-dream-sync-nft-conclusion-sync-affects-content
     pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:3d7a44aae43272bc4e14971fa1b4f3ade4a96693f04195569d5213dfa5549ebc', ru: 'h1:a8533656d9892cd31f69edea31eed4552067e8c99c27c2885fcc8c43bde8181d'}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
-  - rel: relies_on
+  - rel: cites
     target: memory:public-claims.dream-sync-confirmed-2023
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
@@ -1451,7 +1451,7 @@ edges:
     target: memory:pub-dream-synchronisation.model-limits-stated
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
-  - rel: relies_on
+  - rel: cites
     target: memory:public-claims.dream-sync-confirmed-2023
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
@@ -1546,7 +1546,7 @@ edges:
     target: memory:pub-dream-synchronisation.published-2024
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
-  - rel: relies_on
+  - rel: cites
     target: memory:public-claims.dream-sync-confirmed-2023
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
@@ -1561,7 +1561,7 @@ edges:
     target: memory:pub-dream-synchronisation.model-limits-stated
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
-  - rel: relies_on
+  - rel: cites
     target: memory:public-claims.dream-sync-confirmed-2023
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
@@ -1902,7 +1902,7 @@ edges:
     target: research-hub:f-p1-dream-sync-nft-conclusion-sync-affects-content
     pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:3d7a44aae43272bc4e14971fa1b4f3ade4a96693f04195569d5213dfa5549ebc', ru: 'h1:a8533656d9892cd31f69edea31eed4552067e8c99c27c2885fcc8c43bde8181d'}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-  - rel: relies_on
+  - rel: cites
     target: memory:public-claims.dream-sync-confirmed-2023
     pin: {commit: c5abc417c0c23a56cd6d40b4cfea3eb4c63bb2f3, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
