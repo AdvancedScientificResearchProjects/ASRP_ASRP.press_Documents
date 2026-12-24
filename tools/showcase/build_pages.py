@@ -182,19 +182,19 @@ KAZ = "https://github.com/denisbanchenko/Kazpatent_"
 PATENTS = [
     ("Fractal Biomedical Hyperbolic Field System (FBHFS)", "FBHFS", "KZ 2025/1095.1", "KZ 2025/1095.1", KAZ + "Fractal_Biomedical_System_Patent"),
     ("ASRP.art", "ASRP.art", "KZ 2025/0592.1", "KZ 2025/0592.1", KAZ + "Axionetic_Sensing_Reactions_Platform_in_Art_Patent"),
-    ("ASRP.drift", "ASRP.drift", "KZ 2026/0347.1 (413554 was its incoming number)", "KZ 2026/0347.1 (413554 — её входящий номер)",
+    ("ASRP.drift", "ASRP.drift", "<!-- claim:s-press-app-drift -->KZ 2026/0347.1 (413554 was its incoming number)<!-- /claim:s-press-app-drift -->", "<!-- claim:s-press-app-drift -->KZ 2026/0347.1 (413554 — её входящий номер)<!-- /claim:s-press-app-drift -->",
      KAZ + "Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent"),
-    ("GFS", "GFS", "KZ 2025/1096.1", "KZ 2025/1096.1", KAZ + "Global_Forecasting_System_Patent"),
-    ("Biophotonic Neurodiagnostic", "Biophotonic Neurodiagnostic", "KZ 2025/1097.1", "KZ 2025/1097.1", KAZ + "Biophotonic_Neurodiagnostic_System_Patent"),
-    ("Inspira-X", "Inspira-X", "KZ 2025/0914.1", "KZ 2025/0914.1", KAZ + "Inspira-X_Respiratory_Analysis_Patent"),
-    ("Body Food System", None, "no patent application documented; US Copyright registration TXu002116250, a copyright record, not a patent",
-     "заявка на патент документами не подтверждена; регистрация US Copyright TXu002116250 — запись об авторском праве, не патент", None),
+    ("GFS", "GFS", "<!-- claim:s-press-app-gfs -->KZ 2025/1096.1<!-- /claim:s-press-app-gfs -->", "<!-- claim:s-press-app-gfs -->KZ 2025/1096.1<!-- /claim:s-press-app-gfs -->", KAZ + "Global_Forecasting_System_Patent"),
+    ("Biophotonic Neurodiagnostic", "Biophotonic Neurodiagnostic", "<!-- claim:s-press-app-biophotonic -->KZ 2025/1097.1<!-- /claim:s-press-app-biophotonic -->", "<!-- claim:s-press-app-biophotonic -->KZ 2025/1097.1<!-- /claim:s-press-app-biophotonic -->", KAZ + "Biophotonic_Neurodiagnostic_System_Patent"),
+    ("Inspira-X", "Inspira-X", "<!-- claim:s-press-app-inspira -->KZ 2025/0914.1<!-- /claim:s-press-app-inspira -->", "<!-- claim:s-press-app-inspira -->KZ 2025/0914.1<!-- /claim:s-press-app-inspira -->", KAZ + "Inspira-X_Respiratory_Analysis_Patent"),
+    ("Body Food System", None, "<!-- claim:s-press-bfs-copyright-not-patent -->no patent application documented; US Copyright registration TXu002116250, a copyright record, not a patent<!-- /claim:s-press-bfs-copyright-not-patent -->",
+     "<!-- claim:s-press-bfs-copyright-not-patent -->заявка на патент документами не подтверждена; регистрация US Copyright TXu002116250 — запись об авторском праве, не патент<!-- /claim:s-press-bfs-copyright-not-patent -->", None),
 ]
 # Public ASRP repositories this archive links (checked with `gh repo view --json visibility`: PUBLIC, 2026-12-19).
 # Private ones are not listed; their names are never linked from a public page.
 ECOSYSTEM = [  # descriptions as on the Research Hub's README; the two study repositories were linked by the old README
-    ("ASRP_Research_Hub", "the registry of ASRP studies, publications and patent applications; its JSON-LD names ASRP by the same ROR id as `data/press.jsonld`, so the two graphs join",
-     "реестр исследований, публикаций и патентных заявок ASRP; его JSON-LD называет ASRP тем же ROR-идентификатором, что и `data/press.jsonld`, поэтому графы связываются"),
+    ("ASRP_Research_Hub", "<!-- claim:s-press-hub-registry-definition -->the registry of ASRP studies, publications and patent applications<!-- /claim:s-press-hub-registry-definition -->; its JSON-LD names ASRP by the same ROR id as `data/press.jsonld`, so the two graphs join",
+     "<!-- claim:s-press-hub-registry-definition -->реестр исследований, публикаций и патентных заявок ASRP<!-- /claim:s-press-hub-registry-definition -->; его JSON-LD называет ASRP тем же ROR-идентификатором, что и `data/press.jsonld`, поэтому графы связываются"),
     ("ASRP_Ecosystem_Marketing", "the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support",
      "хаб экосистемы ASRP: что построила группа, на чём это основано, как стать партнёром или поддержать"),
     ("ASRP_ASRP.media_Documents", "media catalogue, interviews, articles and research pieces about ASRP; asrp.media is also the source of the first entries' Russian texts",
@@ -204,8 +204,8 @@ ECOSYSTEM = [  # descriptions as on the Research Hub's README; the two study rep
     ("ASRP_Hyperbolic_Field_Agricultural_Study", "hyperbolic-field plant and seed study", "Исследование влияния гиперболических полей на растения и семена"),
 ]
 # Kazpatent status line of the patent table (in the fold at the foot of the README)
-PATENT_STATUS = ("Status (Kazpatent cabinet snapshot of 2026-07-14): applications at examination stages; no grant is documented. The international application PCT/KZ2026/000010 (ASRP.art) has been deemed withdrawn since 2026-05-12. The reply deadline on the ASRP.drift application passed on 2026-08-18; its current status is not confirmed.",
-                 "Состояние (снимок кабинета Казпатента на 2026-07-14): заявки на стадиях экспертизы; выдача патента ни по одной не подтверждена. Международная заявка PCT/KZ2026/000010 (ASRP.art) считается изъятой с 2026-05-12. Срок ответа по заявке ASRP.drift истёк 2026-08-18; её текущее состояние не подтверждено.")
+PATENT_STATUS = ("Status (Kazpatent cabinet snapshot of 2026-07-14): <!-- claim:s-press-applications-no-grant-snapshot -->applications at examination stages; no grant is documented.<!-- /claim:s-press-applications-no-grant-snapshot --> <!-- claim:s-press-pct-withdrawn -->The international application PCT/KZ2026/000010 (ASRP.art) has been deemed withdrawn since 2026-05-12.<!-- /claim:s-press-pct-withdrawn --> The reply deadline on the ASRP.drift application passed on 2026-08-18; its current status is not confirmed.",
+                 "Состояние (снимок кабинета Казпатента на 2026-07-14): <!-- claim:s-press-applications-no-grant-snapshot -->заявки на стадиях экспертизы; выдача патента ни по одной не подтверждена.<!-- /claim:s-press-applications-no-grant-snapshot --> <!-- claim:s-press-pct-withdrawn -->Международная заявка PCT/KZ2026/000010 (ASRP.art) считается изъятой с 2026-05-12.<!-- /claim:s-press-pct-withdrawn --> Срок ответа по заявке ASRP.drift истёк 2026-08-18; её текущее состояние не подтверждено.")
 HUB_PATENTS = f"{ORG_URL}/ASRP_Research_Hub/blob/main/docs/patents/README.md"
 # The "Start here" table: (icon, EN label, EN line, RU label, RU line, EN target, RU target)
 START = [
@@ -408,8 +408,8 @@ def build_readme(lang, f):
              f"Все они принадлежат организации [AdvancedScientificResearchProjects]({ORG_URL}) на GitHub. Там есть и другие репозитории ASRP (исследования, хабы, базы знаний); приватные здесь не перечислены. Ни один приватный репозиторий не выдаётся за открытый.")
     p.append("")
     p.append(anchors("patents", lang))
-    p.append(f"**Patent applications.** This press archive is not the subject of any patent application. The patent applications related to ASRP research, and the studies they rest on, are listed in the Research Hub: [Patent applications]({HUB_PATENTS}); they are applications, not granted patents. The table that stood here is in the fold at the foot of this page." if en else
-             f"**Патентные заявки.** Этот архив прессы не является предметом патентной заявки. Патентные заявки, связанные с исследованиями ASRP, и исследования, на которые они опираются, перечислены в научном хабе: [Патентные заявки]({HUB_PATENTS}); это заявки, а не выданные патенты. Таблица, что стояла здесь, — в свёрнутом блоке внизу страницы.")
+    p.append(f"**Patent applications.** This press archive is not the subject of any patent application. The patent applications related to ASRP research, and the studies they rest on, are listed in the Research Hub: [Patent applications]({HUB_PATENTS}); <!-- claim:s-press-patents-are-applications -->they are applications, not granted patents<!-- /claim:s-press-patents-are-applications -->. The table that stood here is in the fold at the foot of this page." if en else
+             f"**Патентные заявки.** Этот архив прессы не является предметом патентной заявки. Патентные заявки, связанные с исследованиями ASRP, и исследования, на которые они опираются, перечислены в научном хабе: [Патентные заявки]({HUB_PATENTS}); <!-- claim:s-press-patents-are-applications -->это заявки, а не выданные патенты<!-- /claim:s-press-patents-are-applications -->. Таблица, что стояла здесь, — в свёрнутом блоке внизу страницы.")
     p.append("")
 
     # -- licence (files: LICENSE, LICENSE-code; NOTICE.md and the per-entry labels are written by tools/attribution.py)
@@ -451,8 +451,8 @@ def build_readme(lang, f):
     p += [f"**{half(lines(136, 136)[0].lstrip('# '), lang)}**: " + ("the list is in [ASRP ecosystem](#asrp-ecosystem)." if en else "список — в разделе [Экосистема ASRP](#экосистема-asrp)."), ""]
     p += [f"**{'Corporate contact: purposes' if en else 'Корпоративные контакты: назначение'}**", "", carry(188, 194, lang), ""]
     p += [f"**{'Patent applications' if en else 'Патентные заявки'}**", ""]
-    p.append("This press archive is not the subject of any patent application: it is a record of media coverage. The table lists patent applications related to ASRP research, for cross-reference only. The applicants are individuals (the inventors); no assignment to an ASRP company is documented." if en else
-             "Этот архив прессы не является предметом патентной заявки: это запись освещения в СМИ. В таблице — патентные заявки, связанные с исследованиями ASRP, только для перекрёстной ссылки. Заявители — физические лица (изобретатели); передача прав компании ASRP документами не оформлена.")
+    p.append("This press archive is not the subject of any patent application: it is a record of media coverage. The table lists patent applications related to ASRP research, for cross-reference only. <!-- claim:s-press-applicants-individuals -->The applicants are individuals (the inventors); no assignment to an ASRP company is documented.<!-- /claim:s-press-applicants-individuals -->" if en else
+             "Этот архив прессы не является предметом патентной заявки: это запись освещения в СМИ. В таблице — патентные заявки, связанные с исследованиями ASRP, только для перекрёстной ссылки. <!-- claim:s-press-applicants-individuals -->Заявители — физические лица (изобретатели); передача прав компании ASRP документами не оформлена.<!-- /claim:s-press-applicants-individuals -->")
     p.append("")
     p += ["| Subject | Application · repository of the applicant |" if en else "| Предмет | Заявка · репозиторий заявителя |", "|---|---|"]
     for name, short, a_en, a_ru, url in PATENTS:

@@ -98,11 +98,10 @@ documents:
   sources_added: 0
   links_removed: 1
   notes_en: '8 findings read in context; all pass. Five core findings (trigger, agreement, funding, spending, NFT release)
-    carry the thesis; the piece reports a plan, not results. The research link to global-forecasting-system:(private finding)
+    carry the thesis; the piece reports a plan, not results. The research link to global-forecasting-system (closed)
     was removed: the piece never names Banchenko-Market or a funding model, only an NFT token release. Agreement and NFT findings
     set asrp_affiliated yes (Banchenko is a named party).'
   notes_ru: '8 находок прочитаны в контексте; все проходят. Пять находок ядра (повод, соглашение, финансирование, траты, выпуск
-    NFT) несут тезис; материал сообщает о плане, а не о результатах. Связь с исследованием global-forecasting-system:(private
-    finding) убрана: материал нигде не называет Banchenko-Market или модель финансирования, только выпуск NFT-токена. Находкам
+    NFT) несут тезис; материал сообщает о плане, а не о результатах. Связь с исследованием global-forecasting-system (closed) убрана: материал нигде не называет Banchenko-Market или модель финансирования, только выпуск NFT-токена. Находкам
     о соглашении и NFT выставлено asrp_affiliated yes (Банченко — названная сторона).'
 notes: Strict default-reject semantic verifier; not the writer of the records.

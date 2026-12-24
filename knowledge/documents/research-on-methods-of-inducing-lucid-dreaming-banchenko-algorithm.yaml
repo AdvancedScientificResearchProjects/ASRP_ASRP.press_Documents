@@ -27,7 +27,7 @@ document:
   shielding_ru: null
   links_internal: []
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: closed, key: g-aee69b9dc921, relation: same_topic}
   links_other_hubs: []
   open_questions_en:
   - The paper's results are not archived here.

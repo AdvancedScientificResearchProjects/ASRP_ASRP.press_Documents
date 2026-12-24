@@ -46,7 +46,7 @@ project_agent_profile:
   schema: null
 related:
   registry_metadata: metadata.yaml
-  # research corners the pieces link to (links_research) are private; they appear only as "<study>:(private finding)"
+  # research corners the pieces link to (links_research) are private; they appear only as "target: closed" with a random key
 runtime_bootstrap_files:
   AGENTS.md: true
   CLAUDE.md: true

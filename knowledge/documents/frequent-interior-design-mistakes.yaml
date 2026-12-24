@@ -39,7 +39,7 @@ document:
       вероятна.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: closed, key: g-01b2b96a4b48, relation: same_topic}
   links_other_hubs: []
   open_questions_en:
   - Which ASRP work is meant, and does a journal called 'Brain Nreves' exist? The name looks like a misspelling of 'Brain

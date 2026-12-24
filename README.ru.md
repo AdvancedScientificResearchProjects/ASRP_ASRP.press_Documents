@@ -136,7 +136,7 @@
 
 Машиночитаемые ссылки на экосистему ASRP: [`.asrp/project.yaml`](.asrp/project.yaml). Публичные репозитории ASRP:
 
-- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): реестр исследований, публикаций и патентных заявок ASRP; его JSON-LD называет ASRP тем же ROR-идентификатором, что и `data/press.jsonld`, поэтому графы связываются
+- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): <!-- claim:s-press-hub-registry-definition -->реестр исследований, публикаций и патентных заявок ASRP<!-- /claim:s-press-hub-registry-definition -->; его JSON-LD называет ASRP тем же ROR-идентификатором, что и `data/press.jsonld`, поэтому графы связываются
 - [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): хаб экосистемы ASRP: что построила группа, на чём это основано, как стать партнёром или поддержать
 - [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): медиакаталог, интервью, статьи и исследовательские материалы об ASRP; asrp.media — и источник русских текстов первых записей
 - [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): документы Arcanum 12th
@@ -147,7 +147,7 @@
 Все они принадлежат организации [AdvancedScientificResearchProjects](https://github.com/AdvancedScientificResearchProjects) на GitHub. Там есть и другие репозитории ASRP (исследования, хабы, базы знаний); приватные здесь не перечислены. Ни один приватный репозиторий не выдаётся за открытый.
 
 <a id="patent-portfolio--патентный-портфель"></a><a id="патентные-заявки"></a>
-**Патентные заявки.** Этот архив прессы не является предметом патентной заявки. Патентные заявки, связанные с исследованиями ASRP, и исследования, на которые они опираются, перечислены в научном хабе: [Патентные заявки](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md); это заявки, а не выданные патенты. Таблица, что стояла здесь, — в свёрнутом блоке внизу страницы.
+**Патентные заявки.** Этот архив прессы не является предметом патентной заявки. Патентные заявки, связанные с исследованиями ASRP, и исследования, на которые они опираются, перечислены в научном хабе: [Патентные заявки](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md); <!-- claim:s-press-patents-are-applications -->это заявки, а не выданные патенты<!-- /claim:s-press-patents-are-applications -->. Таблица, что стояла здесь, — в свёрнутом блоке внизу страницы.
 
 ## Лицензия
 
@@ -188,19 +188,19 @@
 
 **Патентные заявки**
 
-Этот архив прессы не является предметом патентной заявки: это запись освещения в СМИ. В таблице — патентные заявки, связанные с исследованиями ASRP, только для перекрёстной ссылки. Заявители — физические лица (изобретатели); передача прав компании ASRP документами не оформлена.
+Этот архив прессы не является предметом патентной заявки: это запись освещения в СМИ. В таблице — патентные заявки, связанные с исследованиями ASRP, только для перекрёстной ссылки. <!-- claim:s-press-applicants-individuals -->Заявители — физические лица (изобретатели); передача прав компании ASRP документами не оформлена.<!-- /claim:s-press-applicants-individuals -->
 
 | Предмет | Заявка · репозиторий заявителя |
 |---|---|
 | **Fractal Biomedical Hyperbolic Field System (FBHFS)** | KZ 2025/1095.1<br>[Репозиторий заявителя: FBHFS](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 | **ASRP.art** | KZ 2025/0592.1<br>[Репозиторий заявителя: ASRP.art](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
-| **ASRP.drift** | KZ 2026/0347.1 (413554 — её входящий номер)<br>[Репозиторий заявителя: ASRP.drift](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
-| **GFS** | KZ 2025/1096.1<br>[Репозиторий заявителя: GFS](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
-| **Biophotonic Neurodiagnostic** | KZ 2025/1097.1<br>[Репозиторий заявителя: Biophotonic Neurodiagnostic](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
-| **Inspira-X** | KZ 2025/0914.1<br>[Репозиторий заявителя: Inspira-X](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
-| **Body Food System** | заявка на патент документами не подтверждена; регистрация US Copyright TXu002116250 — запись об авторском праве, не патент |
+| **ASRP.drift** | <!-- claim:s-press-app-drift -->KZ 2026/0347.1 (413554 — её входящий номер)<!-- /claim:s-press-app-drift --><br>[Репозиторий заявителя: ASRP.drift](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
+| **GFS** | <!-- claim:s-press-app-gfs -->KZ 2025/1096.1<!-- /claim:s-press-app-gfs --><br>[Репозиторий заявителя: GFS](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
+| **Biophotonic Neurodiagnostic** | <!-- claim:s-press-app-biophotonic -->KZ 2025/1097.1<!-- /claim:s-press-app-biophotonic --><br>[Репозиторий заявителя: Biophotonic Neurodiagnostic](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
+| **Inspira-X** | <!-- claim:s-press-app-inspira -->KZ 2025/0914.1<!-- /claim:s-press-app-inspira --><br>[Репозиторий заявителя: Inspira-X](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
+| **Body Food System** | <!-- claim:s-press-bfs-copyright-not-patent -->заявка на патент документами не подтверждена; регистрация US Copyright TXu002116250 — запись об авторском праве, не патент<!-- /claim:s-press-bfs-copyright-not-patent --> |
 
-Состояние (снимок кабинета Казпатента на 2026-07-14): заявки на стадиях экспертизы; выдача патента ни по одной не подтверждена. Международная заявка PCT/KZ2026/000010 (ASRP.art) считается изъятой с 2026-05-12. Срок ответа по заявке ASRP.drift истёк 2026-08-18; её текущее состояние не подтверждено.
+Состояние (снимок кабинета Казпатента на 2026-07-14): <!-- claim:s-press-applications-no-grant-snapshot -->заявки на стадиях экспертизы; выдача патента ни по одной не подтверждена.<!-- /claim:s-press-applications-no-grant-snapshot --> <!-- claim:s-press-pct-withdrawn -->Международная заявка PCT/KZ2026/000010 (ASRP.art) считается изъятой с 2026-05-12.<!-- /claim:s-press-pct-withdrawn --> Срок ответа по заявке ASRP.drift истёк 2026-08-18; её текущее состояние не подтверждено.
 
 Прежняя страница целиком: [archive/](archive/).
 

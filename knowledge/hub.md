@@ -113,53 +113,53 @@ no `asrp_ref`. No ASRP study in the press is cited with a control group or a tes
 
 Visibility (D8, ADR-0007 D9; `.asrp/knowledge-views.yaml` → `hub_public: true`): every research corner these documents
 link to is a **private** study, so each link is shown only as the fact of a link — the study's name and
-"(private finding)", without the text or id of the research claim; the full relation, strength and notes are kept
+the word "closed", without the text or id of the research claim; the full relation, strength and notes are kept
 in the closed module.
 
-34 links from 24 documents to private studies (one per document and study, in `links_research` in the ADR-0008 A14 form, relation `same_topic`):
-`banchenko-dream-research:(private finding)` 22 · `axionetic-art:(private finding)` 4 · `asrp-drift:(private finding)` 4 · `gms:(private finding)` 2 · `global-forecasting-system:(private finding)` 2.
+34 links from 24 documents to private studies (one per document and study, in `links_research` as `target: closed` with a random key, standard 1.4 §15.5, relation `same_topic`):
+`banchenko-dream-research` 22 · `axionetic-art` 4 · `asrp-drift` 4 · `gms` 2 · `global-forecasting-system` 2.
 
 | Date | Document | Private study |
 |---|---|---|
-| 2021-08-10 | `d-aif-samara-neural-revolution-banchenko-space-p` | `axionetic-art:(private finding)` |
-| 2021-11-17 | `d-keys-to-the-subconscious-mind-lucid-dreams-and` | `asrp-drift:(private finding)` |
-| 2021-11-17 | `d-keys-to-the-subconscious-mind-lucid-dreams-and` | `banchenko-dream-research:(private finding)` |
-| 2022-01-25 | `d-digital-report-what-motivates-the-rich-fund-lu` | `axionetic-art:(private finding)` |
-| 2022-01-25 | `d-digital-report-what-motivates-the-rich-fund-lu` | `banchenko-dream-research:(private finding)` |
-| 2022-12-21 | `d-mospravda-sleep-winter-night-insomnia` | `banchenko-dream-research:(private finding)` |
-| 2023-02-28 | `d-al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm` | `banchenko-dream-research:(private finding)` |
-| 2023-03-24 | `d-research-on-methods-of-inducing-lucid-dreaming` | `banchenko-dream-research:(private finding)` |
-| 2023-04-27 | `d-severpost-expert-on-what-helps-to-sleep-in-pol` | `banchenko-dream-research:(private finding)` |
-| 2023-06-16 | `d-how-does-artificial-intelligence-help-in-study` | `banchenko-dream-research:(private finding)` |
-| 2023-06-16 | `d-how-does-artificial-intelligence-help-in-study` | `gms:(private finding)` |
-| 2023-07-25 | `d-frequent-interior-design-mistakes` | `banchenko-dream-research:(private finding)` |
-| 2023-09-02 | `d-al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat` | `banchenko-dream-research:(private finding)` |
-| 2023-09-03 | `d-4-future-technologies-that-will-change-the-wor` | `banchenko-dream-research:(private finding)` |
-| 2023-09-05 | `d-tproger-from-pet-project-to-research` | `banchenko-dream-research:(private finding)` |
-| 2024-01-10 | `d-postnews-sleep-quality-and-health` | `banchenko-dream-research:(private finding)` |
-| 2024-01-18 | `d-not-found-shared-dreaming-brainwave-sync` | `axionetic-art:(private finding)` |
-| 2024-01-18 | `d-not-found-shared-dreaming-brainwave-sync` | `banchenko-dream-research:(private finding)` |
-| 2024-03-25 | `d-tproger-pet-projects-that-will-shoot` | `asrp-drift:(private finding)` |
-| 2024-03-25 | `d-tproger-pet-projects-that-will-shoot` | `banchenko-dream-research:(private finding)` |
-| 2024-06-10 | `d-aif-samara-economy-of-dreams` | `asrp-drift:(private finding)` |
-| 2024-06-10 | `d-aif-samara-economy-of-dreams` | `banchenko-dream-research:(private finding)` |
-| 2024-06-10 | `d-aif-samara-economy-of-dreams` | `global-forecasting-system:(private finding)` |
-| 2024-10-22 | `d-psychokinetic-banchenko-quitting-sugar-improve` | `banchenko-dream-research:(private finding)` |
-| 2024-12-05 | `d-tproger-neurointerfaces-in-hr` | `axionetic-art:(private finding)` |
-| 2024-12-05 | `d-tproger-neurointerfaces-in-hr` | `global-forecasting-system:(private finding)` |
-| 2024-12-05 | `d-tproger-neurointerfaces-in-hr` | `gms:(private finding)` |
-| 2024-12-09 | `d-tproger-vr-and-lucid-dreams-olympic-training` | `banchenko-dream-research:(private finding)` |
-| 2025-03-06 | `d-lucid-dreaming-induction-methods-effectiveness` | `banchenko-dream-research:(private finding)` |
-| 2025-06-20 | `d-ria-moon-phases-and-human-influence` | `banchenko-dream-research:(private finding)` |
-| 2025-09-17 | `d-my-first-ai-blockchain-hackathon-global-foreca` | `asrp-drift:(private finding)` |
-| 2025-09-17 | `d-my-first-ai-blockchain-hackathon-global-foreca` | `banchenko-dream-research:(private finding)` |
-| 2025-10-29 | `d-how-ai-helps-study-lucid-dreams` | `banchenko-dream-research:(private finding)` |
-| 2026-09-10 | `d-how-to-arrange-a-veranda-or-terrace-in-a-priva` | `banchenko-dream-research:(private finding)` |
+| 2021-08-10 | `d-aif-samara-neural-revolution-banchenko-space-p` | `axionetic-art` |
+| 2021-11-17 | `d-keys-to-the-subconscious-mind-lucid-dreams-and` | `asrp-drift` |
+| 2021-11-17 | `d-keys-to-the-subconscious-mind-lucid-dreams-and` | `banchenko-dream-research` |
+| 2022-01-25 | `d-digital-report-what-motivates-the-rich-fund-lu` | `axionetic-art` |
+| 2022-01-25 | `d-digital-report-what-motivates-the-rich-fund-lu` | `banchenko-dream-research` |
+| 2022-12-21 | `d-mospravda-sleep-winter-night-insomnia` | `banchenko-dream-research` |
+| 2023-02-28 | `d-al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm` | `banchenko-dream-research` |
+| 2023-03-24 | `d-research-on-methods-of-inducing-lucid-dreaming` | `banchenko-dream-research` |
+| 2023-04-27 | `d-severpost-expert-on-what-helps-to-sleep-in-pol` | `banchenko-dream-research` |
+| 2023-06-16 | `d-how-does-artificial-intelligence-help-in-study` | `banchenko-dream-research` |
+| 2023-06-16 | `d-how-does-artificial-intelligence-help-in-study` | `gms` |
+| 2023-07-25 | `d-frequent-interior-design-mistakes` | `banchenko-dream-research` |
+| 2023-09-02 | `d-al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat` | `banchenko-dream-research` |
+| 2023-09-03 | `d-4-future-technologies-that-will-change-the-wor` | `banchenko-dream-research` |
+| 2023-09-05 | `d-tproger-from-pet-project-to-research` | `banchenko-dream-research` |
+| 2024-01-10 | `d-postnews-sleep-quality-and-health` | `banchenko-dream-research` |
+| 2024-01-18 | `d-not-found-shared-dreaming-brainwave-sync` | `axionetic-art` |
+| 2024-01-18 | `d-not-found-shared-dreaming-brainwave-sync` | `banchenko-dream-research` |
+| 2024-03-25 | `d-tproger-pet-projects-that-will-shoot` | `asrp-drift` |
+| 2024-03-25 | `d-tproger-pet-projects-that-will-shoot` | `banchenko-dream-research` |
+| 2024-06-10 | `d-aif-samara-economy-of-dreams` | `asrp-drift` |
+| 2024-06-10 | `d-aif-samara-economy-of-dreams` | `banchenko-dream-research` |
+| 2024-06-10 | `d-aif-samara-economy-of-dreams` | `global-forecasting-system` |
+| 2024-10-22 | `d-psychokinetic-banchenko-quitting-sugar-improve` | `banchenko-dream-research` |
+| 2024-12-05 | `d-tproger-neurointerfaces-in-hr` | `axionetic-art` |
+| 2024-12-05 | `d-tproger-neurointerfaces-in-hr` | `global-forecasting-system` |
+| 2024-12-05 | `d-tproger-neurointerfaces-in-hr` | `gms` |
+| 2024-12-09 | `d-tproger-vr-and-lucid-dreams-olympic-training` | `banchenko-dream-research` |
+| 2025-03-06 | `d-lucid-dreaming-induction-methods-effectiveness` | `banchenko-dream-research` |
+| 2025-06-20 | `d-ria-moon-phases-and-human-influence` | `banchenko-dream-research` |
+| 2025-09-17 | `d-my-first-ai-blockchain-hackathon-global-foreca` | `asrp-drift` |
+| 2025-09-17 | `d-my-first-ai-blockchain-hackathon-global-foreca` | `banchenko-dream-research` |
+| 2025-10-29 | `d-how-ai-helps-study-lucid-dreams` | `banchenko-dream-research` |
+| 2026-09-10 | `d-how-to-arrange-a-veranda-or-terrace-in-a-priva` | `banchenko-dream-research` |
 
 **Chains source → ASRP research → article.** Where an article retells an ASRP study, the press side is in the claims
 `c-dream-sync-retold-stronger`, `c-dream-sync-lucid-result-diverges`, `c-dream-ai-model-accuracy-claimed`,
 `c-banchenko-algorithm-paper-cited-for-different-things`, `c-lucid-dream-market-exists` and `c-nft-role-drifts`; the
-research side is `banchenko-dream-research:(private finding)` or `gms:(private finding)`. Retellings enter every claim as
+research side is `banchenko-dream-research` or `gms`. Retellings enter every claim as
 `explains` (checker K22), never as support.
 
 ## Tensions / Напряжения
@@ -228,7 +228,7 @@ same_as` (no additional properties). The brief also asked for these per-claim fi
   ("kind · documents · strength · basis · counter · record_status · evidence_level").
 - `documents` — derivable from the member findings (each finding file is one document); the count is in the notes.
 - `links_research` with relation and note — research corners linked here are private studies, so under D8 a claim names
-  them only in its notes as `<study>:(private finding)`; the member slots themselves are kept in the closed module.
+  them only in its notes as `<study>`; the member slots themselves are kept in the closed module.
 - `carried_by` vs `counter` — both are members; counter-members use `undermines` or `qualifies`.
 - A run record for this hub run is not added to `runs/` (it would change the manifest's run count); provenance is the `origin`.
 The standard was not extended.

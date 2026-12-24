@@ -80,9 +80,9 @@ document:
     note_ru: Другая публикация в том же издании (Аргументы и факты — Самара) об исследованиях осознанных снов.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
-  - {target: 'asrp-drift:(private finding)', relation: same_topic}
-  - {target: 'global-forecasting-system:(private finding)', relation: same_topic}
+  - {target: closed, key: g-7996875e227e, relation: same_topic}
+  - {target: closed, key: g-fb3b1e0d438d, relation: same_topic}
+  - {target: closed, key: g-519c9fd6c51e, relation: same_topic}
   links_other_hubs:
   - target: 'product: Body Food System'
     relation: mentions

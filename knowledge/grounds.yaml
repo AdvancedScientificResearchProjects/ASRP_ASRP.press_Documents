@@ -1,0 +1,2104 @@
+# What the records of this archive rest on or announce (ADR-0018 of ASRP_All_Memory, knowledge standard 1.4 section 15).
+# A record says what a piece says; its own evidence is the piece. The links here are about the content of the piece.
+# A link to a refuted fact is kept on purpose: it shows that the piece asserts what memory has refuted.
+standard: asrp-knowledge/1.4
+corner: press
+enforce: warn
+marks: []
+statements:
+- id: s-press-hub-registry-definition
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:research-hub.registry-14-studies
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ced1977041407b35e53301c580b9e94d6b83e7c3388d37d0ce2c1fed9b476066', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: hub as registry of studies, not publications/patents.'
+- id: s-press-patents-are-applications
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-press-applicants-individuals
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.filed-by-individuals-no-assignment
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ca691fcf137f0c12cf24d82733a39f09b90f27dee7de971a53c27075a73de33e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-press-app-drift
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:drift-patent.application-number
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:51e2c0f59f828016c65f7ada9f5ca57bc0ead8d61654dd30e71f24b04cd83356', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: application number KZ 2026/0347.1.'
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: application number KZ 2026/0347.1.'
+- id: s-press-app-gfs
+  at: README.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:gfs.idea-first-text-2024-10-06
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:620e3bcf486bd40c74f3f4112a63f5c1b475e401c933e4ec54845063da8b935c', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the GFS application number.'
+- id: s-press-app-biophotonic
+  at: README.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: application number, not its subject.'
+- id: s-press-app-inspira
+  at: README.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:inspira-x.kz-2025-0914-1-filing-open
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:44b47ae7d974156cc9489b62d950bfb9155c72c2266836792a84a26496e4b6f6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-press-bfs-copyright-not-patent
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: US Copyright record, not patent; not application absence.'
+  - rel: relies_on
+    target: memory:us-copyrights.not-a-patent
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:64b53a0b2c88c1cccf62fd65a09850c42d33b8f4418af47a06a6f3679419ae5f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: US Copyright record, not patent; not application absence.'
+- id: s-press-applications-no-grant-snapshot
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: no grant documented; applications.'
+- id: s-press-pct-withdrawn
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.pct-deemed-withdrawn-2026-05-12
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+edges:
+- id: f-ed-econ-discovery-by-chance
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-burilova-review
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-team-over-year
+  grounds:
+  - rel: announces
+    target: memory:pub-forecasting-banchenko-technology.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc73b5c89975a6242423ee63fa08321660077812520b1a725d51b4ab3ec9da3f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: c-mod-2019-article-two-names
+  grounds:
+  - rel: cites
+    target: memory:press-2024-06-10-economy-of-dreams.dual-use-and-personal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2fcc1df3d87cffad5ac3c125073cc15778fc364764aaeacb8df73064e1b3231a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: c-lucid-dream-market-exists
+  grounds:
+  - rel: cites
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:pub-banchenko-market.published-2023-08
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0b00a9130978840423f80c40929c9d350c9414b1897bccbdae58013698951726', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the August 2023 economic paper exists.'
+- id: c-bfs-copyright-record-shared
+  grounds:
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: the record is a copyright registration, not patent.'
+  - rel: relies_on
+    target: memory:us-copyrights.not-a-patent
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:64b53a0b2c88c1cccf62fd65a09850c42d33b8f4418af47a06a6f3679419ae5f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: the record is a copyright registration, not patent.'
+- id: c-dream-sync-retold-stronger
+  grounds:
+  - rel: cites
+    target: memory:pub-dream-synchronisation.own-alternative-explanation
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:46cf2dd76448ad091c15168149a0f1dabe761625ed052a45f1cde1afc7d53db2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: c-dream-sync-lucid-result-diverges
+  grounds:
+  - rel: cites
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: c-dream-ai-model-accuracy-claimed
+  grounds:
+  - rel: qualifies
+    target: memory:pub-dream-synchronisation.model-limits-stated
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: c-banchenko-algorithm-paper-cited-for-different-things
+  grounds:
+  - rel: cites
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: c-asrp-name-expanded-differently
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-karkotis.asrp-self-name
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:75393246c0871d6903ca1ab39d6affed1ae88fa488ec6114cc37add67106a050', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: the English double expansion in use.'
+- id: c-soviet-psi-tradition-as-basis
+  grounds:
+  - rel: cites
+    target: memory:press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c644f77e4b7a1e7eb2b5f8e165fd2c008c311960642956e6de73fe2b125334ca', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: d-4-future-technologies-that-will-change-the-world
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmij
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: d-asrp-gfs-theta-network-hackathon-linkedin
+  grounds:
+  - rel: announces
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:theta-hackathon-berlin.gfs-presented-2025-09-11
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c1fe2a60ff38ead8af8c7c3f5db18429449d7da2b28418185b30149d59b689dc', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: GFS shown at Berlin hackathon, not winner.'
+  - rel: relies_on
+    target: memory:asrp-tech.events-page-gfs-hackathon-demonstration
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a7a130cbf2021f61dcd7b029df1d58cc21cb816269d14ed7f47f5c876a3fd791', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: GFS shown at Berlin hackathon, not winner.'
+- id: d-awakening-art-through-lucid-dreams-and-new-technologies
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-art.printed-mention-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f908320392b6d79e1864f88f1726c60ea7a8466e5c5e5da953af1b17e85311c5', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the journal article exists.'
+- id: d-building-ai-agent-infrastructure-three-paths-from-ec70
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a0a79bbe7f2cddbd493a420ec44a54120e3208d3f0ff9293d6105dd8ec9936', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: ASRP CTO is the author.'
+- id: d-creative-awakening-art-through-lucid-dreams-new-te-2cf6
+  grounds:
+  - rel: cites
+    target: memory:asrp-art.printed-mention-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f908320392b6d79e1864f88f1726c60ea7a8466e5c5e5da953af1b17e85311c5', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-docling-in-working-with-texts-languages-and-knowledge
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.docling-asrp-science
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4d7edb808620efe46cadfd44cd2ca792ab10c1204f1c136801705cf514e28bc9', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:asrp-science.self-published-journal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-aif-samara-economy-of-dreams
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-frequent-interior-design-mistakes
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.routine-components
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d92e1da5933686ceab559f21d15e5297e3805cf55ef59f20eb46d72ac5399ca7', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-lucid-red-light-melatonin-pineal
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:6ecb408c8bf9cb179a579a6dcf9199eaa23d7681fa81536bcf2397d00714f9e1', ru: 'h1:6799e9e31a6fc337299453de7b559cc3b1e09d4f3340971faf3e733ea02dff86'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: ASRP study claims red-light benefits, not bulbs advice.'
+- id: d-from-dark-side-of-the-force-to-light-of-new-knowle-ab50
+  grounds:
+  - rel: cites
+    target: memory:asrp-media.ot-temnoj-2025-08-10
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4a0c2784b2bfe8161922004ff61e76cb09d7d88f8699a224a43362a985f372fe', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-tproger-from-pet-project-to-research
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: memory:pub-dream-synchronisation.own-alternative-explanation
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:46cf2dd76448ad091c15168149a0f1dabe761625ed052a45f1cde1afc7d53db2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: memory:pub-dream-synchronisation.model-limits-stated
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: d-how-ai-helps-study-lucid-dreams
+  grounds:
+  - rel: relies_on
+    target: memory:kapustin-dream-match-search.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d7ea136542fdb0267d29131829faf046d0473cde0afae61ac20e2640a893a87', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the AI dream model exists.'
+  - rel: announces
+    target: memory:pub-dream-synchronisation.model-limits-stated
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-how-does-artificial-intelligence-help-in-studying-lucid-dr
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.model-limits-stated
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-how-to-arrange-a-veranda-or-terrace-in-a-private-house
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.routine-components
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d92e1da5933686ceab559f21d15e5297e3805cf55ef59f20eb46d72ac5399ca7', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-red-light-melatonin-pineal
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:6ecb408c8bf9cb179a579a6dcf9199eaa23d7681fa81536bcf2397d00714f9e1', ru: 'h1:6799e9e31a6fc337299453de7b559cc3b1e09d4f3340971faf3e733ea02dff86'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-how-to-integrate-google-adk-with-custom-interface
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a0a79bbe7f2cddbd493a420ec44a54120e3208d3f0ff9293d6105dd8ec9936', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: d-how-to-run-llms-locally-with-lm-studio-complete-gu-b3d7
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a0a79bbe7f2cddbd493a420ec44a54120e3208d3f0ff9293d6105dd8ec9936', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: ASRP CTO authorship, not licence or workflow.'
+- id: d-how-to-run-llms-locally-with-lm-studio-complete-gu-aba2
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a0a79bbe7f2cddbd493a420ec44a54120e3208d3f0ff9293d6105dd8ec9936', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: ASRP CTO authorship, not licence or workflow.'
+- id: d-lucid-dreaming-induction-methods-effectiveness-in-c232
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:banchenko-algorithm.first-appearance
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ab4df46d015841598bd5cc0bbf6131a9739263908097fcfb53fee260f8a875db', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the method exists; ASRP.media article.'
+- id: d-my-first-ai-blockchain-hackathon-global-forecastin-fcbf
+  grounds:
+  - rel: announces
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:theta-hackathon-berlin.gfs-presented-2025-09-11
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c1fe2a60ff38ead8af8c7c3f5db18429449d7da2b28418185b30149d59b689dc', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: GFS presented at the Berlin hackathon.'
+- id: d-my-personal-exam-how-i-built-an-mvp-llm-agent-on-g-1a86
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.adk-agent-course
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a3f3915ab3282e3c5277fd0510cb945453ca0e32b313e237c7afc96806dfed', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: ASRP educational projects using LLM agents.'
+- id: d-overcoming-social-jetlag-what-formula-1-teaches-us-f296
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p3-forecasting-claim-brain-processes-day-info
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:9d9eb89f4b78b5cfb4a7954563a8b77b6bcc7f65954d27ccc7710f767ba61458', ru: 'h1:f0d3e63216a3c1cedda9b8f353e8680993e5b62267ef6d3c63f27cc1caf791fa'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: sleep is active information processing.'
+  - rel: announces
+    target: memory:pub-forecasting-banchenko-technology.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc73b5c89975a6242423ee63fa08321660077812520b1a725d51b4ab3ec9da3f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-psychokinetic-banchenko-quitting-sugar-improves-sl-eff0
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-conclusion-diet-routine-sleep
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:5d5446ebbeca4412c09f9ae69f09ed24ea2bc9b8fe5f0e142669b0b1fda1c472', ru: 'h1:a332d62439433223bf8259b9c2b12a45bb811a939ebca3d45b39fb99408d7e2b'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:pub-lucid-dreaming-induction.routine-components
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d92e1da5933686ceab559f21d15e5297e3805cf55ef59f20eb46d72ac5399ca7', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: Algorithm diet with spirulina, cocoa, no sugar.'
+- id: d-research-on-methods-of-inducing-lucid-dreaming-ban-5ea3
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-tproger-pet-projects-that-will-shoot
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-voice-ai-systems-powered-by-jambonz-from-telephony-0275
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a0a79bbe7f2cddbd493a420ec44a54120e3208d3f0ff9293d6105dd8ec9936', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: CTO and co-founder self-introduction.'
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b73fe966d4c5e2414dc3ebbf9e702e1fe3bdc1eda32a1eb3c9ba23642d6ff9a5', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: AI, BCI, cognitive research interests.'
+- id: d-aif-samara-neural-revolution-banchenko-space-psychokinetics
+  grounds:
+  - rel: cites
+    target: memory:press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c644f77e4b7a1e7eb2b5f8e165fd2c008c311960642956e6de73fe2b125334ca', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: d-not-found-shared-dreaming-brainwave-sync
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.lucid-dreams-did-not-rise
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:df96fd041777456626f9ad16f77e0e339906886bfb7c753e53ae59bffdf7da00', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-result-group-dreams
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:02795bea8a66e20f34380e04642df6709323ebdbbb6958f02c6e63659ed1155e', ru: 'h1:8d6b0a2652bf4fb1148552c717970fe7b45cf58b5a8d651055e4c44d95077c7a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-group-dreams-lucid-share-fell
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:0473b50559f93300ef480253d91f4c2492914451c8a732d8923572afcd71d63b', ru: 'h1:7e9e2585d627a1e9b698e71e8ea2f02900fab7ac1dc8d2803ea2a5cc1ddb576a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tproger-author-cto
+  grounds:
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.press-titles
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:dc920a3b724843e00087a02f319c8fb25c4173b52005e4681d9f493cb0c3b6b4', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tproger-asrp-expansion
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-karkotis.asrp-self-name
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:75393246c0871d6903ca1ab39d6affed1ae88fa488ec6114cc37add67106a050', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: this double expansion in use.'
+- id: f-tproger-bukach-banchenko-algorithm-article
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tproger-author-cto-asrp
+  grounds:
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: CTO role, not the name expansion.'
+- id: f-tproger-banchenko-algorithm-professions
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tproger-programmers-lucid-more-often
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tproger-programmers-dreams-vivid-longer
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ldmarket-market-exists
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ldmarket-common-items
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ldmarket-review-by-banchenko-group
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-ldmarket-drugs-affect-lucidity
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.drug-market-section
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d7370ce98f5a343fb4df2e6f5314320cdd5fc4f97abc2e0d772a1d6ad081eda4', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ldmarket-herbs-used
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: qualifies
+    target: memory:pub-banchenko-market.weak-citations-herbs-foods
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:74e21e8aedafe16af1c5c699b0079aaea3d921f1f2f239e39eade98568186b13', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ldmarket-herbs-sleep-effect-general
+  grounds:
+  - rel: qualifies
+    target: memory:pub-banchenko-market.weak-citations-herbs-foods
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:74e21e8aedafe16af1c5c699b0079aaea3d921f1f2f239e39eade98568186b13', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ldmarket-cocoa-hypothesis
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ldmarket-aromatherapists-oils
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ldmarket-diet-nutrients
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.weak-citations-herbs-foods
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:74e21e8aedafe16af1c5c699b0079aaea3d921f1f2f239e39eade98568186b13', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ldmarket-diet-foods
+  grounds:
+  - rel: qualifies
+    target: memory:pub-banchenko-market.weak-citations-herbs-foods
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:74e21e8aedafe16af1c5c699b0079aaea3d921f1f2f239e39eade98568186b13', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-ldmarket-entertainment-layer
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ldmarket-published-aug-2023
+  grounds:
+  - rel: relies_on
+    target: memory:pub-banchenko-market.published-2023-08
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0b00a9130978840423f80c40929c9d350c9414b1897bccbdae58013698951726', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-geneticfood-bfs-2018-concept
+  grounds:
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: BFS copyright record linked.'
+  - rel: relies_on
+    target: memory:us-copyrights.four-registrations
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7fe2baa6396cab61ca1e3704a07c3000196b2cffbe447f950699cfbeec252fbf', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: 2018 BFS copyright registration.'
+- id: f-mp-insomnia-serotonin-melatonin-chain
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-lucid-hypothesis-viii-daylight-red-serotonin
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:04f1e8343a04ad9152fc2f0d0f907398778bb9d3f67030fa5045fd020f4009d4', ru: 'h1:f23bba0fe818136c6cae7432ffa0eaf4b7766ac1b0a3fbe96862bc9bc5367586'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: daylight then red light drives serotonin-melatonin.'
+- id: f-mp-insomnia-red-lamps-in-research
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-griv-algorithm-components-and-stability
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:4fad4eb9b0d5cbb58677e4827a6d1df942c6000e21306c33a5883b9f75644d18', ru: 'h1:a1ff9667a34340973caceb26e25eb32267d68f02933a6f2c38cd65e602e3118c'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: red lamps used in their research.'
+- id: f-pm-asrp-gfs-theta-network-h-8151-presented
+  grounds:
+  - rel: announces
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:theta-hackathon-berlin.gfs-presented-2025-09-11
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c1fe2a60ff38ead8af8c7c3f5db18429449d7da2b28418185b30149d59b689dc', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: GFS presented at the event.'
+  - rel: relies_on
+    target: memory:asrp-tech.events-page-gfs-hackathon-demonstration
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a7a130cbf2021f61dcd7b029df1d58cc21cb816269d14ed7f47f5c876a3fd791', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: GFS presented at the event.'
+- id: f-pm-awakening-art-through-lu-ad52-founder
+  grounds:
+  - rel: relies_on
+    target: memory:denis-banchenko.role-founder-ceo
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:35ced5a50e041f9f6beb76f109538f0c565161d54b9c9b4058abe13927072bb3', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: founder and head of ASRP.'
+- id: f-pm-building-ai-agent-infras-ec70-author-role
+  grounds:
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: co-founder and CTO of ASRP; not enthusiast.'
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a0a79bbe7f2cddbd493a420ec44a54120e3208d3f0ff9293d6105dd8ec9936', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: author''s self-introduction as co-founder and CTO.'
+- id: f-pm-docling-in-working-with-abb2-project
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.docling-asrp-science
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4d7edb808620efe46cadfd44cd2ca792ab10c1204f1c136801705cf514e28bc9', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: building new-generation journal ASRP.science; not challenges.'
+- id: f-ed-econ-group-description
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p5-bci-review-self-independent-group
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:305210e0f3f50f08c7893cdc63e4dc7eab690b7c692bbaa26b549da4c939ecb8', ru: 'h1:b458f3650f43700104c51c2cf2b5c56306917de38585a6d9bd118171e0768cc6'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: independent research group under that name; not international.'
+- id: f-ed-econ-discovered-direction
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:banchenko-market.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e4ff79b52a2bea9e6387f30023c95701daba2309750be36f670375890f9bd106', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: market-of-dreams concept proposed in article; not priority.'
+- id: f-ed-econ-publication-attempts
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.published-2023-08
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0b00a9130978840423f80c40929c9d350c9414b1897bccbdae58013698951726', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-ld-definition
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-lucid-definition-aware-asleep
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:904dfd7f663f77c8249a5a2e883136e1b4f5a325b77813964d005d4b5e4c1504', ru: 'h1:663031e709bbce0d054c517f8595495e9c47c4137cad60f223caae414d687632'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: dreamer knows they are asleep; not control, EEG.'
+- id: f-ed-econ-ld-market-exists
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: qualifies
+    target: memory:banchenko-market.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e4ff79b52a2bea9e6387f30023c95701daba2309750be36f670375890f9bd106', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-market-paper
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.published-2023-08
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0b00a9130978840423f80c40929c9d350c9414b1897bccbdae58013698951726', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-nft-proposal-not-deployed
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:7a66645e7e192251a406baa0319e1feb8cfc5bfaee835e4b5c07d516ad2d0221', ru: 'h1:437c546ce12fe59a1062c52557f036f74728a0a74d7c4300bcd945ce2fd8dd1e'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-paper-two-in-one
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-nft-topic-business-model
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:97398f7590236ed45c3b00b9043fbbd645c872410a577c817daa4590b104b037', ru: 'h1:9aad48b7c4fe84a71445c44ebf28e9c9f4a669fbee2d33d2429b43a47103c928'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-market-scope
+  grounds:
+  - rel: relies_on
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: pillows, tea, induction devices; not beds or 25 years.'
+- id: f-ed-econ-cocoa-stock-rise
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p3-forecasting-cocoa-anecdote
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:e9946ee95323939be700f1decbb80ac01cb400f4882d3a4b208c91445cd92ebe', ru: 'h1:41e250f1f36b322fe81d488e70919d03280be60e8d7df3950ef560616b9c8858'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: cocoa company shares and futures rose; not 90%.'
+  - rel: announces
+    target: memory:pub-banchenko-market.published-2023-08
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0b00a9130978840423f80c40929c9d350c9414b1897bccbdae58013698951726', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-grivtsova-collab
+  grounds:
+  - rel: announces
+    target: memory:pub-grivtsova-stress.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:484d28ee4d1c1e789250dac5348908092219f11e7099526b11d166734e98a9f1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:strategy-medical-center.partner-collaborations-page
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:57a59faee83b484ada2aacd727948115622b54ff35287c3bb6ef85960fb2c26a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: cooperation with the Strategy stress centre.'
+- id: f-ed-econ-stress-changes-induction
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-griv-stress-high-beta-impedes-ld
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:5ce27c8691e4ab341c9a94cb51753460b22446903c895e0218bcdc17622f01b1', ru: 'h1:d63e2387666b01c63258cb6c54749ae030f611f9ceb83af8ff8ea906b6f214d9'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: stress impedes induction; not sleep quality.'
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-griv-stress-correction-precedes-lucid-dream-research
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:affcb044545e9cd717e3c211873a6a47cb4adbfbe840d87c2bf24fae50f9333f', ru: 'h1:2a608ff428130feb0dd7a08bdcb053bb77a92b3b23e0ebe647d1e4272d69b7a5'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: stress state matters for lucid-dream research.'
+- id: f-ed-econ-dream-content-rebuilt
+  grounds:
+  - rel: cites
+    target: memory:public-claims.stress-dream-restructuring-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b7d9ff03393859935fad508b4e390ec318ef7476b3c6f670743bac89c2d80b81', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-grivtsova-stress.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:484d28ee4d1c1e789250dac5348908092219f11e7099526b11d166734e98a9f1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-banchenko-algorithm-paper
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-ed-econ-budanova-review
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-herbs-teas
+  grounds:
+  - rel: qualifies
+    target: memory:pub-banchenko-market.weak-citations-herbs-foods
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:74e21e8aedafe16af1c5c699b0079aaea3d921f1f2f239e39eade98568186b13', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-ed-econ-cocoa-hypothesis-confirmed
+  grounds:
+  - rel: qualifies
+    target: research-hub:f-p2-lucid-stress-lucid-conclusion-theobromine-partially-proven
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:74712b0a46a3e1cd9b96d0da0b21d8606629e326b74f741010c2a07bec973975', ru: 'h1:ec4bdeb4a8839af4a7cf9c9816cc7debfa31143efeec06844b8d41a55c689a15'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.twelve-hypotheses-none-measured
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:dd3a72ec72e624b44cd550e7b48b5aefc6e48b3744ed5203a2980657444b2abb', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-nutrients-diet
+  grounds:
+  - rel: qualifies
+    target: memory:pub-banchenko-market.weak-citations-herbs-foods
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:74e21e8aedafe16af1c5c699b0079aaea3d921f1f2f239e39eade98568186b13', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-ed-econ-body-food-system
+  grounds:
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Body Food System exists as registered work; not method.'
+- id: f-ed-econ-sync-partial
+  grounds:
+  - rel: cites
+    target: memory:public-claims.seven-person-sync-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b911193c87695618aaddc666548c87c8e12670bbaebdf097639cbabacdc73b68', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.tag-meme-table
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e03342728ac807f3621ef78f2a3895338696c024a66b4f16afcdbd88034d68c5', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-ai-common-elements
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-analysis-pipeline
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:f9864bb1614d7662ef2e0da3e75570f81d1bf0201d78d3eadbac345e1e70bcfc', ru: 'h1:1a4176902cc9620d4bc0018b6044068d433b876db134ec34dd7341dc0a5dd4e1'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:kapustin-dream-match-search.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d7ea136542fdb0267d29131829faf046d0473cde0afae61ac20e2640a893a87', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Kapustin AI dream-matching model exists; not finding.'
+- id: f-ed-econ-blokhin-cube-dual-use
+  grounds:
+  - rel: cites
+    target: memory:press-2024-06-10-economy-of-dreams.dual-use-and-personal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2fcc1df3d87cffad5ac3c125073cc15778fc364764aaeacb8df73064e1b3231a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: memory:asrp-media-interview-2023-blokhin.not-dual-use
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b542bfa2faa389d8045bc150c938ec52d914c682556d521ec53057378f4f0a18', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ed-econ-army-collection-2019
+  grounds:
+  - rel: cites
+    target: memory:press-2024-06-10-economy-of-dreams.dual-use-and-personal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2fcc1df3d87cffad5ac3c125073cc15778fc364764aaeacb8df73064e1b3231a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:school-essays-magic-worldview-2020-2023.psychokinesis-2021
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e7896d9f73288b53efe433b8eebd536f493d2195bb6b03d87eb03fefeb5e5fc', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: a 2019 Army Collection article exists; not its title.'
+- id: f-pm-frequent-interior-design-2943-attribution
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-pm-frequent-interior-design-2943-red-lamps
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-griv-algorithm-components-and-stability
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:4fad4eb9b0d5cbb58677e4827a6d1df942c6000e21306c33a5883b9f75644d18', ru: 'h1:a1ff9667a34340973caceb26e25eb32267d68f02933a6f2c38cd65e602e3118c'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: red lamps are part of routine; not biorhythm effect.'
+  - rel: relies_on
+    target: memory:pub-lucid-dreaming-induction.routine-components
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d92e1da5933686ceab559f21d15e5297e3805cf55ef59f20eb46d72ac5399ca7', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: red light before sleep in routine; not biorhythms.'
+- id: f-tp-pet-byline
+  grounds:
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: Kapustin is CTO of ASRP.'
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-karkotis.asrp-self-name
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:75393246c0871d6903ca1ab39d6affed1ae88fa488ec6114cc37add67106a050', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: double expansion of ASRP name.'
+- id: f-tp-pet-study-title
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tp-pet-origin-pet
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tp-pet-founders-aim
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tp-pet-hypothesis-memes
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-hypotheses-h1-h2
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:1ea44e77748127fc833ca25df4a7ec47d8dff074f8df2ae7bab7751261659113', ru: 'h1:2bbe4335a9a0996bf34b032bdba149b969922da983a48a9f47deaf1c06ae7097'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tp-pet-model-built
+  grounds:
+  - rel: relies_on
+    target: memory:kapustin-dream-match-search.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d7ea136542fdb0267d29131829faf046d0473cde0afae61ac20e2640a893a87', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Kapustin AI dream-matching model exists.'
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-analysis-pipeline
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:f9864bb1614d7662ef2e0da3e75570f81d1bf0201d78d3eadbac345e1e70bcfc', ru: 'h1:1a4176902cc9620d4bc0018b6044068d433b876db134ec34dd7341dc0a5dd4e1'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.model-limits-stated
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tp-pet-hypothesis-one
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-hypotheses-h1-h2
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:1ea44e77748127fc833ca25df4a7ec47d8dff074f8df2ae7bab7751261659113', ru: 'h1:2bbe4335a9a0996bf34b032bdba149b969922da983a48a9f47deaf1c06ae7097'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tp-pet-hypothesis-two
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-hypotheses-h1-h2
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:1ea44e77748127fc833ca25df4a7ec47d8dff074f8df2ae7bab7751261659113', ru: 'h1:2bbe4335a9a0996bf34b032bdba149b969922da983a48a9f47deaf1c06ae7097'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tp-pet-method
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-intervention-protocol
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:5eb8f7d1f5f342a2778bc6945318f0c3062ec384d99b6916cc5347c4311b2821', ru: 'h1:ecd120d6b432526533207f5932ac8f721587014ef917f896d423141e6cf9c5d3'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: synchronous actions applied; not daily analysis.'
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tp-pet-result-one
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.tag-meme-table
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e03342728ac807f3621ef78f2a3895338696c024a66b4f16afcdbd88034d68c5', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: memory:pub-dream-synchronisation.own-alternative-explanation
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:46cf2dd76448ad091c15168149a0f1dabe761625ed052a45f1cde1afc7d53db2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tp-pet-result-accuracy
+  grounds:
+  - rel: qualifies
+    target: memory:pub-dream-synchronisation.model-limits-stated
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: model accuracy increase only.'
+- id: f-tp-pet-result-ai-recognises
+  grounds:
+  - rel: qualifies
+    target: research-hub:f-p1-dream-sync-nft-model-detects-objects
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:66ea002e0f28b757ba885938b854773d11e40b9ced3cdeabf430fe0e14d36318', ru: 'h1:0ae62db6b82bc2c7dd07d292ab752ee41bddc6611028afbdd6a4adb6fb225a21'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.model-limits-stated
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tp-pet-conclusion-discovery
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-invest-fail-vision-doc-registered
+  grounds:
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: registration as US Copyright Office record.'
+  - rel: relies_on
+    target: memory:us-copyrights.not-a-patent
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:64b53a0b2c88c1cccf62fd65a09850c42d33b8f4418af47a06a6f3679419ae5f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: registration is copyright, not patent.'
+- id: f-pm-how-ai-helps-study-lucid-825d-model
+  grounds:
+  - rel: relies_on
+    target: memory:kapustin-dream-match-search.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d7ea136542fdb0267d29131829faf046d0473cde0afae61ac20e2640a893a87', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: ASRP AI dream-matching model exists; not uniqueness.'
+- id: f-ai-dream-model-model-presented
+  grounds:
+  - rel: relies_on
+    target: memory:kapustin-dream-match-search.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d7ea136542fdb0267d29131829faf046d0473cde0afae61ac20e2640a893a87', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: ASRP AI dream-matching model exists; not uniqueness.'
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-analysis-pipeline
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:f9864bb1614d7662ef2e0da3e75570f81d1bf0201d78d3eadbac345e1e70bcfc', ru: 'h1:1a4176902cc9620d4bc0018b6044068d433b876db134ec34dd7341dc0a5dd4e1'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ai-dream-model-ecosystem-based-on-study
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-ai-dream-model-market-study
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-ai-dream-model-market-blockchain-benefits
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-ai-dream-model-byline
+  grounds:
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Kapustin is CTO of ASRP; not AI department.'
+- id: f-pm-how-lucid-dream-research-9109-definition
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-lucid-definition-aware-asleep
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:904dfd7f663f77c8249a5a2e883136e1b4f5a325b77813964d005d4b5e4c1504', ru: 'h1:663031e709bbce0d054c517f8595495e9c47c4137cad60f223caae414d687632'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: dreamer knows they are dreaming; not control.'
+- id: f-pm-how-to-arrange-a-veranda-e65c-red-light
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.twelve-hypotheses-none-measured
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:dd3a72ec72e624b44cd550e7b48b5aefc6e48b3744ed5203a2980657444b2abb', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-red-light-melatonin-pineal
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:6ecb408c8bf9cb179a579a6dcf9199eaa23d7681fa81536bcf2397d00714f9e1', ru: 'h1:6799e9e31a6fc337299453de7b559cc3b1e09d4f3340971faf3e733ea02dff86'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-pm-how-to-integrate-google-1074-author-role
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a0a79bbe7f2cddbd493a420ec44a54120e3208d3f0ff9293d6105dd8ec9936', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: developer, co-founder and technical director; not ten years.'
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: co-founder and CTO of ASRP.'
+- id: f-ld-learn-pfc-awakens
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p4-gms-gfs-prefrontal-activation-lucid
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:a925f7f9dd086fe98844ae317a9b9ceee319726702f97ca33767b9f0c3ffb5e3', ru: 'h1:103c4cef8ec5ac72725f1b9a512890838b08751f3a7305e8a654adcafc0eee13'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: prefrontal activation underlies awareness in dreams.'
+  - rel: relies_on
+    target: research-hub:f-p4-gms-gfs-prefrontal-limbic-interaction
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:0cea4a4ef22e4b07991544d3ef200b87b40d00a869d1542a1b9c0211af8acd85', ru: 'h1:ff4a4daa8409e76199421fb18f9a8f359aeca39af52e0040a2b72977f6847302'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: prefrontal cortex lets dreamer become aware.'
+- id: f-ld-learn-blokhina-reality-checks
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p4-gms-gfs-induction-techniques
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:604e1d45aaa2a822e1a8b462e55e163867ada7580f0f0c0b9cb47fa73462dae2', ru: 'h1:ab4322ffbbf78e5eeb0391750e68a6734bee74474e55387fb0c8e968214c0967'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: reality testing as induction technique; not cues.'
+- id: f-pm-how-to-run-llms-locally-b3d7-role
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a0a79bbe7f2cddbd493a420ec44a54120e3208d3f0ff9293d6105dd8ec9936', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: introduces himself as co-founder and CTO.'
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: co-founder and CTO of ASRP; not decade.'
+- id: f-pm-how-to-run-llms-locally-aba2-role
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a0a79bbe7f2cddbd493a420ec44a54120e3208d3f0ff9293d6105dd8ec9936', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: introduces himself as co-founder and CTO.'
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: co-founder and CTO of ASRP; not infrastructure.'
+- id: f-keys-aif-learn-skills-in-ld
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.motor-learning
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:40d63b7d7673ef9a9f012dfcce2f690b919780aa8c4e9d70f8cb44d07a55e51e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: motor skills can improve in lucid dreams; not languages.'
+- id: f-keys-aif-military-use-unofficial
+  grounds:
+  - rel: qualifies
+    target: memory:pub-banchenko-market.investment-and-military-wording
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0748d6f44cb047158be3e246129dcec95f5fe8ad69b352a9df73a6aad00bdb39', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-keys-aif-dorokhov-lab-answers-questions
+  grounds:
+  - rel: relies_on
+    target: memory:ref-konkoly-2021-dream-dialogue.finding
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4317e97fe2a699ad2c682ff480da83a50761a4fdd81b398a84f3c1c5f4eba642', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: lucid dreamers perceive questions and answer them.'
+- id: f-pm-lucid-dreaming-induction-c232-method
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:banchenko-algorithm.first-appearance
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ab4df46d015841598bd5cc0bbf6131a9739263908097fcfb53fee260f8a875db', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: Banchenko induction method exists.'
+- id: f-pm-my-ai-blockchain-berlin-52a9-meaning
+  grounds:
+  - rel: announces
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:theta-hackathon-berlin.gfs-presented-2025-09-11
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c1fe2a60ff38ead8af8c7c3f5db18429449d7da2b28418185b30149d59b689dc', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: ASRP showed GFS at the hackathon.'
+- id: f-pm-my-first-ai-blockchain-h-fcbf-gfs
+  grounds:
+  - rel: announces
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: research-hub:f-p3-forecasting-method-matching
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:b4df8857d078f9bfb57a8dbbb0ecdb4afcecdbe17335e981106c243f9cae3267', ru: 'h1:ce7a02d915eaa6861de9b699df330a6b3e31e1c23c328167b3c7105627fd444f'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-pm-my-personal-exam-how-i-b-1a86-role
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.adk-agent-course
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a3f3915ab3282e3c5277fd0510cb945453ca0e32b313e237c7afc96806dfed', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: ASRP develops educational EdTech projects.'
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Kapustin is CTO; not years.'
+- id: f-pm-overcoming-social-jetlag-f296-sleep-active
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p3-forecasting-claim-brain-processes-day-info
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:9d9eb89f4b78b5cfb4a7954563a8b77b6bcc7f65954d27ccc7710f767ba61458', ru: 'h1:f0d3e63216a3c1cedda9b8f353e8680993e5b62267ef6d3c63f27cc1caf791fa'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: brain actively processes information during sleep.'
+  - rel: announces
+    target: memory:pub-forecasting-banchenko-technology.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc73b5c89975a6242423ee63fa08321660077812520b1a725d51b4ab3ec9da3f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-pm-psychokinetic-banchenko-eff0-conclusion
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-conclusion-diet-routine-sleep
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:5d5446ebbeca4412c09f9ae69f09ed24ea2bc9b8fe5f0e142669b0b1fda1c472', ru: 'h1:a332d62439433223bf8259b9c2b12a45bb811a939ebca3d45b39fb99408d7e2b'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:pub-lucid-dreaming-induction.routine-components
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d92e1da5933686ceab559f21d15e5297e3805cf55ef59f20eb46d72ac5399ca7', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: sugar-free diet and daily schedule; not sleep effect.'
+- id: f-pm-psychokinetic-banchenko-eff0-algorithm
+  grounds:
+  - rel: relies_on
+    target: memory:pub-lucid-dreaming-induction.routine-components
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d92e1da5933686ceab559f21d15e5297e3805cf55ef59f20eb46d72ac5399ca7', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: spirulina, cocoa, no sugar, schedule; not effect.'
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-conclusion-diet-routine-sleep
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:5d5446ebbeca4412c09f9ae69f09ed24ea2bc9b8fe5f0e142669b0b1fda1c472', ru: 'h1:a332d62439433223bf8259b9c2b12a45bb811a939ebca3d45b39fb99408d7e2b'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-pm-research-on-methods-of-i-5ea3-aim
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-rfl-b-role
+  grounds:
+  - rel: relies_on
+    target: memory:denis-banchenko.role-founder-ceo
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:35ced5a50e041f9f6beb76f109538f0c565161d54b9c9b4058abe13927072bb3', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: Banchenko is CEO and founder of ASRP.'
+- id: f-rfl-b-algorithm
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-rfl-b-dream-sync
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:mnemonic-dream-synchronization.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7650662db3bf649e835162b7192ff87f6931096b9d6e491528f5aa680bf1775f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Banchenko dream synchronisation method exists; not case date.'
+- id: f-rfl-b-algorithm-r1
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-rfl-b-dream-sync-r1
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:mnemonic-dream-synchronization.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7650662db3bf649e835162b7192ff87f6931096b9d6e491528f5aa680bf1775f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: ASRP works on dream synchronisation.'
+- id: f-rfl-b-dream-sync-r3
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tnh-author-kapustin
+  grounds:
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Kapustin is CTO of ASRP.'
+- id: f-tnh-bernadotte-title
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-you-have-match-interview-2024.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fc02174fa7efae5005bb466ecf3302152fb974a009357a21894eb3cf4b8d21ee', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: leads Rebis and NeuroSputnik; not academic posts.'
+- id: f-tnh-banchenko-bio
+  grounds:
+  - rel: relies_on
+    target: memory:denis-banchenko.role-founder-ceo
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:35ced5a50e041f9f6beb76f109538f0c565161d54b9c9b4058abe13927072bb3', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: founder and head of ASRP.'
+- id: f-tnh-asrp-tool
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media-you-have-match-interview-2024.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fc02174fa7efae5005bb466ecf3302152fb974a009357a21894eb3cf4b8d21ee', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tnh-inspired-interview
+  grounds:
+  - rel: derived_from
+    target: memory:asrp-media-you-have-match-interview-2024.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fc02174fa7efae5005bb466ecf3302152fb974a009357a21894eb3cf4b8d21ee', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tnh-sync-basis
+  grounds:
+  - rel: derived_from
+    target: memory:asrp-media-you-have-match-interview-2024.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fc02174fa7efae5005bb466ecf3302152fb974a009357a21894eb3cf4b8d21ee', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tnh-b-onboarding-cost
+  grounds:
+  - rel: derived_from
+    target: memory:asrp-media-you-have-match-interview-2024.onboarding-cost
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2d13a718a9ca75822937ff85be66fc1b457e20c94bea02fd11c62576d2a00047', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tnh-birezka
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-you-have-match-interview-2024.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fc02174fa7efae5005bb466ecf3302152fb974a009357a21894eb3cf4b8d21ee', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: neurointerface team-compatibility game; not interview replacement.'
+- id: f-tnh-gms-paper
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tnh-integration-step
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tnh-banchenko-bio-r1
+  grounds:
+  - rel: relies_on
+    target: memory:denis-banchenko.role-founder-ceo
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:35ced5a50e041f9f6beb76f109538f0c565161d54b9c9b4058abe13927072bb3', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: founder and head of ASRP.'
+- id: f-tnh-inspired-r1
+  grounds:
+  - rel: derived_from
+    target: memory:asrp-media-you-have-match-interview-2024.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fc02174fa7efae5005bb466ecf3302152fb974a009357a21894eb3cf4b8d21ee', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tnh-inspired-r2
+  grounds:
+  - rel: cites
+    target: memory:asrp-media-you-have-match-interview-2024.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fc02174fa7efae5005bb466ecf3302152fb974a009357a21894eb3cf4b8d21ee', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tnh-onboarding-r1
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-you-have-match-interview-2024.onboarding-cost
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2d13a718a9ca75822937ff85be66fc1b457e20c94bea02fd11c62576d2a00047', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tnh-onboarding-r2
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-you-have-match-interview-2024.onboarding-cost
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2d13a718a9ca75822937ff85be66fc1b457e20c94bea02fd11c62576d2a00047', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: hiring-mistake cost motivates her compatibility tool.'
+- id: f-tnh-birezka-r1
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-you-have-match-interview-2024.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fc02174fa7efae5005bb466ecf3302152fb974a009357a21894eb3cf4b8d21ee', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: neurointerface tool for team compatibility; founder of Rebis.'
+- id: f-tnh-game-room-r2
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-you-have-match-interview-2024.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fc02174fa7efae5005bb466ecf3302152fb974a009357a21894eb3cf4b8d21ee', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: team-compatibility tool is a neurointerface game.'
+- id: f-tnh-gms-paper-r1
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tnh-gms-paper-r2
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: research-hub:f-p4-gms-gfs-state-exchange-flow
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:0e11b97825d67a8b3444ef7fc9e7bec98b1f07c063ccc2a0e51565d6716589cf', ru: 'h1:666dc755271246632b8839b11e872bac0d29af1147b88ab97a7ab94c5900aefe'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: storing and handling cognitive entries in GMS database.'
+- id: f-tnh-gms-paper-r3
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tpp-b-role
+  grounds:
+  - rel: relies_on
+    target: memory:denis-banchenko.role-founder-ceo
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:35ced5a50e041f9f6beb76f109538f0c565161d54b9c9b4058abe13927072bb3', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: Banchenko is CEO of ASRP.'
+- id: f-tpp-b-aims
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:asrp.three-cores
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:78c36b4934aa46eba49135e1891e1328a3feeb893257dbad29a9f4605f4ab00c', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: dream synchronisation, lucid dreams and predictive dreams as research lines.'
+- id: f-tpp-b-pineal-autopsy
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-lucid-fluoride-calcification-ubiquitous
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:d7f73132c1be68795ecc7b9f39535e7ecef2aa3b26e558e896fa087103ec2875', ru: 'h1:9d5ebe3de31bd9dc8d2c054af5c5fd1d570df072437fdb3462b30fabc1c95e23'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: near-universal pineal calcification only.'
+- id: f-tpp-b-hypothesis-memes
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tpp-b-three-tech
+  grounds:
+  - rel: relies_on
+    target: memory:mnemonic-dream-synchronization.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7650662db3bf649e835162b7192ff87f6931096b9d6e491528f5aa680bf1775f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the mnemonic dream-synchronisation method.'
+  - rel: relies_on
+    target: memory:blokhin-dreaming-cell.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cdbb8326d66e02e78f410f195eae32dda05420e6ae65b607a55819ea11fe8739', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the Blokhin dreaming-cell concept.'
+  - rel: relies_on
+    target: memory:kapustin-dream-match-search.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d7ea136542fdb0267d29131829faf046d0473cde0afae61ac20e2640a893a87', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the Kapustin AI dream-matching model.'
+- id: f-tpp-b-roles-of-tech
+  grounds:
+  - rel: relies_on
+    target: memory:kapustin-dream-match-search.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d7ea136542fdb0267d29131829faf046d0473cde0afae61ac20e2640a893a87', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: AI search for matches between dreams.'
+  - rel: relies_on
+    target: memory:mnemonic-dream-synchronization.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7650662db3bf649e835162b7192ff87f6931096b9d6e491528f5aa680bf1775f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: mnemonic method tunes dreams.'
+- id: f-tpp-b-hyp1
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-hypotheses-h1-h2
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:1ea44e77748127fc833ca25df4a7ec47d8dff074f8df2ae7bab7751261659113', ru: 'h1:2bbe4335a9a0996bf34b032bdba149b969922da983a48a9f47deaf1c06ae7097'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tpp-b-hyp2
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-hypotheses-h1-h2
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:1ea44e77748127fc833ca25df4a7ec47d8dff074f8df2ae7bab7751261659113', ru: 'h1:2bbe4335a9a0996bf34b032bdba149b969922da983a48a9f47deaf1c06ae7097'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tpp-b-result1
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-conclusion-sync-affects-content
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:3d7a44aae43272bc4e14971fa1b4f3ade4a96693f04195569d5213dfa5549ebc', ru: 'h1:a8533656d9892cd31f69edea31eed4552067e8c99c27c2885fcc8c43bde8181d'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: synchronisation and lucid dreams.'
+  - rel: qualifies
+    target: memory:pub-dream-synchronisation.own-alternative-explanation
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:46cf2dd76448ad091c15168149a0f1dabe761625ed052a45f1cde1afc7d53db2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tpp-b-result2
+  grounds:
+  - rel: qualifies
+    target: memory:pub-dream-synchronisation.model-limits-stated
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: accuracy increase; not recognition or correlation.'
+- id: f-tpp-b-aims-r2
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tpp-b-pineal-r1
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-lucid-fluoride-calcification-ubiquitous
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:d7f73132c1be68795ecc7b9f39535e7ecef2aa3b26e558e896fa087103ec2875', ru: 'h1:9d5ebe3de31bd9dc8d2c054af5c5fd1d570df072437fdb3462b30fabc1c95e23'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: near-universal pineal calcification only.'
+- id: f-tpp-b-pineal-r3
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-lucid-breathing-pineal-dmt
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:389cd878c485af65e00e12eaa6f5d0b480bd7d84cd693b9384926b556933708b', ru: 'h1:c229bf5a9393077f1c9c062b47f0f6dd8103bf34786e6cdc878244eaa2f84c4a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: pineal gland linked to endogenous DMT.'
+- id: f-tpp-b-memes-r1
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tpp-b-three-r1
+  grounds:
+  - rel: relies_on
+    target: memory:mnemonic-dream-synchronization.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7650662db3bf649e835162b7192ff87f6931096b9d6e491528f5aa680bf1775f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the mnemonic dream-synchronisation method.'
+  - rel: relies_on
+    target: memory:blokhin-dreaming-cell.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cdbb8326d66e02e78f410f195eae32dda05420e6ae65b607a55819ea11fe8739', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the Blokhin dreaming-cell concept.'
+  - rel: relies_on
+    target: memory:kapustin-dream-match-search.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d7ea136542fdb0267d29131829faf046d0473cde0afae61ac20e2640a893a87', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the Kapustin AI dream-matching model.'
+- id: f-tpp-b-roles-r2
+  grounds:
+  - rel: relies_on
+    target: memory:kapustin-dream-match-search.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d7ea136542fdb0267d29131829faf046d0473cde0afae61ac20e2640a893a87', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: AI search for matches between dreams.'
+  - rel: relies_on
+    target: memory:mnemonic-dream-synchronization.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7650662db3bf649e835162b7192ff87f6931096b9d6e491528f5aa680bf1775f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: mnemonic method tunes dreams.'
+- id: f-tpp-b-hyp1-r1
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-hypotheses-h1-h2
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:1ea44e77748127fc833ca25df4a7ec47d8dff074f8df2ae7bab7751261659113', ru: 'h1:2bbe4335a9a0996bf34b032bdba149b969922da983a48a9f47deaf1c06ae7097'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tpp-b-hyp2-r1
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-hypotheses-h1-h2
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:1ea44e77748127fc833ca25df4a7ec47d8dff074f8df2ae7bab7751261659113', ru: 'h1:2bbe4335a9a0996bf34b032bdba149b969922da983a48a9f47deaf1c06ae7097'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tpp-b-hyp2-r2
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-hypotheses-h1-h2
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:1ea44e77748127fc833ca25df4a7ec47d8dff074f8df2ae7bab7751261659113', ru: 'h1:2bbe4335a9a0996bf34b032bdba149b969922da983a48a9f47deaf1c06ae7097'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tpp-b-res1-r1
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-intervention-protocol
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:5eb8f7d1f5f342a2778bc6945318f0c3062ec384d99b6916cc5347c4311b2821', ru: 'h1:ecd120d6b432526533207f5932ac8f721587014ef917f896d423141e6cf9c5d3'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: participants performed synchronous actions.'
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tpp-b-res1-r2
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: synchronisation and lucid dreams.'
+  - rel: qualifies
+    target: memory:pub-dream-synchronisation.own-alternative-explanation
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:46cf2dd76448ad091c15168149a0f1dabe761625ed052a45f1cde1afc7d53db2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tpp-b-res2-r1
+  grounds:
+  - rel: qualifies
+    target: memory:pub-dream-synchronisation.model-limits-stated
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: model accuracy increase only.'
+- id: f-tpp-b-res2-r2
+  grounds:
+  - rel: qualifies
+    target: research-hub:f-p1-dream-sync-nft-model-detects-objects
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:66ea002e0f28b757ba885938b854773d11e40b9ced3cdeabf430fe0e14d36318', ru: 'h1:0ae62db6b82bc2c7dd07d292ab752ee41bddc6611028afbdd6a4adb6fb225a21'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.model-limits-stated
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:730ecdad660ba67ca3d57bae4aef34dffeb53c91450e530a000d09d0e4829ffa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-author
+  grounds:
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: Kapustin is CTO of ASRP.'
+- id: f-tvl-inspired
+  grounds:
+  - rel: derived_from
+    target: memory:asrp-media-interview-2023-erlacher.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6063351950a9b569b00c121c27e94c33bee0c957be5c853373f198df6bf8cd6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-ld-def
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-lucid-definition-aware-asleep
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:904dfd7f663f77c8249a5a2e883136e1b4f5a325b77813964d005d4b5e4c1504', ru: 'h1:663031e709bbce0d054c517f8595495e9c47c4137cad60f223caae414d687632'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: lucid dreamer knows they are asleep.'
+- id: f-tvl-finger-tapping
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.motor-learning
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:40d63b7d7673ef9a9f012dfcce2f690b919780aa8c4e9d70f8cb44d07a55e51e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tvl-athlete-surveys
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.motor-learning
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:40d63b7d7673ef9a9f012dfcce2f690b919780aa8c4e9d70f8cb44d07a55e51e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tvl-athlete-interviews
+  grounds:
+  - rel: derived_from
+    target: memory:asrp-media-interview-2023-erlacher.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6063351950a9b569b00c121c27e94c33bee0c957be5c853373f198df6bf8cd6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-no-universal-method
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.no-perfect-device
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d63cf9298c256ca26b3f63a5aff71067e05b7a61251e92eaec4d4fef11de035', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-e-stability
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.no-perfect-device
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d63cf9298c256ca26b3f63a5aff71067e05b7a61251e92eaec4d4fef11de035', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-e-vr-easier
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.no-perfect-device
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d63cf9298c256ca26b3f63a5aff71067e05b7a61251e92eaec4d4fef11de035', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: doing it in VR is much easier.'
+- id: f-tvl-algorithm
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:public-claims.induction-leading-method-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:bbd1d93c42899f146991b8de0cdc37ef7abadb9915835993a074c8c363c4c569', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tvl-problem-solved
+  grounds:
+  - rel: cites
+    target: memory:public-claims.induction-leading-method-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:bbd1d93c42899f146991b8de0cdc37ef7abadb9915835993a074c8c363c4c569', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: qualifies
+    target: memory:ref-stumbrys-2012-induction-review.finding
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d5605cba86eaa9f4ecc43236ff9d1fc0cad6843d6c684e589820b19a4bdd22ad', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-inspired-r1
+  grounds:
+  - rel: derived_from
+    target: memory:asrp-media-interview-2023-erlacher.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6063351950a9b569b00c121c27e94c33bee0c957be5c853373f198df6bf8cd6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-inspired-r2
+  grounds:
+  - rel: derived_from
+    target: memory:asrp-media-interview-2023-erlacher.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6063351950a9b569b00c121c27e94c33bee0c957be5c853373f198df6bf8cd6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-finger-r1
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.motor-learning
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:40d63b7d7673ef9a9f012dfcce2f690b919780aa8c4e9d70f8cb44d07a55e51e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: studies on lucid-dream practice and motor learning.'
+- id: f-tvl-finger-r2
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.motor-learning
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:40d63b7d7673ef9a9f012dfcce2f690b919780aa8c4e9d70f8cb44d07a55e51e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tvl-surveys-r1
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.motor-learning
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:40d63b7d7673ef9a9f012dfcce2f690b919780aa8c4e9d70f8cb44d07a55e51e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: athlete surveys on lucid dreaming.'
+- id: f-tvl-surveys-r2
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.motor-learning
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:40d63b7d7673ef9a9f012dfcce2f690b919780aa8c4e9d70f8cb44d07a55e51e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tvl-surveys-r3
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.motor-learning
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:40d63b7d7673ef9a9f012dfcce2f690b919780aa8c4e9d70f8cb44d07a55e51e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tvl-interviews-r1
+  grounds:
+  - rel: derived_from
+    target: memory:asrp-media-interview-2023-erlacher.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6063351950a9b569b00c121c27e94c33bee0c957be5c853373f198df6bf8cd6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-interviews-r2
+  grounds:
+  - rel: derived_from
+    target: memory:asrp-media-interview-2023-erlacher.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6063351950a9b569b00c121c27e94c33bee0c957be5c853373f198df6bf8cd6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-stable-r1
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-interview-2023-erlacher.no-perfect-device
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3d63cf9298c256ca26b3f63a5aff71067e05b7a61251e92eaec4d4fef11de035', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-stable-r2
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:public-claims.induction-leading-method-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:bbd1d93c42899f146991b8de0cdc37ef7abadb9915835993a074c8c363c4c569', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-tvl-stable-r3
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:public-claims.induction-leading-method-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:bbd1d93c42899f146991b8de0cdc37ef7abadb9915835993a074c8c363c4c569', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-tvl-stable-r4
+  grounds:
+  - rel: cites
+    target: memory:public-claims.induction-leading-method-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:bbd1d93c42899f146991b8de0cdc37ef7abadb9915835993a074c8c363c4c569', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: qualifies
+    target: memory:ref-stumbrys-2012-induction-review.finding
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d5605cba86eaa9f4ecc43236ff9d1fc0cad6843d6c684e589820b19a4bdd22ad', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-pm-voice-ai-systems-powered-0275-author-role
+  grounds:
+  - rel: relies_on
+    target: memory:school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c6a0a79bbe7f2cddbd493a420ec44a54120e3208d3f0ff9293d6105dd8ec9936', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-mot-lead-methods
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: research-hub:f-p2-lucid-stress-lucid-hypothesis-x-xi-walking
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:7b916e5b0c064c44bc87c610b5b24bde5e1bcab4f60af105245141cfe12dafed', ru: 'h1:c845e925eb9e2b0098c24b4576f0edb5aabae74bc3f99ce7500f8eb3fecebb0d'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: about twenty years of lucid-dream experience.'
+- id: f-mot-dreams-recorded-by-devices
+  grounds:
+  - rel: cites
+    target: memory:ref-konkoly-2021-dream-dialogue.record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7b724d655227ae88f68d2f6b4b332e9b96e0a42f20aa3cf99850360f6855fbb7', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:ref-konkoly-2021-dream-dialogue.finding
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4317e97fe2a699ad2c682ff480da83a50761a4fdd81b398a84f3c1c5f4eba642', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: equipment records lucid-dream physiological signals.'
+- id: f-nrev-discovery-1981-book
+  grounds:
+  - rel: cites
+    target: memory:press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c644f77e4b7a1e7eb2b5f8e165fd2c008c311960642956e6de73fe2b125334ca', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:school-essays-magic-worldview-2020-2023.psychokinesis-2021
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e7896d9f73288b53efe433b8eebd536f493d2195bb6b03d87eb03fefeb5e5fc', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-nrev-telepathy-rabbits-1978-1984
+  grounds:
+  - rel: cites
+    target: memory:press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c644f77e4b7a1e7eb2b5f8e165fd2c008c311960642956e6de73fe2b125334ca', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:school-essays-magic-worldview-2020-2023.psychokinesis-2021
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e7896d9f73288b53efe433b8eebd536f493d2195bb6b03d87eb03fefeb5e5fc', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-nrev-rabbit-experiments-perov
+  grounds:
+  - rel: cites
+    target: memory:press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c644f77e4b7a1e7eb2b5f8e165fd2c008c311960642956e6de73fe2b125334ca', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-nrev-metacontact-article-2019
+  grounds:
+  - rel: relies_on
+    target: memory:school-essays-magic-worldview-2020-2023.psychokinesis-2021
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e7896d9f73288b53efe433b8eebd536f493d2195bb6b03d87eb03fefeb5e5fc', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: a 2019 Defence Ministry magazine article on this.'
+  - rel: cites
+    target: memory:press-2024-06-10-economy-of-dreams.dual-use-and-personal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2fcc1df3d87cffad5ac3c125073cc15778fc364764aaeacb8df73064e1b3231a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-nrev-personal-use-claim
+  grounds:
+  - rel: cites
+    target: memory:press-2024-06-10-economy-of-dreams.dual-use-and-personal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2fcc1df3d87cffad5ac3c125073cc15778fc364764aaeacb8df73064e1b3231a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-sync-dream-banchenko-hypothesis
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-biological-medium-claim
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:0ee9f3cd1cac4f62fb1e9c48cf85bffe3583d2575288a61ed5adf6f32e1675ad', ru: 'h1:226b4a60b5911f42b69871c56b938af056e793e6427f5f0d7d6b417c7d4ae1ad'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-cc-sync-dream-banchenko-hypothesis
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-biological-medium-claim
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:0ee9f3cd1cac4f62fb1e9c48cf85bffe3583d2575288a61ed5adf6f32e1675ad', ru: 'h1:226b4a60b5911f42b69871c56b938af056e793e6427f5f0d7d6b417c7d4ae1ad'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-sync-dream-joint-activity-hypothesis
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-hypotheses-h1-h2
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:1ea44e77748127fc833ca25df4a7ec47d8dff074f8df2ae7bab7751261659113', ru: 'h1:2bbe4335a9a0996bf34b032bdba149b969922da983a48a9f47deaf1c06ae7097'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-cc-sync-dream-joint-activity-hypothesis
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-hypotheses-h1-h2
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:1ea44e77748127fc833ca25df4a7ec47d8dff074f8df2ae7bab7751261659113', ru: 'h1:2bbe4335a9a0996bf34b032bdba149b969922da983a48a9f47deaf1c06ae7097'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-sync-dream-experiment-held
+  grounds:
+  - rel: relies_on
+    target: memory:banchenko-dream-research.dream-sync-experiment-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5086d7d449deaba839d516aeca7b2d3ac1721192354cb97845e1cbaf05db592', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-sync-dream-min-seven-people
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-hive-seven-minimum
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:b87e432ffdde3195421ff292ae48ff43afa81829f0935446ea66f895d6dd239a', ru: 'h1:d341c160a0e194ee248db0145233f0966533999ab5f619b089061db90193dba1'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-dreaming-cell-concept
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:f0f0ae87d80615a93ef9f82d3d6402d17768e195ddba5f5917c08a7499479b1a', ru: 'h1:10cd628c1bb2be628ddad3c4943289d545e90aedd5666262a764cf36e83c10cd'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-cc-sync-dream-min-seven-people
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-hive-seven-minimum
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:b87e432ffdde3195421ff292ae48ff43afa81829f0935446ea66f895d6dd239a', ru: 'h1:d341c160a0e194ee248db0145233f0966533999ab5f619b089061db90193dba1'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: minimum group of seven.'
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-cell-seven-vs-eight
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:7a7580510788b3629f8e803576a3d1cbae2abc531c30af849c3ff089c9711125', ru: 'h1:0c1e79cf2017c138311793be6f4f41ce60b1ecf0d010c6465d1d29c283e68ea4'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: study had 8 participants.'
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-dreaming-cell-concept
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:f0f0ae87d80615a93ef9f82d3d6402d17768e195ddba5f5917c08a7499479b1a', ru: 'h1:10cd628c1bb2be628ddad3c4943289d545e90aedd5666262a764cf36e83c10cd'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: six ordinary sleepers and one lucid.'
+- id: f-sync-dream-research-questions
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-sync-dream-sync-real-says-authors
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-conclusion-sync-affects-content
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:3d7a44aae43272bc4e14971fa1b4f3ade4a96693f04195569d5213dfa5549ebc', ru: 'h1:a8533656d9892cd31f69edea31eed4552067e8c99c27c2885fcc8c43bde8181d'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:public-claims.dream-sync-confirmed-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e0dd68af9da994834448b682afbd7e8eb1165556a78427c9844727b64762213', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: synchronisation only; not lucid dreams or model.'
+  - rel: qualifies
+    target: memory:pub-dream-synchronisation.own-alternative-explanation
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:46cf2dd76448ad091c15168149a0f1dabe761625ed052a45f1cde1afc7d53db2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-cc-sync-dream-sync-real-says-authors
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-caveat-recall-training
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:b882755bda94580b3a9106aae8d87bcbc754e5176478a4c4b0c5a7fd60a654a4', ru: 'h1:9d81fb19b6d81dc7511ab51df9e35a9f0e573da3af97e400ec85e634daab289b'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: the dropped recall-training caveat.'
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-conclusion-sync-affects-content
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:3d7a44aae43272bc4e14971fa1b4f3ade4a96693f04195569d5213dfa5549ebc', ru: 'h1:a8533656d9892cd31f69edea31eed4552067e8c99c27c2885fcc8c43bde8181d'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: authors write that synchronisation influences dreams.'
+  - rel: relies_on
+    target: memory:banchenko-dream-research.k-pilot-small-uncontrolled
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f100b979a6132d933f0ab4edecec46639d2a5dfe5b0abf3a935db4ab774acd4e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: 8 people and no control group.'
+- id: f-sync-dream-dreams-2-5x
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-result-group-dreams
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:02795bea8a66e20f34380e04642df6709323ebdbbb6958f02c6e63659ed1155e', ru: 'h1:8d6b0a2652bf4fb1148552c717970fe7b45cf58b5a8d651055e4c44d95077c7a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-cc-sync-dream-dreams-2-5x
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-result-group-dreams
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:02795bea8a66e20f34380e04642df6709323ebdbbb6958f02c6e63659ed1155e', ru: 'h1:8d6b0a2652bf4fb1148552c717970fe7b45cf58b5a8d651055e4c44d95077c7a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: group dreams rose 21 to 55.'
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-result-dream-count
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:de95909e29eac09e38093db5b2b045eaf32262fb810445d35d77b848095ad47c', ru: 'h1:ab43b2055b253f027f5d4e23dc44d6774c0fbfca293fb97ed259579e1484c568'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: all dreams rose 23%.'
+  - rel: relies_on
+    target: memory:banchenko-dream-research.k-content-change
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a86270f68f9dc09f7f1eb6fcf820dea7323c92fa1b92ec3ddbc995da687dcfde', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-sync-dream-lucid-not-increased
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-ld-not-increased-vs-abstract
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:4d1d682e443ccc5a01aebcf8e0893ed17c30d909c156699679a9e6f87a157766', ru: 'h1:1a6acd3c659f2e3e52775953b0026af4d74c39bcbe3c7093057a33232cf6e199'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:pub-dream-synchronisation.lucid-dreams-did-not-rise
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:df96fd041777456626f9ad16f77e0e339906886bfb7c753e53ae59bffdf7da00', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-cc-sync-dream-lucid-not-increased
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-ld-percent-mismatch
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:d29e0ec3ff62e5e5cf85dbc13a31465c69a035a85df2987235aee8ed23fcc064', ru: 'h1:67d5f2ff0af56efe154f218f746548f2725cf5baab5167e4c99e9977d8413410'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: 33% label is wrong; 22.6% fall.'
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-result-ld-count
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:b09910fd309c9275a3ad94f54c1005b9af017ecfce337f47966fa5a3a4ba6c09', ru: 'h1:8d81999bd9c44e19148aed698ec83a5573a0acdbf561f0255d2fab490c85d598'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: lucid dreams fell 62 to 48.'
+  - rel: relies_on
+    target: memory:banchenko-dream-research.k-lucid-not-raised
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b6bca8db282c714de21f9332e17c0b7b6d019be57cc448adc056710bed2a4fed', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: did not increase; 62 to 48.'
+- id: f-sync-dream-rhythm-coordination
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-schumann-resonance
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:cce2ba577569924f3cb00b85367c404588b5dfb4349c9b0d0d3300dd3e158043', ru: 'h1:0f292fca77a95b34658df2d5503ac9ee0f435ec28ec109eea37f59e5075393bc'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-cc-sync-dream-rhythm-coordination
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-schumann-resonance
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:cce2ba577569924f3cb00b85367c404588b5dfb4349c9b0d0d3300dd3e158043', ru: 'h1:0f292fca77a95b34658df2d5503ac9ee0f435ec28ec109eea37f59e5075393bc'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: discussion suggests rhythm link; speculation.'
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-no-field-measurement
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:8028473be9756a09c660f7f084165ec85344540ac385e9aeda159f6d6f8b9929', ru: 'h1:f2cfbbbc122a10467a264bb6c3f35eaed43335c7c108787bc6f51cf3fd288471'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: brain rhythms were not measured.'
+- id: f-sync-dream-not-peer-reviewed
+  grounds:
+  - rel: qualifies
+    target: memory:pub-dream-synchronisation.submit-accept-publish-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:946ba89db7c32aa914a854e1337d391dcc2bdb164954d05e2210ebeca190254b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-sync-dream-method-unconfirmed
+  grounds:
+  - rel: cites
+    target: memory:mnemonic-dream-synchronization.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7650662db3bf649e835162b7192ff87f6931096b9d6e491528f5aa680bf1775f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: f-sync-dream-preprint-osf-jan-2024
+  grounds:
+  - rel: relies_on
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: preprint published on OSF.'
+- id: f-cc-sync-dream-preprint-osf-jan-2024
+  grounds:
+  - rel: relies_on
+    target: memory:pub-dream-synchronisation.submit-accept-publish-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:946ba89db7c32aa914a854e1337d391dcc2bdb164954d05e2210ebeca190254b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: journal article published 29 January 2024.'
+  - rel: relies_on
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: the OSF preprint and journal article exist.'
+retired: []

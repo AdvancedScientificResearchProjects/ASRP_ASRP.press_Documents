@@ -43,7 +43,7 @@ document:
     note_ru: Другой материал прессы об осознанных снах с участием ASRP; текстовой связи нет.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: closed, key: g-7acf40b8b713, relation: same_topic}
   links_other_hubs:
   - target: 'publication: ASRP protocol on ResearchGate (not identified)'
     relation: cites

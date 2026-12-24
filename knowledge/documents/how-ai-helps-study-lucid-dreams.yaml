@@ -32,7 +32,7 @@ document:
       репост.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: closed, key: g-58036706a337, relation: same_topic}
   links_other_hubs: []
   open_questions_en:
   - Is the post a full repost of the 2023 tproger article?

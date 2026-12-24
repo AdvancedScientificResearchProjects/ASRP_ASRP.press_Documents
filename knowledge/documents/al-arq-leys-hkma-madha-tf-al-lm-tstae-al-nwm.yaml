@@ -56,7 +56,7 @@ document:
     note_ru: Материал о здоровье и сне с цитатами того же человека.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: closed, key: g-efcb141bac57, relation: same_topic}
   links_other_hubs: []
   open_questions_en:
   - The original publication was not found; is this text identical to what was published (EN/ES/DE translations were not read)?

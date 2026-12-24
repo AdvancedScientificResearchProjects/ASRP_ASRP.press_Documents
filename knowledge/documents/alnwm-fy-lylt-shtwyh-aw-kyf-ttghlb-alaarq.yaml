@@ -72,7 +72,7 @@ document:
     note_ru: Другая публикация в том же издании (Московская правда).
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: closed, key: g-53da94b4735f, relation: same_topic}
   links_other_hubs:
   - target: 'conference: SPCN 2022, St Petersburg'
     relation: mentions
