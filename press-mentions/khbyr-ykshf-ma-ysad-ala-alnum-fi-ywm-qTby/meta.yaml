@@ -20,3 +20,5 @@ origin_basis: '"СеверПост рассказал" article.ru.md:5'
 original_checked: '2026-12-24'
 original_checked_via: publisher
 names_asrp: true
+not_counted: the only speaker is the ASRP person, so it is an interview in effect
+not_counted_ru: единственный говорящий — человек из ASRP, по сути это интервью

@@ -33,3 +33,5 @@ names_asrp: false
 same_text:
 - id: psychokinetic-banchenko-cherry-affects-sleep-normalization-osn
   relation: rewritten-as
+not_counted: the only speaker is the ASRP person, so it is an interview in effect
+not_counted_ru: единственный говорящий — человек из ASRP, по сути это интервью

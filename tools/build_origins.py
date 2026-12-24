@@ -45,14 +45,18 @@ def build(lang: str) -> str:
     named = [p for p in counted if p["names_asrp"]]
     outlets = lambda ps: len({p["row"] for p in ps})
     groups = lambda ps: len({SAME_GROUP.get(p["row"], p["row"]) for p in ps})
+    sole = [p for p in pieces if str(p["not_counted"]).startswith("the only speaker")]
     link = lambda slug: f"[`{slug}`](../press-mentions/{slug}/)"
     title = t("How many independent sources", "Сколько независимых источников")
     out = N.page_head(page, lang, [], title, GEN, "press-mentions/*/meta.yaml")
+    wide = counted + sole
     out += [
         t(f"**{len(counted)} publications by {outlets(counted)} outlets** ({groups(counted)} if PRIME and RIA Novosti are one group) are counted as independent publications. "
           f"**{len(named)} of them name ASRP**, in {outlets(named)} outlets ({groups(named)}).",
           f"**Независимыми публикациями засчитаны {len(counted)} материалов {outlets(counted)} изданий** ({groups(counted)}, если ПРАЙМ и РИА Новости считать одной группой). "
           f"**ASRP названа в {len(named)} из них**, изданий {outlets(named)} ({groups(named)})."), "",
+        t(f"With {len(sole)} short notes whose only speaker is the ASRP person the figures would be {len(wide)} publications by {outlets(wide)} outlets ({groups(wide)}). Those notes are left out as interviews in effect.",
+          f"С заметками, где единственный говорящий — человек из ASRP (их {len(sole)}), было бы {len(wide)} материалов {outlets(wide)} изданий ({groups(wide)}). Эти заметки не засчитаны: по сути это интервью."), "",
         t("**What this number is not.** It counts editorial work by other outlets, mostly pieces that quote an ASRP person as an expert. "
           "A quoted expert is still ASRP speaking. We did not find in these pieces an outlet checking an ASRP research result itself, so none is counted as confirmation of a result.",
           "**Чем это число не является.** Считаются редакционные материалы других изданий, в основном с комментарием человека из ASRP в роли эксперта. "
@@ -64,7 +68,8 @@ def build(lang: str) -> str:
           "2. `origin` — журналистика или анализ; решено по сохранённому тексту или странице оригинала, не по названию;"),
         t("3. the original (or its web-archive copy) was opened and the date of that check is recorded;",
           "3. оригинал (или его копия в веб-архиве) открыт, дата проверки записана;"),
-        t("4. it is not a reprint, rewrite or translation of another entry.", "4. это не перепечатка, пересказ или перевод другой записи."), "",
+        t("4. it is not a reprint, rewrite or translation of another entry;", "4. это не перепечатка, пересказ или перевод другой записи;"),
+        t("5. the ASRP part is not just the ASRP person's own statements in interview form.", "5. это не одни лишь слова человека из ASRP в форме интервью."), "",
         t("Interviews and press releases are never counted as independent confirmation. Several pieces by one outlet count as several publications and one outlet.",
           "Интервью и пресс-релизы независимым подтверждением не считаются. Несколько материалов одного издания — несколько публикаций и одно издание."), "",
         "## " + t("Counted", "Засчитаны"), "",
@@ -75,7 +80,10 @@ def build(lang: str) -> str:
                 t("names ASRP", "ASRP названа") if p["names_asrp"] else t("ASRP not named", "ASRP не названа"),
                 f"[{t('original', 'оригинал')}]({p['url']}) " + t("checked", "проверен") + f" {p['original_checked']}"
                 + (t(" (web-archive copy)", " (копия в веб-архиве)") if p["checked_via"] == "web-archive" else "")]
-        out.append(f"| {p['date']}<br>{p['row']} | {'<br>'.join(bits)} |")
+        date = p["date"]
+        if p["page_date"]:
+            date = p["page_date"] + "<br>" + t(f"(registry: {p['date']})", f"(в реестре: {p['date']})")
+        out.append(f"| {date}<br>{p['row']} | {'<br>'.join(bits)} |")
     rest = [p for p in pieces if not p["independent"]]
     by = collections.Counter(p["origin"] for p in rest)
     out += ["", "## " + t("Not counted", "Не засчитаны"), "",
@@ -86,9 +94,9 @@ def build(lang: str) -> str:
     nocheck = [p for p in rest if p["origin"] in ("journalism", "analysis") and p["attribution"] == "third-party" and not p["original_checked"]]
     out += [""]
     out += [t(f"{link(p['slug'])} is journalism but is not counted: {p['not_counted']}.",
-              f"{link(p['slug'])} — журналистика, но не засчитана: раздел об ASRP — собственный ответ основателя внутри подборки.") for p in own]
+              f"{link(p['slug'])} — журналистика, но не засчитана: {p['not_counted_ru']}.") + "\n" for p in own]
     out += [t(f"{link(p['slug'])} is not counted: its original page was not found.",
-              f"{link(p['slug'])} не засчитана: страница оригинала не найдена.") for p in nocheck]
+              f"{link(p['slug'])} не засчитана: страница оригинала не найдена.") + "\n" for p in nocheck]
     out += ["", "## " + t("Linked texts", "Связанные тексты"), "", t("| Entries | Link |", "| Записи | Связь |"), "|---|---|"]
     for p in pieces:
         for x in p["same_text"]:

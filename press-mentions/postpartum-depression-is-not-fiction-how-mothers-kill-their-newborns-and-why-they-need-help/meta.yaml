@@ -17,7 +17,7 @@ translations: [ru, en, es, de]
 archive_url: "https://web.archive.org/web/20260123050653/https://argumenti.ru/opinion/2021/10/744387"
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
 origin: journalism
-origin_basis: '"акушер-гинеколог Родильного дома №1" article.ru.md:11'
+origin_basis: 'original page (2026-12-24): argumenti.ru, byline Валерия Шавельева, 27.10.2021; comments from several experts (article.ru.md:11)'
 original_checked: '2026-12-24'
 original_checked_via: publisher
 names_asrp: false

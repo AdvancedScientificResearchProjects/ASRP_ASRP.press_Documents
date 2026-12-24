@@ -21,6 +21,9 @@ class OriginTests(unittest.TestCase):
     def test_counted_pieces_record_whether_asrp_is_named(self):
         self.assertEqual([], [p["slug"] for p in P.load_pieces() if p["independent"] and p["names_asrp"] is None])
 
+    def test_not_counted_reason_has_both_languages(self):
+        self.assertEqual([], [p["slug"] for p in P.load_pieces() if bool(p["not_counted"]) != bool(p["not_counted_ru"])])
+
     def test_pages_are_current(self):
         r = subprocess.run([sys.executable, str(ROOT / "tools/build_origins.py"), "--check"], capture_output=True)
         self.assertEqual(r.returncode, 0, r.stdout)

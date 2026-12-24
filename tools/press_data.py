@@ -163,6 +163,8 @@ def load_pieces() -> list[dict]:
             "checked_via": m.get("original_checked_via"),
             "names_asrp": m.get("names_asrp"),
             "not_counted": m.get("not_counted"),
+            "not_counted_ru": m.get("not_counted_ru"),
+            "page_date": str(m.get("page_date") or "") or None,
             "independent": independent(m.get("attribution"), m["origin"], m.get("original_checked"), m.get("not_counted"), same),
             "title_en": str(m.get("title") or d.name),
             "title_ru": str(m.get("title_ru") or m.get("title") or d.name),

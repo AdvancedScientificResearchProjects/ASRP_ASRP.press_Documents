@@ -8,7 +8,9 @@
 
 # How many independent sources
 
-**15 publications by 11 outlets** (10 if PRIME and RIA Novosti are one group) are counted as independent publications. **7 of them name ASRP**, in 6 outlets (5).
+**12 publications by 9 outlets** (8 if PRIME and RIA Novosti are one group) are counted as independent publications. **6 of them name ASRP**, in 5 outlets (4).
+
+With 3 short notes whose only speaker is the ASRP person the figures would be 15 publications by 11 outlets (10). Those notes are left out as interviews in effect.
 
 **What this number is not.** It counts editorial work by other outlets, mostly pieces that quote an ASRP person as an expert. A quoted expert is still ASRP speaking. We did not find in these pieces an outlet checking an ASRP research result itself, so none is counted as confirmation of a result.
 
@@ -19,7 +21,8 @@ A piece is counted when all of this holds:
 1. another outlet's piece (`attribution: third-party`);
 2. `origin` is journalism or analysis, decided from the saved text or the original page, not from the title;
 3. the original (or its web-archive copy) was opened and the date of that check is recorded;
-4. it is not a reprint, rewrite or translation of another entry.
+4. it is not a reprint, rewrite or translation of another entry;
+5. the ASRP part is not just the ASRP person's own statements in interview form.
 
 Interviews and press releases are never counted as independent confirmation. Several pieces by one outlet count as several publications and one outlet.
 
@@ -33,23 +36,20 @@ Interviews and press releases are never counted as independent confirmation. Sev
 | 2022-03-22<br>rzd-partner.ru | [`chipping-postponed-moscow-metro-switches-to-facepay`](../press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/)<br>journalism<br>ASRP not named<br>[original](https://www.rzd-partner.ru/logistics/comments/chipirovanie-otkladyvaetsya-moskovskiy-metropoliten-perekhodit-na-facepay-/) checked 2026-12-24 |
 | 2023-02-08<br>mospravda.ru | [`mospravda-chatgpt-2023-02-08`](../press-mentions/mospravda-chatgpt-2023-02-08/)<br>journalism<br>names ASRP<br>[original](https://mospravda.ru/2023/02/08/673220/) checked 2026-12-24 |
 | 2023-02-08<br>samara.aif.ru | [`the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church`](../press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/)<br>journalism<br>ASRP not named<br>[original](https://samara.aif.ru/society/slovo_bozhe_v_smartfone_it_pomozhet_veruyushchim_byt_blizhe_k_cerkvi) checked 2026-12-24 |
-| 2023-04-27<br>severpost.ru | [`khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby`](../press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/)<br>journalism<br>names ASRP<br>[original](https://m.severpost.ru/read/152876/) checked 2026-12-24 |
 | 2023-05-17<br>mospravda.ru | [`why-does-the-intelligence-iq-level-decrease`](../press-mentions/why-does-the-intelligence-iq-level-decrease/)<br>journalism<br>ASRP not named<br>[original](https://mospravda.ru/2023/05/17/686367/) checked 2026-12-24 |
-| 2023-08-18<br>1prime.ru | [`al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them`](../press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/)<br>journalism<br>names ASRP<br>[original](https://1prime.ru/articles/20230718/841076462.html) checked 2026-12-24 |
-| 2023-10-01<br>1prime.ru | [`al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh`](../press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/)<br>journalism<br>names ASRP<br>[original](https://1prime.ru/articles/20230731/841226220.html) checked 2026-12-24 |
+| 2023-07-18<br>(registry: 2023-08-18)<br>1prime.ru | [`al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them`](../press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/)<br>journalism<br>names ASRP<br>[original](https://1prime.ru/articles/20230718/841076462.html) checked 2026-12-24 |
+| 2023-07-31<br>(registry: 2023-10-01)<br>1prime.ru | [`al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh`](../press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/)<br>journalism<br>names ASRP<br>[original](https://1prime.ru/articles/20230731/841226220.html) checked 2026-12-24 |
 | 2024-09-04<br>iz.ru | [`magnetic-storms-september-2024-izvestia`](../press-mentions/magnetic-storms-september-2024-izvestia/)<br>journalism<br>names ASRP<br>[original](https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh) checked 2026-12-24 (web-archive copy) |
-| 2024-09-04<br>medzdrav.info | [`psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav`](../press-mentions/psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav/)<br>journalism<br>ASRP not named<br>[original](https://medzdrav.info/2024/09/04/psihokinetik-banchenko-vishnya-pomogaet-normalizovat-rezhim-sna/) checked 2026-12-24 |
-| 2024-10-22<br>medzdrav.info | [`psychokinetic-banchenko-quitting-sugar-improves-sleep-quality`](../press-mentions/psychokinetic-banchenko-quitting-sugar-improves-sleep-quality/)<br>journalism<br>ASRP not named<br>[original](https://medzdrav.info/2024/10/22/psihokinetik-banchenko-otkaz-ot-sahara-uluchshaet-kachestvo-sna/) checked 2026-12-24 |
 | 2025-06-20<br>ria.ru | [`ria-fazy-luny-2025-06-20`](../press-mentions/ria-fazy-luny-2025-06-20/)<br>journalism<br>names ASRP<br>[original](https://ria.ru/20250620/luna-2020740324.html) checked 2026-12-24 |
 | 2026-02-26<br>forbes.ru | [`overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep`](../press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/)<br>analysis<br>names ASRP<br>[original](https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom) checked 2026-12-24 (web-archive copy) |
 
 ## Not counted
 
-46 of 61 entries.
+49 of 61 entries.
 
 | Type | Entries |
 |---|---:|
-| journalism | 2 |
+| journalism | 5 |
 | interview | 8 |
 | press release | 1 |
 | reprint or rewrite | 2 |
@@ -57,8 +57,16 @@ Interviews and press releases are never counted as independent confirmation. Sev
 | ASRP's own text | 22 |
 | not established | 9 |
 
+[`khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby`](../press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/) is journalism but is not counted: the only speaker is the ASRP person, so it is an interview in effect.
+
 [`tproger-pet-projects-2024-03-25`](../press-mentions/tproger-pet-projects-2024-03-25/) is journalism but is not counted: the section about ASRP is the founder's own contribution to the compilation.
+
+[`psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav`](../press-mentions/psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav/) is journalism but is not counted: the only speaker is the ASRP person, so it is an interview in effect.
+
+[`psychokinetic-banchenko-quitting-sugar-improves-sleep-quality`](../press-mentions/psychokinetic-banchenko-quitting-sugar-improves-sleep-quality/) is journalism but is not counted: the only speaker is the ASRP person, so it is an interview in effect.
+
 [`return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia`](../press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/) is not counted: its original page was not found.
+
 
 ## Linked texts
 
