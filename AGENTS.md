@@ -27,11 +27,19 @@ to work here: every check below runs from this repository alone.
 |---|---|
 | `README.md`, `README.ru.md`, `metadata.yaml`, `guide/CATALOG*.md`, `guide/FIGURES*.md`, `guide/figures/**/*.svg`, `guide/counts.json`, `guide/qa/PHONE_CHECK*.md`, `archive/*_pre-showcase_*` | `python3 tools/showcase/build_pages.py` |
 | `guide/knowledge/*` | `python3 tools/build_knowledge_views.py` |
+| `guide/ORIGINS.md`, `guide/ORIGINS.ru.md` | `python3 tools/build_origins.py` |
 | `guide/qa/mobile_audit.*` | `python3 tools/showcase/mobile_audit.py` (needs playwright and markdown-it-py) |
 | `press-mentions/index.json` | `node scripts/build-index.mjs` (after `npm ci`) |
 | `NOTICE.md`, line 4 of `press-mentions/*/README.md`, the label lines after the H1 of `press-mentions/*/article.*.md` | `python3 tools/attribution.py` (from `attribution:` in each `meta.yaml`: `third-party` or `asrp-publication`) |
 
 `press-mentions/README.md` and `press-mentions/meta.yaml` (the registry) are kept by hand.
+
+## Origin of a piece
+`meta.yaml` carries `origin` (`journalism`, `analysis`, `interview`, `press-release`, `reprint`, `translation`,
+`asrp-text`, `not-established`) with `origin_basis`; `same_text` links copies and shared passages; `original_checked`
+(date) with `original_checked_via` records that the original was opened; `not_counted` states why a piece is left out of
+the independent count; `names_asrp` is recorded for counted pieces. Decide from the text, never from the title.
+An interview or a press release is never independent confirmation.
 
 ## Showcase layer
 The README twins, `metadata.yaml` and `guide/` are built from the files. `python3 -I tools/showcase/verify_no_loss.py`
@@ -46,7 +54,7 @@ make it pass. Figures are drawn with `tools/showcase/figures.py`.
 ## Before you finish
 ```
 python3 -m pip install -r tools/requirements.txt
-python3 tools/attribution.py && python3 tools/showcase/build_pages.py && python3 tools/build_knowledge_views.py
+python3 tools/attribution.py && python3 tools/showcase/build_pages.py && python3 tools/build_knowledge_views.py && python3 tools/build_origins.py
 npm ci && node scripts/build-index.mjs
 python3 -m unittest discover -s tests/showcase
 python3 -I tools/showcase/verify_no_loss.py

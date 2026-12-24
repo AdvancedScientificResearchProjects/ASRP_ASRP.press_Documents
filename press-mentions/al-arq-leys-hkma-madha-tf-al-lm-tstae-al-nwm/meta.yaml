@@ -15,3 +15,8 @@ company: asrp
 source_confidence: not-found
 translations: [ru, en, es, de]
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: '"Автор материала: Денис Банченко" article.ru.md:76'
+same_text:
+- id: alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
+  relation: shares-passage

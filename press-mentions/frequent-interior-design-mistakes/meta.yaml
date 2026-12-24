@@ -26,3 +26,8 @@ author: null
 initiated_by: unknown
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
 asrp_role: mentioned   # subject (default) | mentioned: ASRP is not the subject (data/press.jsonld: "mentions", not "about")
+origin: not-established
+origin_basis: '"No author printed. Probable release-style text" meta.yaml status_note'
+same_text:
+- id: how-to-arrange-a-veranda-or-terrace-in-a-private-house
+  relation: shares-passage

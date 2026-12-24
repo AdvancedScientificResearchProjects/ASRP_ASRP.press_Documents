@@ -16,3 +16,5 @@ source_confidence: confirmed
 translations: []
 archive_url: "https://web.archive.org/web/20260610113511/https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya"
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: '"co-bylined by Денис Банченко" meta.yaml status_note'

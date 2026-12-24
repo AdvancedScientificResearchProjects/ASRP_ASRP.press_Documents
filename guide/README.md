@@ -12,6 +12,7 @@
 
 - [README](../README.md): the front page; banner, start here, status and the rules of the archive.
 - [Catalog](CATALOG.md): all 61 entries by year.
+- [How many independent sources](ORIGINS.md): which entries count and how.
 - [Registry](../press-mentions/README.md): the entries by status and by number; machine-readable [`press-mentions/meta.yaml`](../press-mentions/meta.yaml) and [`press-mentions/index.json`](../press-mentions/index.json).
 - One page per entry: `press-mentions/<slug>/README.md` with its label, and `article.<lang>.md` where the text is kept.
 - [Knowledge views](knowledge/README.md) and their [change feed](knowledge/changes.md); the records: [`knowledge/README.md`](../knowledge/README.md), [`knowledge/hub.md`](../knowledge/hub.md).

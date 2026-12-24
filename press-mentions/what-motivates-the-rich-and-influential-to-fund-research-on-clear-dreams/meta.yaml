@@ -17,3 +17,5 @@ translations: [ru, en, es, de]
 author: "Денис Банченко"
 archive_url: "https://web.archive.org/web/20260515205711/https://digital-report.ru/chto-pobuzhdaet-bogatyh-i-vlijatelnyh-finansirovat-issledovanija-osoznannogo-sna/"
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: '"author Denis Banchenko" meta.yaml status_note'

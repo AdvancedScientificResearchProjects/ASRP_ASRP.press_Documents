@@ -57,6 +57,8 @@ for (const slug of slugs) {
     tags: meta.tags ?? [],
     cluster_ids: meta.cluster_ids ?? [],
     translations: meta.translations ?? [],
+    origin: str(meta.origin),
+    same_text: meta.same_text ?? [],
   });
 }
 

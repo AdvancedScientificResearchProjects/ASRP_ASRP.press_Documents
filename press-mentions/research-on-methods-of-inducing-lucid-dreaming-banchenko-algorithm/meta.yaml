@@ -22,3 +22,5 @@ kind: other
 author: Banchenko D.Y.; Burilova T.V.; Saveliev L.V.; Shishkin L.K.
 initiated_by: asrp
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: '"A paper by ASRP authors (ASRP affiliation printed)" meta.yaml status_note'

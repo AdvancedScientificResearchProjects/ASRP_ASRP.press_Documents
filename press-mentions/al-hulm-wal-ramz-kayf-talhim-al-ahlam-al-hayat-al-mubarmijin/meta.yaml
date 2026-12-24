@@ -16,3 +16,5 @@ source_confidence: confirmed
 translations: [ru, en, es, de]
 author: "Капустин Михаил"
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: '"Автор: Капустин Михаил, CTO представляющий компанию ASRP" article.ru.md:15'

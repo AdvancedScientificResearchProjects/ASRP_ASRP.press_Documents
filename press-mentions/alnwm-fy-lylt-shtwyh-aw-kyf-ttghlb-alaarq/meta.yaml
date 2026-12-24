@@ -16,3 +16,8 @@ source_confidence: confirmed
 translations: [ru, en, es, de]
 archive_url: "https://web.archive.org/web/20250623093944/https://mospravda.ru/2022/12/21/667657/"
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: interview
+origin_basis: '"мы поговорили с психокинетиком" article.ru.md:7; "Беседу вела Алёна Бодриенко." article.ru.md:126'
+same_text:
+- id: al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
+  relation: shares-passage

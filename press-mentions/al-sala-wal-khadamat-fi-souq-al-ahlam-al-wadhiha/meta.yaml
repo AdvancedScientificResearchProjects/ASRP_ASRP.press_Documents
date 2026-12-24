@@ -15,3 +15,8 @@ company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: not-established
+origin_basis: '"Большой обзор рынка провела группа исследователей под руководством Дениса Банченко." article.ru.md:5; "Статья опубликована в августе 2023 года в" article.ru.md:17'
+same_text:
+- id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
+  relation: shares-passage

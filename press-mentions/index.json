@@ -18,7 +18,14 @@
       "asrp-science"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "not-established",
+    "same_text": [
+      {
+        "id": "frequent-interior-design-mistakes",
+        "relation": "shares-passage"
+      }
+    ]
   },
   {
     "uuid": "ce8d83de-1808-4220-964c-898471072ea2",
@@ -39,7 +46,14 @@
       "cto"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "asrp-text",
+    "same_text": [
+      {
+        "id": "how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint",
+        "relation": "reprinted-as"
+      }
+    ]
   },
   {
     "uuid": "1e32c29d-43ac-4059-8fe5-fc67dc53d392",
@@ -61,7 +75,14 @@
       "cto"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "reprint",
+    "same_text": [
+      {
+        "id": "how-to-run-llms-locally-with-lm-studio-complete-guide-2026",
+        "relation": "reprint-of"
+      }
+    ]
   },
   {
     "uuid": "6c7c1380-1070-4d21-8841-735922850897",
@@ -83,7 +104,9 @@
       "asrp-science"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "analysis",
+    "same_text": []
   },
   {
     "uuid": "aaf9b090-c683-43c4-b45d-2fad3c2661e4",
@@ -104,7 +127,14 @@
       "press-release"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "translation",
+    "same_text": [
+      {
+        "id": "how-does-artificial-intelligence-help-in-studying-lucid-dreams",
+        "relation": "probable-translation-of"
+      }
+    ]
   },
   {
     "uuid": "6f53c734-7e68-447a-8cbf-819d26ee3b5c",
@@ -126,7 +156,14 @@
       "berlin"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "translation",
+    "same_text": [
+      {
+        "id": "my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon",
+        "relation": "probable-translation-of"
+      }
+    ]
   },
   {
     "uuid": "0e5e434f-3f71-4455-ae37-cb8c185365f2",
@@ -148,7 +185,9 @@
       "dream-analysis"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "707b896a-a60d-48c9-9e26-6673ceab0e42",
@@ -170,7 +209,14 @@
       "ai"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "asrp-text",
+    "same_text": [
+      {
+        "id": "my-ai-blockchain-berlin-hackathon-global-forecasting-system",
+        "relation": "probable-translation"
+      }
+    ]
   },
   {
     "uuid": "c167104e-1f26-4381-84f2-760a21a6da5f",
@@ -189,7 +235,9 @@
       "surveillance"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "not-established",
+    "same_text": []
   },
   {
     "uuid": "0e9b5a01-5d51-4216-b8a6-72bd5895f6e0",
@@ -210,7 +258,9 @@
       "asrp-holding"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "86da295d-e010-4869-ac54-55020161e535",
@@ -231,7 +281,9 @@
       "linkedin-post"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "press-release",
+    "same_text": []
   },
   {
     "uuid": "d0bbc982-aa30-40b6-9aa8-97b4f0e19023",
@@ -252,7 +304,9 @@
       "arcanum12th"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "c300b11c-b769-45b9-817c-fdf23ca13380",
@@ -273,7 +327,9 @@
       "consciousness"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "interview",
+    "same_text": []
   },
   {
     "uuid": "56fa89f4-e604-4534-af69-224e4c223092",
@@ -294,7 +350,9 @@
       "document-parsing"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "69b52c7c-fdfc-4d82-a75e-923062969327",
@@ -315,7 +373,9 @@
       "own-column"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "413fc389-1612-4201-9b9a-2ae25606ab2e",
@@ -337,7 +397,9 @@
     "cluster_ids": [],
     "translations": [
       "ru"
-    ]
+    ],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "574470fc-a70c-4af6-b929-fcdcd2b19fd8",
@@ -358,7 +420,9 @@
       "dzen"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "f58e598c-8ded-453a-b26b-0ae2b8167e6c",
@@ -379,7 +443,9 @@
       "third-party-channel"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "not-established",
+    "same_text": []
   },
   {
     "uuid": "4fd440c5-e4bb-4e21-9d54-dff651c9d726",
@@ -400,7 +466,14 @@
       "interview"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "interview",
+    "same_text": [
+      {
+        "id": "asrpmedia-lucid-dreaming-induction-video",
+        "relation": "same-interview"
+      }
+    ]
   },
   {
     "uuid": "ba2e966d-6ceb-4557-9fb3-5cac5d89c8bf",
@@ -421,7 +494,14 @@
       "own-channel"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "interview",
+    "same_text": [
+      {
+        "id": "lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets",
+        "relation": "same-interview"
+      }
+    ]
   },
   {
     "uuid": "d5c74b22-0e8d-4a74-94ff-ed11c1a693b6",
@@ -443,7 +523,9 @@
     "cluster_ids": [],
     "translations": [
       "ru"
-    ]
+    ],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "cae39e90-d8a6-4c2f-8d44-f225fad34e5a",
@@ -465,7 +547,9 @@
     "cluster_ids": [],
     "translations": [
       "ru"
-    ]
+    ],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "7d7007db-594b-44f7-8817-45fe703e4ab3",
@@ -488,7 +572,9 @@
       "diet"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "bd9d8df3-0fad-4c10-b135-13ef5f572e23",
@@ -510,7 +596,14 @@
       "rewrite"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "reprint",
+    "same_text": [
+      {
+        "id": "psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav",
+        "relation": "rewrite-of"
+      }
+    ]
   },
   {
     "uuid": "42ee55df-0bac-49ad-991b-4bb1c244ae72",
@@ -531,7 +624,9 @@
       "expert-quote"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "4e61b80c-08b3-49bf-ab37-47f7cfa36663",
@@ -553,7 +648,14 @@
       "melatonin"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "journalism",
+    "same_text": [
+      {
+        "id": "psychokinetic-banchenko-cherry-affects-sleep-normalization-osn",
+        "relation": "rewritten-as"
+      }
+    ]
   },
   {
     "uuid": "bca4a48c-51db-4136-a1d7-9ed9f4593be8",
@@ -579,6 +681,13 @@
       "en",
       "es",
       "de"
+    ],
+    "origin": "interview",
+    "same_text": [
+      {
+        "id": "al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha",
+        "relation": "shares-passage"
+      }
     ]
   },
   {
@@ -601,6 +710,13 @@
     "cluster_ids": [],
     "translations": [
       "ru"
+    ],
+    "origin": "journalism",
+    "same_text": [
+      {
+        "id": "from-side-project-to-scientific-research-the-road-to-real-innovation",
+        "relation": "quotes"
+      }
     ]
   },
   {
@@ -627,7 +743,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "not-established",
+    "same_text": []
   },
   {
     "uuid": "2cc80a0a-831d-46dd-a97e-28c43b7aefa8",
@@ -653,7 +771,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "5ce470b4-9de6-47b4-aff4-0efca25f9d7f",
@@ -675,7 +795,14 @@
       "creative-industries"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "not-established",
+    "same_text": [
+      {
+        "id": "creative-awakening-art-through-lucid-dreams-new-technologies-en",
+        "relation": "version-of"
+      }
+    ]
   },
   {
     "uuid": "08803895-c609-4f81-b480-5069562d4404",
@@ -695,7 +822,14 @@
       "neurointerfaces"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "not-established",
+    "same_text": [
+      {
+        "id": "awakening-art-through-lucid-dreams-and-new-technologies",
+        "relation": "version-of"
+      }
+    ]
   },
   {
     "uuid": "6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2",
@@ -721,7 +855,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "0e306fae-742d-4292-a1ad-67ff654cb5f8",
@@ -748,7 +884,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "20820d89-6fe7-43a5-b1c5-952f8128658b",
@@ -774,6 +912,13 @@
       "en",
       "es",
       "de"
+    ],
+    "origin": "not-established",
+    "same_text": [
+      {
+        "id": "economy-of-dreams-how-do-our-dreams-affect-the-global-markets",
+        "relation": "shares-passage"
+      }
     ]
   },
   {
@@ -801,7 +946,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "45085cc0-a6ce-4d04-80ea-c61186f6cc22",
@@ -824,6 +971,13 @@
       "en",
       "es",
       "de"
+    ],
+    "origin": "asrp-text",
+    "same_text": [
+      {
+        "id": "tproger-pet-projects-2024-03-25",
+        "relation": "quoted-in"
+      }
     ]
   },
   {
@@ -850,7 +1004,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "0718ed9c-212b-47bb-8be9-b8867bb10643",
@@ -877,7 +1033,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "d14d41c5-d933-4365-abfa-c454bd575a48",
@@ -899,7 +1057,14 @@
       "seo-material"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "not-established",
+    "same_text": [
+      {
+        "id": "how-to-arrange-a-veranda-or-terrace-in-a-private-house",
+        "relation": "shares-passage"
+      }
+    ]
   },
   {
     "uuid": "46b101a4-5dff-499c-972d-124da3b019c0",
@@ -928,6 +1093,13 @@
       "en",
       "es",
       "de"
+    ],
+    "origin": "asrp-text",
+    "same_text": [
+      {
+        "id": "how-ai-helps-study-lucid-dreams",
+        "relation": "probable-translation"
+      }
     ]
   },
   {
@@ -954,7 +1126,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "d0992bfa-f049-489b-ac13-fef16a7179c6",
@@ -980,7 +1154,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "29cb4608-b6b3-46e0-9dfe-8e998f213a17",
@@ -1000,7 +1176,9 @@
       "own-publication"
     ],
     "cluster_ids": [],
-    "translations": []
+    "translations": [],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "0001b882-d7cb-41ee-8278-c70634c99154",
@@ -1026,6 +1204,13 @@
       "en",
       "es",
       "de"
+    ],
+    "origin": "asrp-text",
+    "same_text": [
+      {
+        "id": "alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq",
+        "relation": "shares-passage"
+      }
     ]
   },
   {
@@ -1048,7 +1233,9 @@
     "cluster_ids": [],
     "translations": [
       "ru"
-    ]
+    ],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "12ea54e1-8f6b-4fd7-b24d-cc15d2a6ee82",
@@ -1070,7 +1257,9 @@
     "cluster_ids": [
       "rnd"
     ],
-    "translations": []
+    "translations": [],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "2d57cedc-37ec-46fc-a7c2-8b29a766e443",
@@ -1096,6 +1285,13 @@
       "en",
       "es",
       "de"
+    ],
+    "origin": "interview",
+    "same_text": [
+      {
+        "id": "al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm",
+        "relation": "shares-passage"
+      }
     ]
   },
   {
@@ -1123,7 +1319,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "32ec4ef9-1f60-4f8d-82f5-f76c1cca6751",
@@ -1145,7 +1343,9 @@
     "cluster_ids": [
       "rnd"
     ],
-    "translations": []
+    "translations": [],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "0f106b0a-7b62-4ab3-8f95-263079a2390d",
@@ -1167,7 +1367,9 @@
     "cluster_ids": [
       "media"
     ],
-    "translations": []
+    "translations": [],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "21123c76-92ff-4c66-bcc2-18151eea4ab8",
@@ -1194,7 +1396,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "6bee8035-eba8-4962-8a58-a835c0d6277e",
@@ -1220,7 +1424,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "interview",
+    "same_text": []
   },
   {
     "uuid": "f67be9d2-826f-48ec-9d71-0ecedb564edf",
@@ -1246,7 +1452,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "not-established",
+    "same_text": []
   },
   {
     "uuid": "ad0f1804-f6cd-47b7-b082-e059cf94b65a",
@@ -1272,7 +1480,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "interview",
+    "same_text": []
   },
   {
     "uuid": "cbebf57f-91f7-4e87-9ba5-be2aafbab4b9",
@@ -1298,7 +1508,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "4ea6d709-82b0-4d75-ad72-d4c86b67eb27",
@@ -1319,7 +1531,9 @@
     "cluster_ids": [
       "media"
     ],
-    "translations": []
+    "translations": [],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "aa3bd1f8-449d-4838-942e-0828eb170e1f",
@@ -1345,7 +1559,9 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "b366dc9b-ab78-4fe5-954e-b356260766c5",
@@ -1366,7 +1582,9 @@
     "cluster_ids": [
       "media"
     ],
-    "translations": []
+    "translations": [],
+    "origin": "asrp-text",
+    "same_text": []
   },
   {
     "uuid": "584dfc07-f992-4243-9be7-e94859653377",
@@ -1388,7 +1606,9 @@
     "cluster_ids": [
       "rnd"
     ],
-    "translations": []
+    "translations": [],
+    "origin": "journalism",
+    "same_text": []
   },
   {
     "uuid": "ee230ca4-6b78-4435-aaf3-4ca26fea470b",
@@ -1411,6 +1631,8 @@
       "en",
       "es",
       "de"
-    ]
+    ],
+    "origin": "interview",
+    "same_text": []
   }
 ]

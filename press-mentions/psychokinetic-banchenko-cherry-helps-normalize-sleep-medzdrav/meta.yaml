@@ -25,3 +25,11 @@ author: Inga Lanskaya
 initiated_by: unknown
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
 asrp_role: mentioned   # subject (default) | mentioned: ASRP is not the subject (data/press.jsonld: "mentions", not "about")
+origin: journalism
+origin_basis: 'original page (2026-12-24): medzdrav.info, "Автор: Инга Ланская"; expert comment by Banchenko'
+original_checked: '2026-12-24'
+original_checked_via: publisher
+names_asrp: false
+same_text:
+- id: psychokinetic-banchenko-cherry-affects-sleep-normalization-osn
+  relation: rewritten-as

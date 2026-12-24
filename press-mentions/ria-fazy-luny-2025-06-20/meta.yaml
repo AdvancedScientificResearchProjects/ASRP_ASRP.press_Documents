@@ -21,3 +21,8 @@ source_confidence: unverified
 translations:
 - ru
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: journalism
+origin_basis: «генеральный директор и учредитель компании Advanced Scientific Resaerch Projects» article.ru.md:31
+original_checked: '2026-12-24'
+original_checked_via: publisher
+names_asrp: true

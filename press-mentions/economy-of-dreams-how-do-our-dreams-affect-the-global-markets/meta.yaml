@@ -16,3 +16,10 @@ source_confidence: confirmed
 translations: [ru, en, es, de]
 archive_url: "https://web.archive.org/web/20260311125837/https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki"
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
+origin: interview
+origin_basis: «Мы поговорили с учёным» article.ru.md:7
+original_checked: '2026-12-24'
+original_checked_via: publisher
+same_text:
+- id: al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha
+  relation: shares-passage

@@ -23,3 +23,8 @@ kind: column-by-asrp
 author: Mikhail Kapustin
 initiated_by: asrp
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: «Author column of the ASRP CTO» meta.yaml:12
+same_text:
+- id: how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint
+  relation: reprinted-as

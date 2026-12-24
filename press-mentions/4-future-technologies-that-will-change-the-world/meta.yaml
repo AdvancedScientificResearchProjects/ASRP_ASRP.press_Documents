@@ -17,3 +17,5 @@ translations: [ru, en, es, de]
 author: "Капустин Михаил"
 archive_url: "https://web.archive.org/web/20260715041657/https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij"
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
+origin: asrp-text
+origin_basis: same line, article.ru.md:15

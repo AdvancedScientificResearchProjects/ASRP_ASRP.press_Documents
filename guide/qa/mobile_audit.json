@@ -5,7 +5,7 @@
    390,
    844
   ],
-  "pages": 11,
+  "pages": 13,
   "pages_with_issues": 2,
   "issues_by_kind": {
    "code_scroll": 2
@@ -21,7 +21,7 @@
   {
    "page": "README.md",
    "screens_tall": 15.2,
-   "screens_tall_open": 19.8,
+   "screens_tall_open": 19.6,
    "folded_blocks": 5,
    "tables": 7,
    "pictures": 12,
@@ -30,7 +30,7 @@
   {
    "page": "README.ru.md",
    "screens_tall": 16.4,
-   "screens_tall_open": 21.5,
+   "screens_tall_open": 21.3,
    "folded_blocks": 5,
    "tables": 7,
    "pictures": 12,
@@ -56,8 +56,8 @@
   },
   {
    "page": "guide/FIGURES.md",
-   "screens_tall": 9.0,
-   "screens_tall_open": 11.4,
+   "screens_tall": 8.9,
+   "screens_tall_open": 11.2,
    "folded_blocks": 4,
    "tables": 0,
    "pictures": 4,
@@ -65,11 +65,29 @@
   },
   {
    "page": "guide/FIGURES.ru.md",
-   "screens_tall": 9.6,
-   "screens_tall_open": 12.3,
+   "screens_tall": 9.5,
+   "screens_tall_open": 12.0,
    "folded_blocks": 4,
    "tables": 0,
    "pictures": 4,
+   "issues": []
+  },
+  {
+   "page": "guide/ORIGINS.md",
+   "screens_tall": 7.8,
+   "screens_tall_open": 7.8,
+   "folded_blocks": 0,
+   "tables": 3,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/ORIGINS.ru.md",
+   "screens_tall": 8.2,
+   "screens_tall_open": 8.2,
+   "folded_blocks": 0,
+   "tables": 3,
+   "pictures": 0,
    "issues": []
   },
   {
@@ -104,8 +122,8 @@
   },
   {
    "page": "guide/knowledge/README.md",
-   "screens_tall": 63.2,
-   "screens_tall_open": 63.2,
+   "screens_tall": 63.8,
+   "screens_tall_open": 63.8,
    "folded_blocks": 0,
    "tables": 3,
    "pictures": 0,
@@ -113,8 +131,8 @@
   },
   {
    "page": "guide/knowledge/README.ru.md",
-   "screens_tall": 68.5,
-   "screens_tall_open": 68.5,
+   "screens_tall": 70.8,
+   "screens_tall_open": 70.8,
    "folded_blocks": 0,
    "tables": 3,
    "pictures": 0,
@@ -122,8 +140,8 @@
   },
   {
    "page": "guide/knowledge/changes.md",
-   "screens_tall": 5.4,
-   "screens_tall_open": 5.4,
+   "screens_tall": 5.5,
+   "screens_tall_open": 5.5,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
