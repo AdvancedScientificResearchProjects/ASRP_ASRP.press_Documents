@@ -8,7 +8,7 @@
 
 # Press corner — knowledge views
 
-What the press pieces say, what that rests on, and where it meets ASRP research. A finding here records what a piece says; `proven` means a second agent confirmed the piece says it, not that it is true. Evidence levels: E0 only claimed, E1 a document is named but no data shown, E2 shown on our data, E3 preregistered, E4 independent replication. Data as of 2026-12-14.
+What the press pieces say, what that rests on, and where it meets ASRP research. A finding here records what a piece says; *documented* (stored as `proven`) means a second agent confirmed the piece says it, not that it is true. Evidence levels: E0 only claimed, E1 a document is named but no data shown, E2 shown on our data, E3 preregistered, E4 independent replication. Data as of 2026-12-14.
 
 Visibility (`.asrp/knowledge-views.yaml`): hub_public = true; research ids outside public corners are hidden, the link stays.
 
@@ -156,7 +156,7 @@ Links the pieces make to each other (`links_internal`): related 54, repeats_idea
 
 ## Evidence map
 
-| Date · piece | Findings (core) · E0 / E1 / E2–E4 · proven / stated / open |
+| Date · piece | Findings (core) · E0 / E1 / E2–E4 · documented / stated / open |
 |---|---|
 | 2021-08-10<br>[Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinetics](../../press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/) | 38 (8)<br>24 / 14 / 0<br>20 / 16 / 2 |
 | 2021-10-07<br>[Nutrition Based on Genetic Code](../../press-mentions/alimentation-based-on-genetic-code/) | 29 (9)<br>15 / 14 / 0<br>10 / 17 / 2 |
