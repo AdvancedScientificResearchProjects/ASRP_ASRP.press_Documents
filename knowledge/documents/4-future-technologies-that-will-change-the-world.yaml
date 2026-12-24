@@ -42,7 +42,7 @@ document:
   shielding_ru: null
   links_internal: []
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
   links_other_hubs:
   - target: 'media: tproger.ru (Типичный программист)'
     relation: part_of

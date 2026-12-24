@@ -69,8 +69,8 @@ document:
     note_ru: Та же тема и тот же говорящий (как осваивают осознанные сны).
     evidence: thematic
   links_research:
-  - {target: 'asrp-drift:(private finding)', relation: same_topic}
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: 'asrp-drift:(closed ASRP materials)', relation: same_topic}
+  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
   links_other_hubs:
   - target: 'course: ASRP lucid-dreaming courses (not named in the text)'
     relation: same_topic

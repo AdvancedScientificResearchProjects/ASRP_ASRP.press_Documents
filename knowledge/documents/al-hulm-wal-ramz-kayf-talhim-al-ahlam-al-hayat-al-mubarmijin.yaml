@@ -59,7 +59,7 @@ document:
     note_ru: Та же тема осознанных снов ASRP и тот же круг авторов.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(private finding)', relation: same_topic}
+  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
   links_other_hubs: []
   open_questions_en:
   - Does the Banchenko Algorithm paper (oatext JBN-8-134) actually report a profession breakdown with programmers leading,
