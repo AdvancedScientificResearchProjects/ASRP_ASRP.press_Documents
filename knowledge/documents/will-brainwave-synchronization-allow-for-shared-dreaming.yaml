@@ -60,8 +60,8 @@ document:
     note_ru: 'Та же тема: исследование синхронизации снов группой Банченко.'
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
-  - {target: 'axionetic-art:(closed ASRP materials)', relation: same_topic}
+  - {target: closed, key: g-f49eab6cd67b, relation: same_topic}
+  - {target: closed, key: g-9a43f32326be, relation: same_topic}
   links_other_hubs:
   - target: 'preprint: OSF mgpxn'
     relation: cites

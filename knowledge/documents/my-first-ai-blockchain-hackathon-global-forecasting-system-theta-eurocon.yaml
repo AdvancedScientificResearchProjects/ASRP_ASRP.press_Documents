@@ -40,8 +40,8 @@ document:
     note_ru: Та же колонка в блоге стартап-хаба.
     evidence: thematic
   links_research:
-  - {target: 'asrp-drift:(closed ASRP materials)', relation: same_topic}
-  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
+  - {target: closed, key: g-774fd42e02bc, relation: same_topic}
+  - {target: closed, key: g-225b5a4c5468, relation: same_topic}
   links_other_hubs: []
   open_questions_en:
   - No accuracy figure for the system is quoted.

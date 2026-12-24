@@ -64,7 +64,7 @@ document:
     note_ru: Другая публикация в «Аргументах и фактах — Самара» о сфере исследований того же спикера.
     evidence: thematic
   links_research:
-  - {target: 'axionetic-art:(closed ASRP materials)', relation: same_topic}
+  - {target: closed, key: g-bc6cf5e11043, relation: same_topic}
   links_other_hubs:
   - target: 'company: SMP Robotics Systems Corp'
     relation: mentions

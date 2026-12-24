@@ -37,7 +37,7 @@ document:
     note_ru: Страница — текстовая версия интервью, видео которого — отдельная запись.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
+  - {target: closed, key: g-fe8a9576af59, relation: same_topic}
   links_other_hubs: []
   open_questions_en:
   - Is the Izvestia attribution correct?

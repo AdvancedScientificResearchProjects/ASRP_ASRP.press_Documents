@@ -48,7 +48,7 @@ document:
     note_ru: Другой материал прессы об осознанных снах с участием ASRP.
     evidence: thematic
   links_research:
-  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
+  - {target: closed, key: g-5d4876429688, relation: same_topic}
   links_other_hubs:
   - target: 'media: interview with Prof. Erlacher for ASRP.media'
     relation: cites

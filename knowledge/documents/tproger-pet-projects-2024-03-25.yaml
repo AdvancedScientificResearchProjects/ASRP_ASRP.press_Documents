@@ -60,8 +60,8 @@ document:
     note_ru: Банченко приводит материал «СеверПост» «Эксперт рассказал, что поможет уснуть в полярный день».
     evidence: article.ru.md:43
   links_research:
-  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
-  - {target: 'asrp-drift:(closed ASRP materials)', relation: same_topic}
+  - {target: closed, key: g-4102b39ab4de, relation: same_topic}
+  - {target: closed, key: g-d6805ba484e6, relation: same_topic}
   links_other_hubs:
   - target: 'media: Argumenty i Fakty piece ''Бессонница не приговор. Что делать, если не получается заснуть?'''
     relation: cites

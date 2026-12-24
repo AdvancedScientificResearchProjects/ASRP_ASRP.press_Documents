@@ -55,6 +55,8 @@ class Hub:
         """A research id as it may be shown (D13)."""
         corner = ref.split(":", 1)[0]
         if self.public and corner not in self.public_corners:
+            if corner == "closed":
+                return "closed ASRP materials" if lang == "en" else "закрытые материалы ASRP"
             return f"{corner}: " + ("not public" if lang == "en" else "не публично")
         return f"`{ref}`"
 

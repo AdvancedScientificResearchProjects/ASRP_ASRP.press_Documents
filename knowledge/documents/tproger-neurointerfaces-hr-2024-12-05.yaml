@@ -44,9 +44,9 @@ document:
     note_ru: То же издание (tproger), тот же автор из ASRP Капустин, та же программа Банченко.
     evidence: thematic
   links_research:
-  - {target: 'global-forecasting-system:(closed ASRP materials)', relation: same_topic}
-  - {target: 'gms:(closed ASRP materials)', relation: same_topic}
-  - {target: 'axionetic-art:(closed ASRP materials)', relation: same_topic}
+  - {target: closed, key: g-c484a2e0fe5f, relation: same_topic}
+  - {target: closed, key: g-6ab60c165467, relation: same_topic}
+  - {target: closed, key: g-1676b45bc16a, relation: same_topic}
   links_other_hubs:
   - target: 'media: interview ''У Вас – match!'' Будущее HR и синхронизация состояний'
     relation: cites

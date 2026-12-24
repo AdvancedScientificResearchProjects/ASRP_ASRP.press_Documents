@@ -31,7 +31,7 @@ document:
   shielding_ru: null
   links_internal: []
   links_research:
-  - {target: 'banchenko-dream-research:(closed ASRP materials)', relation: same_topic}
+  - {target: closed, key: g-0ec4490d724a, relation: same_topic}
   links_other_hubs: []
   open_questions_en:
   - The reprint on a blogging platform was not opened.
