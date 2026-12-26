@@ -11,7 +11,8 @@ What it owns (nothing else in the piece folders is touched):
       third-party       "Third-party material, kept for the record / Материал третьего лица, приводится для архива"
       asrp-publication  "ASRP publication / Публикация ASRP" (columns by ASRP people, ASRP's own channels and papers)
       plus, computed by tools/press_data.py, the venue line for ASRP publications hosted outside ASRP domains and the
-      "Archived text — no publisher page found" line for not-found pieces with no known outlet
+      "Archived text — no publisher page found" line for not-found pieces with no known outlet;
+      `origin: not-established` gets its own statement line, which does not say that the outlet wrote the text
     with outlet, author (only if recorded), date, original link and archive link (only if recorded), one fact per
     rendered line (<br>) but on one physical line; links show the host name. The label
     replaces the former "*date — outlet*" line, so no other line moves: knowledge/ locators (README.md:N) stay valid.
@@ -73,7 +74,10 @@ def label(m):
         parts.append("**" + " / ".join(P.VENUE_LABEL[v]) + ".**")
     if P.no_publisher_page(str(m.get("status")), m.get("outlet")):
         parts.append("**" + " / ".join(P.NO_PUBLISHER_LABEL) + ".**")
-    parts.append(f"Outlet / Издание: {esc(m.get('outlet') or 'not found / не найдено')}")
+    unsettled = tp and m.get("origin") == "not-established"
+    lost = unsettled and not m.get("original_source_url")
+    parts.append(f"Outlet / Издание: {esc(m.get('outlet') or 'not found / не найдено')}"
+                 + (" (as recorded, not confirmed / по записи, не подтверждено)" if lost and not no_outlet(m) else ""))
     if m.get("author"):
         parts.append(f"Author / Автор: {esc(m['author'])}")
     parts.append(f"Published / Дата: {m.get('date') or 'undated / без даты'}")
@@ -86,6 +90,30 @@ def label(m):
                 "verified them / Издание этого текста не известно. Утверждения об ASRP в нём приводятся так, как в тексте; "
                 "ASRP их не проверяла.",
                 "Rights stay with the author, not licensed by ASRP / Права у автора, ASRP их не лицензирует.",
+                f"[NOTICE](../../NOTICE.md) · {CONTACT}"]
+    elif lost:
+        by, by_ru = m.get("saved_copy_author"), m.get("saved_copy_author_ru") or m.get("saved_copy_author")
+        tail = ["The original was not found. " + (f"The saved copy names {esc(by)} as author; the authorship is not independently "
+                "confirmed. " if by else "Who wrote the text is not established. ")
+                + "Statements about ASRP are kept as the saved copy has them; ASRP has not verified them / Оригинал не найден. "
+                + (f"Автором в сохранённой копии назван {esc(by_ru)}; авторство независимо не подтверждено. " if by else
+                   "Кто написал текст, не установлено. ")
+                + "Утверждения об ASRP приводятся так, как в сохранённой копии; ASRP их не проверяла.",
+                "Rights stay with the rights holder, not licensed by ASRP / Права у правообладателя, ASRP их не лицензирует.",
+                f"[NOTICE](../../NOTICE.md) · {CONTACT}"]
+    elif unsettled:
+        if m.get("origin_label"):  # written for this entry in meta.yaml, both languages
+            who, who_ru = m["origin_label"], m["origin_label_ru"]
+        elif m.get("author"):
+            who = ("The page named above published this material and names the author shown; any link of the author to ASRP has "
+                   "not been established.")
+            who_ru = "Материал опубликован на указанной странице, автор указан по ней; связь автора с ASRP не установлена."
+        else:
+            who = "The page named above published this text; whose work it is has not been established."
+            who_ru = "Текст опубликован на указанной странице; чья это работа, не установлено."
+        tail = [f"{who} Statements about ASRP are kept as the page has them; ASRP has not verified them / {who_ru} "
+                "Утверждения об ASRP приводятся так, как на странице; ASRP их не проверяла.",
+                "Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.",
                 f"[NOTICE](../../NOTICE.md) · {CONTACT}"]
     elif tp:
         tail = ["Statements about ASRP in this text are the outlet's, as the outlet wrote them; ASRP has not verified them "
@@ -174,13 +202,15 @@ def notice(ps):
         "the text. Copyright in the article and its images belongs to the author and/or outlet named in the entry; the "
         "Russian text is reproduced as published. The EN/ES/DE versions are machine translations made by ASRP, derivative "
         "works that are not reviewed or endorsed by the outlet. Where a piece states facts about ASRP, they are shown as "
-        "the outlet wrote them and are not ASRP statements; the text is not corrected. Outlet names and logos belong to "
+        "the outlet wrote them and are not ASRP statements; the text is not corrected. Where the origin of a text is not "
+        "established, the label of the entry says so. Outlet names and logos belong to "
         "their owners; no affiliation or endorsement is implied.", "",
         "Каждая запись ниже — материал третьего лица (публикация прессы), приводится для архива, полностью, если текст есть "
         "в архиве. Авторские права на статью и её изображения принадлежат автору и/или изданию, указанному в записи; русский "
         "текст приводится как опубликован. Версии EN/ES/DE — машинные переводы ASRP, производные произведения, издание их не "
         "проверяло и не одобряло. Утверждения материала об ASRP приведены так, как написало издание, и не являются "
-        "заявлениями ASRP; текст не исправляется. Названия и логотипы изданий принадлежат их владельцам; связь или одобрение "
+        "заявлениями ASRP; текст не исправляется. Если происхождение текста не установлено, об этом сказано в пометке "
+        "записи. Названия и логотипы изданий принадлежат их владельцам; связь или одобрение "
         "не подразумеваются.", "",
         f"Entries: {len(tp)}. Author and archived copy are shown only where recorded in the entry's `meta.yaml`. / "
         f"Записей: {len(tp)}. Автор и архивная копия указаны, только если записаны в `meta.yaml` записи.", "",

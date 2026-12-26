@@ -18,3 +18,5 @@ archive_url: null
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
 origin: not-established
 origin_basis: '«Автор материала: Денис Банченко» article.ru.md:41 is only in the saved copy; the page it was published on was not found'
+saved_copy_author: Denis Banchenko   # named only in the saved copy; shown in the label (tools/attribution.py)
+saved_copy_author_ru: Денис Банченко

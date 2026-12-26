@@ -16,7 +16,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#dataset",
    "name": "ASRP Press Archive",
    "alternateName": "Архив прессы ASRP",
-   "description": "Archive of press coverage of Advanced Scientific Research Projects LLC (ASRP) and of publications by ASRP authors, kept for the record: 61 entries (36 third-party, 25 ASRP publications), 2021-2026, with outlet, author where recorded, date, original and archived links. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.",
+   "description": "Archive of press coverage of Advanced Scientific Research Projects LLC (ASRP) and of publications by ASRP authors, kept for the record: 61 entries (36 third-party, 25 ASRP publications), 2021-2026, with outlet, author where recorded, date, original and archived links. What a press piece says about ASRP is the statement of that piece, not ASRP's finding; where the origin is not established, the entry says so.",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents",
    "creator": {
     "@id": "https://ror.org/03v7hjb52"
@@ -1292,10 +1292,6 @@
       "alternativeHeadline": "How Sleep Quality Affects Health",
       "datePublished": "2024-01-10",
       "inLanguage": "ru",
-      "publisher": {
-       "@type": "Organization",
-       "name": "postnews.ru"
-      },
       "about": {
        "@id": "https://ror.org/03v7hjb52"
       },

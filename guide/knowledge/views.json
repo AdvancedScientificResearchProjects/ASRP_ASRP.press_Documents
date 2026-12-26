@@ -134,7 +134,7 @@
    "date": "2022-12-21",
    "outlet": "Московская правда (mospravda.ru)",
    "link": "live",
-   "byline_asrp": "yes",
+   "byline_asrp": "no",
    "thesis_en": "Night-sleep quality depends directly on daytime natural light, and in the dark season artificial light that imitates the sun (red lamps) can only top it up; the piece pairs this interview with a general explainer on insomnia.",
    "thesis_ru": "Качество ночного сна напрямую зависит от дневного естественного света, а в тёмное время года искусственный свет, имитирующий солнце (красные лампы), лишь дополняет его; материал сопровождает интервью общим пояснением о бессоннице.",
    "top_level": "E1",
@@ -400,7 +400,7 @@
    "date": "2024-01-10",
    "outlet": "postnews.ru",
    "link": "not-found",
-   "byline_asrp": "yes",
+   "byline_asrp": "unknown",
    "thesis_en": "Sleep deficit harms memory, mood, immunity and health in general, weekend catch-up does not fix it, and good sleep depends on regular habits, daylight, a healthy pineal gland and a sleep-friendly routine; the expert supports this with unnamed team studies.",
    "thesis_ru": "Недосып вредит памяти, настроению, иммунитету и здоровью в целом, воскресное досыпание его не исправляет, а хороший сон зависит от режима, дневного света, здорового эпифиза и привычек; эксперт опирается на безымянные исследования своей команды.",
    "top_level": "E1",
@@ -964,10 +964,10 @@
    "research": [],
    "holds": true,
    "pending": false,
-   "en": "Several pieces built on Banchenko's answers credit him as 'author of the material', with ASRP's Mykhailo Kapustin for translation and editing — an interview with a named interviewer (2022-12), an insomnia guide (2023-02) and an expert explainer (2024-01) — so the speaker's voice and the authorship coincide.",
-   "ru": "Несколько материалов, построенных на ответах Банченко, указывают его «автором материала», а Михаила Капустина из ASRP — переводчиком и редактором: интервью с названным интервьюером (2022-12), руководство о бессоннице (2023-02) и экспертная справка (2024-01), — поэтому голос спикера и авторство совпадают.",
-   "narrower_en": "Byline lines read in the three documents (2022-12, 2023-02, 2024-01): 'Author of the material: Denis Banchenko', 'Translation and editing: Mykhailo Kapustin'.",
-   "narrower_ru": "Проверено по документам и цитатам; формулировка держится (детали в notes)."
+   "en": "The saved copies of several pieces built on Banchenko's answers credit him as 'author of the material', with ASRP's Mykhailo Kapustin for translation and editing — an interview with a named interviewer (2022-12), an insomnia guide (2023-02) and an expert explainer (2024-01) — so in these copies the speaker's voice and the authorship coincide. The live pages of the first two do not have this line; the original of the third was not found.",
+   "ru": "Сохранённые копии нескольких материалов, построенных на ответах Банченко, указывают его «автором материала», а Михаила Капустина из ASRP — переводчиком и редактором: интервью с названным интервьюером (2022-12), руководство о бессоннице (2023-02) и экспертная справка (2024-01), — поэтому в этих копиях голос спикера и авторство совпадают. На живых страницах первых двух этой строки нет; оригинал третьего не найден.",
+   "narrower_en": "The wording of 2026-12-26 was confirmed. Earlier check (2026-12-09), by the saved copies: Byline lines read in the three documents (2022-12, 2023-02, 2024-01): 'Author of the material: Denis Banchenko', 'Translation and editing: Mykhailo Kapustin'.",
+   "narrower_ru": "Формулировка от 2026-12-26 подтверждена; прежняя проверена 2026-12-09 (детали в notes)."
   },
   {
    "id": "c-cautious-investing-advice",
@@ -1279,10 +1279,10 @@
    "research": [],
    "holds": true,
    "pending": false,
-   "en": "The same insomnia explainer (three types, a too-short slow-wave phase, the toilet trick, anapanasati breathing, apnoea, risk groups) appears in two documents: as an unattributed block in the Moskovskaya Pravda interview (2022-12-21) and as the body of the piece bylined to Banchenko (2023-02-28).",
-   "ru": "Одна и та же справка о бессоннице (три типа, слишком короткая фаза медленного сна, «трюк с туалетом», дыхание анапанасати, апноэ, группы риска) есть в двух документах: как блок без автора в интервью «Московской правде» (2022-12-21) и как основной текст материала за подписью Банченко (2023-02-28).",
-   "narrower_en": "Five statement pairs re-read (three types, slow-wave phase, toilet trick, anapanasati, apnoea): wording identical in both texts; the 2022-12 block is an unattributed editor block, the 2023-02 text is bylined to Banchenko. 'Risk groups' appears as a heading in both texts but has no member pair.",
-   "narrower_ru": "Проверено по документам и цитатам; формулировка держится (детали в notes)."
+   "en": "The same insomnia explainer (three types, a too-short slow-wave phase, the toilet trick, anapanasati breathing, apnoea, risk groups) stands in two saved copies: as an unattributed block in the saved copy of the Moskovskaya Pravda interview (2022-12-21; the live page does not have it) and as the body of the piece of 2023-02-28, where only the saved copy names Banchenko as author.",
+   "ru": "Одна и та же справка о бессоннице (три типа, слишком короткая фаза медленного сна, «трюк с туалетом», дыхание анапанасати, апноэ, группы риска) есть в двух сохранённых копиях: как блок без автора в сохранённой копии интервью «Московской правде» (2022-12-21; на живой странице его нет) и как основной текст материала от 2023-02-28, где Банченко назван автором только в сохранённой копии.",
+   "narrower_en": "The wording of 2026-12-26 was confirmed. Earlier check (2026-12-09), by the saved copies: Five statement pairs re-read (three types, slow-wave phase, toilet trick, anapanasati, apnoea): wording identical in both texts; the 2022-12 block is an unattributed editor block, the 2023-02 text is bylined to Banchenko. 'Risk groups' appears as a heading in both texts but has no member pair.",
+   "narrower_ru": "Формулировка от 2026-12-26 подтверждена; прежняя проверена 2026-12-09 (детали в notes)."
   },
   {
    "id": "c-lucid-dream-market-exists",

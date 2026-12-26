@@ -10,7 +10,7 @@
 
 It holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications; link to the original as of 2026-12-26: 56 live, 3 not found, 2 not checked yet — find any piece in the [catalog of all 61 entries](guide/CATALOG.md).
 
-> **Third-party material, kept for the record.** Pieces by other outlets are kept as the outlet wrote them: where a piece states a fact about ASRP wrongly, its text is not corrected. Rights in each third-party piece stay with its outlet and author. ASRP's own publications carry the label “ASRP publication” and are not independent coverage.
+> **Third-party material, kept for the record.** Pieces by other outlets are kept as the outlet wrote them: where a piece states a fact about ASRP wrongly, its text is not corrected; where the origin of a text is not established, the entry says so. Rights in each third-party piece stay with its outlet and author. ASRP's own publications carry the label “ASRP publication” and are not independent coverage.
 
 <div align="center">
 <picture><source media="(max-width: 600px)" srcset="guide/figures/phone/hero-banner-mobile.en.svg"><img src="guide/figures/hero-banner.en.svg" width="100%" alt="ASRP Press Archive, 2021–2026, as of 2026-12-26: 61 entries drawn as a front page — above the fold 36 pieces by other outlets; below it 25 ASRP publications, 4 on ASRP&#x27;s own channels and 21 by ASRP authors on third-party platforms"></picture>
