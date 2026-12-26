@@ -58,11 +58,11 @@ As of 2026-12-26: 61 entries in the archive. Original publication: link to the o
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="figures/phone/what-it-rests-on-mobile.en.svg"><img src="figures/what-it-rests-on.en.svg" width="100%" alt="What the 875 press findings rest on (as of 2026-12-26): own words only 549, evidence E0 684, hub claims 29 hold of 48"></picture>
+<picture><source media="(max-width: 600px)" srcset="figures/phone/what-it-rests-on-mobile.en.svg"><img src="figures/what-it-rests-on.en.svg" width="100%" alt="What the 875 press findings rest on (as of 2026-12-26): own words only 549, evidence E0 684, hub claims 27 hold of 48"></picture>
 
 <details><summary>Figure description</summary>
 
-As of 2026-12-26: 61 entries in the archive. 875 findings recorded from 55 pieces in the knowledge corner (knowledge/findings/). A finding records what a piece says; it is not an ASRP result. What each finding rests on: the piece's own words only 549; unnamed sources: “scientists say” 116; a named person, body or work, no reference 116; a printed reference: title, link or DOI 85; a mix of the above 9. Strength of evidence of the same findings: E0 only claimed: 684, E1 a document, no data shown: 191, E2, E3, E4: 0. Hub claims: statements about the whole corpus (knowledge/claims.yaml): hold as worded: 29, open: the verifier found only a narrower wording: 19.
+As of 2026-12-26: 61 entries in the archive. 875 findings recorded from 55 pieces in the knowledge corner (knowledge/findings/). A finding records what a piece says; it is not an ASRP result. What each finding rests on: the piece's own words only 549; unnamed sources: “scientists say” 116; a named person, body or work, no reference 116; a printed reference: title, link or DOI 85; a mix of the above 9. Strength of evidence of the same findings: E0 only claimed: 684, E1 a document, no data shown: 191, E2, E3, E4: 0. Hub claims: statements about the whole corpus (knowledge/claims.yaml): hold as worded: 27, reworded, check pending: 2, open: the verifier found only a narrower wording: 19.
 
 </details>
 

@@ -898,7 +898,7 @@ RO = {
            "ev_h": "Strength of evidence of the same findings",
            "ev": lambda ev, hi: [("E0 only claimed", ev["E0"]), ("E1 a document, no data shown", ev["E1"]), ("E2, E3, E4", hi)],
            "cl_h": "Hub claims: statements about the whole corpus (knowledge/claims.yaml)",
-           "cl": lambda k: [("hold as worded", k["claims_hold"]), ("open: the verifier found only a narrower wording", k["claims_open"])]},
+           "cl": lambda k: [("hold as worded", k["claims_hold"]), ("reworded, check pending", k["claims_pending"]), ("open: the verifier found only a narrower wording", k["claims_open"])]},
     "ru": {"title": "На чём стоят утверждения прессы",
            "sub": lambda k: f"Выводов: {k['findings']}, записаны по материалам ({k['documents']}) в уголке знаний (knowledge/findings/). Вывод записывает, что говорит материал; это не результат ASRP.",
            "heading": "На что опирается каждый вывод",
@@ -908,7 +908,7 @@ RO = {
            "ev_h": "Сила доказательства тех же выводов",
            "ev": lambda ev, hi: [("E0 только заявлено", ev["E0"]), ("E1 есть документ, данных нет", ev["E1"]), ("E2, E3, E4", hi)],
            "cl_h": "Утверждения хаба: о корпусе в целом (knowledge/claims.yaml)",
-           "cl": lambda k: [("держатся в этой формулировке", k["claims_hold"]), ("открыты: проверка нашла только более узкую", k["claims_open"])]},
+           "cl": lambda k: [("держатся в этой формулировке", k["claims_hold"]), ("переформулированы, ждут проверки", k["claims_pending"]), ("открыты: проверка нашла только более узкую", k["claims_open"])]},
 }
 
 
@@ -969,7 +969,7 @@ def rests(f: dict, lang: str, w: int) -> str:
     evp = t["ev"](ev, hi)
     stacked(t["ev_h"], evp, [C["planned"], C["accent2"], C["text"]])
     clp = t["cl"](k)
-    stacked(t["cl_h"], clp, [C["accent"], C["border"]])
+    stacked(t["cl_h"], clp, [C["accent"], C["implemented"], C["border"]])
     desc = [T[lang]["asof"](f) + ".", t["sub"](k), f"{t['heading']}: " + "; ".join(f"{a} {b}" for a, b in rows) + ".",
             f"{t['ev_h']}: " + ", ".join(f"{a}: {b}" for a, b in evp) + ".", f"{t['cl_h']}: " + ", ".join(f"{a}: {b}" for a, b in clp) + "."]
     fp = fingerprint(k)

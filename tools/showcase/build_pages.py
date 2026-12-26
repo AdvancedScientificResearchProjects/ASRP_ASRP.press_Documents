@@ -533,7 +533,7 @@ def knowledge_table(f, lang):
             ("Record status documented / stated / open", f"{rs.get('proven', 0)} / {rs.get('stated', 0)} / {rs.get('open', 0)}", "`record_status`; documented (stored as `proven`) means a second agent confirmed the piece says it, not that it is true"),
             ("Evidence level E0 / E1 / E2–E4", f"{ev['E0']} / {ev['E1']} / {hi}", "`evidence_level`"),
             ("Sources the pieces cite", f"{k['sources']} ({res.get('resolved', 0)} resolved, {res.get('probable', 0)} probable, {res.get('unresolved', 0)} unresolved)", "`knowledge/sources.yaml`"),
-            ("Hub claims about the whole corpus", f"{k['claims']} ({k['claims_hold']} hold as worded, {k['claims_open']} open)", "`knowledge/claims.yaml`, `verification.semantic`"),
+            ("Hub claims about the whole corpus", f"{k['claims']} ({k['claims_hold']} hold as worded, {k['claims_pending']} await a check, {k['claims_open']} open)", "`knowledge/claims.yaml`, `verification.semantic`"),
         ]
         head = "| What · computed from | Value |"
     else:
@@ -543,7 +543,7 @@ def knowledge_table(f, lang):
             ("Статус записи: задокументировано / заявлено / открыто", f"{rs.get('proven', 0)} / {rs.get('stated', 0)} / {rs.get('open', 0)}", "`record_status`; «задокументировано» (в данных `proven`) значит, что второй агент подтвердил: материал это говорит, а не что это верно"),
             ("Уровень доказательства E0 / E1 / E2–E4", f"{ev['E0']} / {ev['E1']} / {hi}", "`evidence_level`"),
             ("Источники, на которые ссылаются материалы", f"{k['sources']} ({res.get('resolved', 0)} найдено, {res.get('probable', 0)} вероятно, {res.get('unresolved', 0)} не найдено)", "`knowledge/sources.yaml`"),
-            ("Утверждения хаба о корпусе в целом", f"{k['claims']} ({k['claims_hold']} держатся в этой формулировке, {k['claims_open']} открыты)", "`knowledge/claims.yaml`, `verification.semantic`"),
+            ("Утверждения хаба о корпусе в целом", f"{k['claims']} ({k['claims_hold']} держатся в этой формулировке, {k['claims_pending']} ждут проверки, {k['claims_open']} открыты)", "`knowledge/claims.yaml`, `verification.semantic`"),
         ]
         head = "| Что · откуда вычислено | Значение |"
     return two_col(head, rows)

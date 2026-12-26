@@ -6,11 +6,11 @@ document:
   outlet: Аргументы и факты — Самара
   published: '2023-02-28'
   url: https://samara.aif.ru/society/bessonnica_ne_prigovor_chto_delat_esli_ne_poluchaetsya_zasnut
-  byline_asrp: 'yes'
-  asrp_role_en: The piece is bylined by an ASRP person (Denis Banchenko, introduced as a psychokinetic) and edited by an ASRP
-    person; ASRP itself is not named, and no ASRP study or product appears in the text.
-  asrp_role_ru: Материал подписан сотрудником ASRP (Денис Банченко, представлен как психокинетик) и отредактирован сотрудником
-    ASRP; сама ASRP в тексте не названа, исследования и продукты ASRP не упоминаются.
+  byline_asrp: 'no'
+  asrp_role_en: The original is bylined by Алёна Иванова of the outlet; its only speaker is an ASRP person (Denis Banchenko,
+    introduced as a psychokinetic). Only the saved copy credits him as author and an ASRP person as editor; ASRP itself is not named, and no ASRP study or product appears in the text.
+  asrp_role_ru: Оригинал подписан Алёной Ивановой; единственный говорящий — человек из ASRP (Денис Банченко, представлен как
+    психокинетик). Автором он, а редактором другой человек из ASRP указаны только в сохранённой копии; сама ASRP в тексте не названа, исследования и продукты ASRP не упоминаются.
   title_en: Insomnia is not a sentence. What to do if you can't fall asleep?
   title_ru: Бессонница не приговор. Что делать, если не получается заснуть?
   genre: practice-guide
@@ -40,15 +40,15 @@ document:
   source_base_ru: Популярный текст о здоровье почти без ссылок. «Исследования доказали» встречается один раз (наследственность),
     остальное — от лица автора. Одна практика отнесена к йоге (анапанасати). Абзац о сетчатке и свете излагает механизм без
     названия исследования.
-  author_en: Денис Банченко
+  author_en: Алёна Иванова (byline of the original); the saved copy credits Денис Банченко
   series: null
   shielding_en: null
   shielding_ru: null
   links_internal:
   - document: press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
     relation: related
-    note_en: Another piece on insomnia by the same named author.
-    note_ru: Другой материал о бессоннице того же названного автора.
+    note_en: Another piece on insomnia with the same speaker.
+    note_ru: Другой материал о бессоннице с тем же собеседником.
     evidence: thematic
   - document: press-mentions/how-does-sleep-quality-affect-health
     relation: related
@@ -59,12 +59,12 @@ document:
   - {target: closed, key: g-efcb141bac57, relation: same_topic}
   links_other_hubs: []
   open_questions_en:
-  - The original publication was not found; is this text identical to what was published (EN/ES/DE translations were not read)?
-  - Should 'psychokinetic' be kept as the author's title in the records?
+  - The original was found on 2026-12-26 and matches the saved Russian text; do the EN/ES/DE translations match it?
+  - Should 'psychokinetic' be kept as the speaker's title in the records?
   - Which research stands behind the heredity claim and the retina near-infrared and near-ultraviolet mechanism?
   open_questions_ru:
-  - Первоисточник публикации не найден; совпадает ли этот текст с опубликованным (переводы EN/ES/DE не читались)?
-  - Сохранять ли «психокинетик» как титул автора в записях?
+  - Оригинал найден 2026-12-26 и совпадает с сохранённым русским текстом; совпадают ли с ним переводы EN/ES/DE?
+  - Сохранять ли «психокинетик» как титул собеседника в записях?
   - Какие исследования стоят за утверждением о наследственности и механизмом ближнего ИК/УФ на сетчатке?
   verification:
     semantic: pending

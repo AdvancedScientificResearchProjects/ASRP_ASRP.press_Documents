@@ -6,7 +6,7 @@ What the 28 press pieces about ASRP or its speakers say as a body, what that res
 This map is a snapshot of 2026-12-09 and reads those 28 documents; the corner now holds 55 document records (current counts:
 `manifest.yaml`, `README.md`). Records checked by agents, not by humans.
 The registry is `knowledge/claims.yaml` (48 hub claims, writer `agent:opus:run-press-0701`; verifier `agent:sonnet:run-press-0702`, 2026-12-09: 29 claims
-`stated` with semantic pass, 19 claims `open` with semantic fail). Only the 29 passing claims are shown below; the 19 failed
+`stated` with semantic pass, 19 claims `open` with semantic fail; 2 of the 29 were reworded on 2026-12-26 and await a new check). Only these 29 claims are shown below; the 19 failed
 claims are not shown in this view (ADR-0007 O4) and stay in `claims.yaml` for audit only. Every number below is computed from
 `knowledge/` files on 2026-12-09; none is estimated.
 The hub records what the corpus says and what it rests on; it does not judge whether a teaching is true.
@@ -18,11 +18,11 @@ The hub records what the corpus says and what it rests on; it does not judge whe
 | Documents with a record | 28 (6 more press items have no text of record, `manifest.yaml`) |
 | By year | 2021: 4 · 2022: 5 · 2023: 12 · 2024: 6 · 2025: 1 |
 | By genre | explainer 8 · opinion 7 · interview 6 · news 5 · practice-guide 1 · memoir 1 |
-| ASRP byline (`byline_asrp`) | yes 12 · unknown 9 · no 7 |
-| Most frequent outlets | tproger.ru 7 · AiF-Samara 4 · mospravda.ru 3 · 1prime.ru 2 · outlet not found, self-hosted copy only 5 (three phrasings in `outlet`) |
+| ASRP byline (`byline_asrp`) | yes 11 · unknown 9 · no 8 |
+| Most frequent outlets | tproger.ru 7 · AiF-Samara 6 · mospravda.ru 3 · 1prime.ru 2 · Phase Today 2 · outlet not found, self-hosted copy only 2 (two phrasings in `outlet`) |
 | Findings | 483 (core 152) · own-text 284 · study-text 199 · voice: speaker 209, author 162, editor 112 |
 | Evidence levels of findings | E0 387 · E1 96 · none higher (3 lowered from E1 by the D6 spot check of 2026-12-19, `runs/run-press-spot-1219.yaml`) |
-| Hub claims | 48 (29 pass · 19 open) · E0 31 · E1 17 · 226 press member slots naming 185 distinct press findings from 23 of 28 documents · research links of 10 claims shown only as private-study links (D8) |
+| Hub claims | 48 (27 pass · 2 pending · 19 open) · E0 31 · E1 17 · 226 press member slots naming 185 distinct press findings from 23 of 28 documents · research links of 10 claims shown only as private-study links (D8) |
 
 Claim kinds: recurring-idea 12 · presentation-over-time 8 · presentation 6 · gap 5 · tension 4 · shared-source 3 ·
 chain-stronger-than-study 3 · basis 3 · shared-text 2 · basis-drift 1 · chain-drift 1.
@@ -56,7 +56,7 @@ The densest recurring teaching, carried by pieces under Banchenko's name (2022-1
 - `c-dream-sync-retold-stronger` — the 2023 column states more than the study concludes; the 2024 interview drops its caveats.
 - `c-dream-sync-lucid-result-diverges` — "including lucid dreams" (2023) vs "lucid dreams did not increase" (2024): divergence, not contradiction.
 - `c-dream-ai-model-accuracy-claimed` — "statistically significant", "high accuracy", "indispensable" with no figure.
-- `c-sync-caveats-only-outside-asrp` — only the piece of unknown authorship says "not peer-reviewed, method unconfirmed".
+- `c-sync-caveats-only-outside-asrp` — only the Phase Today piece says "not peer-reviewed, method unconfirmed".
 - `c-banchenko-algorithm-paper-cited-for-different-things` — one ASRP paper cited for professions, an AI ecosystem and pineal calcification.
 - `c-asrp-research-retold-by-asrp-voices` — 5 of 5 documents resting on ASRP study records have an ASRP byline or speaker.
 
@@ -244,8 +244,8 @@ Dorokhov's "no harm" (carried only via the inconsistency record), the herb and d
 - `sources.yaml`: `pr-preprint` has no `asrp_ref`; `banchenko-lucid-dream-market-review` is probably ASRP's market paper (same
   journal issue, same lists): not yet identified, so no `asrp_ref` is set. Whether to merge the five likely-shared pairs above is open.
 - Same insomnia text recorded as own-text/proven in one document and study-text/stated in the other (`c-insomnia-explainer-reused`).
-- Archive dates differ from live pages for 3 tproger and 2 1prime items and the postnews title/date (browser check); the
-  dated claims use archive dates.
+- Archive dates differ from live pages for 2 1prime items (browser check); the dated claims use archive dates.
+  The 3 tproger dates now follow the live pages; the original of the postnews item was not found.
 - Two OSF records for the sync study (`tp-osf-study`, `pr-preprint`); the 2023 column reports results before the January 2024
   preprint; the record dates are unchecked and need checking before any outside use.
 - Health statements (pharmacy melatonin and cancer; lucid-dream health powers) and any `external: ok` use are not cleared for outside use; each needs a separate review first.

@@ -297,10 +297,10 @@ claims:
     verified_at: '2026-12-09'
     notes: 'Narrower wording that holds: hygiene advice (regular schedule, dark room, no caffeine or heavy food before bed)
       recurs in 4 documents; the route ''general practitioner first, then specialists, a somnologist last'' appears only in
-      the one insomnia explainer printed twice (2022-12 and 2023-02), so it is one text, not a recurring idea; the 2023-10
+      a passage shared by the 2022-12 interview and the 2023-02 insomnia piece, so it is one text, not a recurring idea; the 2023-10
       tproger piece gives only dark room and comfortable bed.'
     notes_ru: 'Узкая формулировка: гигиена сна повторяется в 4 документах; маршрут «терапевт, затем специалисты, сомнолог
-      последним» есть только в одном тексте о бессоннице, напечатанном дважды.'
+      последним» есть только в общем фрагменте интервью 2022-12 и материала о бессоннице 2023-02, это один текст.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-sleep-as-health-lever
@@ -1029,12 +1029,12 @@ claims:
     note_ru: Единственная пересказанная цифра (в 2,5 раза)
   notes_en: 'kind: chain-stronger-than-study · documents: 3 · strength: 3 documents, 2023-10 to 2024-06; 2 direct links (news
     item), others thematic. · basis: ASRP''s own study (OSF record and preprint); retold by an ASRP author, by the PI in interview,
-    and by an unidentified outlet. · counter: banchenko-dream-research (closed); banchenko-dream-research
+    and by the outlet Phase Today. · counter: banchenko-dream-research (closed); banchenko-dream-research
     (closed) · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level
     is E1) · linked private studies: banchenko-dream-research (closed)'
   notes_ru: 'вид: chain-stronger-than-study · документов: 3 · сила: 3 документа, 2023-10 — 2024-06; 2 прямые связи (новость),
     остальные тематические. · основание: Собственное исследование ASRP (запись OSF и препринт); пересказано автором из ASRP,
-    руководителем в интервью и неустановленным изданием. · против: banchenko-dream-research (закрыто); banchenko-dream-research
+    руководителем в интервью и изданием Phase Today. · против: banchenko-dream-research (закрыто); banchenko-dream-research
     (закрыто) · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень
     членов — E1) · связанные закрытые исследования: banchenko-dream-research (закрыто)'
   same_as: null
@@ -1206,10 +1206,10 @@ claims:
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-sync-caveats-only-outside-asrp
-  claim_en: Among pieces retelling the synchronisation study, only the January 2024 news item — authorship unknown, no ASRP
+  claim_en: Among pieces retelling the synchronisation study, only the January 2024 news item — published by the outlet Phase Today, no ASRP
     person quoted — says the work has not passed peer review and the method has no confirmation; the ASRP CTO's column calls
     the result a discovery and the PI's interview states it without limits.
-  claim_ru: Из материалов, пересказывающих исследование синхронизации, только новость января 2024 года — автор неизвестен,
+  claim_ru: Из материалов, пересказывающих исследование синхронизации, только новость января 2024 года — её напечатало издание Phase Today,
     никто из ASRP не цитируется — говорит, что работа не проходила рецензирование, а метод не имеет подтверждений; колонка
     CTO ASRP называет результат открытием, а интервью руководителя излагает его без оговорок.
   members:
@@ -1226,20 +1226,20 @@ claims:
   - finding: press:f-ed-econ-sync-partial
     relation: explains
   notes_en: 'kind: presentation · documents: 3 · strength: 3 documents; direct. · basis: Editorial caveat in one piece; none
-    elsewhere. · counter: none · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest
+    elsewhere. · counter: none · record_status: stated (semantic pending, reworded 2026-12-26) · evidence_level: E1 (highest
     member level is E1)'
   notes_ru: 'вид: presentation · документов: 3 · сила: 3 документа; прямые цитаты. · основание: Редакционная оговорка в одном
-    материале; в остальных нет. · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
+    материале; в остальных нет. · против: нет · record_status: stated (semantic pending, reworded 2026-12-26) · evidence_level:
     E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pass
-    verified_by: agent:sonnet:run-press-0702
-    verified_at: '2026-12-09'
-    notes: Only three documents retell the synchronisation study (word search of all 23 texts); only the 2024-01 news item
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: Check of the earlier wording (2026-12-09). Only three documents retell the synchronisation study (word search of all 23 texts); only the 2024-01 news item
       has the peer-review and no-confirmation caveats; no ASRP person quoted there; the CTO column has none. The 2024-06 interview
       says 'partially', which is not a caveat about method or review.
-    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
+    notes_ru: Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-banchenko-algorithm-paper-cited-for-different-things
@@ -1294,11 +1294,11 @@ claims:
 - id: c-asrp-research-retold-by-asrp-voices
   claim_en: 'ASRP research reaches the press mostly through ASRP voices: of the 5 documents with findings resting on an ASRP
     study record, 3 are bylined by ASRP''s CTO and 2 present Banchenko as speaker or author; the one retelling with no ASRP
-    byline or speaker (January 2024, authorship unknown) cites the preprint, which the source records do not mark as ASRP
+    byline or speaker (January 2024, the outlet Phase Today) cites the preprint, which the source records do not mark as ASRP
     research.'
   claim_ru: 'Исследования ASRP попадают в прессу в основном голосами ASRP: из 5 документов с находками на записях исследований
     ASRP 3 подписаны CTO ASRP и 2 подают Банченко как спикера или автора; единственный пересказ без подписи и спикера ASRP
-    (январь 2024, автор неизвестен) ссылается на препринт, который записи источников не помечают как исследование ASRP.'
+    (январь 2024, издание Phase Today) ссылается на препринт, который записи источников не помечают как исследование ASRP.'
   members:
   - finding: press:f-tproger-author-cto-asrp
     relation: same
@@ -1319,19 +1319,19 @@ claims:
     note_en: Source pr-preprint has no asrp_ref
     note_ru: У источника pr-preprint нет asrp_ref
   notes_en: 'kind: presentation · documents: 6 · strength: 6 documents; counts computed from sources.yaml (asrp_ref) and findings.
-    · basis: Bylines and source records. · counter: none · record_status: stated (semantic pass, agent:sonnet:run-press-0702)
+    · basis: Bylines and source records. · counter: none · record_status: stated (semantic pending, reworded 2026-12-26)
     · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: presentation · документов: 6 · сила: 6 документов; подсчёт по sources.yaml (asrp_ref) и находкам. · основание:
-    Подписи и записи источников. · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
+    Подписи и записи источников. · против: нет · record_status: stated (semantic pending, reworded 2026-12-26) · evidence_level:
     E1 (наибольший уровень членов — E1)'
   same_as: null
   verification:
-    semantic: pass
-    verified_by: agent:sonnet:run-press-0702
-    verified_at: '2026-12-09'
-    notes: 'Recounted from sources.yaml and findings: 5 documents have findings resting on ASRP study records; 3 bylined by
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: 'Check of the earlier wording (2026-12-09). Recounted from sources.yaml and findings: 5 documents have findings resting on ASRP study records; 3 bylined by
       the CTO, 2 with Banchenko as author or speaker; the 2024-01 news item cites pr-preprint which has no asrp_ref.'
-    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
+    notes_ru: Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-banchenko-titles-vary
@@ -1601,11 +1601,11 @@ claims:
     relation: same
   - finding: press:f-tproger-sleep-secret-of-genius
     relation: same
-  notes_en: 'kind: presentation · documents: 4 · strength: 4 documents; direct. Dates are the archive''s; the live site shows
-    other dates for three (see hub.md). · basis: Bylines. · counter: none · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+  notes_en: 'kind: presentation · documents: 4 · strength: 4 documents; direct. Dates follow the live
+    site; three were corrected in December 2026. · basis: Bylines. · counter: none · record_status: open (semantic fail, agent:sonnet:run-press-0702;
     narrower wording in verification.notes) · evidence_level: E0 (highest member level is E0)'
-  notes_ru: 'вид: presentation · документов: 4 · сила: 4 документа; прямые цитаты. Даты — из архива; на живом сайте у трёх
-    другие даты (см. hub.md). · основание: Подписи. · против: нет · record_status: open (semantic fail, agent:sonnet:run-press-0702;
+  notes_ru: 'вид: presentation · документов: 4 · сила: 4 документа; прямые цитаты. Даты — по живому
+    сайту; три исправлены в декабре 2026 года. · основание: Подписи. · против: нет · record_status: open (semantic fail, agent:sonnet:run-press-0702;
     narrower wording in verification.notes) · evidence_level: E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
@@ -1613,10 +1613,10 @@ claims:
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
     notes: 'Narrower wording that holds: four 2023 tproger pieces are bylined ''Kapustin Mikhail, CTO representing ASRP''
-      (archive dates; the live site shows other dates for three). That ASRP has ''its own column'' (a standing rubric) is
-      not shown by any record; the claim also rests on dates the hub open-questions note says differ on the live site.'
-    notes_ru: 'Узкая формулировка: четыре материала tproger с подписью CTO; «собственная колонка» не подтверждена; датировки
-      архива расходятся с живым сайтом.'
+      (dates as on the live site; three were corrected in December 2026). That ASRP has ''its own column'' (a standing rubric) is
+      not shown by any record; the dates no longer differ from the live site.'
+    notes_ru: 'Узкая формулировка: четыре материала tproger с подписью CTO; «собственная колонка» не подтверждена; даты
+      исправлены по живому сайту.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-ras-joint-experiment-announced-only
@@ -1769,17 +1769,17 @@ claims:
     note_ru: Интервью 2024
   notes_en: 'kind: basis · documents: 2 · strength: 2 documents, 2021-08 and 2024-06; direct; one speaker. · basis: Named
     books and articles (explicit or named, all unresolved) and personal experience. · counter: axionetic-art (closed)
-    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level is E1)'
+    · record_status: stated (semantic pass, agent:opus:hub-review-2026-12-26) · evidence_level: E1 (highest member level is E1)'
   notes_ru: 'вид: basis · документов: 2 · сила: 2 документа, 2021-08 и 2024-06; прямые цитаты; один спикер. · основание: Названные
     книги и статьи (explicit или named, все не идентифицированы) и личный опыт. · против: axionetic-art (закрыто)
-    · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень членов —
+    · record_status: stated (semantic pass, agent:opus:hub-review-2026-12-26) · evidence_level: E1 (наибольший уровень членов —
     E1)'
   same_as: null
   verification:
     semantic: pass
-    verified_by: agent:sonnet:run-press-0702
-    verified_at: '2026-12-09'
-    notes: 'Both documents cite the works named in the claim; one speaker. Research member axionetic-art (closed)
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
+    notes: 'Read again after the wording on the 1981 book was corrected; confirmed. Both documents cite the works named in the claim; one speaker. Research member axionetic-art (closed)
       removed: the tie was topical.'
     notes_ru: Связь с axionetic-art (закрыто) убрана (тематическая).
   as_of: '2026-12-09'
