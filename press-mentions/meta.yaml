@@ -53,7 +53,7 @@ entities:
   - id: return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia
     type: media_mention
     date: "2022-09-23"
-    status: not-found
+    status: live
   - id: alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
     type: media_mention
     date: "2022-12-21"
@@ -61,7 +61,7 @@ entities:
   - id: mospravda-chatgpt-2023-02-08
     type: media_mention
     date: "2023-02-08"
-    status: unverified
+    status: live
   - id: the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church
     type: media_mention
     date: "2023-02-08"
@@ -69,7 +69,7 @@ entities:
   - id: al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm
     type: media_mention
     date: "2023-02-28"
-    status: not-found
+    status: live
   - id: research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm
     type: media_mention
     date: "2023-03-24"
@@ -129,15 +129,15 @@ entities:
   - id: how-does-sleep-quality-affect-health
     type: media_mention
     date: "2024-01-10"
-    status: live
+    status: not-found
   - id: will-brainwave-synchronization-allow-for-shared-dreaming
     type: media_mention
     date: "2024-01-18"
-    status: not-found
+    status: live
   - id: tproger-pet-projects-2024-03-25
     type: media_mention
     date: "2024-03-25"
-    status: unverified
+    status: live
   - id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
     type: media_mention
     date: "2024-06-10"
@@ -185,7 +185,7 @@ entities:
   - id: ria-fazy-luny-2025-06-20
     type: media_mention
     date: "2025-06-20"
-    status: unverified
+    status: live
   - id: how-to-integrate-google-adk-with-custom-interface
     type: media_mention
     date: "2025-08-04"

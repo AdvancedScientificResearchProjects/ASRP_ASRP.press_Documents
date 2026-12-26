@@ -1,6 +1,6 @@
 {
- "archive_copy_linked": 39,
- "as_of": "2026-12-19",
+ "archive_copy_linked": 40,
+ "as_of": "2026-12-26",
  "attribution": {
   "asrp-publication": 25,
   "third-party": 36
@@ -58,15 +58,14 @@
   "linkedin.com": 1,
   "medzdrav.info": 2,
   "mospravda.ru": 3,
-  "not-found": 5,
+  "not-found": 3,
   "oatext.com": 1,
   "osnmedia.ru": 1,
   "panor.ru": 2,
-  "postnews.ru": 1,
-  "qje.su": 1,
+  "phasetoday.com": 2,
   "ria.ru": 1,
   "rzd-partner.ru": 1,
-  "samara.aif.ru": 7,
+  "samara.aif.ru": 9,
   "severpost.ru": 1,
   "tproger.ru": 7,
   "youtube.com": 2
@@ -81,8 +80,7 @@
  },
  "date_differs": [
   "al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them",
-  "al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh",
-  "study-of-clear-dreams-in-russia"
+  "al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh"
  ],
  "date_first": "2021-08-10",
  "date_last": "2026-09-10",
@@ -138,27 +136,25 @@
   "third-party": 36
  },
  "live_match": {
-  "confirmed": 42,
+  "confirmed": 49,
   "not_verified": 7,
-  "probable": 2
+  "probable": 0
  },
  "metadata_only": 33,
- "no_publisher_page": 5,
+ "no_publisher_page": 2,
  "not_registered": [],
- "original_link_recorded": 56,
- "outlets_confirmed": 29,
+ "original_link_recorded": 58,
+ "outlets_confirmed": 28,
  "pieces": 61,
  "pieces_with_images": 8,
  "registered": 61,
  "registered_before_2026_12": 61,
  "russian_only": 5,
- "shared_urls": [
-  "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya"
- ],
+ "shared_urls": [],
  "status": {
-  "live": 51,
-  "not-found": 5,
-  "unverified": 5
+  "live": 56,
+  "not-found": 3,
+  "unverified": 2
  },
  "translated_en_es_de": 23,
  "undated": [

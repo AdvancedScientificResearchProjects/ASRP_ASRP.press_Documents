@@ -11,7 +11,7 @@ uuid: d14d41c5-d933-4365-abfa-c454bd575a48
 status: live
 status_note: Opened in a browser on 2026-12-14 and re-checked by script; date from the page's published_time. Names ASRP as
   the source of research about light and sleep, but the organisation name is garbled by machine translation and the journal
-  name appears misspelled. No author printed. Probable release-style text; the later hoff.ru entry repeats the wording.
+  name appears misspelled. Author printed at the end. Probable release-style text; the later hoff.ru entry repeats the wording.
 tags:
 - red-light
 - bedroom-lighting
@@ -22,12 +22,12 @@ company: asrp
 source_confidence: confirmed
 translations: []
 kind: other
-author: null
+author: Буданова Анна Сергеевна
 initiated_by: unknown
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
 asrp_role: mentioned   # subject (default) | mentioned: ASRP is not the subject (data/press.jsonld: "mentions", not "about")
 origin: not-established
-origin_basis: '"No author printed. Probable release-style text" meta.yaml status_note'
+origin_basis: 'the page prints «Автор Буданова Анна Сергеевна» (opened 2026-12-26); whether the author is linked to ASRP is not established here'
 same_text:
 - id: how-to-arrange-a-veranda-or-terrace-in-a-private-house
   relation: shares-passage

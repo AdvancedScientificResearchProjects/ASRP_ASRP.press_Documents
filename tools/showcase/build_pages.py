@@ -881,11 +881,11 @@ def build_registry(lang, f):
     per = ", ".join(f"{r} {n}" for r, n in f["by_outlet"].items() if r != "not-found")
     if en:
         L += [f"Site of the original, pieces per site ({f['outlets_confirmed']} sites, ASRP's own channels among them): {per}; original not found: {st['not-found']}. "
-              "qje.su (Moscow Economic Journal) is read at its live mirror phasetoday.com. Outlet names and dates are as recorded in each entry's `meta.yaml`"
+              "Outlet names and dates are as recorded in each entry's `meta.yaml`"
               + (f"; {len(probable)} live matches are probable, not confirmed by text: " + ", ".join(f"`{s}`" for s in probable) if probable else "") + ".", ""]
     else:
         L += [f"Сайт оригинала, материалов на сайт (сайтов: {f['outlets_confirmed']}, среди них собственные каналы ASRP): {per}; оригинал не найден: {st['not-found']}. "
-              "qje.su (Московский экономический журнал) читается на живом зеркале phasetoday.com. Названия изданий и даты приведены так, как записаны в `meta.yaml` каждой записи"
+              "Названия изданий и даты приведены так, как записаны в `meta.yaml` каждой записи"
               + (f"; совпадения ({len(probable)}) вероятны, но не подтверждены сравнением текста: " + ", ".join(f"`{s}`" for s in probable) if probable else "") + ".", ""]
     L += ["## Note on full-text entries" if en else "## Примечание о записях с полным текстом", ""]
     if en:

@@ -28,7 +28,7 @@ third_party_label_ru: "Материал третьего лица, привод�
 language: [en, ru]            # hub-level prose; per-article bodies carry ru/en/es/de
 languages_per_article: [ru, en, es, de]
 
-as_of: "2026-12-19"             # latest link check recorded in the entries' status_note
+as_of: "2026-12-26"             # latest link check recorded in the entries' status_note
 date_range:
   start: "2021-08-10"
   end: "2026-09-10"
@@ -37,9 +37,9 @@ date_range:
 
 counts:                       # computed from press-mentions/*/meta.yaml and the files present
   total_entries: 61
-  live: 51
-  not_found: 5
-  unverified: 5
+  live: 56
+  not_found: 3
+  unverified: 2
   full_text_entries: 28           # carry article.ru.md
   metadata_only_entries: 33       # meta.yaml + README.md only
   translated_en_es_de: 23
@@ -49,7 +49,7 @@ counts:                       # computed from press-mentions/*/meta.yaml and the
   asrp_publication: 25           # attribution: asrp-publication (ASRP's own columns, interviews, posts)
   asrp_own_channel: 4            # of them on ASRP's own sites or accounts (asrp.media, linkedin.com, youtube.com)
   asrp_author_third_party_platform: 21  # of them by ASRP authors on third-party platforms (not independent editorial coverage)
-  archived_text_no_publisher_page: 5   # status not-found, outlet "not found (self-hosted only)"
+  archived_text_no_publisher_page: 2   # status not-found, outlet "not found (self-hosted only)"
   by_year:
     "2021": 7
     "2022": 7
@@ -101,7 +101,7 @@ registry:
   machine_index: "press-mentions/meta.yaml"
   entries_glob: "press-mentions/*/meta.yaml"
 
-last_updated: "2026-12-19"
+last_updated: "2026-12-26"
 
 # uniform passport keys shared by ASRP repositories
 memory_path: sources/press

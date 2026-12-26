@@ -10,18 +10,21 @@
 
 <a id="press-mentions--упоминания-в-прессе"></a><a id="note-on-full-text-entries--примечание-о-записях-с-полным-текстом"></a><a id="by-status--по-статусу"></a><a id="full-registry--полный-реестр"></a><a id="confirmed-original-outlets--подтверждённые-оригинальные-издания"></a>
 
-Записей: 61, с 2021-08-10 по 2026-09-10: материалов третьих лиц — 36, публикаций ASRP — 25 (на собственных каналах ASRP — 4, авторов ASRP на сторонних платформах, не независимых редакционных публикаций — 21); ссылка на оригинал на 2026-12-19: жива — 51, не найдена — 5, ещё не проверена — 5. Каждая запись — папка `press-mentions/<slug>/` с кратким `README.md` и структурированным `meta.yaml`; машиночитаемые списки — [`meta.yaml`](meta.yaml) (записей: 61) и [`index.json`](index.json). Те же записи по годам: [каталог](../guide/CATALOG.ru.md). [Сколько из них независимых источников](../guide/ORIGINS.ru.md).
+Записей: 61, с 2021-08-10 по 2026-09-10: материалов третьих лиц — 36, публикаций ASRP — 25 (на собственных каналах ASRP — 4, авторов ASRP на сторонних платформах, не независимых редакционных публикаций — 21); ссылка на оригинал на 2026-12-26: жива — 56, не найдена — 3, ещё не проверена — 2. Каждая запись — папка `press-mentions/<slug>/` с кратким `README.md` и структурированным `meta.yaml`; машиночитаемые списки — [`meta.yaml`](meta.yaml) (записей: 61) и [`index.json`](index.json). Те же записи по годам: [каталог](../guide/CATALOG.ru.md). [Сколько из них независимых источников](../guide/ORIGINS.ru.md).
 
 ## По состоянию
 
-### Живая, полный текст в архиве (18)
+### Живая, полный текст в архиве (23)
 
 - [Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике](who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/) — Аргументы и факты — Самара · 2021-08-10
 - [Послеродовая депрессия не выдумка: как матери убивают своих новорожденных детей и почему им нужна помощь](postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/) — Аргументы недели (argumenti.ru) · 2021-10-27
 - [Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?](keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/) — Аргументы и факты — Самара · 2021-11-17
 - [В России будут изучать осознанные сны](study-of-clear-dreams-in-russia/) — Аргументы и факты — Самара · 2022-01-18
 - [Что побуждает богатых и влиятельных финансировать исследования осознанного сна?](what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/) — Digital Report (digital-report.ru) · 2022-01-25 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)
+- [Возвращение ВТС. У NFT и криптовалют в России откроется «второе» дыхание?](return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/) — Аргументы и факты — Самара · 2022-09-23
 - [Сон в зимнюю ночь, или Как победить инсомнию](alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/) — Московская правда (mospravda.ru) · 2022-12-21
+- [Нейросеть ChatGPT – удобный инструмент или угроза для человечества?](mospravda-chatgpt-2023-02-08/) — Московская правда · 2023-02-08
+- [Бессонница не приговор. Что делать, если не получается заснуть?](al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/) — Аргументы и факты — Самара · 2023-02-28
 - [Эксперт рассказал, что поможет уснуть в полярный день](khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/) — СеверПост (severpost.ru) · 2023-04-27
 - [Почему снижается уровень IQ?](why-does-the-intelligence-iq-level-decrease/) — Московская правда (mospravda.ru) · 2023-05-17
 - [Как ИИ помогает изучать осознанные сновидения](how-does-artificial-intelligence-help-in-studying-lucid-dreams/) — Типичный программист (tproger.ru) · 2023-06-16 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)
@@ -29,11 +32,13 @@
 - [4 технологии будущего, которые изменят мир](4-future-technologies-that-will-change-the-world/) — Типичный программист (tproger.ru) · 2023-09-03 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)
 - [От пет-проекта до научного исследования: путь к настоящей инновации](from-side-project-to-scientific-research-the-road-to-real-innovation/) — Типичный программист (tproger.ru) · 2023-09-05 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)
 - [Два реальных кейса неудачных поисков инвестиций](halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/) — get-investor.ru · 2023-09-15 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)
-- [Товары и услуги на рынке осознанных снов](al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/) — Московский экономический журнал (qje.su) — mirrored live at phasetoday.com · 2023-09-22
+- [Товары и услуги на рынке осознанных снов](al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/) — Phase Today (phasetoday.com) · 2023-09-22
 - [Инвестор: в чем суть деятельности, как вложить капитал, чтобы заработать?](al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/) — РИА Новости / ПРАЙМ (1prime.ru) · 2023-10-01
 - [Сон и код: как яркие сны вдохновляют программистов](al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/) — Типичный программист (tproger.ru) · 2023-10-02 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)
-- [Как качество сна влияет на здоровье](how-does-sleep-quality-affect-health/) — postnews.ru · 2024-01-10
+- [Синхронизация биоритмов мозга позволит попасть в общий сон?](will-brainwave-synchronization-allow-for-shared-dreaming/) — Phase Today (phasetoday.com) · 2024-01-18
+- [Пет-проекты, которые выстрелят в 2025 году: идеи и советы](tproger-pet-projects-2024-03-25/) — Типичный программист (tproger.ru) · 2024-03-25
 - [Экономика сновидений. Как наши сны влияют на мировые рынки?](economy-of-dreams-how-do-our-dreams-affect-the-global-markets/) — Аргументы и факты — Самара · 2024-06-10
+- [Фазы Луны: что это такое, как определить, влияние на человека](ria-fazy-luny-2025-06-20/) — РИА Новости · 2025-06-20
 
 ### Живая, только метаданные и ссылка (33)
 
@@ -71,21 +76,16 @@
 - [Как обустроить веранду или террасу в частном доме: идеи по оформлению с фото](how-to-arrange-a-veranda-or-terrace-in-a-private-house/) — hoff.ru · 2026-09-10
 - [CAMERTON (Википедия)](camerton-wikipedia/) — en.wikipedia.org · без даты
 
-### Ещё не проверена, русский текст в архиве (5)
+### Ещё не проверена, русский текст в архиве (2)
 
-- [Нейросеть ChatGPT – удобный инструмент или угроза для человечества?](mospravda-chatgpt-2023-02-08/) — Московская правда · 2023-02-08
-- [Пет-проекты, которые выстрелят в 2025 году: идеи и советы](tproger-pet-projects-2024-03-25/) — Типичный программист (tproger.ru) · 2024-03-25
 - [Нейроинтерфейсы в HR: как технологии меняют подбор персонала](tproger-neurointerfaces-hr-2024-12-05/) — Типичный программист (tproger.ru) · 2024-12-05 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)
 - [Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне](tproger-vr-lucid-dreams-2024-12-09/) — Типичный программист (tproger.ru) · 2024-12-09 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)
-- [Фазы Луны: что это такое, как определить, влияние на человека](ria-fazy-luny-2025-06-20/) — РИА Новости · 2025-06-20
 
-### Оригинал не найден, текст в архиве (5)
+### Оригинал не найден, текст в архиве (3)
 
 - [Питание по генетическому коду](alimentation-based-on-genetic-code/) — **Архивный текст — страница издателя не найдена** · 2021-10-07
 - [Как научиться видеть осознанные сны](how-to-learn-lucid-dreaming/) — **Архивный текст — страница издателя не найдена** · 2022-01-24
-- [Возвращение ВТС. У NFT и криптовалют в России откроется «второе» дыхание?](return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/) — **Архивный текст — страница издателя не найдена** · 2022-09-23
-- [Бессонница не приговор. Что делать, если не получается заснуть?](al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/) — **Архивный текст — страница издателя не найдена** · 2023-02-28
-- [Синхронизация биоритмов мозга позволит попасть в общий сон?](will-brainwave-synchronization-allow-for-shared-dreaming/) — **Архивный текст — страница издателя не найдена** · 2024-01-18
+- [Как качество сна влияет на здоровье](how-does-sleep-quality-affect-health/) — postnews.ru · 2024-01-10
 
 ## Полный реестр
 
@@ -103,11 +103,11 @@
 | 10. [Что побуждает богатых и влиятельных финансировать исследования осознанного сна?](what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/)<br><sub>Digital Report (digital-report.ru) · 2022-01-25 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)</sub> | живая |
 | 11. [Будущее за снами. Зачем спецслужбы мира изучают осознанные сновидения](the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/)<br><sub>Аргументы и факты — Самара (samara.aif.ru) · 2022-02-22</sub> | живая, только метаданные |
 | 12. [Чипирование откладывается: Московский метрополитен переходит на FacePay](chipping-postponed-moscow-metro-switches-to-facepay/)<br><sub>РЖД-Партнер (rzd-partner.ru) · 2022-03-22</sub> | живая, только метаданные |
-| 13. [Возвращение ВТС. У NFT и криптовалют в России откроется «второе» дыхание?](return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/)<br><sub>**Архивный текст — страница издателя не найдена** · 2022-09-23</sub> | не найдена |
+| 13. [Возвращение ВТС. У NFT и криптовалют в России откроется «второе» дыхание?](return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/)<br><sub>Аргументы и факты — Самара · 2022-09-23</sub> | живая |
 | 14. [Сон в зимнюю ночь, или Как победить инсомнию](alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/)<br><sub>Московская правда (mospravda.ru) · 2022-12-21</sub> | живая |
-| 15. [Нейросеть ChatGPT – удобный инструмент или угроза для человечества?](mospravda-chatgpt-2023-02-08/)<br><sub>Московская правда · 2023-02-08</sub> | ещё не проверена |
+| 15. [Нейросеть ChatGPT – удобный инструмент или угроза для человечества?](mospravda-chatgpt-2023-02-08/)<br><sub>Московская правда · 2023-02-08</sub> | живая |
 | 16. [Слово Божье в смартфоне. IT поможет верующим быть ближе к церкви?](the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/)<br><sub>Аргументы и факты — Самара (samara.aif.ru) · 2023-02-08</sub> | живая, только метаданные |
-| 17. [Бессонница не приговор. Что делать, если не получается заснуть?](al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/)<br><sub>**Архивный текст — страница издателя не найдена** · 2023-02-28</sub> | не найдена |
+| 17. [Бессонница не приговор. Что делать, если не получается заснуть?](al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/)<br><sub>Аргументы и факты — Самара · 2023-02-28</sub> | живая |
 | 18. [Исследование методов индукции осознанных сновидений в рамках «Алгоритма Банченко»](research-on-methods-of-inducing-lucid-dreaming-banchenko-algorithm/)<br><sub>oatext.com (OAText; журнал Brain and Nerves) · 2023-03-24 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)</sub> | живая, только метаданные |
 | 19. [Эксперт рассказал, что поможет уснуть в полярный день](khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/)<br><sub>СеверПост (severpost.ru) · 2023-04-27</sub> | живая |
 | 20. [Почему снижается уровень IQ?](why-does-the-intelligence-iq-level-decrease/)<br><sub>Московская правда (mospravda.ru) · 2023-05-17</sub> | живая |
@@ -117,14 +117,14 @@
 | 24. [4 технологии будущего, которые изменят мир](4-future-technologies-that-will-change-the-world/)<br><sub>Типичный программист (tproger.ru) · 2023-09-03 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)</sub> | живая |
 | 25. [От пет-проекта до научного исследования: путь к настоящей инновации](from-side-project-to-scientific-research-the-road-to-real-innovation/)<br><sub>Типичный программист (tproger.ru) · 2023-09-05 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)</sub> | живая |
 | 26. [Два реальных кейса неудачных поисков инвестиций](halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/)<br><sub>get-investor.ru · 2023-09-15 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)</sub> | живая |
-| 27. [Товары и услуги на рынке осознанных снов](al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/)<br><sub>Московский экономический журнал (qje.su) — mirrored live at phasetoday.com · 2023-09-22</sub> | живая |
+| 27. [Товары и услуги на рынке осознанных снов](al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/)<br><sub>Phase Today (phasetoday.com) · 2023-09-22</sub> | живая |
 | 28. [Инвестор: в чем суть деятельности, как вложить капитал, чтобы заработать?](al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/)<br><sub>РИА Новости / ПРАЙМ (1prime.ru) · 2023-10-01</sub> | живая |
 | 29. [Сон и код: как яркие сны вдохновляют программистов](al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/)<br><sub>Типичный программист (tproger.ru) · 2023-10-02 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)</sub> | живая |
 | 30. [Пробуждение Искусства: творчество через осознанные сны и новые технологии](awakening-art-through-lucid-dreams-and-new-technologies/)<br><sub>panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама») · 2024</sub> | живая, только метаданные |
 | 31. [Творческое пробуждение: искусство через осознанные сны и новые технологии](creative-awakening-art-through-lucid-dreams-new-technologies-en/)<br><sub>panor.ru (Русская галерея-XXI век / Russian gallery. XXI c., ИД «Панорама»), английская версия страницы · 2024</sub> | живая, только метаданные |
-| 32. [Как качество сна влияет на здоровье](how-does-sleep-quality-affect-health/)<br><sub>postnews.ru · 2024-01-10</sub> | живая |
-| 33. [Синхронизация биоритмов мозга позволит попасть в общий сон?](will-brainwave-synchronization-allow-for-shared-dreaming/)<br><sub>**Архивный текст — страница издателя не найдена** · 2024-01-18</sub> | не найдена |
-| 34. [Пет-проекты, которые выстрелят в 2025 году: идеи и советы](tproger-pet-projects-2024-03-25/)<br><sub>Типичный программист (tproger.ru) · 2024-03-25</sub> | ещё не проверена |
+| 32. [Как качество сна влияет на здоровье](how-does-sleep-quality-affect-health/)<br><sub>postnews.ru · 2024-01-10</sub> | не найдена |
+| 33. [Синхронизация биоритмов мозга позволит попасть в общий сон?](will-brainwave-synchronization-allow-for-shared-dreaming/)<br><sub>Phase Today (phasetoday.com) · 2024-01-18</sub> | живая |
+| 34. [Пет-проекты, которые выстрелят в 2025 году: идеи и советы](tproger-pet-projects-2024-03-25/)<br><sub>Типичный программист (tproger.ru) · 2024-03-25</sub> | живая |
 | 35. [Экономика сновидений. Как наши сны влияют на мировые рынки?](economy-of-dreams-how-do-our-dreams-affect-the-global-markets/)<br><sub>Аргументы и факты — Самара · 2024-06-10</sub> | живая |
 | 36. [Магнитные бури в сентябре 2024-го: ужасные дни для метеозависимых](magnetic-storms-september-2024-izvestia/)<br><sub>iz.ru (Известия) · 2024-09-04</sub> | живая, только метаданные |
 | 37. [Психокинетик Банченко: Вишня помогает нормализовать режим сна](psychokinetic-banchenko-cherry-helps-normalize-sleep-medzdrav/)<br><sub>medzdrav.info (Medzdrav.info) · 2024-09-04</sub> | живая, только метаданные |
@@ -136,7 +136,7 @@
 | 43. [Осознанные сновидения: методы индукции, эффективность их применения в медицине, формирование новых рынков и практические рекомендации](lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/)<br><sub>asrp.media (собственное издание ASRP) · 2025-03-06 · публикация ASRP (собственный канал ASRP)</sub> | живая, только метаданные |
 | 44. [Первая публичная лекция на Кипре: осознанные сны, внетелесные опыты и тайные методы Дениса Банченко](first-public-lecture-cyprus-lucid-dreams-banchenko-methods/)<br><sub>youtube.com — канал «Altai Dreamer: АлтайскаЯсновидящая» (третье лицо) · 2025-03-28</sub> | живая, только метаданные |
 | 45. [Как научные исследования осознанных сновидений формируют представления о сознании](how-lucid-dream-research-shapes-ideas-of-consciousness/)<br><sub>dzen.ru — авторский канал «Денис Банченко» (5 подписчиков) · 2025-05-07 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)</sub> | живая, только метаданные |
-| 46. [Фазы Луны: что это такое, как определить, влияние на человека](ria-fazy-luny-2025-06-20/)<br><sub>РИА Новости · 2025-06-20</sub> | ещё не проверена |
+| 46. [Фазы Луны: что это такое, как определить, влияние на человека](ria-fazy-luny-2025-06-20/)<br><sub>РИА Новости · 2025-06-20</sub> | живая |
 | 47. [Как интегрировать Google ADK с кастомным интерфейсом: пошаговое руководство с примерами](how-to-integrate-google-adk-with-custom-interface/)<br><sub>habr.com (Хабр) · 2025-08-04 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)</sub> | живая, только метаданные |
 | 48. [Docling в работе с текстами, языками и знаниями](docling-in-working-with-texts-languages-and-knowledge/)<br><sub>habr.com · 2025-08-09 · Автор ASRP на сторонней платформе (не независимая редакционная публикация)</sub> | живая, только метаданные |
 | 49. [От «тёмной стороны силы» к свету знаний нового времени: интервью с Денисом Банченко](from-dark-side-of-the-force-to-light-of-new-knowledge-banchenko/)<br><sub>asrp.media (собственное издание ASRP) · 2025-08-10 · публикация ASRP (собственный канал ASRP)</sub> | живая, только метаданные |
@@ -155,7 +155,7 @@
 
 ## Издания
 
-Сайт оригинала, материалов на сайт (сайтов: 29, среди них собственные каналы ASRP): habr.com 7, samara.aif.ru 7, tproger.ru 7, mospravda.ru 3, 1prime.ru 2, asrp.media 2, astanahub.com 2, digital-report.ru 2, medzdrav.info 2, panor.ru 2, youtube.com 2, argumenti.ru 1, braintools.ru 1, decornews.ru 1, dzen.ru 1, en.wikipedia.org 1, forbes.ru 1, get-investor.ru 1, hoff.ru 1, iz.ru 1, kp.ru 1, linkedin.com 1, oatext.com 1, osnmedia.ru 1, postnews.ru 1, qje.su 1, ria.ru 1, rzd-partner.ru 1, severpost.ru 1; оригинал не найден: 5. qje.su (Московский экономический журнал) читается на живом зеркале phasetoday.com. Названия изданий и даты приведены так, как записаны в `meta.yaml` каждой записи; совпадения (2) вероятны, но не подтверждены сравнением текста: `study-of-clear-dreams-in-russia`, `how-does-sleep-quality-affect-health`.
+Сайт оригинала, материалов на сайт (сайтов: 28, среди них собственные каналы ASRP): samara.aif.ru 9, habr.com 7, tproger.ru 7, mospravda.ru 3, 1prime.ru 2, asrp.media 2, astanahub.com 2, digital-report.ru 2, medzdrav.info 2, panor.ru 2, phasetoday.com 2, youtube.com 2, argumenti.ru 1, braintools.ru 1, decornews.ru 1, dzen.ru 1, en.wikipedia.org 1, forbes.ru 1, get-investor.ru 1, hoff.ru 1, iz.ru 1, kp.ru 1, linkedin.com 1, oatext.com 1, osnmedia.ru 1, ria.ru 1, rzd-partner.ru 1, severpost.ru 1; оригинал не найден: 3. Названия изданий и даты приведены так, как записаны в `meta.yaml` каждой записи.
 
 ## Примечание о записях с полным текстом
 

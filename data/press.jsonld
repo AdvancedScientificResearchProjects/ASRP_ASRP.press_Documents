@@ -36,7 +36,7 @@
    "usageInfo": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/NOTICE.md",
    "conditionsOfAccess": "CC BY 4.0 covers ASRP's own texts, metadata, indexes and README files. Third-party press texts and images are excluded: they are not licensed by ASRP; rights stay with each author and outlet (NOTICE.md).",
    "temporalCoverage": "2021-08-10/2026-09-10",
-   "dateModified": "2026-12-19",
+   "dateModified": "2026-12-26",
    "distribution": [
     {
      "@type": "DataDownload",
@@ -331,9 +331,9 @@
       "alternativeHeadline": "Lucid Dreams Will Be Studied in Russia",
       "datePublished": "2022-01-18",
       "inLanguage": "ru",
-      "url": "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
-      "isBasedOn": "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
-      "archivedAt": "https://web.archive.org/web/20260610113511/https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
+      "url": "https://samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny",
+      "isBasedOn": "https://samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny",
+      "archivedAt": "https://web.archive.org/web/20260512190623/https://samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny",
       "publisher": {
        "@type": "Organization",
        "name": "Аргументы и факты — Самара",
@@ -517,6 +517,14 @@
       "alternativeHeadline": "Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?",
       "datePublished": "2022-09-23",
       "inLanguage": "ru",
+      "url": "https://samara.aif.ru/society/vozvrashchenie_vts_u_nft_i_kriptovalyut_v_rossii_otkroetsya_vtoroe_dyhanie",
+      "isBasedOn": "https://samara.aif.ru/society/vozvrashchenie_vts_u_nft_i_kriptovalyut_v_rossii_otkroetsya_vtoroe_dyhanie",
+      "archivedAt": "https://web.archive.org/web/20260309003135/https://samara.aif.ru/society/vozvrashchenie_vts_u_nft_i_kriptovalyut_v_rossii_otkroetsya_vtoroe_dyhanie",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Аргументы и факты — Самара",
+       "url": "https://samara.aif.ru"
+      },
       "about": {
        "@id": "https://ror.org/03v7hjb52"
       },
@@ -654,6 +662,14 @@
       "alternativeHeadline": "Insomnia is not a sentence. What to do if you can't fall asleep?",
       "datePublished": "2023-02-28",
       "inLanguage": "ru",
+      "url": "https://samara.aif.ru/society/bessonnica_ne_prigovor_chto_delat_esli_ne_poluchaetsya_zasnut",
+      "isBasedOn": "https://samara.aif.ru/society/bessonnica_ne_prigovor_chto_delat_esli_ne_poluchaetsya_zasnut",
+      "archivedAt": "https://web.archive.org/web/20260514203349/https://samara.aif.ru/society/bessonnica_ne_prigovor_chto_delat_esli_ne_poluchaetsya_zasnut",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Аргументы и факты — Самара",
+       "url": "https://samara.aif.ru"
+      },
       "about": {
        "@id": "https://ror.org/03v7hjb52"
       },
@@ -865,6 +881,7 @@
       "url": "https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/",
       "isBasedOn": "https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/",
       "archivedAt": "https://web.archive.org/web/20260511001531/https://decornews.ru/in-trend/chastie-oshibki-proektirovaniya-disaina-interiera/",
+      "author": "Буданова Анна Сергеевна",
       "publisher": {
        "@type": "Organization",
        "name": "decornews.ru",
@@ -1088,8 +1105,8 @@
       "isBasedOn": "https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/",
       "publisher": {
        "@type": "Organization",
-       "name": "Московский экономический журнал",
-       "url": "https://qje.su"
+       "name": "Phase Today",
+       "url": "https://phasetoday.com"
       },
       "about": {
        "@id": "https://ror.org/03v7hjb52"
@@ -1275,13 +1292,9 @@
       "alternativeHeadline": "How Sleep Quality Affects Health",
       "datePublished": "2024-01-10",
       "inLanguage": "ru",
-      "url": "https://postnews.ru/a/28162",
-      "isBasedOn": "https://postnews.ru/a/28162",
-      "archivedAt": "https://web.archive.org/web/20260718080933/https://postnews.ru/a/28162",
       "publisher": {
        "@type": "Organization",
-       "name": "postnews.ru",
-       "url": "https://postnews.ru"
+       "name": "postnews.ru"
       },
       "about": {
        "@id": "https://ror.org/03v7hjb52"
@@ -1321,6 +1334,13 @@
       "alternativeHeadline": "Will synchronizing brain biorhythms allow for entering a shared dream?",
       "datePublished": "2024-01-18",
       "inLanguage": "ru",
+      "url": "https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/",
+      "isBasedOn": "https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Phase Today",
+       "url": "https://phasetoday.com"
+      },
       "about": {
        "@id": "https://ror.org/03v7hjb52"
       },

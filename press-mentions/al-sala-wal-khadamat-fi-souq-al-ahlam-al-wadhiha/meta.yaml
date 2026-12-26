@@ -4,19 +4,24 @@ title: "Goods and Services on the Lucid Dream Market"
 title_ru: "Товары и услуги на рынке осознанных снов"
 date: "2023-09-22"
 original_source_url: "https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/"
-outlet: "Московский экономический журнал (qje.su) — mirrored live at phasetoday.com"
+outlet: "Phase Today (phasetoday.com)"
 language: ru
 uuid: "20820d89-6fe7-43a5-b1c5-952f8128658b"
 status: live
-status_note: "qje.su original still 404s with no Wayback snapshot, but the identical text (verbatim match, same 'published August 2023 in Московский экономический журнал' line) is live at phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/, confirmed 2026-07-10."
+status_note: "Phase Today's own digest of a market review; the saved text matches the live page (compared 2026-12-26). The paper it retells, in Московский экономический журнал (qje.su, August 2023), no longer opens on the journal's site."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
 source_confidence: confirmed
 translations: [ru, en, es, de]
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
-origin: not-established
+origin: journalism
 origin_basis: '"Большой обзор рынка провела группа исследователей под руководством Дениса Банченко." article.ru.md:5; "Статья опубликована в августе 2023 года в" article.ru.md:17'
 same_text:
 - id: economy-of-dreams-how-do-our-dreams-affect-the-global-markets
   relation: shares-passage
+original_checked: '2026-12-26'
+original_checked_via: publisher
+names_asrp: false
+not_counted: it only retells a market review by the group of Denis Banchenko and adds no assessment of its own
+not_counted_ru: это только пересказ обзора рынка группы Дениса Банченко, без собственной оценки

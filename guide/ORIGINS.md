@@ -8,11 +8,11 @@
 
 # How many independent sources
 
-**12 publications by 9 outlets** (8 if PRIME and RIA Novosti are one group) are counted as independent publications. **6 of them name ASRP**, in 5 outlets (4).
+**13 publications by 10 outlets** (9 if PRIME and RIA Novosti are one group) are counted as independent publications. **6 of them name ASRP** (1 by its Russian name, ПНИР), in 5 outlets (4).
 
-With 3 short notes whose only speaker is the ASRP person the figures would be 15 publications by 11 outlets (10). Those notes are left out as interviews in effect.
+With 6 pieces whose only speaker is the ASRP person the figures would be 19 publications by 12 outlets (11). Those pieces are left out as interviews in effect.
 
-**What this number is not.** It counts editorial work by other outlets, mostly pieces that quote an ASRP person as an expert. A quoted expert is still ASRP speaking. We did not find in these pieces an outlet checking an ASRP research result itself, so none is counted as confirmation of a result.
+**What this number is not.** It counts editorial work by other outlets, mostly pieces that quote an ASRP person as an expert. A quoted expert is still ASRP speaking. We did not find in these pieces an outlet checking an ASRP research result itself, so none is counted as confirmation of a result. One digest ([`will-brainwave-synchronization-allow-for-shared-dreaming`](../press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/), Phase Today, 2024-01-18) assesses a study by the group of Denis Banchenko and says that it was not peer reviewed and that the method has no confirmation.
 
 ## How it is counted
 
@@ -39,25 +39,34 @@ Interviews and press releases are never counted as independent confirmation. Sev
 | 2023-05-17<br>mospravda.ru | [`why-does-the-intelligence-iq-level-decrease`](../press-mentions/why-does-the-intelligence-iq-level-decrease/)<br>journalism<br>ASRP not named<br>[original](https://mospravda.ru/2023/05/17/686367/) checked 2026-12-24 |
 | 2023-07-18<br>(registry: 2023-08-18)<br>1prime.ru | [`al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them`](../press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/)<br>journalism<br>names ASRP<br>[original](https://1prime.ru/articles/20230718/841076462.html) checked 2026-12-24 |
 | 2023-07-31<br>(registry: 2023-10-01)<br>1prime.ru | [`al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh`](../press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/)<br>journalism<br>names ASRP<br>[original](https://1prime.ru/articles/20230731/841226220.html) checked 2026-12-24 |
-| 2024-09-04<br>iz.ru | [`magnetic-storms-september-2024-izvestia`](../press-mentions/magnetic-storms-september-2024-izvestia/)<br>journalism<br>names ASRP<br>[original](https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh) checked 2026-12-24 (web-archive copy) |
+| 2024-01-18<br>phasetoday.com | [`will-brainwave-synchronization-allow-for-shared-dreaming`](../press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/)<br>analysis<br>ASRP not named<br>[original](https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/) checked 2026-12-26 |
+| 2024-09-04<br>iz.ru | [`magnetic-storms-september-2024-izvestia`](../press-mentions/magnetic-storms-september-2024-izvestia/)<br>journalism<br>names ASRP by its Russian name (ПНИР)<br>[original](https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh) checked 2026-12-24 (web-archive copy) |
 | 2025-06-20<br>ria.ru | [`ria-fazy-luny-2025-06-20`](../press-mentions/ria-fazy-luny-2025-06-20/)<br>journalism<br>names ASRP<br>[original](https://ria.ru/20250620/luna-2020740324.html) checked 2026-12-24 |
 | 2026-02-26<br>forbes.ru | [`overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep`](../press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/)<br>analysis<br>names ASRP<br>[original](https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom) checked 2026-12-24 (web-archive copy) |
 
 ## Not counted
 
-49 of 61 entries.
+48 of 61 entries.
 
 | Type | Entries |
 |---|---:|
-| journalism | 5 |
+| journalism | 8 |
 | interview | 8 |
 | press release | 1 |
 | reprint or rewrite | 2 |
 | translation | 2 |
-| ASRP's own text | 22 |
-| not established | 9 |
+| ASRP's own text | 20 |
+| not established | 7 |
+
+[`study-of-clear-dreams-in-russia`](../press-mentions/study-of-clear-dreams-in-russia/) is journalism but is not counted: the only speaker is the ASRP person, so it is an interview in effect.
+
+[`return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia`](../press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/) is journalism but is not counted: the only speaker in the body of the piece is the ASRP person, so it is an interview in effect.
+
+[`al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm`](../press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/) is journalism but is not counted: the only speaker is the ASRP person, so it is an interview in effect.
 
 [`khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby`](../press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/) is journalism but is not counted: the only speaker is the ASRP person, so it is an interview in effect.
+
+[`al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha`](../press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/) is journalism but is not counted: it only retells a market review by the group of Denis Banchenko and adds no assessment of its own.
 
 [`tproger-pet-projects-2024-03-25`](../press-mentions/tproger-pet-projects-2024-03-25/) is journalism but is not counted: the section about ASRP is the founder's own contribution to the compilation.
 
@@ -65,14 +74,12 @@ Interviews and press releases are never counted as independent confirmation. Sev
 
 [`psychokinetic-banchenko-quitting-sugar-improves-sleep-quality`](../press-mentions/psychokinetic-banchenko-quitting-sugar-improves-sleep-quality/) is journalism but is not counted: the only speaker is the ASRP person, so it is an interview in effect.
 
-[`return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia`](../press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/) is not counted: its original page was not found.
-
 
 ## Linked texts
 
 | Entries | Link |
 |---|---|
-| [`al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm`](../press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/)<br>[`alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq`](../press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/) | share a passage; direction not shown |
+| [`al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm`](../press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/)<br>[`alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq`](../press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/) | share a short passage; the first is later (2023-02-28 against 2022-12-21). The saved copy of the second also contains text of the first, which its original page does not have |
 | [`how-does-artificial-intelligence-help-in-studying-lucid-dreams`](../press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/)<br>[`how-ai-helps-study-lucid-dreams`](../press-mentions/how-ai-helps-study-lucid-dreams/) | the second is probably a translation of the first |
 | [`frequent-interior-design-mistakes`](../press-mentions/frequent-interior-design-mistakes/)<br>[`how-to-arrange-a-veranda-or-terrace-in-a-private-house`](../press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/) | share a passage; direction not shown |
 | [`from-side-project-to-scientific-research-the-road-to-real-innovation`](../press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/)<br>[`tproger-pet-projects-2024-03-25`](../press-mentions/tproger-pet-projects-2024-03-25/) | the second quotes the first |
@@ -87,6 +94,7 @@ Interviews and press releases are never counted as independent confirmation. Sev
 
 - The types were assigned and checked by AI models; no person re-read them. Each entry's `origin_basis` in `meta.yaml` gives the ground.
 - Many entries are metadata cards without the text; `not established` is used where the card does not show who wrote the piece.
+- Only pieces in this archive are counted, and the archive is not complete: at least four more samara.aif.ru pieces of 2021–2022 quote an ASRP person.
 - Whether an outlet was paid for a piece was not checked.
 
 ---

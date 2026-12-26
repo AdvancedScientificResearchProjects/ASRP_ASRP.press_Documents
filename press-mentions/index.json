@@ -320,7 +320,7 @@
   {
     "uuid": "413fc389-1612-4201-9b9a-2ae25606ab2e",
     "slug": "ria-fazy-luny-2025-06-20",
-    "status": "unverified",
+    "status": "live",
     "date": "2025-06-20",
     "outlet": "РИА Новости",
     "language": "ru",
@@ -584,7 +584,7 @@
   {
     "uuid": "080134df-a94d-4fc7-b479-2058c13ee85a",
     "slug": "tproger-pet-projects-2024-03-25",
-    "status": "unverified",
+    "status": "live",
     "date": "2024-03-25",
     "outlet": "Типичный программист (tproger.ru)",
     "language": "ru",
@@ -606,11 +606,11 @@
   {
     "uuid": "75137d67-dd08-47ea-a916-039fd322ed2d",
     "slug": "will-brainwave-synchronization-allow-for-shared-dreaming",
-    "status": "not-found",
+    "status": "live",
     "date": "2024-01-18",
-    "outlet": "not found (self-hosted only)",
+    "outlet": "Phase Today (phasetoday.com)",
     "language": "ru",
-    "original_source_url": "",
+    "original_source_url": "https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/",
     "title": {
       "en": "Will synchronizing brain biorhythms allow for entering a shared dream?",
       "ru": "Синхронизация биоритмов мозга позволит попасть в общий сон?"
@@ -632,11 +632,11 @@
   {
     "uuid": "2cc80a0a-831d-46dd-a97e-28c43b7aefa8",
     "slug": "how-does-sleep-quality-affect-health",
-    "status": "live",
+    "status": "not-found",
     "date": "2024-01-10",
     "outlet": "postnews.ru",
     "language": "ru",
-    "original_source_url": "https://postnews.ru/a/28162",
+    "original_source_url": "",
     "title": {
       "en": "How Sleep Quality Affects Health",
       "ru": "Как качество сна влияет на здоровье"
@@ -755,7 +755,7 @@
     "slug": "al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha",
     "status": "live",
     "date": "2023-09-22",
-    "outlet": "Московский экономический журнал (qje.su) — mirrored live at phasetoday.com",
+    "outlet": "Phase Today (phasetoday.com)",
     "language": "ru",
     "original_source_url": "https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/",
     "title": {
@@ -1005,11 +1005,11 @@
   {
     "uuid": "0001b882-d7cb-41ee-8278-c70634c99154",
     "slug": "al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm",
-    "status": "not-found",
+    "status": "live",
     "date": "2023-02-28",
-    "outlet": "not found (self-hosted only)",
+    "outlet": "Аргументы и факты — Самара",
     "language": "ru",
-    "original_source_url": "",
+    "original_source_url": "https://samara.aif.ru/society/bessonnica_ne_prigovor_chto_delat_esli_ne_poluchaetsya_zasnut",
     "title": {
       "en": "Insomnia is not a sentence. What to do if you can't fall asleep?",
       "ru": "Бессонница не приговор. Что делать, если не получается заснуть?"
@@ -1031,7 +1031,7 @@
   {
     "uuid": "8c280586-640c-474b-88f3-3dc2bd946331",
     "slug": "mospravda-chatgpt-2023-02-08",
-    "status": "unverified",
+    "status": "live",
     "date": "2023-02-08",
     "outlet": "Московская правда",
     "language": "ru",
@@ -1101,11 +1101,11 @@
   {
     "uuid": "2e1e48db-7241-4cfe-9e4d-98bb8dc835d6",
     "slug": "return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia",
-    "status": "not-found",
+    "status": "live",
     "date": "2022-09-23",
-    "outlet": "not found (self-hosted only)",
+    "outlet": "Аргументы и факты — Самара",
     "language": "ru",
-    "original_source_url": "",
+    "original_source_url": "https://samara.aif.ru/society/vozvrashchenie_vts_u_nft_i_kriptovalyut_v_rossii_otkroetsya_vtoroe_dyhanie",
     "title": {
       "en": "Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?",
       "ru": "Возвращение ВТС. У NFT и криптовалют в России откроется «второе» дыхание?"
@@ -1229,7 +1229,7 @@
     "date": "2022-01-18",
     "outlet": "Аргументы и факты — Самара",
     "language": "ru",
-    "original_source_url": "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya",
+    "original_source_url": "https://samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny",
     "title": {
       "en": "Lucid Dreams Will Be Studied in Russia",
       "ru": "В России будут изучать осознанные сны"

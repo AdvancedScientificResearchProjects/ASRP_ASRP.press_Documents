@@ -25,8 +25,8 @@
 - Third-party pieces are kept for the record as the outlet wrote them. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.
 - 25 entries are ASRP's own columns, interviews and posts and 36 are third-party pieces (field `attribution` in each meta.yaml); each entry page carries its label.
 - Of the ASRP publications, 4 are on ASRP's own channels (ASRP's sites and ASRP's own accounts: asrp.media, linkedin.com, youtube.com) and 21 are by ASRP authors on third-party platforms (astanahub.com, braintools.ru, digital-report.ru, dzen.ru, get-investor.ru, habr.com, oatext.com, tproger.ru): not independent editorial coverage.
-- 5 entries are archived text with no publisher page found (status not-found, no outlet known).
-- Link status as of 2026-12-19: 51 live, 5 not found, 5 unverified. Unknown values stay unknown.
+- 2 entries are archived text with no publisher page found (status not-found, no outlet known).
+- Link status as of 2026-12-26: 56 live, 3 not found, 2 unverified. Unknown values stay unknown.
 - Patents named in the archive are applications, not granted patents.
 - ASRP Science is ASRP's own imprint; peer review is not documented there.
 - No claim here is clinically validated; nothing is medical advice.

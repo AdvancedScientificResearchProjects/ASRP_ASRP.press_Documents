@@ -10,8 +10,8 @@ counts:
   core: 161
   runs: 23
   record_status_proven: 411
-  record_status_stated: 287
-  record_status_open: 177
+  record_status_stated: 288
+  record_status_open: 176
   record_status_refuted: 0
 assembled:
   at: '2026-12-09'

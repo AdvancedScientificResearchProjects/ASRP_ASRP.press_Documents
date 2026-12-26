@@ -18,7 +18,7 @@ author: "Капустин Михаил"
 archive_url: "https://web.archive.org/web/20260818075754/https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii"
 attribution: asrp-publication   # third-party | asrp-publication (tools/attribution.py)
 origin: asrp-text
-origin_basis: same line, article.ru.md:27
+origin_basis: '"Автор: Капустин Михаил, CTO представляющий компанию ASRP" article.ru.md:27'
 same_text:
 - id: tproger-pet-projects-2024-03-25
   relation: quoted-in

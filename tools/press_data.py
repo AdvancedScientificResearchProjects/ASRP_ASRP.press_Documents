@@ -162,6 +162,7 @@ def load_pieces() -> list[dict]:
             "original_checked": str(m.get("original_checked") or "") or None,
             "checked_via": m.get("original_checked_via"),
             "names_asrp": m.get("names_asrp"),
+            "names_asrp_as": m.get("names_asrp_as"),  # the other name the piece uses for ASRP, when "ASRP" itself is not in it
             "not_counted": m.get("not_counted"),
             "not_counted_ru": m.get("not_counted_ru"),
             "page_date": str(m.get("page_date") or "") or None,

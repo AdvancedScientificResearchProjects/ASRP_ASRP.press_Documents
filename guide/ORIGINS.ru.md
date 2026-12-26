@@ -8,11 +8,11 @@
 
 # Сколько независимых источников
 
-**Независимыми публикациями засчитаны 12 материалов 9 изданий** (8, если ПРАЙМ и РИА Новости считать одной группой). **ASRP названа в 6 из них**, изданий 5 (4).
+**Независимыми публикациями засчитаны 13 материалов 10 изданий** (9, если ПРАЙМ и РИА Новости считать одной группой). **ASRP названа в 6 из них** (1 — под русским именем ПНИР), изданий 5 (4).
 
-С заметками, где единственный говорящий — человек из ASRP (их 3), было бы 15 материалов 11 изданий (10). Эти заметки не засчитаны: по сути это интервью.
+С материалами, где единственный говорящий — человек из ASRP (их 6), было бы 19 материалов 12 изданий (11). Эти материалы не засчитаны: по сути это интервью.
 
-**Чем это число не является.** Считаются редакционные материалы других изданий, в основном с комментарием человека из ASRP в роли эксперта. Комментарий эксперта — это всё равно слова ASRP. Мы не нашли в этих материалах самостоятельной проверки издателем результатов исследований ASRP, поэтому подтверждением результата не считается ни один.
+**Чем это число не является.** Считаются редакционные материалы других изданий, в основном с комментарием человека из ASRP в роли эксперта. Комментарий эксперта — это всё равно слова ASRP. Мы не нашли в этих материалах самостоятельной проверки издателем результатов исследований ASRP, поэтому подтверждением результата не считается ни один. Один дайджест ([`will-brainwave-synchronization-allow-for-shared-dreaming`](../press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/), Phase Today, 2024-01-18) оценивает исследование группы Дениса Банченко и пишет, что оно не рецензировано, а метод не имеет подтверждений.
 
 ## Как считали
 
@@ -39,25 +39,34 @@
 | 2023-05-17<br>mospravda.ru | [`why-does-the-intelligence-iq-level-decrease`](../press-mentions/why-does-the-intelligence-iq-level-decrease/)<br>журналистика<br>ASRP не названа<br>[оригинал](https://mospravda.ru/2023/05/17/686367/) проверен 2026-12-24 |
 | 2023-07-18<br>(в реестре: 2023-08-18)<br>1prime.ru | [`al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them`](../press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/)<br>журналистика<br>ASRP названа<br>[оригинал](https://1prime.ru/articles/20230718/841076462.html) проверен 2026-12-24 |
 | 2023-07-31<br>(в реестре: 2023-10-01)<br>1prime.ru | [`al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh`](../press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/)<br>журналистика<br>ASRP названа<br>[оригинал](https://1prime.ru/articles/20230731/841226220.html) проверен 2026-12-24 |
-| 2024-09-04<br>iz.ru | [`magnetic-storms-september-2024-izvestia`](../press-mentions/magnetic-storms-september-2024-izvestia/)<br>журналистика<br>ASRP названа<br>[оригинал](https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh) проверен 2026-12-24 (копия в веб-архиве) |
+| 2024-01-18<br>phasetoday.com | [`will-brainwave-synchronization-allow-for-shared-dreaming`](../press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/)<br>анализ<br>ASRP не названа<br>[оригинал](https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/) проверен 2026-12-26 |
+| 2024-09-04<br>iz.ru | [`magnetic-storms-september-2024-izvestia`](../press-mentions/magnetic-storms-september-2024-izvestia/)<br>журналистика<br>ASRP названа русским именем (ПНИР)<br>[оригинал](https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh) проверен 2026-12-24 (копия в веб-архиве) |
 | 2025-06-20<br>ria.ru | [`ria-fazy-luny-2025-06-20`](../press-mentions/ria-fazy-luny-2025-06-20/)<br>журналистика<br>ASRP названа<br>[оригинал](https://ria.ru/20250620/luna-2020740324.html) проверен 2026-12-24 |
 | 2026-02-26<br>forbes.ru | [`overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep`](../press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/)<br>анализ<br>ASRP названа<br>[оригинал](https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom) проверен 2026-12-24 (копия в веб-архиве) |
 
 ## Не засчитаны
 
-Записей: 49 из 61.
+Записей: 48 из 61.
 
 | Тип | Записей |
 |---|---:|
-| журналистика | 5 |
+| журналистика | 8 |
 | интервью | 8 |
 | пресс-релиз | 1 |
 | перепечатка или пересказ | 2 |
 | перевод | 2 |
-| текст ASRP | 22 |
-| не установлено | 9 |
+| текст ASRP | 20 |
+| не установлено | 7 |
+
+[`study-of-clear-dreams-in-russia`](../press-mentions/study-of-clear-dreams-in-russia/) — журналистика, но не засчитана: единственный говорящий — человек из ASRP, по сути это интервью.
+
+[`return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia`](../press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/) — журналистика, но не засчитана: единственный говорящий в самом материале — человек из ASRP, по сути это интервью.
+
+[`al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm`](../press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/) — журналистика, но не засчитана: единственный говорящий — человек из ASRP, по сути это интервью.
 
 [`khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby`](../press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/) — журналистика, но не засчитана: единственный говорящий — человек из ASRP, по сути это интервью.
+
+[`al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha`](../press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/) — журналистика, но не засчитана: это только пересказ обзора рынка группы Дениса Банченко, без собственной оценки.
 
 [`tproger-pet-projects-2024-03-25`](../press-mentions/tproger-pet-projects-2024-03-25/) — журналистика, но не засчитана: раздел об ASRP — собственный ответ основателя внутри подборки.
 
@@ -65,14 +74,12 @@
 
 [`psychokinetic-banchenko-quitting-sugar-improves-sleep-quality`](../press-mentions/psychokinetic-banchenko-quitting-sugar-improves-sleep-quality/) — журналистика, но не засчитана: единственный говорящий — человек из ASRP, по сути это интервью.
 
-[`return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia`](../press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/) не засчитана: страница оригинала не найдена.
-
 
 ## Связанные тексты
 
 | Записи | Связь |
 |---|---|
-| [`al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm`](../press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/)<br>[`alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq`](../press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/) | общий фрагмент; направление не показано |
+| [`al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm`](../press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/)<br>[`alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq`](../press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/) | общий короткий фрагмент; первая позже (2023-02-28 против 2022-12-21). В сохранённую копию второй попал и текст первой, которого на странице оригинала нет |
 | [`how-does-artificial-intelligence-help-in-studying-lucid-dreams`](../press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/)<br>[`how-ai-helps-study-lucid-dreams`](../press-mentions/how-ai-helps-study-lucid-dreams/) | вторая — вероятно, перевод первой |
 | [`frequent-interior-design-mistakes`](../press-mentions/frequent-interior-design-mistakes/)<br>[`how-to-arrange-a-veranda-or-terrace-in-a-private-house`](../press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/) | общий фрагмент; направление не показано |
 | [`from-side-project-to-scientific-research-the-road-to-real-innovation`](../press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/)<br>[`tproger-pet-projects-2024-03-25`](../press-mentions/tproger-pet-projects-2024-03-25/) | вторая цитирует первую |
@@ -87,6 +94,7 @@
 
 - Типы назначены и проверены ИИ-моделями; человек их не перечитывал. Основание каждой записи — `origin_basis` в `meta.yaml`.
 - Многие записи — карточки без текста; там, где карточка не показывает, кто писал, стоит «не установлено».
+- Считаются только материалы этого архива, а он неполон: ещё как минимум четыре материала samara.aif.ru 2021–2022 годов цитируют человека из ASRP.
 - Платность публикаций не проверялась.
 
 ---

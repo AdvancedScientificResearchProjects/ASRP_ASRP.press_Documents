@@ -8,7 +8,7 @@ outlet: "Московская правда (mospravda.ru)"
 language: ru
 uuid: "2d57cedc-37ec-46fc-a7c2-8b29a766e443"
 status: live
-status_note: "Live 2026-07-10, mospravda.ru, 21.12.2022."
+status_note: "Live 2026-07-10, mospravda.ru, 21.12.2022. Compared 2026-12-26: the interview is on the page; the explainer in the saved text (article.ru.md:59-125) is not, it is the text of the samara.aif.ru piece about insomnia."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp

@@ -1043,9 +1043,9 @@ claims:
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
     notes: 'Three documents confirmed (2023-09 ''confirmed, including lucid dreams, a discovery''; 2024-06 ''learned to partially
-      synchronise''; 2024-01 ''according to the authors''). Member banchenko-dream-research (closed) removed: its
+      synchronise''; 2024-01 ''according to the authors''). One member (closed ASRP materials) removed: its
       relation ''same'' does not describe a claim about retellings.'
-    notes_ru: Член banchenko-dream-research (закрыто) убран (отношение same неверно).
+    notes_ru: Один член (закрытые материалы ASRP) убран (отношение same неверно).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-dream-sync-lucid-result-diverges
@@ -1196,13 +1196,13 @@ claims:
     semantic: fail
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
-    notes: 'Member banchenko-dream-research (closed) removed: the 2022-12 press statement about the Schumann resonance
+    notes: 'One member (closed ASRP materials) removed: the 2022-12 press statement about the Schumann resonance
       concerns day-night sleep, not dream synchronisation. Narrower wording that holds: the 2023-09 and 2024-01 pieces offer
       brain-rhythm coordination (with meme theory, a field or biological medium) as the mechanism of dream synchronisation;
       the 2022-12 statement is about sleep, and the 2021 statement is about the brain as interface to consciousness, so ''the
       mechanism offered for linking minds ... throughout'' does not hold across 4 documents.'
-    notes_ru: 'Член banchenko-dream-research (закрыто) убран. Узкая формулировка: механизм синхронизации снов (ритмы
-      мозга, мемы, поле) — в материалах 2023-09 и 2024-01; заявления 2022 и 2021 о другом.'
+    notes_ru: 'Один член (закрытые материалы ASRP) убран. Узкая формулировка: механизм синхронизации снов (ритмы
+      мозга, мемы, поле) — в материалах 2023-09 и 2024-01; заявление 2022-12 — о сне днём и ночью, заявление 2021 — о мозге как интерфейсе к сознанию, поэтому «механизм связи между сознаниями везде…» на 4 документах не держится.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-sync-caveats-only-outside-asrp
