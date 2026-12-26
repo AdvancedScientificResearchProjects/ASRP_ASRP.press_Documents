@@ -9,10 +9,10 @@ document:
   outlet: postnews.ru
   published: '2024-01-10'
   url: ''
-  byline_asrp: 'yes'
-  asrp_role_en: Denis Banchenko is the expert quoted throughout and is named as author of the material; his group and association
+  byline_asrp: unknown
+  asrp_role_en: Denis Banchenko is the expert quoted throughout and is named as author of the material only in the saved copy (original not found); his group and association
     are introduced by name, and his team studies are cited as support.
-  asrp_role_ru: Денис Банченко — эксперт, цитируемый на всём протяжении, и назван автором материала; его группа и ассоциация
+  asrp_role_ru: Денис Банченко — эксперт, цитируемый на всём протяжении, и назван автором материала только в сохранённой копии (оригинал не найден); его группа и ассоциация
     названы, его командные исследования приведены как опора.
   thesis_en: Sleep deficit harms memory, mood, immunity and health in general, weekend catch-up does not fix it, and good
     sleep depends on regular habits, daylight, a healthy pineal gland and a sleep-friendly routine; the expert supports this
@@ -46,7 +46,7 @@ document:
     сна, лампы, одна ссылочная работа об эпифизе). Внешняя опора — безымянный эксперимент со 153 добровольцами и риновирусом,
     безымянные американские учёные и ссылка PubMed. Факты о гормонах, правила гигиены и предупреждение о стимуляторах без
     ссылок.
-  author_en: Денис Банченко
+  author_en: Денис Банченко (named in the saved copy; not independently confirmed)
   series: null
   shielding_en: null
   shielding_ru: null
@@ -95,8 +95,8 @@ document:
     утверждается без ссылки.'
   path: press-mentions/how-does-sleep-quality-affect-health
   verification:
-    semantic: pass
-    verified_by: agent:sonnet:run-press-0601x
-    verified_at: '2026-12-09'
+    semantic: pending
+    verified_by: null
+    verified_at: null
   as_of: '2026-12-09'
   origin: agent:2026-12-09:run-press-0501

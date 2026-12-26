@@ -9,11 +9,11 @@ document:
   outlet: Московская правда (mospravda.ru)
   published: '2022-12-21'
   url: https://mospravda.ru/2022/12/21/667657/
-  byline_asrp: 'yes'
-  asrp_role_en: Denis Banchenko is the interviewee and is credited as author of the material; his team's red-lamp work and
-    an SPCN 2022 report are mentioned; Mykhailo Kapustin is credited with translation and editing.
-  asrp_role_ru: Денис Банченко — собеседник и указан автором материала; упомянуты красные лампы в работе его команды и доклад
-    на SPCN 2022; Mykhailo Kapustin указан в переводе и редактировании.
+  byline_asrp: 'no'
+  asrp_role_en: Denis Banchenko is the interviewee; the live page names Alena Bodrienko as interviewer. Only the saved copy credits him as author of the material; his team's red-lamp work and
+    an SPCN 2022 report are mentioned; the saved copy credits Mykhailo Kapustin with translation and editing.
+  asrp_role_ru: Денис Банченко — собеседник; на живой странице беседу ведёт Алёна Бодриенко. Автором материала он указан только в сохранённой копии; упомянуты красные лампы в работе его команды и доклад
+    на SPCN 2022; Mykhailo Kapustin указан в переводе и редактировании в сохранённой копии.
   thesis_en: Night-sleep quality depends directly on daytime natural light, and in the dark season artificial light that imitates
     the sun (red lamps) can only top it up; the piece pairs this interview with a general explainer on insomnia.
   thesis_ru: Качество ночного сна напрямую зависит от дневного естественного света, а в тёмное время года искусственный свет,
@@ -45,8 +45,8 @@ document:
     названо редакцией (американские данные о дневном свете, без ссылки) и одно спикером (доклад его команды на SPCN 2022,
     без ссылки). Пояснительный блок (строки 57-122) без автора и без названных исследований. Данных, протокола и списка литературы
     нет.
-  author_en: Denis Banchenko (credited as author of the material); conversation by Alena Bodrienko; translation and editing
-    Mykhailo Kapustin
+  author_en: conversation by Alena Bodrienko (live page); Denis Banchenko credited as author of the material and
+    Mykhailo Kapustin for translation and editing only in the saved copy
   series: null
   shielding_en: null
   shielding_ru: null

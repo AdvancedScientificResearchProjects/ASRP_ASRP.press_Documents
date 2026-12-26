@@ -190,6 +190,14 @@ def v_circular(h: Hub):
     return {"circular": circ, "asrp_affiliated": dict(sorted(aff.items())), "asrp_sources": asrp_src}
 
 
+def feed_date(h: Hub) -> str:
+    """Date of a new entry in changes.md: the latest check of a finding or the latest wording or check of a claim."""
+    ds = [ref_date(h)]
+    for c in h.c["claims"]:
+        ds += [dt.date.fromisoformat(str(d)) for d in (c.get("as_of"), (c.get("verification") or {}).get("verified_at")) if d]
+    return max(ds).isoformat()
+
+
 def ref_date(h: Hub) -> dt.date:
     return max(dt.date.fromisoformat(str(f.get("checked"))) for f in h.c["findings"] if f.get("checked"))
 
@@ -481,7 +489,7 @@ def outputs(h: Hub) -> dict[str, str]:
     prev = json.loads((OUT / "state.json").read_text(encoding="utf-8")) if (OUT / "state.json").exists() else None
     old_feed = (OUT / "changes.md").read_text(encoding="utf-8") if (OUT / "changes.md").exists() else ""
     snap = snapshot(h)
-    asof = ref_date(h).isoformat()
+    asof = feed_date(h)
     return {
         "README.md": render(h, "en") + "\n",
         "README.ru.md": render(h, "ru") + "\n",

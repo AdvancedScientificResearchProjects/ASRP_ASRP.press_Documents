@@ -211,11 +211,11 @@ claims:
   origin: agent:opus:run-press-0701
 - id: c-insomnia-explainer-reused
   claim_en: 'The same insomnia explainer (three types, a too-short slow-wave phase, the toilet trick, anapanasati breathing,
-    apnoea, risk groups) appears in two documents: as an unattributed block in the Moskovskaya Pravda interview (2022-12-21)
-    and as the body of the piece bylined to Banchenko (2023-02-28).'
+    apnoea, risk groups) stands in two saved copies: as an unattributed block in the saved copy of the Moskovskaya Pravda interview (2022-12-21; the live page does not have it)
+    and as the body of the piece of 2023-02-28, where only the saved copy names Banchenko as author.'
   claim_ru: 'Одна и та же справка о бессоннице (три типа, слишком короткая фаза медленного сна, «трюк с туалетом», дыхание
-    анапанасати, апноэ, группы риска) есть в двух документах: как блок без автора в интервью «Московской правде» (2022-12-21)
-    и как основной текст материала за подписью Банченко (2023-02-28).'
+    анапанасати, апноэ, группы риска) есть в двух сохранённых копиях: как блок без автора в сохранённой копии интервью «Московской правде» (2022-12-21; на живой странице его нет)
+    и как основной текст материала от 2023-02-28, где Банченко назван автором только в сохранённой копии.'
   members:
   - finding: press:f-insomnia-three-types
     relation: same
@@ -241,22 +241,22 @@ claims:
     relation: same
   notes_en: 'kind: shared-text · documents: 2 · strength: 2 documents, 5 matched statement pairs; direct. · basis: No source
     in either; the records classify the same text as own-text (proven) in one document and study-text (stated) in the other.
-    · counter: none · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member
+    · counter: none · record_status: stated (semantic pending, reworded 2026-12-26) · evidence_level: E0 (highest member
     level is E0)'
   notes_ru: 'вид: shared-text · документов: 2 · сила: 2 документа, 5 совпадающих пар утверждений; прямые цитаты. · основание:
     Источника нет ни в одном; записи классифицируют один и тот же текст как own-text (proven) в одном документе и study-text
-    (stated) в другом. · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level:
+    (stated) в другом. · против: нет · record_status: stated (semantic pending, reworded 2026-12-26) · evidence_level:
     E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pass
-    verified_by: agent:sonnet:run-press-0702
-    verified_at: '2026-12-09'
-    notes: 'Five statement pairs re-read (three types, slow-wave phase, toilet trick, anapanasati, apnoea): wording identical
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: 'Check of the earlier wording (2026-12-09), by the saved copies. Five statement pairs re-read (three types, slow-wave phase, toilet trick, anapanasati, apnoea): wording identical
       in both texts; the 2022-12 block is an unattributed editor block, the 2023-02 text is bylined to Banchenko. ''Risk groups''
       appears as a heading in both texts but has no member pair.'
-    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
-  as_of: '2026-12-09'
+    notes_ru: Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes).
+  as_of: '2026-12-26'
   origin: agent:opus:run-press-0701
 - id: c-sleep-hygiene-then-doctor
   claim_en: 'Sleep pieces of the corpus give the same conventional advice — regular schedule, dark quiet room, no caffeine
@@ -1240,7 +1240,7 @@ claims:
       has the peer-review and no-confirmation caveats; no ASRP person quoted there; the CTO column has none. The 2024-06 interview
       says 'partially', which is not a caveat about method or review.
     notes_ru: Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes).
-  as_of: '2026-12-09'
+  as_of: '2026-12-26'
   origin: agent:opus:run-press-0701
 - id: c-banchenko-algorithm-paper-cited-for-different-things
   claim_en: 'One ASRP paper, the Banchenko Algorithm study, is the corpus''s most-used source (4 documents) and is cited for
@@ -1332,7 +1332,7 @@ claims:
     notes: 'Check of the earlier wording (2026-12-09). Recounted from sources.yaml and findings: 5 documents have findings resting on ASRP study records; 3 bylined by
       the CTO, 2 with Banchenko as author or speaker; the 2024-01 news item cites pr-preprint which has no asrp_ref.'
     notes_ru: Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes).
-  as_of: '2026-12-09'
+  as_of: '2026-12-26'
   origin: agent:opus:run-press-0701
 - id: c-banchenko-titles-vary
   claim_en: 'Outlets introduce Banchenko under changing titles: psychokinetic, mystic and lucid-dream researcher (2021-2023),
@@ -1502,12 +1502,12 @@ claims:
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-banchenko-credited-as-author-of-interviews
-  claim_en: Several pieces built on Banchenko's answers credit him as 'author of the material', with ASRP's Mykhailo Kapustin
+  claim_en: The saved copies of several pieces built on Banchenko's answers credit him as 'author of the material', with ASRP's Mykhailo Kapustin
     for translation and editing — an interview with a named interviewer (2022-12), an insomnia guide (2023-02) and an expert
-    explainer (2024-01) — so the speaker's voice and the authorship coincide.
-  claim_ru: 'Несколько материалов, построенных на ответах Банченко, указывают его «автором материала», а Михаила Капустина
+    explainer (2024-01) — so in these copies the speaker's voice and the authorship coincide. The live pages of the first two do not have this line; the original of the third was not found.
+  claim_ru: 'Сохранённые копии нескольких материалов, построенных на ответах Банченко, указывают его «автором материала», а Михаила Капустина
     из ASRP — переводчиком и редактором: интервью с названным интервьюером (2022-12), руководство о бессоннице (2023-02) и
-    экспертная справка (2024-01), — поэтому голос спикера и авторство совпадают.'
+    экспертная справка (2024-01), — поэтому в этих копиях голос спикера и авторство совпадают. На живых страницах первых двух этой строки нет; оригинал третьего не найден.'
   members:
   - finding: press:f-mp-insomnia-byline-credits
     relation: same
@@ -1516,20 +1516,20 @@ claims:
   - finding: press:f-pn-sleep-byline
     relation: same
   notes_en: 'kind: presentation · documents: 3 · strength: 3 documents, 2022-12 to 2024-01; direct. · basis: Bylines. · counter:
-    none · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (highest member level is
+    none · record_status: stated (semantic pending, reworded 2026-12-26) · evidence_level: E0 (highest member level is
     E0)'
   notes_ru: 'вид: presentation · документов: 3 · сила: 3 документа, 2022-12 — 2024-01; прямые цитаты. · основание: Подписи.
-    · против: нет · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E0 (наибольший уровень
+    · против: нет · record_status: stated (semantic pending, reworded 2026-12-26) · evidence_level: E0 (наибольший уровень
     членов — E0)'
   same_as: null
   verification:
-    semantic: pass
-    verified_by: agent:sonnet:run-press-0702
-    verified_at: '2026-12-09'
-    notes: 'Byline lines read in the three documents (2022-12, 2023-02, 2024-01): ''Author of the material: Denis Banchenko'',
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: 'Check of the earlier wording (2026-12-09), by the saved copies. Byline lines read in the three documents (2022-12, 2023-02, 2024-01): ''Author of the material: Denis Banchenko'',
       ''Translation and editing: Mykhailo Kapustin''.'
-    notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
-  as_of: '2026-12-09'
+    notes_ru: Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes).
+  as_of: '2026-12-26'
   origin: agent:opus:run-press-0701
 - id: c-banchenko-expert-outside-asrp-research
   claim_en: In 6 of 23 documents Banchenko is quoted as an expert on topics outside ASRP research — exchange trading, investing,

@@ -6,7 +6,7 @@ What the 28 press pieces about ASRP or its speakers say as a body, what that res
 This map is a snapshot of 2026-12-09 and reads those 28 documents; the corner now holds 55 document records (current counts:
 `manifest.yaml`, `README.md`). Records checked by agents, not by humans.
 The registry is `knowledge/claims.yaml` (48 hub claims, writer `agent:opus:run-press-0701`; verifier `agent:sonnet:run-press-0702`, 2026-12-09: 29 claims
-`stated` with semantic pass, 19 claims `open` with semantic fail; 2 of the 29 were reworded on 2026-12-26 and await a new check). Only these 29 claims are shown below; the 19 failed
+`stated` with semantic pass, 19 claims `open` with semantic fail; 4 of the 29 were reworded on 2026-12-26 and await a new check). Only these 29 claims are shown below; the 19 failed
 claims are not shown in this view (ADR-0007 O4) and stay in `claims.yaml` for audit only. Every number below is computed from
 `knowledge/` files on 2026-12-09; none is estimated.
 The hub records what the corpus says and what it rests on; it does not judge whether a teaching is true.
@@ -18,11 +18,11 @@ The hub records what the corpus says and what it rests on; it does not judge whe
 | Documents with a record | 28 (6 more press items have no text of record, `manifest.yaml`) |
 | By year | 2021: 4 · 2022: 5 · 2023: 12 · 2024: 6 · 2025: 1 |
 | By genre | explainer 8 · opinion 7 · interview 6 · news 5 · practice-guide 1 · memoir 1 |
-| ASRP byline (`byline_asrp`) | yes 11 · unknown 9 · no 8 |
+| ASRP byline (`byline_asrp`) | yes 9 · unknown 10 · no 9 |
 | Most frequent outlets | tproger.ru 7 · AiF-Samara 6 · mospravda.ru 3 · 1prime.ru 2 · Phase Today 2 · outlet not found, self-hosted copy only 2 (two phrasings in `outlet`) |
 | Findings | 483 (core 152) · own-text 284 · study-text 199 · voice: speaker 209, author 162, editor 112 |
 | Evidence levels of findings | E0 387 · E1 96 · none higher (3 lowered from E1 by the D6 spot check of 2026-12-19, `runs/run-press-spot-1219.yaml`) |
-| Hub claims | 48 (27 pass · 2 pending · 19 open) · E0 31 · E1 17 · 226 press member slots naming 185 distinct press findings from 23 of 28 documents · research links of 10 claims shown only as private-study links (D8) |
+| Hub claims | 48 (25 pass · 4 pending · 19 open) · E0 31 · E1 17 · 226 press member slots naming 185 distinct press findings from 23 of 28 documents · research links of 10 claims shown only as private-study links (D8) |
 
 Claim kinds: recurring-idea 12 · presentation-over-time 8 · presentation 6 · gap 5 · tension 4 · shared-source 3 ·
 chain-stronger-than-study 3 · basis 3 · shared-text 2 · basis-drift 1 · chain-drift 1.
@@ -34,7 +34,7 @@ The densest recurring teaching, carried by pieces under Banchenko's name (2022-1
 - `c-retina-light-melatonin-chain` — retina (near-IR, near-UV) → serotonin → melatonin; the chain shortens over time.
 - `c-red-lamps-for-sleep` — red lamps as the practical advice; 3 documents, no study named (no link to research: the press never states the pineal claim).
 - `c-incandescent-lamp-basis-shifts` — the tungsten-lamp statement moves from general knowledge (2022) to "our studies" (2024).
-- `c-insomnia-explainer-reused` — one insomnia explainer printed in two documents (5 matched statement pairs).
+- `c-insomnia-explainer-reused` — one insomnia explainer in the saved copies of two documents (5 matched statement pairs).
 - `c-sleep-as-health-lever` — sleep as a lever of health, cognition and disease prediction.
 - `c-own-team-studies-unnamed` — the team's own studies are cited but cannot be identified.
 
@@ -63,7 +63,7 @@ The densest recurring teaching, carried by pieces under Banchenko's name (2022-1
 ### 5. How ASRP and its people are presented / Как представлены ASRP и её люди
 - `c-banchenko-titles-vary` — 11 documents, titles from psychokinetic and mystic to investor and head of ASRP.
 - `c-asrp-name-expanded-differently` — three expansions of ASRP, one misspelt.
-- `c-banchenko-credited-as-author-of-interviews` — the speaker is credited as author of the material in 3 documents.
+- `c-banchenko-credited-as-author-of-interviews` — the speaker is credited as author of the material in the saved copies of 3 documents.
 - `c-ras-joint-experiment-announced-only` — three pieces in 8 days of January 2022 announce a joint RAS study; no later mention.
 - `c-nft-role-drifts` — NFT: data container (2022-01) → rights registration (2022-09) → origin of the market paradigm (2024-06).
 

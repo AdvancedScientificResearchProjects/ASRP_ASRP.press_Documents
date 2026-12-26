@@ -106,13 +106,13 @@ The knowledge corner (`knowledge/`) reads the pieces as a body: what each one st
 | Record status documented / stated / open<br>`record_status`; documented (stored as `proven`) means a second agent confirmed the piece says it, not that it is true | 411 / 288 / 176 |
 | Evidence level E0 / E1 / E2–E4<br>`evidence_level` | 684 / 191 / 0 |
 | Sources the pieces cite<br>`knowledge/sources.yaml` | 188 (84 resolved, 31 probable, 73 unresolved) |
-| Hub claims about the whole corpus<br>`knowledge/claims.yaml`, `verification.semantic` | 48 (27 hold as worded, 2 await a check, 19 open) |
+| Hub claims about the whole corpus<br>`knowledge/claims.yaml`, `verification.semantic` | 48 (25 hold as worded, 4 await a check, 19 open) |
 
-<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/what-it-rests-on-mobile.en.svg"><img src="guide/figures/what-it-rests-on.en.svg" width="100%" alt="What the 875 press findings rest on (as of 2026-12-26): own words only 549, evidence E0 684, hub claims 27 hold of 48"></picture>
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/what-it-rests-on-mobile.en.svg"><img src="guide/figures/what-it-rests-on.en.svg" width="100%" alt="What the 875 press findings rest on (as of 2026-12-26): own words only 549, evidence E0 684, hub claims 25 hold of 48"></picture>
 
 <details><summary>Figure description</summary>
 
-As of 2026-12-26: 61 entries in the archive. 875 findings recorded from 55 pieces in the knowledge corner (knowledge/findings/). A finding records what a piece says; it is not an ASRP result. What each finding rests on: the piece's own words only 549; unnamed sources: “scientists say” 116; a named person, body or work, no reference 116; a printed reference: title, link or DOI 85; a mix of the above 9. Strength of evidence of the same findings: E0 only claimed: 684, E1 a document, no data shown: 191, E2, E3, E4: 0. Hub claims: statements about the whole corpus (knowledge/claims.yaml): hold as worded: 27, reworded, check pending: 2, open: the verifier found only a narrower wording: 19.
+As of 2026-12-26: 61 entries in the archive. 875 findings recorded from 55 pieces in the knowledge corner (knowledge/findings/). A finding records what a piece says; it is not an ASRP result. What each finding rests on: the piece's own words only 549; unnamed sources: “scientists say” 116; a named person, body or work, no reference 116; a printed reference: title, link or DOI 85; a mix of the above 9. Strength of evidence of the same findings: E0 only claimed: 684, E1 a document, no data shown: 191, E2, E3, E4: 0. Hub claims: statements about the whole corpus (knowledge/claims.yaml): hold as worded: 25, reworded, check pending: 4, open: the verifier found only a narrower wording: 19.
 
 </details>
 
