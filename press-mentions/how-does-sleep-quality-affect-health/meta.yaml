@@ -3,18 +3,18 @@ type: media_mention
 title: "How Sleep Quality Affects Health"
 title_ru: "Как качество сна влияет на здоровье"
 date: "2024-01-10"
-original_source_url: "https://postnews.ru/a/28162"
+original_source_url: ""
 outlet: "postnews.ru"
 language: ru
 uuid: "2cc80a0a-831d-46dd-a97e-28c43b7aefa8"
-status: live
-status_note: "Probable match, not confirmed by a text comparison: the article quotes Banchenko (ASRP) on sleep and health; the page shows no date."
+status: not-found
+status_note: "Original not found. The link recorded before, https://postnews.ru/a/28162, is a different article that also quotes Banchenko on sleep (compared 2026-12-26)."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
-source_confidence: probable
+source_confidence: not-found
 translations: [ru, en, es, de]
-archive_url: "https://web.archive.org/web/20260718080933/https://postnews.ru/a/28162"
+archive_url: null
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
-origin: asrp-text
-origin_basis: '«Автор материала: Денис Банченко» article.ru.md:41'
+origin: not-established
+origin_basis: '«Автор материала: Денис Банченко» article.ru.md:41 is only in the saved copy; the page it was published on was not found'

@@ -8,16 +8,16 @@ original_source_url: 'https://ria.ru/20250620/luna-2020740324.html'
 archive_url: 'https://web.archive.org/web/20261103131948/https://ria.ru/20250620/luna-2020740324.html'
 outlet: РИА Новости
 language: ru
-status: unverified
+status: live
 status_note: 'Added 2026-12-11 (run-press-0801): an external publication naming ASRP that was not in the archive.
-  Original and web-archive links added after the links were opened and checked on 2026-12-13; the stored text was not
-  compared with the live page.'
+  Original and web-archive links added after the links were opened and checked on 2026-12-13; the stored text matches
+  the live page (compared 2026-12-26).'
 tags:
 - moon
 - lucid-dreaming
 - dreams
 company: asrp
-source_confidence: unverified
+source_confidence: confirmed
 translations:
 - ru
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)

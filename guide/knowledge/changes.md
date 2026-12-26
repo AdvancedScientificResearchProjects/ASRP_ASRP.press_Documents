@@ -8,6 +8,11 @@
 
 ## 2026-12-14
 
+- ~ claim `c-asrp-research-retold-by-asrp-voices` pass → pending
+- ~ claim `c-sync-caveats-only-outside-asrp` pass → pending
+
+## 2026-12-14
+
 - ~ finding `f-pm-camerton-wikipedia-6822-developer` ['open', 'E0', 'pass'] → ['stated', 'E0', 'pass']
 
 ## 2026-12-14

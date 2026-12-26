@@ -12,7 +12,7 @@ Machine-readable knowledge of this repository under the ASRP knowledge standard 
 |---|---|
 | Document records (`documents/`) | 55 |
 | Findings (`findings/`) | 875 — core 161, raw 714 |
-| Record status | documented 411 · stated 287 · open 177 |
+| Record status | documented 411 · stated 288 · open 176 |
 | Basis | own-text 549 · study-text 326 |
 | Sources (`sources.yaml`) | 188 (from 194 before merging duplicates) — resolved 84 · probable 31 · unresolved 73 |
 | Runs (`runs/`) | extract 11 · semantic 10 · sources 1 · spot-check 1 |

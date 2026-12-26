@@ -8,16 +8,16 @@
 
 **Archive of third-party press coverage of ASRP (Advanced Scientific Research Projects) and of publications by ASRP authors, kept for the record.**
 
-It holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications; link to the original as of 2026-12-19: 51 live, 5 not found, 5 not checked yet — find any piece in the [catalog of all 61 entries](guide/CATALOG.md).
+It holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications; link to the original as of 2026-12-26: 56 live, 3 not found, 2 not checked yet — find any piece in the [catalog of all 61 entries](guide/CATALOG.md).
 
 > **Third-party material, kept for the record.** Pieces by other outlets are kept as the outlet wrote them: where a piece states a fact about ASRP wrongly, its text is not corrected. Rights in each third-party piece stay with its outlet and author. ASRP's own publications carry the label “ASRP publication” and are not independent coverage.
 
 <div align="center">
-<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/hero-banner-mobile.en.svg"><img src="guide/figures/hero-banner.en.svg" width="100%" alt="ASRP Press Archive, 2021–2026, as of 2026-12-19: 61 entries drawn as a front page — above the fold 36 pieces by other outlets; below it 25 ASRP publications, 4 on ASRP&#x27;s own channels and 21 by ASRP authors on third-party platforms"></picture>
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/hero-banner-mobile.en.svg"><img src="guide/figures/hero-banner.en.svg" width="100%" alt="ASRP Press Archive, 2021–2026, as of 2026-12-26: 61 entries drawn as a front page — above the fold 36 pieces by other outlets; below it 25 ASRP publications, 4 on ASRP&#x27;s own channels and 21 by ASRP authors on third-party platforms"></picture>
 
 <details><summary>Figure description</summary>
 
-ASRP Press Archive. As of 2026-12-19 (latest link check recorded in the entries): 61 entries from 29 outlets, 2021-08-10 to 2026-09-10, drawn as a front page with a fold line. Above the fold: 36 third-party pieces by other outlets (cyan clippings). Below it: 25 ASRP publications, not independent editorial coverage: 4 on ASRP's own channels (solid gold diamonds) and 21 by ASRP authors on third-party platforms (gold diamonds in a grey frame). By year, third-party · ASRP publication: 2021: 6 · 1; 2022: 6 · 1; 2023: 9 · 6; 2024: 10 · 2; 2025: 2 · 13; 2026: 2 · 2; no date: 1 · 0. ASRP publications by year, own channel · ASRP author on a third-party platform: 2021: 0 · 1; 2022: 0 · 1; 2023: 0 · 6; 2024: 0 · 2; 2025: 4 · 9; 2026: 0 · 2.
+ASRP Press Archive. As of 2026-12-26 (latest link check recorded in the entries): 61 entries from 28 outlets, 2021-08-10 to 2026-09-10, drawn as a front page with a fold line. Above the fold: 36 third-party pieces by other outlets (cyan clippings). Below it: 25 ASRP publications, not independent editorial coverage: 4 on ASRP's own channels (solid gold diamonds) and 21 by ASRP authors on third-party platforms (gold diamonds in a grey frame). By year, third-party · ASRP publication: 2021: 6 · 1; 2022: 6 · 1; 2023: 9 · 6; 2024: 10 · 2; 2025: 2 · 13; 2026: 2 · 2; no date: 1 · 0. ASRP publications by year, own channel · ASRP author on a third-party platform: 2021: 0 · 1; 2022: 0 · 1; 2023: 0 · 6; 2024: 0 · 2; 2025: 4 · 9; 2026: 0 · 2.
 
 </details>
 </div>
@@ -46,7 +46,7 @@ ASRP Press Archive. As of 2026-12-19 (latest link check recorded in the entries)
 
 <a id="overview--обзор"></a><a id="english"></a><a id="русский"></a>
 
-Pieces that name ASRP, its people or its research (lucid dreaming, sleep science, neurotechnology): 36 by other outlets and 25 by ASRP people or on ASRP's own channels (`attribution` in each `meta.yaml`): 4 on ASRP's own channels and 21 by ASRP authors on third-party platforms, which are not independent editorial coverage. Neither kind is an ASRP research result. They come from 29 sites, ASRP's own channels among them; for 5 pieces the original outlet was not found (each marked “Archived text — no publisher page found”). 2 entries give only the year and 1 has no date. Every number on this page is computed from the files by `tools/showcase/build_pages.py`.
+Pieces that name ASRP, its people or its research (lucid dreaming, sleep science, neurotechnology): 36 by other outlets and 25 by ASRP people or on ASRP's own channels (`attribution` in each `meta.yaml`): 4 on ASRP's own channels and 21 by ASRP authors on third-party platforms, which are not independent editorial coverage. Neither kind is an ASRP research result. They come from 28 sites, ASRP's own channels among them; for 3 pieces the original outlet was not found (2 marked “Archived text — no publisher page found”). 2 entries give only the year and 1 has no date. Every number on this page is computed from the files by `tools/showcase/build_pages.py`.
 
 **Why it exists.** Press links rot. Each entry keeps the piece's metadata, a link to the original and, where the archive has it, the text, whether or not the original still loads. The Russian texts of the first entries come from the database of ASRP's own site asrp.media (2026-07-09); links were checked by web search on 2026-07-10 and by later passes, dated in each `meta.yaml`. English, Spanish and German texts are machine translations. This is an archive, not an experimental study: it has no protocols and no results.
 
@@ -59,11 +59,11 @@ Pieces that name ASRP, its people or its research (lucid dreaming, sleep science
 - [`press-mentions/`](press-mentions/): one folder per entry; [`press-mentions/index.json`](press-mentions/index.json): machine index (`scripts/build-index.mjs`); [`metadata.yaml`](metadata.yaml): the passport.
 - [`data/press.jsonld`](data/press.jsonld): schema.org JSON-LD (Dataset and ItemList of all 61 entries), written by `tools/build_jsonld.py`.
 
-<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/outlets-languages-mobile.en.svg"><img src="guide/figures/outlets-languages.en.svg" width="100%" alt="Outlets and languages of the 61 entries (as of 2026-12-19) in three sections: third-party entries 36, ASRP&#x27;s own channels 4, ASRP authors on third-party platforms 21; 5 originals not found"></picture>
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/outlets-languages-mobile.en.svg"><img src="guide/figures/outlets-languages.en.svg" width="100%" alt="Outlets and languages of the 61 entries (as of 2026-12-26) in three sections: third-party entries 36, ASRP&#x27;s own channels 4, ASRP authors on third-party platforms 21; 3 originals not found"></picture>
 
 <details><summary>Figure description</summary>
 
-As of 2026-12-19: 61 entries in the archive. One section per kind of venue, one row per outlet (the site of the original), one glyph per piece. Third-party entries, 36: samara.aif.ru: 7 (RU 7); mospravda.ru: 3 (RU 3); 1prime.ru: 2 (RU 2); medzdrav.info: 2 (RU 2); panor.ru: 2 (RU 1, EN 1); tproger.ru: 1 (RU 1); youtube.com: 1 (RU 1); argumenti.ru: 1 (RU 1); decornews.ru: 1 (RU 1); en.wikipedia.org: 1 (EN 1); forbes.ru: 1 (RU 1); hoff.ru: 1 (RU 1); iz.ru: 1 (RU 1); kp.ru: 1 (RU 1); osnmedia.ru: 1 (RU 1); postnews.ru: 1 (RU 1); qje.su: 1 (RU 1); ria.ru: 1 (RU 1); rzd-partner.ru: 1 (RU 1); severpost.ru: 1 (RU 1); outlet of the original not found: 5 (RU 5). ASRP's own channels, 4: asrp.media: 2 (RU 2); youtube.com: 1 (RU 1); linkedin.com: 1 (EN 1). ASRP authors on third-party platforms, 21: habr.com: 7 (RU 6, EN 1); tproger.ru: 6 (RU 6); astanahub.com: 2 (RU 2); digital-report.ru: 2 (RU 2); braintools.ru: 1 (RU 1); dzen.ru: 1 (RU 1); get-investor.ru: 1 (RU 1); oatext.com: 1 (EN 1). Third-party entries 36 · ASRP's own channels 4 · ASRP authors on third-party platforms 21. An outlet can sit in two sections: tproger.ru, youtube.com. qje.su: the original is read at its mirror phasetoday.com. Platforms where many authors publish, one row each: astanahub.com, dzen.ru, habr.com, linkedin.com, youtube.com. “Original opens” means the outlet's page loaded when checked; it does not mean the piece's statements were checked.
+As of 2026-12-26: 61 entries in the archive. One section per kind of venue, one row per outlet (the site of the original), one glyph per piece. Third-party entries, 36: samara.aif.ru: 9 (RU 9); mospravda.ru: 3 (RU 3); 1prime.ru: 2 (RU 2); medzdrav.info: 2 (RU 2); panor.ru: 2 (RU 1, EN 1); phasetoday.com: 2 (RU 2); tproger.ru: 1 (RU 1); youtube.com: 1 (RU 1); argumenti.ru: 1 (RU 1); decornews.ru: 1 (RU 1); en.wikipedia.org: 1 (EN 1); forbes.ru: 1 (RU 1); hoff.ru: 1 (RU 1); iz.ru: 1 (RU 1); kp.ru: 1 (RU 1); osnmedia.ru: 1 (RU 1); ria.ru: 1 (RU 1); rzd-partner.ru: 1 (RU 1); severpost.ru: 1 (RU 1); outlet of the original not found: 3 (RU 3). ASRP's own channels, 4: asrp.media: 2 (RU 2); youtube.com: 1 (RU 1); linkedin.com: 1 (EN 1). ASRP authors on third-party platforms, 21: habr.com: 7 (RU 6, EN 1); tproger.ru: 6 (RU 6); astanahub.com: 2 (RU 2); digital-report.ru: 2 (RU 2); braintools.ru: 1 (RU 1); dzen.ru: 1 (RU 1); get-investor.ru: 1 (RU 1); oatext.com: 1 (EN 1). Third-party entries 36 · ASRP's own channels 4 · ASRP authors on third-party platforms 21. An outlet can sit in two sections: tproger.ru, youtube.com. Platforms where many authors publish, one row each: astanahub.com, dzen.ru, habr.com, linkedin.com, youtube.com. “Original opens” means the outlet's page loaded when checked; it does not mean the piece's statements were checked.
 
 </details>
 
@@ -74,9 +74,9 @@ As of 2026-12-19: 61 entries in the archive. One section per kind of venue, one 
 | What · computed from | Value |
 |---|---:|
 | Pieces (folders in `press-mentions/` with a `meta.yaml`)<br>`press-mentions/*/meta.yaml` | 61 |
-| Original link: page opened at check / not found / not checked yet<br>`status:` in each piece's `meta.yaml` | 51 / 5 / 5 |
-| Of the opened pages, same piece: confirmed / probable / not verified<br>`source_confidence:` of the `live` pieces | 42 / 2 / 7 |
-| Dates that differ from the live page<br>publication date in `status_note:` vs `date:` (the pieces: [catalog](guide/CATALOG.md)) | 3 |
+| Original link: page opened at check / not found / not checked yet<br>`status:` in each piece's `meta.yaml` | 56 / 3 / 2 |
+| Of the opened pages, same piece: confirmed / probable / not verified<br>`source_confidence:` of the `live` pieces | 49 / 0 / 7 |
+| Dates that differ from the live page<br>publication date in `status_note:` vs `date:` (the pieces: [catalog](guide/CATALOG.md)) | 2 |
 | Russian text kept (`article.ru.md`)<br>files present in each piece folder | 28 |
 | Metadata and link only<br>pieces without `article.ru.md` | 33 |
 | Machine translations EN, ES, DE (`article.en/es/de.md`)<br>files present | 23 |
@@ -87,11 +87,11 @@ As of 2026-12-19: 61 entries in the archive. One section per kind of venue, one 
 
 Every piece is listed in the registry.
 
-<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/what-is-kept-mobile.en.svg"><img src="guide/figures/what-is-kept.en.svg" width="100%" alt="What the archive keeps of each of the 61 entries (as of 2026-12-19): original opens 51, Russian text 28, machine translations 23, labels 36 + 25"></picture>
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/what-is-kept-mobile.en.svg"><img src="guide/figures/what-is-kept.en.svg" width="100%" alt="What the archive keeps of each of the 61 entries (as of 2026-12-26): original opens 56, Russian text 28, machine translations 23, labels 36 + 25"></picture>
 
 <details><summary>Figure description</summary>
 
-As of 2026-12-19: 61 entries in the archive. Original publication: link to the original recorded: 56; the original opens: 51; not checked yet: 5; original not found: 5; web.archive.org copy linked: 39. Archive copy in this repository: entry page + metadata (outlet, date, link, status): 61; Russian text kept: 28 (article.ru.md); metadata and link only: 33; pieces with images from the original page: 8 (24 images). Machine translations: EN + ES + DE: 23; Russian text only: 5; no text to translate: 33; Translations were made by a language model. Label on every entry page (counted on disk): Third-party label on 36 of 36 third-party entry pages; “ASRP publication / Публикация ASRP” label on 25 of 25 ASRP-publication pages. Where an outlet got a fact about ASRP wrong, its text stays as the outlet wrote it.
+As of 2026-12-26: 61 entries in the archive. Original publication: link to the original recorded: 58; the original opens: 56; not checked yet: 2; original not found: 3; web.archive.org copy linked: 40. Archive copy in this repository: entry page + metadata (outlet, date, link, status): 61; Russian text kept: 28 (article.ru.md); metadata and link only: 33; pieces with images from the original page: 8 (24 images). Machine translations: EN + ES + DE: 23; Russian text only: 5; no text to translate: 33; Translations were made by a language model. Label on every entry page (counted on disk): Third-party label on 36 of 36 third-party entry pages; “ASRP publication / Публикация ASRP” label on 25 of 25 ASRP-publication pages. Where an outlet got a fact about ASRP wrong, its text stays as the outlet wrote it.
 
 </details>
 
@@ -106,13 +106,13 @@ The knowledge corner (`knowledge/`) reads the pieces as a body: what each one st
 | Record status documented / stated / open<br>`record_status`; documented (stored as `proven`) means a second agent confirmed the piece says it, not that it is true | 411 / 288 / 176 |
 | Evidence level E0 / E1 / E2–E4<br>`evidence_level` | 684 / 191 / 0 |
 | Sources the pieces cite<br>`knowledge/sources.yaml` | 188 (84 resolved, 31 probable, 73 unresolved) |
-| Hub claims about the whole corpus<br>`knowledge/claims.yaml`, `verification.semantic` | 48 (29 hold as worded, 19 open) |
+| Hub claims about the whole corpus<br>`knowledge/claims.yaml`, `verification.semantic` | 48 (27 hold as worded, 2 await a check, 19 open) |
 
-<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/what-it-rests-on-mobile.en.svg"><img src="guide/figures/what-it-rests-on.en.svg" width="100%" alt="What the 875 press findings rest on (as of 2026-12-19): own words only 549, evidence E0 684, hub claims 29 hold of 48"></picture>
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/what-it-rests-on-mobile.en.svg"><img src="guide/figures/what-it-rests-on.en.svg" width="100%" alt="What the 875 press findings rest on (as of 2026-12-26): own words only 549, evidence E0 684, hub claims 27 hold of 48"></picture>
 
 <details><summary>Figure description</summary>
 
-As of 2026-12-19: 61 entries in the archive. 875 findings recorded from 55 pieces in the knowledge corner (knowledge/findings/). A finding records what a piece says; it is not an ASRP result. What each finding rests on: the piece's own words only 549; unnamed sources: “scientists say” 116; a named person, body or work, no reference 116; a printed reference: title, link or DOI 85; a mix of the above 9. Strength of evidence of the same findings: E0 only claimed: 684, E1 a document, no data shown: 191, E2, E3, E4: 0. Hub claims: statements about the whole corpus (knowledge/claims.yaml): hold as worded: 29, open: the verifier found only a narrower wording: 19.
+As of 2026-12-26: 61 entries in the archive. 875 findings recorded from 55 pieces in the knowledge corner (knowledge/findings/). A finding records what a piece says; it is not an ASRP result. What each finding rests on: the piece's own words only 549; unnamed sources: “scientists say” 116; a named person, body or work, no reference 116; a printed reference: title, link or DOI 85; a mix of the above 9. Strength of evidence of the same findings: E0 only claimed: 684, E1 a document, no data shown: 191, E2, E3, E4: 0. Hub claims: statements about the whole corpus (knowledge/claims.yaml): hold as worded: 27, reworded, check pending: 2, open: the verifier found only a narrower wording: 19.
 
 </details>
 
@@ -208,6 +208,6 @@ The whole previous page: [archive/](archive/).
 
 ---
 
-<a id="how-this-page-is-built"></a><a id="navigation-index"></a><a id="quick-navigation--быстрая-навигация"></a><a id="navigation-index--навигационный-индекс"></a>**Last updated:** 2026-12-19 · [↑ Back to top](#asrp-press-archive) · [Catalog](guide/CATALOG.md) · [Site map and how this page is built](guide/README.md) · [Русский](README.ru.md)
+<a id="how-this-page-is-built"></a><a id="navigation-index"></a><a id="quick-navigation--быстрая-навигация"></a><a id="navigation-index--навигационный-индекс"></a>**Last updated:** 2026-12-26 · [↑ Back to top](#asrp-press-archive) · [Catalog](guide/CATALOG.md) · [Site map and how this page is built](guide/README.md) · [Русский](README.ru.md)
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

@@ -4379,7 +4379,7 @@
  "claims": {
   "c-asrp-name-expanded-differently": "pass",
   "c-asrp-named-from-2023": "fail",
-  "c-asrp-research-retold-by-asrp-voices": "pass",
+  "c-asrp-research-retold-by-asrp-voices": "pending",
   "c-banchenko-algorithm-paper-cited-for-different-things": "pass",
   "c-banchenko-credited-as-author-of-interviews": "pass",
   "c-banchenko-expert-outside-asrp-research": "fail",
@@ -4421,7 +4421,7 @@
   "c-sleep-drugs-warning-escalates": "fail",
   "c-sleep-hygiene-then-doctor": "fail",
   "c-soviet-psi-tradition-as-basis": "pass",
-  "c-sync-caveats-only-outside-asrp": "pass",
+  "c-sync-caveats-only-outside-asrp": "pending",
   "c-sync-mechanism-field-or-rhythm": "fail",
   "c-texts-contradict-themselves": "fail",
   "c-who-leads-the-field": "pass"

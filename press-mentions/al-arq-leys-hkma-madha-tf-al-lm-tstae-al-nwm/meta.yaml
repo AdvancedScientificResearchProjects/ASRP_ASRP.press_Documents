@@ -3,20 +3,28 @@ type: media_mention
 title: "Insomnia is not a sentence. What to do if you can't fall asleep?"
 title_ru: "Бессонница не приговор. Что делать, если не получается заснуть?"
 date: "2023-02-28"
-original_source_url: ""
-outlet: "not found (self-hosted only)"
+original_source_url: "https://samara.aif.ru/society/bessonnica_ne_prigovor_chto_delat_esli_ne_poluchaetsya_zasnut"
+outlet: "Аргументы и факты — Самара"
 language: ru
 uuid: "0001b882-d7cb-41ee-8278-c70634c99154"
-status: not-found
-status_note: "Not found. The only lead (a ResearchGate PDF bibliography) is secondary and unverifiable — not usable as a source."
+status: live
+status_note: "The original was found on 2026-12-26: samara.aif.ru, byline Алёна Иванова, same title and date; the saved text matches the live page, except the author line at its end, which the live page does not have."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
-source_confidence: not-found
+source_confidence: confirmed
 translations: [ru, en, es, de]
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
-origin: asrp-text
-origin_basis: '"Автор материала: Денис Банченко" article.ru.md:76'
+origin: journalism
+origin_basis: 'samara.aif.ru, 28.02.2023, byline Алёна Иванова; "Разбираемся в этом важном вопросе с психокинетиком Денисом Банченко"; the line "Автор материала: Денис Банченко" (article.ru.md:76) is only in the saved copy'
 same_text:
 - id: alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq
   relation: shares-passage
+  note: share a short passage; the first is later (2023-02-28 against 2022-12-21). The saved copy of the second also contains text of the first, which its original page does not have
+  note_ru: общий короткий фрагмент; первая позже (2023-02-28 против 2022-12-21). В сохранённую копию второй попал и текст первой, которого на странице оригинала нет
+archive_url: "https://web.archive.org/web/20260514203349/https://samara.aif.ru/society/bessonnica_ne_prigovor_chto_delat_esli_ne_poluchaetsya_zasnut"
+original_checked: '2026-12-26'
+original_checked_via: publisher
+names_asrp: false
+not_counted: the only speaker is the ASRP person, so it is an interview in effect
+not_counted_ru: единственный говорящий — человек из ASRP, по сути это интервью

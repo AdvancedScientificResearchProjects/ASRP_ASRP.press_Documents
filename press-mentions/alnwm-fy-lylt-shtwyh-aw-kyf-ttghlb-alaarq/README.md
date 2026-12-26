@@ -5,7 +5,7 @@
 
 **Original source:** [mospravda.ru](https://mospravda.ru/2022/12/21/667657/) (confirmed)
 
-**Status:** `live` — Live 2026-07-10, mospravda.ru, 21.12.2022.
+**Status:** `live` — Live 2026-07-10, mospravda.ru, 21.12.2022. Compared 2026-12-26: the interview is on the page; the explainer in the saved text (article.ru.md:59-125) is not, it is the text of the samara.aif.ru piece about insomnia.
 
 **Translations:** [Русский](article.ru.md) · [English](article.en.md) · [Español](article.es.md) · [Deutsch](article.de.md)
 

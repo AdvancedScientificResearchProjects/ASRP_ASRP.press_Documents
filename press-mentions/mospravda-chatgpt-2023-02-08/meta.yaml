@@ -8,16 +8,16 @@ original_source_url: 'https://mospravda.ru/2023/02/08/673220/'
 archive_url: 'https://web.archive.org/web/20260817134332/https://mospravda.ru/2023/02/08/673220/'
 outlet: Московская правда
 language: ru
-status: unverified
+status: live
 status_note: 'Added 2026-12-11 (run-press-0801): an external publication naming ASRP that was not in the archive.
-  Original and web-archive links added after the links were opened and checked on 2026-12-13; the stored text was not
-  compared with the live page.'
+  Original and web-archive links added after the links were opened and checked on 2026-12-13; the stored text matches
+  the live page (compared 2026-12-26).'
 tags:
 - ai
 - chatgpt
 - education
 company: asrp
-source_confidence: unverified
+source_confidence: confirmed
 translations:
 - ru
 author: Алёна Бодриенко

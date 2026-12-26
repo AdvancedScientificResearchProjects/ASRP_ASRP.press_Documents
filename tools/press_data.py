@@ -162,6 +162,7 @@ def load_pieces() -> list[dict]:
             "original_checked": str(m.get("original_checked") or "") or None,
             "checked_via": m.get("original_checked_via"),
             "names_asrp": m.get("names_asrp"),
+            "names_asrp_as": m.get("names_asrp_as"),  # the other name the piece uses for ASRP, when "ASRP" itself is not in it
             "not_counted": m.get("not_counted"),
             "not_counted_ru": m.get("not_counted_ru"),
             "page_date": str(m.get("page_date") or "") or None,
@@ -309,7 +310,8 @@ def counts() -> dict:
             "source_resolution": dict(sorted(collections.Counter(s.get("resolution") for s in corner["sources"].values()).items())),
             "claims": len(claims),
             "claims_hold": sum((c.get("verification") or {}).get("semantic") == "pass" for c in claims),
-            "claims_open": sum((c.get("verification") or {}).get("semantic") != "pass" for c in claims),
+            "claims_pending": sum((c.get("verification") or {}).get("semantic") == "pending" for c in claims),
+            "claims_open": sum((c.get("verification") or {}).get("semantic") not in ("pass", "pending") for c in claims),
             "links_research": sum(rel.values()),
             "links_research_by_relation": dict(sorted(rel.items(), key=lambda kv: (-kv[1], kv[0]))),
             "runs": len(corner["runs"]),

@@ -105,11 +105,16 @@ def v_claims(h: Hub):
         research = [m["finding"] for m in c.get("members") or [] if not str(m.get("finding", "")).startswith("press:")]
         rows.append({"id": c["id"], "kind": pdata.claim_kind(c), "docs": claim_docs(h, c), "research": research,
                      "holds": (c.get("verification") or {}).get("semantic") == "pass",
+                     "pending": (c.get("verification") or {}).get("semantic") == "pending",
                      "en": c.get("claim_en"), "ru": c.get("claim_ru"),
                      "narrower_en": (c.get("verification") or {}).get("notes"),
                      "narrower_ru": (c.get("verification") or {}).get("notes_ru")})
-    rows.sort(key=lambda r: (not r["holds"], -len(r["docs"]), r["id"]))
+    rows.sort(key=lambda r: (not r["holds"], not r["pending"], -len(r["docs"]), r["id"]))
     return rows
+
+
+def claim_state(r):
+    return "holds" if r["holds"] else "pending" if r["pending"] else "open"
 
 
 def v_graph(h: Hub):
@@ -254,12 +259,12 @@ T = {
     "brief_meta": ("Outlet: {outlet} · link `{link}` · highest level {top}", "Издание: {outlet} · ссылка `{link}` · наивысший уровень {top}"),
     "brief_research": ("Research links: {rl}", "Связи с исследованиями: {rl}"),
     "claims": ("Hub claims: statements about the whole corpus", "Утверждения хаба: о корпусе в целом"),
-    "claims_note": ("From `knowledge/claims.yaml`. {ok} hold as worded; {op} are open: the verifier found only a narrower "
+    "claims_note": ("From `knowledge/claims.yaml`. {ok} hold as worded; {pe} were reworded and await a check; {op} are open: the verifier found only a narrower "
                     "wording, given under each. Quote only the narrower wording of an open claim.",
-                    "Из `knowledge/claims.yaml`. {ok} держатся в этой формулировке; {op} открыты: проверка нашла только более "
+                    "Из `knowledge/claims.yaml`. {ok} держатся в этой формулировке; {pe} переформулированы и ждут проверки; {op} открыты: проверка нашла только более "
                     "узкую формулировку, она дана под каждым. У открытого утверждения цитируйте только узкую формулировку."),
     "claims_meta": ("{kind} · pieces: {n} · **{status}**", "{kind} · материалов: {n} · **{status}**"),
-    "holds": ("holds", "держится"), "open": ("open", "открыто"),
+    "holds": ("holds", "держится"), "open": ("open", "открыто"), "pending": ("check pending", "ждёт проверки"),
     "narrower": ("Narrower wording that holds:", "Узкая формулировка, которая держится:"),
     "graph": ("Pieces joined by shared claims", "Материалы, связанные общими утверждениями"),
     "graph_note": ("{n} pairs of pieces share at least one hub claim. The pairs that share the most:",
@@ -347,15 +352,16 @@ def render(h: Hub, lang: str) -> str:
 
     head("claims")
     cl = v_claims(h)
-    L += [t("claims_note", lang, ok=sum(r["holds"] for r in cl), op=sum(not r["holds"] for r in cl)), ""]
+    L += [t("claims_note", lang, ok=sum(r["holds"] for r in cl), pe=sum(r["pending"] for r in cl),
+            op=sum(not r["holds"] and not r["pending"] for r in cl)), ""]
     for r in cl:  # a list item per claim (phone layout); the statement and its narrower wording on their own lines
         text = md(r["en"] if en else r["ru"])
-        if not r["holds"]:
+        if not r["holds"] and not r["pending"]:
             nar = r["narrower_en"] if en else (r["narrower_ru"] or r["narrower_en"])
             text += f"<br>**{t('narrower', lang)}** {md(nar)}"
         if r["research"]:
             text += "<br>" + ", ".join(h.rid(x, lang) for x in r["research"])
-        meta = t("claims_meta", lang, kind=r["kind"], n=len(r["docs"]), status=t("holds" if r["holds"] else "open", lang))
+        meta = t("claims_meta", lang, kind=r["kind"], n=len(r["docs"]), status=t(claim_state(r), lang))
         L.append(f"- `{r['id']}` · {meta}<br>{text}")
     L.append("")
 
@@ -377,7 +383,7 @@ def render(h: Hub, lang: str) -> str:
     tv = v_tensions(h)
     L += [t("tens_note", lang, ref=len(tv["refuted"])), ""]
     for r in tv["claims"]:
-        L.append(f"- `{r['id']}` ({t('holds' if r['holds'] else 'open', lang)}): {md(r['en'] if en else r['ru'])}")
+        L.append(f"- `{r['id']}` ({t(claim_state(r), lang)}): {md(r['en'] if en else r['ru'])}")
     L += ["", t("disp_cols", lang) if tv["disputed_by"] else t("none", lang)]
     for r in tv["disputed_by"]:
         L.append(f"| {h.title(r['doc'], lang)} | {h.rid(r['target'], lang)} | `{r['finding'] or '—'}` |")
@@ -405,7 +411,7 @@ def render(h: Hub, lang: str) -> str:
         L.append(f"- `{r['source']}`<br>{t('gaps_item', lang, att=r['attribution'], res=r['resolution'], n=len(r['docs']))}")
     L.append("")
     for r in gp["claims"]:
-        L.append(f"- `{r['id']}` ({t('holds' if r['holds'] else 'open', lang)}): {md(r['en'] if en else r['ru'])}")
+        L.append(f"- `{r['id']}` ({t(claim_state(r), lang)}): {md(r['en'] if en else r['ru'])}")
     L.append("")
 
     head("weak")

@@ -3,17 +3,20 @@ type: media_mention
 title: "Will synchronizing brain biorhythms allow for entering a shared dream?"
 title_ru: "Синхронизация биоритмов мозга позволит попасть в общий сон?"
 date: "2024-01-18"
-original_source_url: ""
-outlet: "not found (self-hosted only)"
+original_source_url: "https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/"
+outlet: "Phase Today (phasetoday.com)"
 language: ru
 uuid: "75137d67-dd08-47ea-a916-039fd322ed2d"
-status: not-found
-status_note: "Web search and a Wayback CDX attempt found no matches on known outlets."
+status: live
+status_note: "The original was found on 2026-12-26: phasetoday.com, same title and date; the saved text matches the live page."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
-source_confidence: not-found
+source_confidence: confirmed
 translations: [ru, en, es, de]
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
-origin: not-established
-origin_basis: «Группа авторов под руководством Дениса Банченко предположила» article.ru.md:5
+origin: analysis
+origin_basis: 'phasetoday.com, 2024-01-18; a digest that assesses the study itself: "не проходили рецензирование в научных журналах" article.ru.md:11'
+original_checked: '2026-12-26'
+original_checked_via: publisher
+names_asrp: false

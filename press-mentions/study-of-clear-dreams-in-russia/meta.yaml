@@ -3,18 +3,23 @@ type: media_mention
 title: "Lucid Dreams Will Be Studied in Russia"
 title_ru: "В России будут изучать осознанные сны"
 date: "2022-01-18"
-original_source_url: "https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya"
+original_source_url: "https://samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny"
 outlet: "Аргументы и факты — Самара"
 language: ru
 uuid: "f67be9d2-826f-48ec-9d71-0ecedb564edf"
 status: live
-status_note: "Probable match, not confirmed by a text comparison: the linked page has a different title and date (2022-02-22 vs. the asrp.media record 2022-01-18); the IHNA RAS topic is similar."
+status_note: "The original was found on 2026-12-26: samara.aif.ru, byline Марина Куцина, same title and date; the saved text matches the live page. The link recorded before led to another article."
 tags: [lucid-dreaming, dreams]
 cluster_ids: [consciousness]
 company: asrp
-source_confidence: probable
+source_confidence: confirmed
 translations: [ru, en, es, de]
-archive_url: "https://web.archive.org/web/20260610113511/https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya"
+archive_url: "https://web.archive.org/web/20260512190623/https://samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny"
 attribution: third-party   # third-party | asrp-publication (tools/attribution.py)
-origin: not-established
-origin_basis: '"После выхода статьи «Где хранятся ключи к подсознанию?»" article.ru.md:5'
+origin: journalism
+origin_basis: 'samara.aif.ru, 18.01.2022, byline Марина Куцина; "После выхода статьи «Где хранятся ключи к подсознанию?»" article.ru.md:5'
+original_checked: '2026-12-26'
+original_checked_via: publisher
+names_asrp: false
+not_counted: the only speaker is the ASRP person, so it is an interview in effect
+not_counted_ru: единственный говорящий — человек из ASRP, по сути это интервью
