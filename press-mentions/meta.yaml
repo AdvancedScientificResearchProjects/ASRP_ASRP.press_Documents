@@ -96,11 +96,11 @@ entities:
     status: live
   - id: 4-future-technologies-that-will-change-the-world
     type: media_mention
-    date: "2023-09-03"
+    date: "2023-10-03"
     status: live
   - id: from-side-project-to-scientific-research-the-road-to-real-innovation
     type: media_mention
-    date: "2023-09-05"
+    date: "2023-10-05"
     status: live
   - id: halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat
     type: media_mention

@@ -297,7 +297,7 @@ claims:
     verified_at: '2026-12-09'
     notes: 'Narrower wording that holds: hygiene advice (regular schedule, dark room, no caffeine or heavy food before bed)
       recurs in 4 documents; the route ''general practitioner first, then specialists, a somnologist last'' appears only in
-      the one insomnia explainer printed twice (2022-12 and 2023-02), so it is one text, not a recurring idea; the 2023-09
+      the one insomnia explainer printed twice (2022-12 and 2023-02), so it is one text, not a recurring idea; the 2023-10
       tproger piece gives only dark room and comfortable bed.'
     notes_ru: 'Узкая формулировка: гигиена сна повторяется в 4 документах; маршрут «терапевт, затем специалисты, сомнолог
       последним» есть только в одном тексте о бессоннице, напечатанном дважды.'
@@ -1009,8 +1009,8 @@ claims:
   members:
   - finding: press:f-tp-pet-result-one
     relation: explains
-    note_en: '2023-09-05: ''confirmed'', no numbers'
-    note_ru: '2023-09-05: «подтвердилась», без цифр'
+    note_en: '2023-10-05: ''confirmed'', no numbers'
+    note_ru: '2023-10-05: «подтвердилась», без цифр'
   - finding: press:f-tp-pet-conclusion-discovery
     relation: qualifies
     note_en: Calls the study a scientific discovery
@@ -1027,12 +1027,12 @@ claims:
     relation: explains
     note_en: The only figure retold (2.5 times)
     note_ru: Единственная пересказанная цифра (в 2,5 раза)
-  notes_en: 'kind: chain-stronger-than-study · documents: 3 · strength: 3 documents, 2023-09 to 2024-06; 2 direct links (news
+  notes_en: 'kind: chain-stronger-than-study · documents: 3 · strength: 3 documents, 2023-10 to 2024-06; 2 direct links (news
     item), others thematic. · basis: ASRP''s own study (OSF record and preprint); retold by an ASRP author, by the PI in interview,
     and by an unidentified outlet. · counter: banchenko-dream-research (closed); banchenko-dream-research
     (closed) · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (highest member level
     is E1) · linked private studies: banchenko-dream-research (closed)'
-  notes_ru: 'вид: chain-stronger-than-study · документов: 3 · сила: 3 документа, 2023-09 — 2024-06; 2 прямые связи (новость),
+  notes_ru: 'вид: chain-stronger-than-study · документов: 3 · сила: 3 документа, 2023-10 — 2024-06; 2 прямые связи (новость),
     остальные тематические. · основание: Собственное исследование ASRP (запись OSF и препринт); пересказано автором из ASRP,
     руководителем в интервью и неустановленным изданием. · против: banchenko-dream-research (закрыто); banchenko-dream-research
     (закрыто) · record_status: stated (semantic pass, agent:sonnet:run-press-0702) · evidence_level: E1 (наибольший уровень
@@ -1042,7 +1042,7 @@ claims:
     semantic: pass
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
-    notes: 'Three documents confirmed (2023-09 ''confirmed, including lucid dreams, a discovery''; 2024-06 ''learned to partially
+    notes: 'Three documents confirmed (2023-10 ''confirmed, including lucid dreams, a discovery''; 2024-06 ''learned to partially
       synchronise''; 2024-01 ''according to the authors''). One member (closed ASRP materials) removed: its
       relation ''same'' does not describe a claim about retellings.'
     notes_ru: Один член (закрытые материалы ASRP) убран (отношение same неверно).
@@ -1075,7 +1075,7 @@ claims:
     semantic: pass
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
-    notes: 2023-09 'including lucid dreams' and 2024-01 'lucid dreams did not increase' confirmed; both statements can hold;
+    notes: 2023-10 'including lucid dreams' and 2024-01 'lucid dreams did not increase' confirmed; both statements can hold;
       4 months apart.
     notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
@@ -1114,10 +1114,10 @@ claims:
   origin: agent:opus:run-press-0701
 - id: c-dream-ai-model-accuracy-claimed
   claim_en: 'ASRP''s AI dream-matching model is presented as accurate without any figure: ''unique'' and ''indispensable''
-    (2023-06), ''statistically significant increase in accuracy'' and ''recognises matches with high accuracy'' (2023-09),
+    (2023-06), ''statistically significant increase in accuracy'' and ''recognises matches with high accuracy'' (2023-10),
     and as having identified common elements in the whole group''s dreams (2024-06).'
   claim_ru: 'Модель ИИ ASRP для сопоставления снов преподносится как точная без единой цифры: «уникальная» и «незаменимая»
-    (2023-06), «статистически значимый рост точности» и «распознаёт совпадения с высокой точностью» (2023-09), выявила общие
+    (2023-06), «статистически значимый рост точности» и «распознаёт совпадения с высокой точностью» (2023-10), выявила общие
     элементы снов всей группы (2024-06).'
   members:
   - finding: press:f-ai-dream-model-model-presented
@@ -1128,8 +1128,8 @@ claims:
     relation: same
   - finding: press:f-tp-pet-result-accuracy
     relation: explains
-    note_en: 2023-09-05, no figure, test or p-value
-    note_ru: 2023-09-05, без цифры, теста и p
+    note_en: 2023-10-05, no figure, test or p-value
+    note_ru: 2023-10-05, без цифры, теста и p
   - finding: press:f-tp-pet-result-ai-recognises
     relation: explains
   - finding: press:f-ed-econ-ai-common-elements
@@ -1151,7 +1151,7 @@ claims:
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
     notes: 'Three documents confirmed: ''unique'' and ''indispensable'' (2023-06), ''statistically significant increase in
-      accuracy'' and ''high accuracy'' (2023-09, no figure), common elements of the whole group''s dreams (2024-06).'
+      accuracy'' and ''high accuracy'' (2023-10, no figure), common elements of the whole group''s dreams (2024-06).'
     notes_ru: Проверено по документам и цитатам; формулировка держится (детали в notes).
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
@@ -1173,8 +1173,8 @@ claims:
     relation: same
   - finding: press:f-tp-pet-hypothesis-memes
     relation: explains
-    note_en: '2023-09-05'
-    note_ru: '2023-09-05'
+    note_en: '2023-10-05'
+    note_ru: '2023-10-05'
   - finding: press:f-mp-insomnia-schumann-urban-em
     relation: same
     note_en: '2022-12-21'
@@ -1197,12 +1197,12 @@ claims:
     verified_by: agent:sonnet:run-press-0702
     verified_at: '2026-12-09'
     notes: 'One member (closed ASRP materials) removed: the 2022-12 press statement about the Schumann resonance
-      concerns day-night sleep, not dream synchronisation. Narrower wording that holds: the 2023-09 and 2024-01 pieces offer
+      concerns day-night sleep, not dream synchronisation. Narrower wording that holds: the 2023-10 and 2024-01 pieces offer
       brain-rhythm coordination (with meme theory, a field or biological medium) as the mechanism of dream synchronisation;
       the 2022-12 statement is about sleep, and the 2021 statement is about the brain as interface to consciousness, so ''the
       mechanism offered for linking minds ... throughout'' does not hold across 4 documents.'
     notes_ru: 'Один член (закрытые материалы ASRP) убран. Узкая формулировка: механизм синхронизации снов (ритмы
-      мозга, мемы, поле) — в материалах 2023-09 и 2024-01; заявление 2022-12 — о сне днём и ночью, заявление 2021 — о мозге как интерфейсе к сознанию, поэтому «механизм связи между сознаниями везде…» на 4 документах не держится.'
+      мозга, мемы, поле) — в материалах 2023-10 и 2024-01; заявление 2022-12 — о сне днём и ночью, заявление 2021 — о мозге как интерфейсе к сознанию, поэтому «механизм связи между сознаниями везде…» на 4 документах не держится.'
   as_of: '2026-12-09'
   origin: agent:opus:run-press-0701
 - id: c-sync-caveats-only-outside-asrp
@@ -1244,12 +1244,12 @@ claims:
   origin: agent:opus:run-press-0701
 - id: c-banchenko-algorithm-paper-cited-for-different-things
   claim_en: 'One ASRP paper, the Banchenko Algorithm study, is the corpus''s most-used source (4 documents) and is cited for
-    different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis
+    different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-10), it is the basis
     of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly people
     (2024-01).'
   claim_ru: 'Одна статья ASRP — исследование «Алгоритм Банченко» — самый используемый источник корпуса (4 документа), и на
     неё ссылаются ради разных результатов: программисты лидировали во входе в осознанные сны и видели более длинные и яркие
-    сны (2023-09); она — основа ИИ-экосистемы для снов (2023-06); кальцификация шишковидной железы — главная причина нарушений
+    сны (2023-10); она — основа ИИ-экосистемы для снов (2023-06); кальцификация шишковидной железы — главная причина нарушений
     сна у относительно здоровых пожилых (2024-01).'
   members:
   - finding: press:f-tproger-banchenko-algorithm-professions
@@ -1266,9 +1266,9 @@ claims:
     note_ru: Алиас источника pn-calcification-paper объединён с banchenko-algorithm-paper при сборке
   - finding: press:f-tproger-bukach-banchenko-algorithm-article
     relation: qualifies
-    note_en: '2023-09-03: a neurologist says a ''British journal'' article on the algorithm confirms lifelong neuroplasticity;
+    note_en: '2023-10-03: a neurologist says a ''British journal'' article on the algorithm confirms lifelong neuroplasticity;
       separate unresolved source'
-    note_ru: '2023-09-03: невролог говорит, что статья «британского журнала» об алгоритме подтверждает пожизненную нейропластичность;
+    note_ru: '2023-10-03: невролог говорит, что статья «британского журнала» об алгоритме подтверждает пожизненную нейропластичность;
       отдельный неидентифицированный источник'
   notes_en: 'kind: chain-stronger-than-study · documents: 4 · strength: 4 documents (5 with the unresolved ''British journal''
     quote), 2023-06 to 2024-01; 3 direct. · basis: ASRP''s own paper (banchenko-algorithm-paper, asrp_ref banchenko-dream-research).
@@ -1439,8 +1439,8 @@ claims:
     note_ru: '2023-10-01'
   - finding: press:f-tproger-author-cto
     relation: same
-    note_en: 2023-09-03 CTO byline
-    note_ru: 2023-09-03 подпись CTO
+    note_en: 2023-10-03 CTO byline
+    note_ru: 2023-10-03 подпись CTO
   notes_en: 'kind: presentation-over-time · documents: 7 · strength: Counts computed by searching the original-language article
     text of each document for ASRP, Advanced Scientific, Перспективные научно or Sleep Research (2 of 9; 10 of 14). · basis:
     Article texts, editors'' introductions and bylines. · counter: f-nrev-intro-role: the 2021 dossier mentions a company
@@ -1583,16 +1583,16 @@ claims:
   members:
   - finding: press:f-tproger-author-cto
     relation: same
-    note_en: '2023-09-03'
-    note_ru: '2023-09-03'
+    note_en: '2023-10-03'
+    note_ru: '2023-10-03'
   - finding: press:f-tproger-author-cto-asrp
     relation: same
     note_en: '2023-10-02'
     note_ru: '2023-10-02'
   - finding: press:f-tp-pet-byline
     relation: same
-    note_en: '2023-09-05'
-    note_ru: '2023-09-05'
+    note_en: '2023-10-05'
+    note_ru: '2023-10-05'
   - finding: press:f-ai-dream-model-byline
     relation: same
     note_en: '2023-06-16'
@@ -1743,12 +1743,12 @@ claims:
   origin: agent:opus:run-press-0701
 - id: c-soviet-psi-tradition-as-basis
   claim_en: 'Banchenko''s psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works:
-    rabbit ''telepathy'' experiments (1965-1967, published 1978 and 1984), a 1981 book on ultra-weak emissions registered
-    as a discovery, and Ministry of Defence journal articles of 2019; he also claims personal use of ''metacontact'' with
+    rabbit ''telepathy'' experiments (1965-1967, published 1978 and 1984), results said to be registered as a discovery and published
+    in a 1981 book on ultra-weak emissions, and Ministry of Defence journal articles of 2019; he also claims personal use of ''metacontact'' with
     no details.'
   claim_ru: 'Утверждения Банченко о пси и нейроинтерфейсах опираются на советскую и российскую традицию названных, но не открытых
-    работ: опыты по «телепатии» с кроликами (1965–1967, опубликованы в 1978 и 1984), книга 1981 года о сверхслабых излучениях,
-    зарегистрированная как открытие, и статьи журналов Министерства обороны 2019 года; он также заявляет о личном применении
+    работ: опыты по «телепатии» с кроликами (1965–1967, опубликованы в 1978 и 1984), результаты, по его словам, зарегистрированные как открытие
+    и опубликованные в книге 1981 года о сверхслабых излучениях, и статьи журналов Министерства обороны 2019 года; он также заявляет о личном применении
     «метаконтакта» без подробностей.'
   members:
   - finding: press:f-nrev-telepathy-rabbits-1978-1984

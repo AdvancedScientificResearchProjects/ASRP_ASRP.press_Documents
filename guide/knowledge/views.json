@@ -284,44 +284,6 @@
    "research": []
   },
   {
-   "doc": "4-future-technologies-that-will-change-the-world",
-   "date": "2023-09-03",
-   "outlet": "Типичный программист (tproger.ru)",
-   "link": "live",
-   "byline_asrp": "yes",
-   "thesis_en": "AI, quantum computing, quantum communications and neurointerfaces will change everyday life; ethical adoption matters. The only ASRP-related content is the byline and a neurologist's quote that an article about the Banchenko algorithm confirms lifelong neuroplasticity.",
-   "thesis_ru": "ИИ, квантовые вычисления, квантовые коммуникации и нейроинтерфейсы изменят повседневную жизнь; важно этичное внедрение. Связь с ASRP — подпись и цитата невролога о том, что статья про алгоритм Банченко подтверждает нейропластичность на протяжении жизни.",
-   "top_level": "E1",
-   "research": [
-    {
-     "doc": "4-future-technologies-that-will-change-the-world",
-     "target": "closed ASRP materials",
-     "relation": "same_topic",
-     "strength": null,
-     "finding": null
-    }
-   ]
-  },
-  {
-   "doc": "from-side-project-to-scientific-research-the-road-to-real-innovation",
-   "date": "2023-09-05",
-   "outlet": "Типичный программист (tproger.ru)",
-   "link": "live",
-   "byline_asrp": "yes",
-   "thesis_en": "A hobby project on synchronising dreams between people grew into a scientific study in which, the author says, dreams synchronised and an AI model matched dream elements with statistically significant accuracy; the lesson is that small programmer projects can become innovation.",
-   "thesis_ru": "Хобби-проект по синхронизации снов между людьми, по словам автора, вырос в научное исследование, где сны синхронизировались, а ИИ-модель находила совпадения в снах со статистически значимой точностью; урок — маленькие проекты программистов могут стать инновацией.",
-   "top_level": "E1",
-   "research": [
-    {
-     "doc": "from-side-project-to-scientific-research-the-road-to-real-innovation",
-     "target": "closed ASRP materials",
-     "relation": "same_topic",
-     "strength": null,
-     "finding": null
-    }
-   ]
-  },
-  {
    "doc": "halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat",
    "date": "2023-09-15",
    "outlet": "get-investor.ru",
@@ -366,6 +328,44 @@
    "research": [
     {
      "doc": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
+     "target": "closed ASRP materials",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
+  },
+  {
+   "doc": "4-future-technologies-that-will-change-the-world",
+   "date": "2023-10-03",
+   "outlet": "Типичный программист (tproger.ru)",
+   "link": "live",
+   "byline_asrp": "yes",
+   "thesis_en": "AI, quantum computing, quantum communications and neurointerfaces will change everyday life; ethical adoption matters. The only ASRP-related content is the byline and a neurologist's quote that an article about the Banchenko algorithm confirms lifelong neuroplasticity.",
+   "thesis_ru": "ИИ, квантовые вычисления, квантовые коммуникации и нейроинтерфейсы изменят повседневную жизнь; важно этичное внедрение. Связь с ASRP — подпись и цитата невролога о том, что статья про алгоритм Банченко подтверждает нейропластичность на протяжении жизни.",
+   "top_level": "E1",
+   "research": [
+    {
+     "doc": "4-future-technologies-that-will-change-the-world",
+     "target": "closed ASRP materials",
+     "relation": "same_topic",
+     "strength": null,
+     "finding": null
+    }
+   ]
+  },
+  {
+   "doc": "from-side-project-to-scientific-research-the-road-to-real-innovation",
+   "date": "2023-10-05",
+   "outlet": "Типичный программист (tproger.ru)",
+   "link": "live",
+   "byline_asrp": "yes",
+   "thesis_en": "A hobby project on synchronising dreams between people grew into a scientific study in which, the author says, dreams synchronised and an AI model matched dream elements with statistically significant accuracy; the lesson is that small programmer projects can become innovation.",
+   "thesis_ru": "Хобби-проект по синхронизации снов между людьми, по словам автора, вырос в научное исследование, где сны синхронизировались, а ИИ-модель находила совпадения в снах со статистически значимой точностью; урок — маленькие проекты программистов могут стать инновацией.",
+   "top_level": "E1",
+   "research": [
+    {
+     "doc": "from-side-project-to-scientific-research-the-road-to-real-innovation",
      "target": "closed ASRP materials",
      "relation": "same_topic",
      "strength": null,
@@ -962,8 +962,8 @@
    ],
    "research": [],
    "holds": true,
-   "en": "One ASRP paper, the Banchenko Algorithm study, is the corpus's most-used source (4 documents) and is cited for different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly people (2024-01).",
-   "ru": "Одна статья ASRP — исследование «Алгоритм Банченко» — самый используемый источник корпуса (4 документа), и на неё ссылаются ради разных результатов: программисты лидировали во входе в осознанные сны и видели более длинные и яркие сны (2023-09); она — основа ИИ-экосистемы для снов (2023-06); кальцификация шишковидной железы — главная причина нарушений сна у относительно здоровых пожилых (2024-01).",
+   "en": "One ASRP paper, the Banchenko Algorithm study, is the corpus's most-used source (4 documents) and is cited for different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-10), it is the basis of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly people (2024-01).",
+   "ru": "Одна статья ASRP — исследование «Алгоритм Банченко» — самый используемый источник корпуса (4 документа), и на неё ссылаются ради разных результатов: программисты лидировали во входе в осознанные сны и видели более длинные и яркие сны (2023-10); она — основа ИИ-экосистемы для снов (2023-06); кальцификация шишковидной железы — главная причина нарушений сна у относительно здоровых пожилых (2024-01).",
    "narrower_en": "sources.yaml: banchenko-algorithm-paper cited in 4 documents, the maximum in the corpus (next: 2); the pineal-calcification link points to the same oatext URL (JBN-8-134). The fourth cited document (2024-06) has no member; the British-journal quote is a separate unresolved source.",
    "narrower_ru": "Проверено по документам и цитатам; формулировка держится (детали в notes)."
   },
@@ -1007,9 +1007,9 @@
    ],
    "research": [],
    "holds": true,
-   "en": "ASRP's AI dream-matching model is presented as accurate without any figure: 'unique' and 'indispensable' (2023-06), 'statistically significant increase in accuracy' and 'recognises matches with high accuracy' (2023-09), and as having identified common elements in the whole group's dreams (2024-06).",
-   "ru": "Модель ИИ ASRP для сопоставления снов преподносится как точная без единой цифры: «уникальная» и «незаменимая» (2023-06), «статистически значимый рост точности» и «распознаёт совпадения с высокой точностью» (2023-09), выявила общие элементы снов всей группы (2024-06).",
-   "narrower_en": "Three documents confirmed: 'unique' and 'indispensable' (2023-06), 'statistically significant increase in accuracy' and 'high accuracy' (2023-09, no figure), common elements of the whole group's dreams (2024-06).",
+   "en": "ASRP's AI dream-matching model is presented as accurate without any figure: 'unique' and 'indispensable' (2023-06), 'statistically significant increase in accuracy' and 'recognises matches with high accuracy' (2023-10), and as having identified common elements in the whole group's dreams (2024-06).",
+   "ru": "Модель ИИ ASRP для сопоставления снов преподносится как точная без единой цифры: «уникальная» и «незаменимая» (2023-06), «статистически значимый рост точности» и «распознаёт совпадения с высокой точностью» (2023-10), выявила общие элементы снов всей группы (2024-06).",
+   "narrower_en": "Three documents confirmed: 'unique' and 'indispensable' (2023-06), 'statistically significant increase in accuracy' and 'high accuracy' (2023-10, no figure), common elements of the whole group's dreams (2024-06).",
    "narrower_ru": "Проверено по документам и цитатам; формулировка держится (детали в notes)."
   },
   {
@@ -1024,7 +1024,7 @@
    "holds": true,
    "en": "Three press pieces retell ASRP's dream-synchronisation pilot: the CTO's 2023 column states more than the study concludes (hypothesis 'confirmed', including lucid dreams, 'a discovery'); the 2024 interview matches the study's own conclusion ('learned to partially synchronise dreams') but drops its caveats; the January 2024 news item keeps 'according to the authors'.",
    "ru": "Три материала пересказывают пилот ASRP по синхронизации снов: колонка CTO 2023 года говорит больше, чем заключает исследование (гипотеза «подтвердилась», включая осознанные сны, «открытие»); интервью 2024 года совпадает с собственным выводом исследования («научились частично синхронизировать сны»), но без его оговорок; новость января 2024 года сохраняет «по словам авторов».",
-   "narrower_en": "Three documents confirmed (2023-09 'confirmed, including lucid dreams, a discovery'; 2024-06 'learned to partially synchronise'; 2024-01 'according to the authors'). One member (closed ASRP materials) removed: its relation 'same' does not describe a claim about retellings.",
+   "narrower_en": "Three documents confirmed (2023-10 'confirmed, including lucid dreams, a discovery'; 2024-06 'learned to partially synchronise'; 2024-01 'according to the authors'). One member (closed ASRP materials) removed: its relation 'same' does not describe a claim about retellings.",
    "narrower_ru": "Один член (закрытые материалы ASRP) убран (отношение same неверно)."
   },
   {
@@ -1247,7 +1247,7 @@
    "holds": true,
    "en": "On lucid dreams the retellings diverge: the 2023 column says dreams synchronised 'including lucid dreams', while the 2024 news item says the number of lucid dreams did not increase. The two statements can both hold, so this is a divergence of emphasis, not a contradiction.",
    "ru": "Об осознанных снах пересказы расходятся: колонка 2023 года говорит, что сны синхронизировались «включая осознанные», а новость 2024 года — что число осознанных снов не выросло. Оба утверждения могут быть верны одновременно, поэтому это расхождение акцентов, а не противоречие.",
-   "narrower_en": "2023-09 'including lucid dreams' and 2024-01 'lucid dreams did not increase' confirmed; both statements can hold; 4 months apart.",
+   "narrower_en": "2023-10 'including lucid dreams' and 2024-01 'lucid dreams did not increase' confirmed; both statements can hold; 4 months apart.",
    "narrower_ru": "Проверено по документам и цитатам; формулировка держится (детали в notes)."
   },
   {
@@ -1315,8 +1315,8 @@
    ],
    "research": [],
    "holds": true,
-   "en": "Banchenko's psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works: rabbit 'telepathy' experiments (1965-1967, published 1978 and 1984), a 1981 book on ultra-weak emissions registered as a discovery, and Ministry of Defence journal articles of 2019; he also claims personal use of 'metacontact' with no details.",
-   "ru": "Утверждения Банченко о пси и нейроинтерфейсах опираются на советскую и российскую традицию названных, но не открытых работ: опыты по «телепатии» с кроликами (1965–1967, опубликованы в 1978 и 1984), книга 1981 года о сверхслабых излучениях, зарегистрированная как открытие, и статьи журналов Министерства обороны 2019 года; он также заявляет о личном применении «метаконтакта» без подробностей.",
+   "en": "Banchenko's psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works: rabbit 'telepathy' experiments (1965-1967, published 1978 and 1984), results said to be registered as a discovery and published in a 1981 book on ultra-weak emissions, and Ministry of Defence journal articles of 2019; he also claims personal use of 'metacontact' with no details.",
+   "ru": "Утверждения Банченко о пси и нейроинтерфейсах опираются на советскую и российскую традицию названных, но не открытых работ: опыты по «телепатии» с кроликами (1965–1967, опубликованы в 1978 и 1984), результаты, по его словам, зарегистрированные как открытие и опубликованные в книге 1981 года о сверхслабых излучениях, и статьи журналов Министерства обороны 2019 года; он также заявляет о личном применении «метаконтакта» без подробностей.",
    "narrower_en": "Both documents cite the works named in the claim; one speaker. Research member axionetic-art (closed) removed: the tie was topical.",
    "narrower_ru": "Связь с axionetic-art (закрыто) убрана (тематическая)."
   },
@@ -1402,7 +1402,7 @@
    "holds": false,
    "en": "Sleep pieces of the corpus give the same conventional advice — regular schedule, dark quiet room, no caffeine or heavy food before bed — and the same route: a general practitioner first, then specialists, a somnologist last.",
    "ru": "Материалы корпуса о сне дают одинаковый привычный совет — режим, тёмная тихая комната, без кофеина и тяжёлой еды перед сном — и один маршрут: сначала терапевт, затем специалисты, сомнолог в последнюю очередь.",
-   "narrower_en": "Narrower wording that holds: hygiene advice (regular schedule, dark room, no caffeine or heavy food before bed) recurs in 4 documents; the route 'general practitioner first, then specialists, a somnologist last' appears only in the one insomnia explainer printed twice (2022-12 and 2023-02), so it is one text, not a recurring idea; the 2023-09 tproger piece gives only dark room and comfortable bed.",
+   "narrower_en": "Narrower wording that holds: hygiene advice (regular schedule, dark room, no caffeine or heavy food before bed) recurs in 4 documents; the route 'general practitioner first, then specialists, a somnologist last' appears only in the one insomnia explainer printed twice (2022-12 and 2023-02), so it is one text, not a recurring idea; the 2023-10 tproger piece gives only dark room and comfortable bed.",
    "narrower_ru": "Узкая формулировка: гигиена сна повторяется в 4 документах; маршрут «терапевт, затем специалисты, сомнолог последним» есть только в одном тексте о бессоннице, напечатанном дважды."
   },
   {
@@ -1418,8 +1418,8 @@
    "holds": false,
    "en": "The mechanism offered for linking minds is a field or rhythm hypothesis throughout: a biological medium, a kind of field, forming a collective consciousness, and brain-rhythm coordination (2024); meme theory plus brain-rhythm synchronisation (2023); the brain synchronising with natural radio emission and the Schumann resonance (2022); the brain as interface to consciousness as a field form of life (2021). No piece measures a signal.",
    "ru": "Механизм связи между сознаниями везде — гипотеза поля или ритма: биологическая среда, некое поле, образующее коллективное сознание, и координация ритмов мозга (2024); теория мемов плюс синхронизация ритмов мозга (2023); мозг синхронизируется с естественным радиоизлучением и резонансом Шумана (2022); мозг как интерфейс к сознанию — полевой форме жизни (2021). Ни один материал не измеряет сигнал.",
-   "narrower_en": "One member (closed ASRP materials) removed: the 2022-12 press statement about the Schumann resonance concerns day-night sleep, not dream synchronisation. Narrower wording that holds: the 2023-09 and 2024-01 pieces offer brain-rhythm coordination (with meme theory, a field or biological medium) as the mechanism of dream synchronisation; the 2022-12 statement is about sleep, and the 2021 statement is about the brain as interface to consciousness, so 'the mechanism offered for linking minds ... throughout' does not hold across 4 documents.",
-   "narrower_ru": "Один член (закрытые материалы ASRP) убран. Узкая формулировка: механизм синхронизации снов (ритмы мозга, мемы, поле) — в материалах 2023-09 и 2024-01; заявление 2022-12 — о сне днём и ночью, заявление 2021 — о мозге как интерфейсе к сознанию, поэтому «механизм связи между сознаниями везде…» на 4 документах не держится."
+   "narrower_en": "One member (closed ASRP materials) removed: the 2022-12 press statement about the Schumann resonance concerns day-night sleep, not dream synchronisation. Narrower wording that holds: the 2023-10 and 2024-01 pieces offer brain-rhythm coordination (with meme theory, a field or biological medium) as the mechanism of dream synchronisation; the 2022-12 statement is about sleep, and the 2021 statement is about the brain as interface to consciousness, so 'the mechanism offered for linking minds ... throughout' does not hold across 4 documents.",
+   "narrower_ru": "Один член (закрытые материалы ASRP) убран. Узкая формулировка: механизм синхронизации снов (ритмы мозга, мемы, поле) — в материалах 2023-10 и 2024-01; заявление 2022-12 — о сне днём и ночью, заявление 2021 — о мозге как интерфейсе к сознанию, поэтому «механизм связи между сознаниями везде…» на 4 документах не держится."
   },
   {
    "id": "c-bfs-purpose-drifts",
@@ -2527,32 +2527,6 @@
    "refuted": 0
   },
   {
-   "doc": "4-future-technologies-that-will-change-the-world",
-   "date": "2023-09-03",
-   "findings": 13,
-   "core": 4,
-   "E0": 12,
-   "E1": 1,
-   "E2plus": 0,
-   "proven": 6,
-   "stated": 4,
-   "open": 3,
-   "refuted": 0
-  },
-  {
-   "doc": "from-side-project-to-scientific-research-the-road-to-real-innovation",
-   "date": "2023-09-05",
-   "findings": 18,
-   "core": 9,
-   "E0": 11,
-   "E1": 7,
-   "E2plus": 0,
-   "proven": 6,
-   "stated": 12,
-   "open": 0,
-   "refuted": 0
-  },
-  {
    "doc": "halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat",
    "date": "2023-09-15",
    "findings": 13,
@@ -2602,6 +2576,32 @@
    "proven": 9,
    "stated": 6,
    "open": 2,
+   "refuted": 0
+  },
+  {
+   "doc": "4-future-technologies-that-will-change-the-world",
+   "date": "2023-10-03",
+   "findings": 13,
+   "core": 4,
+   "E0": 12,
+   "E1": 1,
+   "E2plus": 0,
+   "proven": 6,
+   "stated": 4,
+   "open": 3,
+   "refuted": 0
+  },
+  {
+   "doc": "from-side-project-to-scientific-research-the-road-to-real-innovation",
+   "date": "2023-10-05",
+   "findings": 18,
+   "core": 9,
+   "E0": 11,
+   "E1": 7,
+   "E2plus": 0,
+   "proven": 6,
+   "stated": 12,
+   "open": 0,
    "refuted": 0
   },
   {
@@ -3064,7 +3064,7 @@
     "holds": true,
     "en": "On lucid dreams the retellings diverge: the 2023 column says dreams synchronised 'including lucid dreams', while the 2024 news item says the number of lucid dreams did not increase. The two statements can both hold, so this is a divergence of emphasis, not a contradiction.",
     "ru": "Об осознанных снах пересказы расходятся: колонка 2023 года говорит, что сны синхронизировались «включая осознанные», а новость 2024 года — что число осознанных снов не выросло. Оба утверждения могут быть верны одновременно, поэтому это расхождение акцентов, а не противоречие.",
-    "narrower_en": "2023-09 'including lucid dreams' and 2024-01 'lucid dreams did not increase' confirmed; both statements can hold; 4 months apart.",
+    "narrower_en": "2023-10 'including lucid dreams' and 2024-01 'lucid dreams did not increase' confirmed; both statements can hold; 4 months apart.",
     "narrower_ru": "Проверено по документам и цитатам; формулировка держится (детали в notes)."
    },
    {

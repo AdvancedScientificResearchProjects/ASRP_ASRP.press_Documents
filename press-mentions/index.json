@@ -698,6 +698,55 @@
     "translations": []
   },
   {
+    "uuid": "45085cc0-a6ce-4d04-80ea-c61186f6cc22",
+    "slug": "from-side-project-to-scientific-research-the-road-to-real-innovation",
+    "status": "live",
+    "date": "2023-10-05",
+    "outlet": "Типичный программист (tproger.ru)",
+    "language": "ru",
+    "original_source_url": "https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
+    "title": {
+      "en": "From Pet Project to Scientific Research: The Path to Real Innovation",
+      "ru": "От пет-проекта до научного исследования: путь к настоящей инновации"
+    },
+    "tags": [],
+    "cluster_ids": [
+      "media"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
+    "uuid": "22c8800c-cbd0-4fac-9f9d-aae4ad6f4a79",
+    "slug": "4-future-technologies-that-will-change-the-world",
+    "status": "live",
+    "date": "2023-10-03",
+    "outlet": "Типичный программист (tproger.ru)",
+    "language": "ru",
+    "original_source_url": "https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
+    "title": {
+      "en": "4 Future Technologies That Will Change the World",
+      "ru": "4 технологии будущего, которые изменят мир"
+    },
+    "tags": [
+      "technology",
+      "ai"
+    ],
+    "cluster_ids": [
+      "rnd"
+    ],
+    "translations": [
+      "ru",
+      "en",
+      "es",
+      "de"
+    ]
+  },
+  {
     "uuid": "6b889aa4-a9dc-4bc5-b072-3aad8cc5f3f2",
     "slug": "al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin",
     "status": "live",
@@ -795,55 +844,6 @@
     ],
     "cluster_ids": [
       "commerce"
-    ],
-    "translations": [
-      "ru",
-      "en",
-      "es",
-      "de"
-    ]
-  },
-  {
-    "uuid": "45085cc0-a6ce-4d04-80ea-c61186f6cc22",
-    "slug": "from-side-project-to-scientific-research-the-road-to-real-innovation",
-    "status": "live",
-    "date": "2023-09-05",
-    "outlet": "Типичный программист (tproger.ru)",
-    "language": "ru",
-    "original_source_url": "https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
-    "title": {
-      "en": "From Pet Project to Scientific Research: The Path to Real Innovation",
-      "ru": "От пет-проекта до научного исследования: путь к настоящей инновации"
-    },
-    "tags": [],
-    "cluster_ids": [
-      "media"
-    ],
-    "translations": [
-      "ru",
-      "en",
-      "es",
-      "de"
-    ]
-  },
-  {
-    "uuid": "22c8800c-cbd0-4fac-9f9d-aae4ad6f4a79",
-    "slug": "4-future-technologies-that-will-change-the-world",
-    "status": "live",
-    "date": "2023-09-03",
-    "outlet": "Типичный программист (tproger.ru)",
-    "language": "ru",
-    "original_source_url": "https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
-    "title": {
-      "en": "4 Future Technologies That Will Change the World",
-      "ru": "4 технологии будущего, которые изменят мир"
-    },
-    "tags": [
-      "technology",
-      "ai"
-    ],
-    "cluster_ids": [
-      "rnd"
     ],
     "translations": [
       "ru",

@@ -945,106 +945,6 @@
      "position": 24,
      "item": {
       "@type": "Article",
-      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/4-future-technologies-that-will-change-the-world#publication",
-      "name": "4 технологии будущего, которые изменят мир",
-      "headline": "4 технологии будущего, которые изменят мир",
-      "alternativeHeadline": "4 Future Technologies That Will Change the World",
-      "datePublished": "2023-09-03",
-      "inLanguage": "ru",
-      "url": "https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
-      "isBasedOn": "https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
-      "archivedAt": "https://web.archive.org/web/20260715041657/https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
-      "author": "Капустин Михаил",
-      "creator": {
-       "@id": "https://ror.org/03v7hjb52"
-      },
-      "publisher": {
-       "@type": "Organization",
-       "name": "Типичный программист",
-       "url": "https://tproger.ru"
-      },
-      "about": {
-       "@id": "https://ror.org/03v7hjb52"
-      },
-      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/4-future-technologies-that-will-change-the-world",
-      "genre": "ASRP publication",
-      "workTranslation": [
-       {
-        "@type": "CreativeWork",
-        "inLanguage": "en",
-        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md",
-        "description": "machine translation"
-       },
-       {
-        "@type": "CreativeWork",
-        "inLanguage": "es",
-        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/4-future-technologies-that-will-change-the-world/article.es.md",
-        "description": "machine translation"
-       },
-       {
-        "@type": "CreativeWork",
-        "inLanguage": "de",
-        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/4-future-technologies-that-will-change-the-world/article.de.md",
-        "description": "machine translation"
-       }
-      ]
-     }
-    },
-    {
-     "@type": "ListItem",
-     "position": 25,
-     "item": {
-      "@type": "Article",
-      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation#publication",
-      "name": "От пет-проекта до научного исследования: путь к настоящей инновации",
-      "headline": "От пет-проекта до научного исследования: путь к настоящей инновации",
-      "alternativeHeadline": "From Pet Project to Scientific Research: The Path to Real Innovation",
-      "datePublished": "2023-09-05",
-      "inLanguage": "ru",
-      "url": "https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
-      "isBasedOn": "https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
-      "archivedAt": "https://web.archive.org/web/20260818075754/https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
-      "author": "Капустин Михаил",
-      "creator": {
-       "@id": "https://ror.org/03v7hjb52"
-      },
-      "publisher": {
-       "@type": "Organization",
-       "name": "Типичный программист",
-       "url": "https://tproger.ru"
-      },
-      "about": {
-       "@id": "https://ror.org/03v7hjb52"
-      },
-      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation",
-      "genre": "ASRP publication",
-      "workTranslation": [
-       {
-        "@type": "CreativeWork",
-        "inLanguage": "en",
-        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md",
-        "description": "machine translation"
-       },
-       {
-        "@type": "CreativeWork",
-        "inLanguage": "es",
-        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.es.md",
-        "description": "machine translation"
-       },
-       {
-        "@type": "CreativeWork",
-        "inLanguage": "de",
-        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.de.md",
-        "description": "machine translation"
-       }
-      ]
-     }
-    },
-    {
-     "@type": "ListItem",
-     "position": 26,
-     "item": {
-      "@type": "Article",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat#publication",
       "name": "Два реальных кейса неудачных поисков инвестиций",
       "headline": "Два реальных кейса неудачных поисков инвестиций",
@@ -1092,7 +992,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 27,
+     "position": 25,
      "item": {
       "@type": "NewsArticle",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha#publication",
@@ -1137,7 +1037,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 28,
+     "position": 26,
      "item": {
       "@type": "NewsArticle",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh#publication",
@@ -1183,7 +1083,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 29,
+     "position": 27,
      "item": {
       "@type": "Article",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin#publication",
@@ -1225,6 +1125,106 @@
         "@type": "CreativeWork",
         "inLanguage": "de",
         "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/4-future-technologies-that-will-change-the-world#publication",
+      "name": "4 технологии будущего, которые изменят мир",
+      "headline": "4 технологии будущего, которые изменят мир",
+      "alternativeHeadline": "4 Future Technologies That Will Change the World",
+      "datePublished": "2023-10-03",
+      "inLanguage": "ru",
+      "url": "https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
+      "isBasedOn": "https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
+      "archivedAt": "https://web.archive.org/web/20260715041657/https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij",
+      "author": "Капустин Михаил",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "Типичный программист",
+       "url": "https://tproger.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/4-future-technologies-that-will-change-the-world",
+      "genre": "ASRP publication",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/4-future-technologies-that-will-change-the-world/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/4-future-technologies-that-will-change-the-world/article.de.md",
+        "description": "machine translation"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "item": {
+      "@type": "Article",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation#publication",
+      "name": "От пет-проекта до научного исследования: путь к настоящей инновации",
+      "headline": "От пет-проекта до научного исследования: путь к настоящей инновации",
+      "alternativeHeadline": "From Pet Project to Scientific Research: The Path to Real Innovation",
+      "datePublished": "2023-10-05",
+      "inLanguage": "ru",
+      "url": "https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
+      "isBasedOn": "https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
+      "archivedAt": "https://web.archive.org/web/20260818075754/https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii",
+      "author": "Капустин Михаил",
+      "creator": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "Типичный программист",
+       "url": "https://tproger.ru"
+      },
+      "about": {
+       "@id": "https://ror.org/03v7hjb52"
+      },
+      "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation",
+      "genre": "ASRP publication",
+      "workTranslation": [
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "es",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.es.md",
+        "description": "machine translation"
+       },
+       {
+        "@type": "CreativeWork",
+        "inLanguage": "de",
+        "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.de.md",
         "description": "machine translation"
        }
       ]
