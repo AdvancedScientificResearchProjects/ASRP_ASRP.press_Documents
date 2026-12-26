@@ -43,7 +43,7 @@ def render() -> str:
 - [ASRP_ASRP.media_Documents]({ORG}/ASRP_ASRP.media_Documents): ASRP's own media channel asrp.media, the source of the first entries' Russian texts
 
 ## Caveats
-- Third-party pieces are kept for the record as the outlet wrote them. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.
+- Third-party pieces are kept for the record as the outlet wrote them. What a press piece says about ASRP is the statement of that piece, not ASRP's finding; where the origin is not established, the entry says so.
 - {c['attribution']['asrp-publication']} entries are ASRP's own columns, interviews and posts and {c['attribution']['third-party']} are third-party pieces (field `attribution` in each meta.yaml); each entry page carries its label.
 - Of the ASRP publications, {c['venue']['asrp-channel']} are on ASRP's own channels (ASRP's sites and ASRP's own accounts: {", ".join(c['venue_hosts']['asrp-channel'])}) and {c['venue']['asrp-author-platform']} are by ASRP authors on third-party platforms ({", ".join(c['venue_hosts']['asrp-author-platform'])}): not independent editorial coverage.
 - {c['no_publisher_page']} entries are archived text with no publisher page found (status not-found, no outlet known).

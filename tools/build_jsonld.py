@@ -9,7 +9,7 @@ Graph: the ASRP Organization, a Dataset (this archive) and an ItemList of every 
   * Organization @id is the ROR id https://ror.org/03v7hjb52: the ASRP Research Hub's registry.jsonld names ASRP by
     the same ROR identifier/sameAs, so the two graphs join on it.
   * attribution third-party: NewsArticle (VideoObject on youtube.com, Article on wikipedia.org); publisher is the outlet
-    as recorded; author only when meta.yaml records one, verbatim (a byline string, never split into made-up Persons).
+    as recorded, left out when the original was not found (status not-found); author only when meta.yaml records one, verbatim (a byline string, never split into made-up Persons).
   * attribution asrp-publication: Article (VideoObject / SocialMediaPosting on youtube.com / linkedin.com); creator is
     ASRP; author is the recorded byline, else ASRP; publisher is ASRP on ASRP's own channels, else the outlet.
   * headline: the title in the piece's language (title_ru for Russian pieces, title otherwise); the other title is
@@ -82,7 +82,7 @@ def piece_node(p: dict, m: dict) -> dict:
     if own and any(k in p["outlet"] for k in OWN_CHANNEL):
         n["publisher"] = {"@id": ROR}
     else:
-        pub = outlet_node(p["outlet"], p["row"])
+        pub = None if m.get("status") == "not-found" else outlet_node(p["outlet"], p["row"])
         if pub:
             n["publisher"] = pub
     # asrp_role in meta.yaml: "subject" (default) or "mentioned" (ASRP is not the subject of the piece).
@@ -114,7 +114,7 @@ def render() -> str:
                         f"ASRP authors, kept for the record: {c['pieces']} entries ({a['third-party']} third-party, "
                         f"{a['asrp-publication']} ASRP publications), {c['date_first'][:4]}-{c['date_last'][:4]}, with outlet, "
                         "author where recorded, date, original and archived links. What a press piece says about ASRP is "
-                        "the outlet's statement, not ASRP's finding."),
+                        "the statement of that piece, not ASRP's finding; where the origin is not established, the entry says so."),
         "url": REPO, "creator": {"@id": ROR}, "publisher": {"@id": ROR}, "about": {"@id": ROR},
         "inLanguage": ["en", "ru"], "isAccessibleForFree": True,
         "license": CC_BY,

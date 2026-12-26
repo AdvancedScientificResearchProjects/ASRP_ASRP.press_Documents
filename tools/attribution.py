@@ -102,9 +102,17 @@ def label(m):
                 "Rights stay with the rights holder, not licensed by ASRP / Права у правообладателя, ASRP их не лицензирует.",
                 f"[NOTICE](../../NOTICE.md) · {CONTACT}"]
     elif unsettled:
-        tail = ["The page named above published this text; whose work it is has not been established. Statements about ASRP are "
-                "kept as the page has them; ASRP has not verified them / Текст опубликован на указанной странице; чья это "
-                "работа, не установлено. Утверждения об ASRP приводятся так, как на странице; ASRP их не проверяла.",
+        if m.get("origin_label"):  # written for this entry in meta.yaml, both languages
+            who, who_ru = m["origin_label"], m["origin_label_ru"]
+        elif m.get("author"):
+            who = ("The page named above published this material and names the author shown; any link of the author to ASRP has "
+                   "not been established.")
+            who_ru = "Материал опубликован на указанной странице, автор указан по ней; связь автора с ASRP не установлена."
+        else:
+            who = "The page named above published this text; whose work it is has not been established."
+            who_ru = "Текст опубликован на указанной странице; чья это работа, не установлено."
+        tail = [f"{who} Statements about ASRP are kept as the page has them; ASRP has not verified them / {who_ru} "
+                "Утверждения об ASRP приводятся так, как на странице; ASRP их не проверяла.",
                 "Rights stay with the author and outlet, not licensed by ASRP / Права у автора и издания, ASRP их не лицензирует.",
                 f"[NOTICE](../../NOTICE.md) · {CONTACT}"]
     elif tp:

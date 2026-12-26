@@ -241,21 +241,21 @@ claims:
     relation: same
   notes_en: 'kind: shared-text · documents: 2 · strength: 2 documents, 5 matched statement pairs; direct. · basis: No source
     in either; the records classify the same text as own-text (proven) in one document and study-text (stated) in the other.
-    · counter: none · record_status: stated (semantic pending, reworded 2026-12-26) · evidence_level: E0 (highest member
+    · counter: none · record_status: stated (semantic pass, agent:opus:hub-review-2026-12-26) · evidence_level: E0 (highest member
     level is E0)'
   notes_ru: 'вид: shared-text · документов: 2 · сила: 2 документа, 5 совпадающих пар утверждений; прямые цитаты. · основание:
     Источника нет ни в одном; записи классифицируют один и тот же текст как own-text (proven) в одном документе и study-text
-    (stated) в другом. · против: нет · record_status: stated (semantic pending, reworded 2026-12-26) · evidence_level:
+    (stated) в другом. · против: нет · record_status: stated (semantic pass, agent:opus:hub-review-2026-12-26) · evidence_level:
     E0 (наибольший уровень членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
-    notes: 'Check of the earlier wording (2026-12-09), by the saved copies. Five statement pairs re-read (three types, slow-wave phase, toilet trick, anapanasati, apnoea): wording identical
+    semantic: pass
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
+    notes: 'The wording of 2026-12-26 was confirmed. Earlier check (2026-12-09), by the saved copies: Five statement pairs re-read (three types, slow-wave phase, toilet trick, anapanasati, apnoea): wording identical
       in both texts; the 2022-12 block is an unattributed editor block, the 2023-02 text is bylined to Banchenko. ''Risk groups''
       appears as a heading in both texts but has no member pair.'
-    notes_ru: Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes).
+    notes_ru: Формулировка от 2026-12-26 подтверждена; прежняя проверена 2026-12-09 (детали в notes).
   as_of: '2026-12-26'
   origin: agent:opus:run-press-0701
 - id: c-sleep-hygiene-then-doctor
@@ -1516,19 +1516,19 @@ claims:
   - finding: press:f-pn-sleep-byline
     relation: same
   notes_en: 'kind: presentation · documents: 3 · strength: 3 documents, 2022-12 to 2024-01; direct. · basis: Bylines. · counter:
-    none · record_status: stated (semantic pending, reworded 2026-12-26) · evidence_level: E0 (highest member level is
+    none · record_status: stated (semantic pass, agent:opus:hub-review-2026-12-26) · evidence_level: E0 (highest member level is
     E0)'
   notes_ru: 'вид: presentation · документов: 3 · сила: 3 документа, 2022-12 — 2024-01; прямые цитаты. · основание: Подписи.
-    · против: нет · record_status: stated (semantic pending, reworded 2026-12-26) · evidence_level: E0 (наибольший уровень
+    · против: нет · record_status: stated (semantic pass, agent:opus:hub-review-2026-12-26) · evidence_level: E0 (наибольший уровень
     членов — E0)'
   same_as: null
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
-    notes: 'Check of the earlier wording (2026-12-09), by the saved copies. Byline lines read in the three documents (2022-12, 2023-02, 2024-01): ''Author of the material: Denis Banchenko'',
+    semantic: pass
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
+    notes: 'The wording of 2026-12-26 was confirmed. Earlier check (2026-12-09), by the saved copies: Byline lines read in the three documents (2022-12, 2023-02, 2024-01): ''Author of the material: Denis Banchenko'',
       ''Translation and editing: Mykhailo Kapustin''.'
-    notes_ru: Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes).
+    notes_ru: Формулировка от 2026-12-26 подтверждена; прежняя проверена 2026-12-09 (детали в notes).
   as_of: '2026-12-26'
   origin: agent:opus:run-press-0701
 - id: c-banchenko-expert-outside-asrp-research

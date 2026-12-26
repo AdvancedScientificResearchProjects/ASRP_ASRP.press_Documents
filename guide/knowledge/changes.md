@@ -9,8 +9,6 @@
 ## 2026-12-26
 
 - ~ claim `c-asrp-research-retold-by-asrp-voices` pass → pending
-- ~ claim `c-banchenko-credited-as-author-of-interviews` pass → pending
-- ~ claim `c-insomnia-explainer-reused` pass → pending
 - ~ claim `c-sync-caveats-only-outside-asrp` pass → pending
 
 ## 2026-12-14

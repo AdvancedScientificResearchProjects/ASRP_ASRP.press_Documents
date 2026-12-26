@@ -954,6 +954,22 @@
    "narrower_ru": "Проверено по документам и цитатам; формулировка держится (детали в notes)."
   },
   {
+   "id": "c-banchenko-credited-as-author-of-interviews",
+   "kind": "presentation",
+   "docs": [
+    "alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq",
+    "al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm",
+    "how-does-sleep-quality-affect-health"
+   ],
+   "research": [],
+   "holds": true,
+   "pending": false,
+   "en": "The saved copies of several pieces built on Banchenko's answers credit him as 'author of the material', with ASRP's Mykhailo Kapustin for translation and editing — an interview with a named interviewer (2022-12), an insomnia guide (2023-02) and an expert explainer (2024-01) — so in these copies the speaker's voice and the authorship coincide. The live pages of the first two do not have this line; the original of the third was not found.",
+   "ru": "Сохранённые копии нескольких материалов, построенных на ответах Банченко, указывают его «автором материала», а Михаила Капустина из ASRP — переводчиком и редактором: интервью с названным интервьюером (2022-12), руководство о бессоннице (2023-02) и экспертная справка (2024-01), — поэтому в этих копиях голос спикера и авторство совпадают. На живых страницах первых двух этой строки нет; оригинал третьего не найден.",
+   "narrower_en": "The wording of 2026-12-26 was confirmed. Earlier check (2026-12-09), by the saved copies: Byline lines read in the three documents (2022-12, 2023-02, 2024-01): 'Author of the material: Denis Banchenko', 'Translation and editing: Mykhailo Kapustin'.",
+   "narrower_ru": "Формулировка от 2026-12-26 подтверждена; прежняя проверена 2026-12-09 (детали в notes)."
+  },
+  {
    "id": "c-cautious-investing-advice",
    "kind": "recurring-idea",
    "docs": [
@@ -1254,6 +1270,21 @@
    "narrower_ru": "Проверено по документам и цитатам; формулировка держится (детали в notes)."
   },
   {
+   "id": "c-insomnia-explainer-reused",
+   "kind": "shared-text",
+   "docs": [
+    "al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm",
+    "alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq"
+   ],
+   "research": [],
+   "holds": true,
+   "pending": false,
+   "en": "The same insomnia explainer (three types, a too-short slow-wave phase, the toilet trick, anapanasati breathing, apnoea, risk groups) stands in two saved copies: as an unattributed block in the saved copy of the Moskovskaya Pravda interview (2022-12-21; the live page does not have it) and as the body of the piece of 2023-02-28, where only the saved copy names Banchenko as author.",
+   "ru": "Одна и та же справка о бессоннице (три типа, слишком короткая фаза медленного сна, «трюк с туалетом», дыхание анапанасати, апноэ, группы риска) есть в двух сохранённых копиях: как блок без автора в сохранённой копии интервью «Московской правде» (2022-12-21; на живой странице его нет) и как основной текст материала от 2023-02-28, где Банченко назван автором только в сохранённой копии.",
+   "narrower_en": "The wording of 2026-12-26 was confirmed. Earlier check (2026-12-09), by the saved copies: Five statement pairs re-read (three types, slow-wave phase, toilet trick, anapanasati, apnoea): wording identical in both texts; the 2022-12 block is an unattributed editor block, the 2023-02 text is bylined to Banchenko. 'Risk groups' appears as a heading in both texts but has no member pair.",
+   "narrower_ru": "Формулировка от 2026-12-26 подтверждена; прежняя проверена 2026-12-09 (детали в notes)."
+  },
+  {
    "id": "c-lucid-dream-market-exists",
    "kind": "presentation-over-time",
    "docs": [
@@ -1303,22 +1334,6 @@
    "narrower_ru": "Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes)."
   },
   {
-   "id": "c-banchenko-credited-as-author-of-interviews",
-   "kind": "presentation",
-   "docs": [
-    "alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq",
-    "al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm",
-    "how-does-sleep-quality-affect-health"
-   ],
-   "research": [],
-   "holds": false,
-   "pending": true,
-   "en": "The saved copies of several pieces built on Banchenko's answers credit him as 'author of the material', with ASRP's Mykhailo Kapustin for translation and editing — an interview with a named interviewer (2022-12), an insomnia guide (2023-02) and an expert explainer (2024-01) — so in these copies the speaker's voice and the authorship coincide. The live pages of the first two do not have this line; the original of the third was not found.",
-   "ru": "Сохранённые копии нескольких материалов, построенных на ответах Банченко, указывают его «автором материала», а Михаила Капустина из ASRP — переводчиком и редактором: интервью с названным интервьюером (2022-12), руководство о бессоннице (2023-02) и экспертная справка (2024-01), — поэтому в этих копиях голос спикера и авторство совпадают. На живых страницах первых двух этой строки нет; оригинал третьего не найден.",
-   "narrower_en": "Check of the earlier wording (2026-12-09), by the saved copies. Byline lines read in the three documents (2022-12, 2023-02, 2024-01): 'Author of the material: Denis Banchenko', 'Translation and editing: Mykhailo Kapustin'.",
-   "narrower_ru": "Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes)."
-  },
-  {
    "id": "c-sync-caveats-only-outside-asrp",
    "kind": "presentation",
    "docs": [
@@ -1332,21 +1347,6 @@
    "en": "Among pieces retelling the synchronisation study, only the January 2024 news item — published by the outlet Phase Today, no ASRP person quoted — says the work has not passed peer review and the method has no confirmation; the ASRP CTO's column calls the result a discovery and the PI's interview states it without limits.",
    "ru": "Из материалов, пересказывающих исследование синхронизации, только новость января 2024 года — её напечатало издание Phase Today, никто из ASRP не цитируется — говорит, что работа не проходила рецензирование, а метод не имеет подтверждений; колонка CTO ASRP называет результат открытием, а интервью руководителя излагает его без оговорок.",
    "narrower_en": "Check of the earlier wording (2026-12-09). Only three documents retell the synchronisation study (word search of all 23 texts); only the 2024-01 news item has the peer-review and no-confirmation caveats; no ASRP person quoted there; the CTO column has none. The 2024-06 interview says 'partially', which is not a caveat about method or review.",
-   "narrower_ru": "Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes)."
-  },
-  {
-   "id": "c-insomnia-explainer-reused",
-   "kind": "shared-text",
-   "docs": [
-    "al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm",
-    "alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq"
-   ],
-   "research": [],
-   "holds": false,
-   "pending": true,
-   "en": "The same insomnia explainer (three types, a too-short slow-wave phase, the toilet trick, anapanasati breathing, apnoea, risk groups) stands in two saved copies: as an unattributed block in the saved copy of the Moskovskaya Pravda interview (2022-12-21; the live page does not have it) and as the body of the piece of 2023-02-28, where only the saved copy names Banchenko as author.",
-   "ru": "Одна и та же справка о бессоннице (три типа, слишком короткая фаза медленного сна, «трюк с туалетом», дыхание анапанасати, апноэ, группы риска) есть в двух сохранённых копиях: как блок без автора в сохранённой копии интервью «Московской правде» (2022-12-21; на живой странице его нет) и как основной текст материала от 2023-02-28, где Банченко назван автором только в сохранённой копии.",
-   "narrower_en": "Check of the earlier wording (2026-12-09), by the saved copies. Five statement pairs re-read (three types, slow-wave phase, toilet trick, anapanasati, apnoea): wording identical in both texts; the 2022-12 block is an unattributed editor block, the 2023-02 text is bylined to Banchenko. 'Risk groups' appears as a heading in both texts but has no member pair.",
    "narrower_ru": "Прежняя формулировка проверена 2026-12-09; новая ждёт проверки (детали в notes)."
   },
   {

@@ -27,3 +27,10 @@ attribution: third-party   # third-party | asrp-publication (tools/attribution.p
 asrp_role: mentioned   # subject (default) | mentioned: ASRP is not the subject (data/press.jsonld: "mentions", not "about")
 origin: not-established
 origin_basis: «is a lecture by another speaker» meta.yaml:13
+# statement line of the label (tools/attribution.py); the page was opened again on 2026-12-26
+origin_label: The channel named above published this video of a lecture by the speaker shown. In the page's description the
+  lecturer is described as the curator of a public study by Denis Banchenko; whether the lecture was made for ASRP has not been
+  established. No text of the lecture is archived here.
+origin_label_ru: Видео лекции указанного спикера опубликовано на названном канале. В описании на странице лектор представлен
+  как куратор публичного исследования Дениса Банченко; сделана ли лекция для ASRP, не установлено. Текста лекции в архиве
+  нет.

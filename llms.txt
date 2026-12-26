@@ -22,7 +22,7 @@
 - [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): ASRP's own media channel asrp.media, the source of the first entries' Russian texts
 
 ## Caveats
-- Third-party pieces are kept for the record as the outlet wrote them. What a press piece says about ASRP is the outlet's statement, not ASRP's finding.
+- Third-party pieces are kept for the record as the outlet wrote them. What a press piece says about ASRP is the statement of that piece, not ASRP's finding; where the origin is not established, the entry says so.
 - 25 entries are ASRP's own columns, interviews and posts and 36 are third-party pieces (field `attribution` in each meta.yaml); each entry page carries its label.
 - Of the ASRP publications, 4 are on ASRP's own channels (ASRP's sites and ASRP's own accounts: asrp.media, linkedin.com, youtube.com) and 21 are by ASRP authors on third-party platforms (astanahub.com, braintools.ru, digital-report.ru, dzen.ru, get-investor.ru, habr.com, oatext.com, tproger.ru): not independent editorial coverage.
 - 2 entries are archived text with no publisher page found (status not-found, no outlet known).

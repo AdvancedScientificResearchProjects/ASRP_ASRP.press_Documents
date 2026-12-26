@@ -6,7 +6,7 @@ What the 28 press pieces about ASRP or its speakers say as a body, what that res
 This map is a snapshot of 2026-12-09 and reads those 28 documents; the corner now holds 55 document records (current counts:
 `manifest.yaml`, `README.md`). Records checked by agents, not by humans.
 The registry is `knowledge/claims.yaml` (48 hub claims, writer `agent:opus:run-press-0701`; verifier `agent:sonnet:run-press-0702`, 2026-12-09: 29 claims
-`stated` with semantic pass, 19 claims `open` with semantic fail; 4 of the 29 were reworded on 2026-12-26 and await a new check). Only these 29 claims are shown below; the 19 failed
+`stated` with semantic pass, 19 claims `open` with semantic fail; 4 of the 29 were reworded on 2026-12-26: 2 were confirmed again, 2 await a new check). Only these 29 claims are shown below; the 19 failed
 claims are not shown in this view (ADR-0007 O4) and stay in `claims.yaml` for audit only. Every number below is computed from
 `knowledge/` files on 2026-12-09; none is estimated.
 The hub records what the corpus says and what it rests on; it does not judge whether a teaching is true.
@@ -22,7 +22,7 @@ The hub records what the corpus says and what it rests on; it does not judge whe
 | Most frequent outlets | tproger.ru 7 · AiF-Samara 6 · mospravda.ru 3 · 1prime.ru 2 · Phase Today 2 · outlet not found, self-hosted copy only 2 (two phrasings in `outlet`) |
 | Findings | 483 (core 152) · own-text 284 · study-text 199 · voice: speaker 209, author 162, editor 112 |
 | Evidence levels of findings | E0 387 · E1 96 · none higher (3 lowered from E1 by the D6 spot check of 2026-12-19, `runs/run-press-spot-1219.yaml`) |
-| Hub claims | 48 (25 pass · 4 pending · 19 open) · E0 31 · E1 17 · 226 press member slots naming 185 distinct press findings from 23 of 28 documents · research links of 10 claims shown only as private-study links (D8) |
+| Hub claims | 48 (27 pass · 2 pending · 19 open) · E0 31 · E1 17 · 226 press member slots naming 185 distinct press findings from 23 of 28 documents · research links of 10 claims shown only as private-study links (D8) |
 
 Claim kinds: recurring-idea 12 · presentation-over-time 8 · presentation 6 · gap 5 · tension 4 · shared-source 3 ·
 chain-stronger-than-study 3 · basis 3 · shared-text 2 · basis-drift 1 · chain-drift 1.
@@ -30,7 +30,7 @@ chain-stronger-than-study 3 · basis 3 · shared-text 2 · basis-drift 1 · chai
 ## Themes and claims / Темы и утверждения
 
 ### 1. Sleep, light and melatonin / Сон, свет и мелатонин
-The densest recurring teaching, carried by pieces under Banchenko's name (2022-12 to 2024-01).
+The densest recurring teaching, carried by pieces built on Banchenko's answers (2022-12 to 2024-01).
 - `c-retina-light-melatonin-chain` — retina (near-IR, near-UV) → serotonin → melatonin; the chain shortens over time.
 - `c-red-lamps-for-sleep` — red lamps as the practical advice; 3 documents, no study named (no link to research: the press never states the pineal claim).
 - `c-incandescent-lamp-basis-shifts` — the tungsten-lamp statement moves from general knowledge (2022) to "our studies" (2024).
@@ -212,7 +212,7 @@ Most claims (82) could not be checked: the article names no work ("scientists sa
 - **2021-08 to 2022-09** (8 documents): Banchenko appears as psychokinetic, mystic, robotics executive, inventor; ASRP's name is
   in the article text of 2 of the 9 documents of 2021-2022. Teaching on lucid dreams, psi and neurointerfaces; the RAS joint
   study and an NFT token announced in January 2022.
-- **2022-12 to 2023-05**: sleep and light teaching under Banchenko's authorship (red lamps, daylight, melatonin).
+- **2022-12 to 2023-05**: sleep and light teaching in Banchenko's answers (red lamps, daylight, melatonin).
 - **2023-06 to 2023-10**: ASRP's own voice — four CTO-bylined tproger pieces (AI dream model, sync study, Banchenko Algorithm);
   agency pieces introduce Banchenko as head of ASRP; the lucid-dream market and BFS investor story appear.
 - **2024-01 to 2024-06**: sync study retold with (news item) and without (interview) caveats; the market becomes the
