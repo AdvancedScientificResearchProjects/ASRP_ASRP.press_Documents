@@ -266,7 +266,7 @@ def lead_counts(f, lang):
                 f"Link check on {f['as_of']} — {st['live']} live, {st['not-found']} originals not found, {st['unverified']} links unchecked.")
     return (f"В [каталоге](guide/CATALOG.ru.md) {f['pieces']} {G.plural_ru(f['pieces'], 'запись', 'записи', 'записей')} "
             f"за период с {f['date_first']} по {f['date_last']}. На долю других редакций приходится {at['third-party']} материалов, "
-            f"на долю авторов ASRP — {at['asrp-publication']}. При проверке {f['as_of']} открылись {st['live']} ссылок. "
+            f"на долю авторов ASRP — {at['asrp-publication']}. При проверке {f['as_of']} открылось {st['live']} ссылок. "
             f"Не удалось найти оригиналы {st['not-found']} материалов. Ещё предстоит проверить {st['unverified']} ссылки.")
 
 
@@ -295,26 +295,30 @@ def build_readme(lang, f):
     p += ["# ASRP press archive" if en else "# Архив прессы ASRP", "", anchors("top"), "", GEN_NOTE, ""]
     p.append("**The archive includes articles that mention ASRP or quote its team, as well as work by ASRP authors.**" if en else
              "**В архиве собраны упоминания ASRP, комментарии участников команды в прессе и публикации наших авторов.**")
-    p += ["", lead_counts(f, lang), ""]
+    p += ["", ("> **Third-party material, kept for the record.** Original wording, including inaccuracies, is preserved. Rights remain with the authors and outlets. Entries identify uncertain origins and label “ASRP publication” separately. A quotation from an ASRP representative is not independent confirmation." if en else
+             "> **Материал третьего лица, приводится для архива.** Мы сохраняем исходный текст, включая возможные неточности. Права остаются у авторов и изданий. В карточках отмечены материалы с неустановленным происхождением и публикации ASRP. Цитата представителя ASRP в чужой статье сама по себе не подтверждает результат исследования.")]
+    p += ["", '<div align="center">', fig("hero-banner", f, lang), "</div>", ""]
+    p += [lead_counts(f, lang), ""]
     from urllib.parse import urlsplit
     pieces = F.pieces()
     hosts = {urlsplit(x["url"]).hostname for x in pieces if x["url"]}
     named = {x["outlet"].lower() for x in pieces if not x["url"] and not x["no_publisher_page"]}
     unknown = sum(x["no_publisher_page"] for x in pieces)
-    p.append((f"The original links point to {len(hosts)} sites. Including outlets identified without a link "
-              f"({', '.join(sorted(named))}) gives {len(hosts | named)} known sites. Entries without an identified outlet — {unknown}."
-              if en else
-              f"Ссылки на оригиналы ведут на {len(hosts)} сайтов. Если учесть издания, известные по названию без ссылки "
-              f"({', '.join(sorted(named))}), получаем {len(hosts | named)} площадок. Записей с неизвестным изданием — {unknown}."))
+    extra = ", ".join(sorted(named))
+    missing = (f" ({extra})" if extra else "")
+    p.append(f"Known outlets: {len(hosts | named)}. Links identify {len(hosts)} sites. "
+             + (f"Other outlets are identified by name only{missing}. " if named else "")
+             + f"Entries without an identified outlet: {unknown}." if en else
+             f"Известных площадок — {len(hosts | named)}. Ссылки на оригиналы ведут на {len(hosts)} сайтов. "
+             + (f"Для остальных сохранились названия без ссылок{missing}. " if named else "")
+             + f"Записей без указания издания — {unknown}.")
     p.append("")
     example = "press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/"
     p += [f"[Phase Today on shared dreaming]({example})" if en else
           f"[Обзор Phase Today о совместных сновидениях]({example})", ""]
     p.append("[Browse by year](guide/CATALOG.md) · [AI assessment of independence](guide/ORIGINS.md) · [Source records](press-mentions/README.md)" if en else
              "[По годам](guide/CATALOG.ru.md) · [Оценка независимости с помощью ИИ](guide/ORIGINS.ru.md) · [Реестр источников](press-mentions/README.ru.md)")
-    p += ["", ("> **Third-party material, kept for the record.** Original wording, including inaccuracies, is preserved. Rights remain with the authors and outlets. Entries identify uncertain origins and label “ASRP publication” separately. A quotation from an ASRP representative is not independent confirmation." if en else
-             "> **Материал третьего лица, приводится для архива.** Мы сохраняем исходный текст, включая возможные неточности. Права остаются у авторов и изданий. В карточках отмечены материалы с неустановленным происхождением и публикации ASRP. Цитата представителя ASRP в чужой статье сама по себе не подтверждает результат исследования.")]
-    p += ["", '<div align="center">', fig("hero-banner", f, lang), "</div>", ""]
+    p.append("")
     p += ["<!-- asrp.memory:passport -->",
           f"> **Passport:** `{REPO}` · status `active` · classification `PUBLIC` · machine-readable: [`metadata.yaml`](./metadata.yaml) · [`data/press.jsonld`](data/press.jsonld)" if en else
           f"> **Паспорт:** `{REPO}` · статус `active` · классификация `PUBLIC` · машиночитаемо: [`metadata.yaml`](./metadata.yaml) · [`data/press.jsonld`](data/press.jsonld)", ""]
@@ -373,8 +377,8 @@ def build_readme(lang, f):
 
     # -- check a claim
     p += [f"## {T[3]}", ""]
-    p += ['<a href="guide/ORIGINS.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Where did the story originate? AI models classified each item by origin. The labels have not had human review. Explore the classification."></picture></a>' if en else
-          '<a href="guide/ORIGINS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="Чей это материал? Происхождение публикаций определяли ИИ-модели без проверки редактором. Посмотреть классификацию."></picture></a>', ""]
+    p += ['<a href="guide/ORIGINS.md"><picture><source media="(max-width: 600px)" srcset="guide/reading/feature-mobile.svg"><img src="guide/reading/feature.svg" width="100%" alt="Where did the story originate? AI models classified each item by origin. The labels have not had human review. Explore the classification."></picture></a>' if en else
+          '<a href="guide/ORIGINS.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/reading/feature-mobile.ru.svg"><img src="guide/reading/feature.ru.svg" width="100%" alt="Чей это материал? Происхождение публикаций определяли ИИ-модели без проверки редактором. Посмотреть классификацию."></picture></a>', ""]
     if en:
         p.append("The knowledge corner (`knowledge/`) reads the pieces as a body: what each one states, what the statement rests on, and which statements about the whole corpus hold. A finding records what a piece says; it is not an ASRP result and not a verified fact.")
     else:

@@ -38,7 +38,7 @@ Photos downloaded from the original articles, one folder per image with a `meta.
 
 <details><summary>Figure description</summary>
 
-ASRP Press Archive. As of 2026-12-26 (latest link check recorded in the entries): 61 entries from 28 outlets, 2021-08-10 to 2026-09-10, drawn as a front page with a fold line. Above the fold: 36 third-party pieces by other outlets (cyan clippings). Below it: 25 ASRP publications, not independent editorial coverage: 4 on ASRP's own channels (solid gold diamonds) and 21 by ASRP authors on third-party platforms (gold diamonds in a grey frame). By year, third-party · ASRP publication: 2021: 6 · 1; 2022: 6 · 1; 2023: 9 · 6; 2024: 10 · 2; 2025: 2 · 13; 2026: 2 · 2; no date: 1 · 0. ASRP publications by year, own channel · ASRP author on a third-party platform: 2021: 0 · 1; 2022: 0 · 1; 2023: 0 · 6; 2024: 0 · 2; 2025: 4 · 9; 2026: 0 · 2.
+ASRP Press Archive. As of 2026-12-26 (latest link check recorded in the entries): 61 entries from 28 sites with source links, 2021-08-10 to 2026-09-10, drawn as a front page with a fold line. Above the fold: 36 third-party pieces by other outlets (cyan clippings). Below it: 25 ASRP publications, not independent editorial coverage: 4 on ASRP's own channels (solid gold diamonds) and 21 by ASRP authors on third-party platforms (gold diamonds in a grey frame). By year, third-party · ASRP publication: 2021: 6 · 1; 2022: 6 · 1; 2023: 9 · 6; 2024: 10 · 2; 2025: 2 · 13; 2026: 2 · 2; no date: 1 · 0. ASRP publications by year, own channel · ASRP author on a third-party platform: 2021: 0 · 1; 2022: 0 · 1; 2023: 0 · 6; 2024: 0 · 2; 2025: 4 · 9; 2026: 0 · 2.
 
 </details>
 

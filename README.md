@@ -8,14 +8,6 @@
 
 **The archive includes articles that mention ASRP or quote its team, as well as work by ASRP authors.**
 
-The [catalogue of 61 entries](guide/CATALOG.md) covers 2021-08-10 to 2026-09-10. Other outlets contributed 36 pieces and ASRP authors 25. Link check on 2026-12-26 — 56 live, 3 originals not found, 2 links unchecked.
-
-The original links point to 28 sites. Including outlets identified without a link (postnews.ru) gives 29 known sites. Entries without an identified outlet — 2.
-
-[Phase Today on shared dreaming](press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/)
-
-[Browse by year](guide/CATALOG.md) · [AI assessment of independence](guide/ORIGINS.md) · [Source records](press-mentions/README.md)
-
 > **Third-party material, kept for the record.** Original wording, including inaccuracies, is preserved. Rights remain with the authors and outlets. Entries identify uncertain origins and label “ASRP publication” separately. A quotation from an ASRP representative is not independent confirmation.
 
 <div align="center">
@@ -23,10 +15,18 @@ The original links point to 28 sites. Including outlets identified without a lin
 
 <details><summary>Figure description</summary>
 
-ASRP Press Archive. As of 2026-12-26 (latest link check recorded in the entries): 61 entries from 28 outlets, 2021-08-10 to 2026-09-10, drawn as a front page with a fold line. Above the fold: 36 third-party pieces by other outlets (cyan clippings). Below it: 25 ASRP publications, not independent editorial coverage: 4 on ASRP's own channels (solid gold diamonds) and 21 by ASRP authors on third-party platforms (gold diamonds in a grey frame). By year, third-party · ASRP publication: 2021: 6 · 1; 2022: 6 · 1; 2023: 9 · 6; 2024: 10 · 2; 2025: 2 · 13; 2026: 2 · 2; no date: 1 · 0. ASRP publications by year, own channel · ASRP author on a third-party platform: 2021: 0 · 1; 2022: 0 · 1; 2023: 0 · 6; 2024: 0 · 2; 2025: 4 · 9; 2026: 0 · 2.
+ASRP Press Archive. As of 2026-12-26 (latest link check recorded in the entries): 61 entries from 28 sites with source links, 2021-08-10 to 2026-09-10, drawn as a front page with a fold line. Above the fold: 36 third-party pieces by other outlets (cyan clippings). Below it: 25 ASRP publications, not independent editorial coverage: 4 on ASRP's own channels (solid gold diamonds) and 21 by ASRP authors on third-party platforms (gold diamonds in a grey frame). By year, third-party · ASRP publication: 2021: 6 · 1; 2022: 6 · 1; 2023: 9 · 6; 2024: 10 · 2; 2025: 2 · 13; 2026: 2 · 2; no date: 1 · 0. ASRP publications by year, own channel · ASRP author on a third-party platform: 2021: 0 · 1; 2022: 0 · 1; 2023: 0 · 6; 2024: 0 · 2; 2025: 4 · 9; 2026: 0 · 2.
 
 </details>
 </div>
+
+The [catalogue of 61 entries](guide/CATALOG.md) covers 2021-08-10 to 2026-09-10. Other outlets contributed 36 pieces and ASRP authors 25. Link check on 2026-12-26 — 56 live, 3 originals not found, 2 links unchecked.
+
+Known outlets: 29. Links identify 28 sites. Other outlets are identified by name only (postnews.ru). Entries without an identified outlet: 2.
+
+[Phase Today on shared dreaming](press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/)
+
+[Browse by year](guide/CATALOG.md) · [AI assessment of independence](guide/ORIGINS.md) · [Source records](press-mentions/README.md)
 
 <!-- asrp.memory:passport -->
 > **Passport:** `ASRP_ASRP.press_Documents` · status `active` · classification `PUBLIC` · machine-readable: [`metadata.yaml`](./metadata.yaml) · [`data/press.jsonld`](data/press.jsonld)
@@ -103,7 +103,7 @@ As of 2026-12-26: 61 entries in the archive. Original publication: link to the o
 
 ## Check a claim
 
-<a href="guide/ORIGINS.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Where did the story originate? AI models classified each item by origin. The labels have not had human review. Explore the classification."></picture></a>
+<a href="guide/ORIGINS.md"><picture><source media="(max-width: 600px)" srcset="guide/reading/feature-mobile.svg"><img src="guide/reading/feature.svg" width="100%" alt="Where did the story originate? AI models classified each item by origin. The labels have not had human review. Explore the classification."></picture></a>
 
 The knowledge corner (`knowledge/`) reads the pieces as a body: what each one states, what the statement rests on, and which statements about the whole corpus hold. A finding records what a piece says; it is not an ASRP result and not a verified fact.
 
