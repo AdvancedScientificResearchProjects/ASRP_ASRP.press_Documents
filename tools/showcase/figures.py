@@ -370,8 +370,8 @@ def legend(cv: Canvas, lang: str, y: float, venues=VENUES) -> float:
 HERO = {
     "en": {"kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP", "title": "Press Archive", "mark": "ASRP",
            "sub": "What other outlets wrote about ASRP sits above the fold; what ASRP people wrote sits below it. Kept for the record.",
-           "dateline": lambda f: f"{f['pieces']} ENTRIES · {f['outlets_confirmed']} OUTLETS · {f['date_first']} – {f['date_last']}",
-           "dateline_1": lambda f: f"{f['pieces']} ENTRIES · {f['outlets_confirmed']} OUTLETS",
+           "dateline": lambda f: f"{f['pieces']} ENTRIES · {f['outlets_confirmed']} LINKED SITES · {f['date_first']} – {f['date_last']}",
+           "dateline_1": lambda f: f"{f['pieces']} ENTRIES · {f['outlets_confirmed']} LINKED SITES",
            "dateline_2": lambda f: f"{f['date_first']} – {f['date_last']}",
            "asof": lambda f: f"AS OF {f['as_of']}",
            "above_s": "ABOVE THE FOLD · OTHER OUTLETS", "below_s": "BELOW THE FOLD · ASRP PEOPLE",
@@ -382,7 +382,7 @@ HERO = {
            "undated": lambda n: f"Entries without a date: {n} (independent press); not drawn in this version",
            "desc": lambda f, rows, und, vrows, vund: (
                f"ASRP Press Archive. As of {f['as_of']} (latest link check recorded in the entries): {f['pieces']} entries from "
-               f"{f['outlets_confirmed']} outlets, {f['date_first']} to {f['date_last']}, drawn as a front page with a fold line. "
+               f"{f['outlets_confirmed']} sites with source links, {f['date_first']} to {f['date_last']}, drawn as a front page with a fold line. "
                f"Above the fold: {f['attribution']['third-party']} third-party pieces by other outlets (cyan clippings). "
                f"Below it: {f['attribution']['asrp-publication']} ASRP publications, not independent editorial coverage: "
                f"{f['venue']['asrp-channel']} on ASRP's own channels (solid gold diamonds) and {f['venue']['asrp-author-platform']} "
@@ -393,8 +393,8 @@ HERO = {
                + "; ".join(f"{y}: {a} · {b}" for y, a, b in vrows) + (f"; no date: {vund[0]} · {vund[1]}" if sum(vund) else "") + ".")},
     "ru": {"kicker": "ПЕРСПЕКТИВНЫЕ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ РАЗРАБОТКИ", "title": "Архив прессы", "mark": "ПНИР",
            "sub": "Что писали об ASRP другие издания — над сгибом; что писали люди ASRP — под ним. Сохранено для архива.",
-           "dateline": lambda f: f"ЗАПИСЕЙ {f['pieces']} · ИЗДАНИЙ {f['outlets_confirmed']} · {f['date_first']} – {f['date_last']}",
-           "dateline_1": lambda f: f"ЗАПИСЕЙ {f['pieces']} · ИЗДАНИЙ {f['outlets_confirmed']}",
+           "dateline": lambda f: f"ЗАПИСЕЙ {f['pieces']} · САЙТОВ ПО ССЫЛКАМ {f['outlets_confirmed']} · {f['date_first']} – {f['date_last']}",
+           "dateline_1": lambda f: f"ЗАПИСЕЙ {f['pieces']} · САЙТОВ ПО ССЫЛКАМ {f['outlets_confirmed']}",
            "dateline_2": lambda f: f"{f['date_first']} – {f['date_last']}",
            "asof": lambda f: f"НА {f['as_of']}",
            "above_s": "НАД СГИБОМ · ДРУГИЕ ИЗДАНИЯ", "below_s": "ПОД СГИБОМ · ЛЮДИ ASRP",
@@ -405,7 +405,7 @@ HERO = {
            "undated": lambda n: f"Записей без даты: {n} (независимая пресса); в этой версии рисунка их нет",
            "desc": lambda f, rows, und, vrows, vund: (
                f"Архив прессы ASRP. На {f['as_of']} (последняя проверка ссылок, записанная в записях): записей — {f['pieces']}, "
-               f"изданий — {f['outlets_confirmed']}, с {f['date_first']} по {f['date_last']}; нарисовано как первая полоса газеты с линией сгиба. "
+               f"сайтов со ссылками на оригиналы — {f['outlets_confirmed']}, с {f['date_first']} по {f['date_last']}; нарисовано как первая полоса газеты с линией сгиба. "
                f"Над сгибом: материалы третьих лиц, других изданий — {f['attribution']['third-party']} (голубые вырезки). "
                f"Под ним: публикации ASRP — {f['attribution']['asrp-publication']}, не независимые редакционные публикации: "
                f"на собственных каналах ASRP — {f['venue']['asrp-channel']} (залитые золотые ромбы), авторов ASRP на сторонних "
