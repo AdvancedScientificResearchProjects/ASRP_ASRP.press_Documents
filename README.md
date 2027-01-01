@@ -10,7 +10,11 @@
 
 > **Third-party material, kept for the record.** Original wording, including inaccuracies, is preserved. Rights remain with the authors and outlets. Entries identify uncertain origins and label “ASRP publication” separately. A quotation from an ASRP representative is not independent confirmation.
 
+<div align="center">
+
 <a href="guide/CATALOG.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A newspaper spread separates external coverage from writing by ASRP contributors."></picture></a>
+
+</div>
 
 The [catalogue of 61 entries](guide/CATALOG.md) covers 2021-08-10 to 2026-09-10. Other outlets contributed 36 pieces and ASRP authors 25. Link check on 2026-12-26 — 56 live, 3 originals not found, 2 links unchecked.
 

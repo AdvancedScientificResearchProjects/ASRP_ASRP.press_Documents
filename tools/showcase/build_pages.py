@@ -297,8 +297,8 @@ def build_readme(lang, f):
              "**В архиве собраны упоминания ASRP, комментарии участников команды в прессе и публикации наших авторов.**")
     p += ["", ("> **Third-party material, kept for the record.** Original wording, including inaccuracies, is preserved. Rights remain with the authors and outlets. Entries identify uncertain origins and label “ASRP publication” separately. A quotation from an ASRP representative is not independent confirmation." if en else
              "> **Материал третьего лица, приводится для архива.** Мы сохраняем исходный текст, включая возможные неточности. Права остаются у авторов и изданий. В карточках отмечены материалы с неустановленным происхождением и публикации ASRP. Цитата представителя ASRP в чужой статье сама по себе не подтверждает результат исследования.")]
-    p += ["", ('<a href="guide/CATALOG.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A newspaper spread separates external coverage from writing by ASRP contributors."></picture></a>' if lang == "en" else
-         '<a href="guide/CATALOG.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Две полосы газетного разворота обозначают внешние публикации и тексты авторов ASRP."></picture></a>'), ""]
+    p += ["", '<div align="center">', "", ('<a href="guide/CATALOG.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A newspaper spread separates external coverage from writing by ASRP contributors."></picture></a>' if lang == "en" else
+         '<a href="guide/CATALOG.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Две полосы газетного разворота обозначают внешние публикации и тексты авторов ASRP."></picture></a>'), "", "</div>", ""]
     p += [lead_counts(f, lang), ""]
     from urllib.parse import urlsplit
     pieces = F.pieces()
