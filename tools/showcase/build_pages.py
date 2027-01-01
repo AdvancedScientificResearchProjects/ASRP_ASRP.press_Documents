@@ -297,7 +297,8 @@ def build_readme(lang, f):
              "**В архиве собраны упоминания ASRP, комментарии участников команды в прессе и публикации наших авторов.**")
     p += ["", ("> **Third-party material, kept for the record.** Original wording, including inaccuracies, is preserved. Rights remain with the authors and outlets. Entries identify uncertain origins and label “ASRP publication” separately. A quotation from an ASRP representative is not independent confirmation." if en else
              "> **Материал третьего лица, приводится для архива.** Мы сохраняем исходный текст, включая возможные неточности. Права остаются у авторов и изданий. В карточках отмечены материалы с неустановленным происхождением и публикации ASRP. Цитата представителя ASRP в чужой статье сама по себе не подтверждает результат исследования.")]
-    p += ["", '<div align="center">', fig("hero-banner", f, lang), "</div>", ""]
+    p += ["", ('<a href="guide/CATALOG.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A newspaper spread separates external coverage from writing by ASRP contributors."></picture></a>' if lang == "en" else
+         '<a href="guide/CATALOG.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Две полосы газетного разворота обозначают внешние публикации и тексты авторов ASRP."></picture></a>'), ""]
     p += [lead_counts(f, lang), ""]
     from urllib.parse import urlsplit
     pieces = F.pieces()
@@ -370,6 +371,8 @@ def build_readme(lang, f):
         p.append(f"- [`data/press.jsonld`](data/press.jsonld): JSON-LD schema.org (Dataset и ItemList всех записей, {f['pieces']}), его пишет `tools/build_jsonld.py`.")
     p += ["", fig("outlets-languages", f, lang), ""]
 
+    p += [f"[Yearly comparison](guide/CATALOG.md#coverage-by-year-and-origin) · [SVG](guide/figures/hero-banner.{lang}.svg)" if en else
+          f"[Сравнение по годам](guide/CATALOG.ru.md#публикации-по-годам-и-происхождению) · [SVG](guide/figures/hero-banner.{lang}.svg)", ""]
     # -- status
     p += [f"## {T[2]}", "", anchors("status"), ""]
     p.append(status_table(f, lang))
@@ -616,6 +619,8 @@ def build_catalog(lang, f):
     page = "guide/CATALOG.md" if en else "guide/CATALOG.ru.md"
     reg = F.registered()
     L = N.page_head(page, lang, [], "Catalog of pieces" if en else "Каталог материалов", GEN, "press-mentions/*/meta.yaml")
+    L += ["## Coverage by year and origin" if en else "## Публикации по годам и происхождению", "",
+          fig("hero-banner", f, lang, "figures/"), ""]
     groups = year_groups(f, lang)
     if en:
         L += [f"All {f['pieces']} folders of `press-mentions/` with a `meta.yaml`, oldest first: {f['attribution']['third-party']} third-party pieces and {f['attribution']['asrp-publication']} ASRP publications. Status is the piece's own `status:` as of {f['as_of']} (live: the original page opened at the last check; not found: the original could not be resolved; not checked yet: no original link has been matched). Pieces whose original was not found and whose outlet is unknown show **{P.NO_PUBLISHER_LABEL[0]}** in place of the outlet. ASRP publications are tagged “{P.VENUE_LABEL['asrp-channel'][0]}” or “{P.VENUE_LABEL['asrp-author-platform'][0]}” (from the site or ASRP account of the original link). Nothing here is typed by hand.", ""]

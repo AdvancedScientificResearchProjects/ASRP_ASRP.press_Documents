@@ -8,6 +8,16 @@
 
 # Catalog of pieces
 
+## Coverage by year and origin
+
+<picture><source media="(max-width: 600px)" srcset="figures/phone/hero-banner-mobile.en.svg"><img src="figures/hero-banner.en.svg" width="100%" alt="ASRP Press Archive, 2021–2026, as of 2026-12-26: 61 entries drawn as a front page — above the fold 36 pieces by other outlets; below it 25 ASRP publications, 4 on ASRP&#x27;s own channels and 21 by ASRP authors on third-party platforms"></picture>
+
+<details><summary>Figure description</summary>
+
+ASRP Press Archive. As of 2026-12-26 (latest link check recorded in the entries): 61 entries from 28 sites with source links, 2021-08-10 to 2026-09-10, drawn as a front page with a fold line. Above the fold: 36 third-party pieces by other outlets (cyan clippings). Below it: 25 ASRP publications, not independent editorial coverage: 4 on ASRP's own channels (solid gold diamonds) and 21 by ASRP authors on third-party platforms (gold diamonds in a grey frame). By year, third-party · ASRP publication: 2021: 6 · 1; 2022: 6 · 1; 2023: 9 · 6; 2024: 10 · 2; 2025: 2 · 13; 2026: 2 · 2; no date: 1 · 0. ASRP publications by year, own channel · ASRP author on a third-party platform: 2021: 0 · 1; 2022: 0 · 1; 2023: 0 · 6; 2024: 0 · 2; 2025: 4 · 9; 2026: 0 · 2.
+
+</details>
+
 All 61 folders of `press-mentions/` with a `meta.yaml`, oldest first: 36 third-party pieces and 25 ASRP publications. Status is the piece's own `status:` as of 2026-12-26 (live: the original page opened at the last check; not found: the original could not be resolved; not checked yet: no original link has been matched). Pieces whose original was not found and whose outlet is unknown show **Archived text — no publisher page found** in place of the outlet. ASRP publications are tagged “ASRP publication (ASRP's own channel)” or “By an ASRP author on a third-party platform (not independent editorial coverage)” (from the site or ASRP account of the original link). Nothing here is typed by hand.
 
 **Years:** [2021](#2021) · [2022](#2022) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026) · [No date](#no-date)

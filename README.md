@@ -10,15 +10,7 @@
 
 > **Third-party material, kept for the record.** Original wording, including inaccuracies, is preserved. Rights remain with the authors and outlets. Entries identify uncertain origins and label “ASRP publication” separately. A quotation from an ASRP representative is not independent confirmation.
 
-<div align="center">
-<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/hero-banner-mobile.en.svg"><img src="guide/figures/hero-banner.en.svg" width="100%" alt="ASRP Press Archive, 2021–2026, as of 2026-12-26: 61 entries drawn as a front page — above the fold 36 pieces by other outlets; below it 25 ASRP publications, 4 on ASRP&#x27;s own channels and 21 by ASRP authors on third-party platforms"></picture>
-
-<details><summary>Figure description</summary>
-
-ASRP Press Archive. As of 2026-12-26 (latest link check recorded in the entries): 61 entries from 28 sites with source links, 2021-08-10 to 2026-09-10, drawn as a front page with a fold line. Above the fold: 36 third-party pieces by other outlets (cyan clippings). Below it: 25 ASRP publications, not independent editorial coverage: 4 on ASRP's own channels (solid gold diamonds) and 21 by ASRP authors on third-party platforms (gold diamonds in a grey frame). By year, third-party · ASRP publication: 2021: 6 · 1; 2022: 6 · 1; 2023: 9 · 6; 2024: 10 · 2; 2025: 2 · 13; 2026: 2 · 2; no date: 1 · 0. ASRP publications by year, own channel · ASRP author on a third-party platform: 2021: 0 · 1; 2022: 0 · 1; 2023: 0 · 6; 2024: 0 · 2; 2025: 4 · 9; 2026: 0 · 2.
-
-</details>
-</div>
+<a href="guide/CATALOG.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A newspaper spread separates external coverage from writing by ASRP contributors."></picture></a>
 
 The [catalogue of 61 entries](guide/CATALOG.md) covers 2021-08-10 to 2026-09-10. Other outlets contributed 36 pieces and ASRP authors 25. Link check on 2026-12-26 — 56 live, 3 originals not found, 2 links unchecked.
 
@@ -72,6 +64,8 @@ Pieces that name ASRP, its people or its research (lucid dreaming, sleep science
 As of 2026-12-26: 61 entries in the archive. One section per kind of venue, one row per outlet (the site of the original), one glyph per piece. Third-party entries, 36: samara.aif.ru: 9 (RU 9); mospravda.ru: 3 (RU 3); 1prime.ru: 2 (RU 2); medzdrav.info: 2 (RU 2); panor.ru: 2 (RU 1, EN 1); phasetoday.com: 2 (RU 2); tproger.ru: 1 (RU 1); youtube.com: 1 (RU 1); argumenti.ru: 1 (RU 1); decornews.ru: 1 (RU 1); en.wikipedia.org: 1 (EN 1); forbes.ru: 1 (RU 1); hoff.ru: 1 (RU 1); iz.ru: 1 (RU 1); kp.ru: 1 (RU 1); osnmedia.ru: 1 (RU 1); ria.ru: 1 (RU 1); rzd-partner.ru: 1 (RU 1); severpost.ru: 1 (RU 1); outlet of the original not found: 3 (RU 3). ASRP's own channels, 4: asrp.media: 2 (RU 2); youtube.com: 1 (RU 1); linkedin.com: 1 (EN 1). ASRP authors on third-party platforms, 21: habr.com: 7 (RU 6, EN 1); tproger.ru: 6 (RU 6); astanahub.com: 2 (RU 2); digital-report.ru: 2 (RU 2); braintools.ru: 1 (RU 1); dzen.ru: 1 (RU 1); get-investor.ru: 1 (RU 1); oatext.com: 1 (EN 1). Third-party entries 36 · ASRP's own channels 4 · ASRP authors on third-party platforms 21. An outlet can sit in two sections: tproger.ru, youtube.com. Platforms where many authors publish, one row each: astanahub.com, dzen.ru, habr.com, linkedin.com, youtube.com. “Original opens” means the outlet's page loaded when checked; it does not mean the piece's statements were checked.
 
 </details>
+
+[Yearly comparison](guide/CATALOG.md#coverage-by-year-and-origin) · [SVG](guide/figures/hero-banner.en.svg)
 
 ## Status
 
