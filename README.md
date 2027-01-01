@@ -8,7 +8,7 @@
 
 **The archive includes articles that mention ASRP or quote its team, as well as work by ASRP authors.**
 
-> **Third-party material, kept for the record.** Original wording, including inaccuracies, is preserved. Rights remain with the authors and outlets. Entries identify uncertain origins and label “ASRP publication” separately. A quotation from an ASRP representative is not independent confirmation.
+> **Third-party material, kept for the record.** Original wording, including inaccuracies, is preserved. Rights remain with the authors and outlets. Entries identify uncertain origins and label “ASRP publication” separately. Publications by ASRP authors are not independent coverage. A quotation from an ASRP representative is not independent confirmation.
 
 <div align="center">
 
